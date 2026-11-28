@@ -82346,5 +82346,19 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-11-28",
+  "hora": "19:29",
+  "id": "191741_65",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Copiloto do helicóptero que levou o papa Leão XIV no Peru morre em queda de aeronave militar",
+  "titulo_orig": "Militar que transportou papa Leão XIV morre em acidente aéreo no Peru | G1",
+  "link": "https://g1.globo.com/mundo/noticia/2026/11/28/copiloto-de-helicoptero-que-transportou-papa-leao-xiv-morre-em-acidente-aereo-no-peru.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-11-28/191741_65.jpg",
+  "media_id": "18082743263416338"
  }
 ]
