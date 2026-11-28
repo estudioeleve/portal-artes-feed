@@ -81940,5 +81940,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-11-28",
+  "hora": "16:18",
+  "id": "161807_38",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Sebrae destaca programas para donos de bares no encerramento da temporada do Buteco 98 em BH",
+  "titulo_orig": "Buteco 98 celebra temporada de rua com encontro de donos de bares de BH",
+  "link": "https://rede98.com.br/98/buteco-98-celebra-temporada-de-rua-com-encontro-de-donos-de-bares-de-bh/",
+  "fonte": "Rede 98",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
