@@ -83942,5 +83942,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-11-29/131548_134.jpg",
   "media_id": "18077960294485544"
+ },
+ {
+  "data": "2026-11-29",
+  "hora": "13:32",
+  "id": "131608_2",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Cabelo jogado no ralo entope esgoto e causa retorno de água suja em casas, alerta a Copasa",
+  "titulo_orig": "Descarte de cabelo no esgoto causa entupimentos e refluxo em casas | G1",
+  "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/11/29/entenda-o-que-o-descarte-irregular-de-cabelos-pode-causar-na-rede-de-esgoto.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-11-29/131608_2.jpg",
+  "media_id": "18004809789042975"
  }
 ]
