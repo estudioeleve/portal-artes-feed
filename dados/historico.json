@@ -83508,5 +83508,33 @@
   "fonte": "Notícias da TV",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-11-29",
+  "hora": "10:16",
+  "id": "101211_17",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Mulher de Santa Luzia morre presa às ferragens em batida com carreta no Anel Rodoviário, em BH",
+  "titulo_orig": "Mulher morre após ficar presa às ferragens em acidente no Anel Rodoviário, em BH",
+  "link": "https://pordentrodeminas.com.br/noticias/gerais/2026/11/mulher-morre-apos-ficar-presa-as-ferragens-em-acidente-no-anel-rodoviario-em-bh/",
+  "fonte": "Por Dentro de Minas",
+  "arte": "artes/2026-11-29/101211_17.jpg",
+  "media_id": "18105134060371483"
+ },
+ {
+  "data": "2026-11-29",
+  "hora": "10:16",
+  "id": "101216_16",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "PEDRO LEOPOLDO",
+  "titulo": "Mutirão contra a dengue recolhe mais de 100 toneladas de materiais em um só dia em Pedro Leopoldo",
+  "titulo_orig": "Mais de 100 toneladas de materiais são recolhidas em mutirão contra a dengue em Pedro Leopoldo",
+  "link": "https://pordentrodetudo.com.br/mais-de-100-toneladas-de-materiais-sao-recolhidas-em-mutirao-contra-a-dengue-em-pedro-leopoldo/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-11-29/101216_16.jpg",
+  "media_id": "SITE"
  }
 ]
