@@ -83662,5 +83662,19 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-11-29",
+  "hora": "11:17",
+  "id": "111358_26",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Fachin diz que é inadequado presidente do STF sugerir nomes a Lula para vaga na Corte",
+  "titulo_orig": "Fachin critica pressão por indicação de Lula ao STF | SBT News",
+  "link": "https://sbtnews.sbt.com.br/noticia/politica/fachin-critica-pressao-por-indicacao-de-lula-ao-stf",
+  "fonte": "SBT News",
+  "arte": "artes/2026-11-29/111358_26.jpg",
+  "media_id": "18254667616313266"
  }
 ]
