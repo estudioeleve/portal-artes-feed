@@ -83890,20 +83890,6 @@
  {
   "data": "2026-11-29",
   "hora": "13:19",
-  "id": "131428_31",
-  "bloco": "minas",
-  "portal": "one",
-  "ed": "MINAS GERAIS",
-  "titulo": "Motorista morre e dois passageiros ficam feridos após carro bater em muro de transportadora em Arcos",
-  "titulo_orig": "Acidente em Arcos mata motorista e fere 2 passageiros (MG)",
-  "link": "https://folhadepatrocinio.com/noticias/acidente-em-arcos/",
-  "fonte": "folhadepatrocinio.com",
-  "arte": "",
-  "media_id": "SITE"
- },
- {
-  "data": "2026-11-29",
-  "hora": "13:19",
   "id": "131634_17",
   "bloco": "minas",
   "portal": "one",
@@ -83942,5 +83928,19 @@
   "fonte": "Jovem Pan",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-11-29",
+  "hora": "13:19",
+  "id": "131548_134",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Chuva de madrugada provoca deslizamentos e deixa moradores ilhados em bairros de Juiz de Fora",
+  "titulo_orig": "Madrugada chuvosa deixa rastro de destruição em Juiz de Fora | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/madrugada-chuvosa-deixa-rastro-de-destruicao-em-juiz-de-fora/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-11-29/131548_134.jpg",
+  "media_id": "18077960294485544"
  }
 ]
