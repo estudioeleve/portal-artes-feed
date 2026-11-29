@@ -82682,5 +82682,19 @@
   "fonte": "Estado de Minas",
   "arte": "artes/2026-11-28/221305_7.jpg",
   "media_id": "18118450508324663"
+ },
+ {
+  "data": "2026-11-28",
+  "hora": "22:25",
+  "id": "221323_185",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Fim da escala 6x1: lojistas de shopping querem reduzir horário, mas esbarram nos contratos",
+  "titulo_orig": "Lojistas avaliam reduzir expediente, mas donas de shoppings 'não querem papo' - Diário do Comércio",
+  "link": "https://diariodocomercio.com.br/economia/fim-escala-6x1-lojistas-reduzir-expediente/",
+  "fonte": "Diário do Comércio",
+  "arte": "artes/2026-11-28/221323_185.jpg",
+  "media_id": "18111090005261447"
  }
 ]
