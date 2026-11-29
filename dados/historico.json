@@ -83382,5 +83382,19 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-11-29",
+  "hora": "09:31",
+  "id": "091703_30",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "CONTAGEM",
+  "titulo": "Curto-circuito provoca incêndio em imóvel comercial no Jardim Riacho das Pedras, em Contagem",
+  "titulo_orig": "Curto-circuito provoca incêndio em imóvel comercial no Jardim Riacho das Pedras, em Contagem",
+  "link": "https://tmc.com.br/brasil/curto-circuito-provoca-incendio-em-imovel-comercial-no-jardim-riacho-das-pedras-em-contagem/",
+  "fonte": "tmc.com.br",
+  "arte": "artes/2026-11-29/091703_30.jpg",
+  "media_id": "18445130737176821"
  }
 ]
