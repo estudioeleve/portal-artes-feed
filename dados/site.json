@@ -1,17 +1,5 @@
 [
  {
-  "id": "101344_83",
-  "data": "2026-11-28T10:16:41-03:00",
-  "titulo": "Homem é preso após ataque a tiros em bar de Ribeirão das Neves que deixou um morto e cinco feridos",
-  "linha_fina": "Briga teria começado após o suspeito oferecer uma flor à namorada da vítima; ele foi preso em Esmeraldas e confessou o crime, segundo a PM.",
-  "categoria": "ribeirao-das-neves",
-  "texto": "<p>Um homem de 32 anos foi preso em flagrante, na manhã deste sábado (28), suspeito de matar uma pessoa e ferir outras cinco em um ataque a tiros dentro de um bar no bairro Veneza, em Ribeirão das Neves, na Região Metropolitana de Belo Horizonte. O crime aconteceu durante a madrugada.</p>\n<p>De acordo com o relato de uma funcionária do bar à Polícia Militar, o desentendimento começou ainda na noite de sexta-feira (27). O suspeito teria entregado uma flor à namorada de um dos clientes, de 27 anos. A mulher recusou o presente e disse para ele dar a flor à própria companheira.</p>\n<p>Depois disso, os dois homens foram vistos discutindo. Em determinado momento, ainda segundo o relato, o suspeito sacou uma arma, atirou contra o rapaz e passou a disparar contra outros clientes. Ao menos cinco pessoas, com idades entre 21 e 44 anos, foram atingidas.</p>\n<p>Todas as vítimas foram levadas ao Hospital Municipal São Judas Tadeu, em Ribeirão das Neves. O homem de 27 anos, apontado como o alvo principal, foi atingido no rosto e morreu depois de dar entrada na unidade.</p>\n<p>O suspeito fugiu, mas foi localizado pela PM em Esmeraldas. Com ele, os militares encontraram uma pistola calibre .32, semelhante à usada no crime. Segundo a polícia, ele confessou os disparos e disse que conhecia a mulher, por isso ofereceu a flor. No depoimento, afirmou ainda que, depois de atingir a vítima, percebeu que a arma continuava carregada e atirou o restante da munição no local, sem saber dizer quantas vezes.</p>\n<p>O homem foi levado para a delegacia da Polícia Civil, que deve investigar o caso.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-28/101344_83.jpg",
-  "credito_foto": "Foto: Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": ""
- },
- {
   "id": "101430_30",
   "data": "2026-11-28T10:16:41-03:00",
   "titulo": "Lula deve reunir ministros do STF e Alcolumbre para definir nome à vaga de Barroso no Supremo",
@@ -5092,6 +5080,25 @@
    "Belo Horizonte",
    "Buritis",
    "TJMG",
+   "Segurança"
+  ]
+ },
+ {
+  "id": "162000_israel",
+  "data": "2026-11-30T16:18:27-03:00",
+  "titulo": "Guardas municipais lotam a Câmara de Santa Luzia em audiência pública sobre a Guarda Civil Municipal",
+  "linha_fina": "Encontro no plenário, nesta segunda-feira (30), foi precedido por reunião da Comissão de Segurança Pública a pedido do secretário Renato Salgado Cintra Gil.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A Câmara Municipal de Santa Luzia realiza, nesta segunda-feira (30), uma audiência pública para discutir assuntos relacionados à Guarda Civil Municipal (GCM). O encontro acontece no plenário da Casa Legislativa e conta com a presença expressiva de agentes da corporação, que compareceram em grande número para acompanhar as discussões e os encaminhamentos apresentados.</p><p>Imagens feitas pelo Portal ONE News mostram o plenário lotado, com guardas municipais fardados de pé ao fundo e outros agentes ocupando as cadeiras destinadas ao público.</p><p>Antes da audiência, marcada para as 14h, a Comissão de Segurança Pública e Combate às Drogas da Câmara se reuniu às 13h, no gabinete do presidente da comissão, o vereador João Pedro Batista. Segundo o ofício de convocação (Ofício/GJP/155/2026/CMSL), datado de 27 de novembro, a reunião foi feita a pedido do secretário Renato Salgado Cintra Gil.</p><p>O documento confirma o tema geral da audiência, a Guarda Civil Municipal de Santa Luzia, mas não detalha quais assuntos específicos estão em pauta. Na semana passada, em reunião na Câmara, representantes dos guardas civis cobraram da Secretaria de Segurança temas como armamento e a estrutura da corporação, e a presidência da Casa anunciou a realização de uma audiência pública sobre o assunto.</p><p>O Portal ONE News acompanha a audiência e vai atualizar a matéria com as falas dos participantes, as reivindicações apresentadas e os encaminhamentos definidos ao fim do encontro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/162000_israel.jpg",
+  "credito_foto": "Portal ONE News",
+  "fonte": "Portal ONE News e Câmara Municipal de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Câmara de Santa Luzia",
+   "Guarda Civil Municipal",
+   "Audiência Pública",
    "Segurança"
   ]
  }
