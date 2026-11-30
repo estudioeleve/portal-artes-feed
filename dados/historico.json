@@ -84978,5 +84978,33 @@
   "fonte": "Jornal O Sul",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-11-29",
+  "hora": "21:16",
+  "id": "211629_0",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Haddad publica vídeo de retrospectiva e sinaliza volta à USP; Camilo Santana ganha força para a Casa Civil",
+  "titulo_orig": "Fora da Casa Civil, Haddad aposta na vida acadêmica e Camilo cresce",
+  "link": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/29/fora-casa-civil-haddad-aposta-vida-academica-camilo-cresce",
+  "fonte": "TV Sim Brasil",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-11-29",
+  "hora": "21:16",
+  "id": "211634_8",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "CONTAGEM",
+  "titulo": "Mãe suspeita de matar filha de 3 anos em Contagem estava em surto e tinha parado o tratamento, diz boletim",
+  "titulo_orig": "Suspeita de matar filha de 3 anos nunca tinha sido agressiva e apresentava confusão mental, diz boletim | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/suspeita-de-matar-filha-de-3-anos-nunca-tinha-sido-agressiva-e-apresentava-confusao-mental-diz-boletim/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
