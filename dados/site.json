@@ -1,17 +1,5 @@
 [
  {
-  "id": "131439_100",
-  "data": "2026-11-28T13:16:44-03:00",
-  "titulo": "Conceição Evaristo, escritora nascida na periferia de BH, completa 80 anos neste domingo",
-  "linha_fina": "Criadora do conceito de escrevivência, autora cresceu no extinto Pindura Saia e lembra que em casa \"faltava comida, mas não faltava conversa\"",
-  "categoria": "entretenimento",
-  "texto": "<p>A escritora mineira Conceição Evaristo, uma das principais vozes da literatura brasileira, completa 80 anos neste domingo (29). Em entrevista à Agência Brasil, ela relembrou a infância em Belo Horizonte e a origem da sua escrita: \"Na minha casa faltava comida, mas não faltava conversa\".</p><p>Conceição nasceu na periferia da capital mineira, na extinta comunidade do Pindura Saia, onde viveu a infância e parte da juventude. Segundo ela, as histórias contadas pela mãe e pelos tios foram a base de tudo. \"A minha escrita é muito devedora das histórias que eu escutava. Esse acúmulo de história tinha de desaguar de alguma forma\", disse. O primeiro prêmio literário veio ainda criança, nas provas finais da quarta série.</p><p>A tradição oral, a memória, a ancestralidade e a vivência coletiva, especialmente das mulheres negras, estão no centro da obra dela e ajudam a explicar o conceito de escrevivência, criado pela autora para definir uma escrita que nasce da experiência vivida.</p><p>Mais tarde, Conceição participou da Juventude Operária Católica e do Movimento Negro, experiências que, segundo ela, ampliaram sua visão sobre o racismo e influenciaram a criação de personagens e narrativas diferentes das que lia sobre pessoas negras.</p><p>A influência da escritora aparece em novas gerações de autoras negras, como a jornalista Jéssica Moreira, que também cresceu cercada pelas histórias da família na periferia. Os 80 anos de Conceição Evaristo são marcados pelo lançamento de uma edição da sua obra completa.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-28/131439_100.jpg",
-  "credito_foto": "Paulo Pinto/Agência Brasil",
-  "fonte": "Agência Brasil",
-  "resumos": ""
- },
- {
   "id": "131653_61",
   "data": "2026-11-28T13:17:21-03:00",
   "titulo": "Decoração de Natal de São Paulo vira alvo de críticas, e Ricardo Nunes admite: \"não ficou legal, vamos corrigir\"",
@@ -5336,6 +5324,25 @@
    "TJMG",
    "Feminicídio",
    "Segurança"
+  ]
+ },
+ {
+  "id": "201644_88",
+  "data": "2026-11-30T20:20:00-03:00",
+  "titulo": "Helicóptero do Samu cai em área rural no Paraná e deixa três ocupantes feridos",
+  "linha_fina": "Aeronave do Samu de Maringá caiu em Rolândia nesta segunda (30); médico e enfermeira tiveram traumatismo craniano e piloto sofreu ferimentos leves",
+  "categoria": "brasil",
+  "texto": "<p>Um helicóptero do Serviço de Atendimento Móvel de Urgência (Samu) de Maringá, no Paraná, perdeu sustentação e caiu em uma área rural do município de Rolândia no fim da manhã desta segunda-feira (30). Os três ocupantes foram resgatados com vida, segundo o Corpo de Bombeiros Militar do Paraná (CBMPR).</p>\n<p>O piloto teve ferimentos leves. Ele foi levado por uma ambulância dos bombeiros para Arapongas, cidade vizinha, e de lá o próprio Samu fez a transferência para a Santa Casa de Maringá.</p>\n<p>O médico e a enfermeira que faziam parte da equipe apresentavam sinais de traumatismo cranioencefálico. O médico estava com dificuldade para respirar e foi levado por outra aeronave para o Hospital Universitário de Maringá. A enfermeira estava consciente, mas confusa, e também foi transferida de helicóptero, para o Hospital Geral Unimed, em Maringá.</p>\n<p>A queda aconteceu em uma plantação aberta. A aeronave ficou bastante danificada, mas não pegou fogo. Equipes dos bombeiros permaneceram no local por causa do risco de incêndio e para preservar os destroços para o trabalho do Centro de Investigação e Prevenção de Acidentes Aeronáuticos (Cenipa).</p>\n<p>O Cenipa é o órgão responsável por investigar as causas do acidente. Até a última atualização, não havia informação oficial sobre o que provocou a perda de sustentação do helicóptero nem sobre a missão que a equipe realizava no momento da queda.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/201644_88.jpg",
+  "credito_foto": "Corpo de Bombeiros do Paraná/Agência Brasil",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "Paraná",
+   "Samu",
+   "Helicóptero",
+   "Corpo de Bombeiros",
+   "Cenipa"
   ]
  }
 ]
