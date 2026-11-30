@@ -1,17 +1,5 @@
 [
  {
-  "id": "091232_6",
-  "data": "2026-11-28T09:14:51-03:00",
-  "titulo": "Ao menos 14 imigrantes são encontrados mortos em barco perto das Ilhas Canárias, na véspera da eleição na Espanha",
-  "linha_fina": "Embarcação foi localizada a cerca de 70 km de El Hierro; outros 84 migrantes foram resgatados e seis estavam em estado grave.",
-  "categoria": "mundo",
-  "texto": "<p>Pelo menos 14 imigrantes morreram a bordo de uma embarcação precária localizada na sexta-feira (27) perto das Ilhas Canárias, segundo balanço divulgado neste sábado (28) pelo governo da Espanha. A tragédia ocorre na véspera das eleições gerais no país, cuja campanha teve a imigração como um dos temas centrais.</p>\n<p>A confirmação foi feita pelo ministro da Política Territorial, Ángel Víctor Torres, nas redes sociais. \"Eles não embarcam em uma balsa ou canoa por diversão: fazem isso por desespero\", escreveu o ministro, ao lamentar as mortes.</p>\n<p>O barco foi encontrado logo no início do dia, a cerca de 70 quilômetros a sudoeste da ilha de El Hierro. Na primeira estimativa, o serviço de Salvamento Marítimo falava em oito a dez mortos.</p>\n<p>Além das vítimas, a embarcação levava outros 84 migrantes, entre eles um menor de idade, que foram resgatados e levados ao porto de La Restinga. Seis pessoas em estado grave receberam atendimento médico de urgência.</p>\n<p>Os corpos foram desembarcados no porto na noite de sexta-feira. A rota atlântica para as Canárias, que parte da costa ocidental da África, é considerada uma das mais perigosas do mundo para quem tenta chegar à Europa.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-28/091232_6.jpg",
-  "credito_foto": "Foto: Jesus Cabrera/Reuters",
-  "fonte": "g1",
-  "resumos": ""
- },
- {
   "id": "091242_41",
   "data": "2026-11-28T09:14:51-03:00",
   "titulo": "Governo de Minas analisa mudança de sócios da Nossa Senhora do Pilar, empresa de ônibus de São João del-Rei",
@@ -5043,6 +5031,24 @@
    "Gastronomia",
    "Unesco",
    "Mercado Central"
+  ]
+ },
+ {
+  "id": "142032_141",
+  "data": "2026-11-30T14:20:48-03:00",
+  "titulo": "Equipe corre 374 km em 24 horas de revezamento na esteira e vence o Red Bull 24 Horas na Pampulha",
+  "linha_fina": "Giro Leve & O__Corre superou a campeã de 2025 por apenas 2,64 km na final nacional, encerrada no domingo (29) em frente à Igrejinha.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A equipe Giro Leve & O__Corre conquistou o título nacional do Red Bull 24 Horas 2026, disputado em Belo Horizonte. Durante 24 horas de revezamento em esteiras, os corredores da dupla de running crews acumularam 374,88 quilômetros, o equivalente a quase 21 voltas na Lagoa da Pampulha. A final terminou na manhã de domingo (29), na Praça Dino Barbieri, em frente à Igrejinha da Pampulha.</p>\n<p>A disputa foi apertada. Os campeões superaram a equipe STAB & Inimigos do Pace por apenas 2,64 quilômetros. Os adversários, que ficaram em segundo lugar, buscavam o bicampeonato consecutivo, depois de vencerem a edição de 2025, realizada no Rio de Janeiro.</p>\n<p>A prova começou às 8h de sábado (28) e terminou no mesmo horário de domingo. Ao longo de todo o período, os 32 corredores das duas equipes se alternaram nas esteiras para percorrer a maior distância possível. Além da resistência física, a competição exige estratégia para organizar os períodos de corrida e descanso, concentração e trabalho em equipe, com cuidados de alimentação, descanso e tratamento muscular entre um revezamento e outro.</p>\n<p>Camila Rena, atleta do Inimigos do Pace, participou do desafio pela quarta vez. \"Cada vez aqui é uma experiência nova\", contou. Para ela, o apoio da comunidade de corredores, que acompanha cada troca nas esteiras, é um dos principais estímulos nos momentos de maior desgaste.</p>\n<p>A final também teve a presença da ultramaratonista Fernanda Maciel, natural de Belo Horizonte e hoje morando na França. Ela lembrou que aprendeu a correr na Lagoa da Pampulha. \"Eu nasci em BH, sempre estou aqui, aprendi a correr aqui na Lagoa da Pampulha. E vencer, acontecer aqui, para mim é o máximo\", disse. A atleta destacou ainda o relevo da capital, com planícies, subidas e descidas, como um diferencial para quem treina corrida de montanha, e indicou a Lapinha da Serra como lugar de Minas que tem no coração.</p>\n<p>O evento movimentou a orla da Pampulha durante todo o fim de semana, reunindo corredores e torcedores das comunidades de corrida de rua.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/142032_141.jpg",
+  "credito_foto": "Reprodução/SouBH",
+  "fonte": "SouBH",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Pampulha",
+   "Corrida",
+   "Esporte"
   ]
  }
 ]
