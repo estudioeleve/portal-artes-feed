@@ -13721,7 +13721,7 @@
  },
  {
   "data": "2026-11-06",
-  "hora": "12:52",
+  "hora": "12:50",
   "id": "151800_203",
   "bloco": "minas",
   "portal": "one",
@@ -17081,7 +17081,7 @@
  },
  {
   "data": "2026-11-07",
-  "hora": "12:52",
+  "hora": "12:50",
   "id": "151148_28",
   "bloco": "mundo",
   "portal": "one",
@@ -22821,7 +22821,7 @@
  },
  {
   "data": "2026-11-09",
-  "hora": "12:52",
+  "hora": "12:50",
   "id": "151708_117",
   "bloco": "rmbh",
   "portal": "one",
@@ -26181,7 +26181,7 @@
  },
  {
   "data": "2026-11-10",
-  "hora": "12:52",
+  "hora": "12:50",
   "id": "122000_presepios",
   "bloco": "rmbh",
   "portal": "luziense",
@@ -42954,7 +42954,7 @@
  },
  {
   "data": "2026-11-15",
-  "hora": "12:52",
+  "hora": "12:50",
   "id": "151342_50",
   "bloco": "entretenimento",
   "portal": "one",
@@ -46243,7 +46243,7 @@
  },
  {
   "data": "2026-11-16",
-  "hora": "12:52",
+  "hora": "12:50",
   "id": "151855_80",
   "bloco": "comercio",
   "portal": "comercio",
@@ -86784,5 +86784,19 @@
   "fonte": "Moon BH",
   "arte": "artes/2026-11-30/151730_58.jpg",
   "media_id": "17935268619163613"
+ },
+ {
+  "id": "denuncia_12650",
+  "data": "2026-11-30",
+  "hora": "12:50",
+  "media_id": "18107504384456661",
+  "titulo": "Denúncia do leitor OC-2026-12650",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:12650",
+  "arte": "dados/reels/den-12650.mp4"
  }
 ]
