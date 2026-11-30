@@ -34,7 +34,8 @@ for i in sys.argv[1:]:
     fn=f'site/{dia}/{i}.jpg';im.save(f'{R}/{fn}',quality=84);foto='https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/'+fn
   cred=o.get('credito_site') or ''
   S.append(dict(id=i,data=time.strftime('%Y-%m-%dT%H:%M:%S-03:00',time.gmtime(time.time()-3*3600)),titulo=o['titulo'],linha_fina=o['linha_fina'],
-    categoria=o['categoria'],texto=o['texto_site'],foto=foto,credito_foto=cred,fonte=o.get('fonte_site',''),resumos=o.get('resumos','')))
+    categoria=o['categoria'],texto=o['texto_site'],foto=foto,credito_foto=cred,fonte=o.get('fonte_site',''),resumos=o.get('resumos',''),tags=[t.strip() for t in (o.get('tags') or []) if str(t).strip()][:8]))
+  if not o.get('tags'): print(i,'AVISO: sem "tags" (palavras-chave). Ponha 3 a 6 no item (ver REGRAS: PALAVRAS-CHAVE)')
   print(i,'ok | foto' if foto else 'ok | SEM FOTO (o site usa só o texto)')
 S=S[-400:]
 json.dump(S,open(SF,'w'),ensure_ascii=False,indent=1)

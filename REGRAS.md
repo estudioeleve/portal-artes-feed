@@ -257,6 +257,12 @@
 - Modelo: `robo/modelo/reels_horizontal.html?ed=...&ti=...&vy=470&vh=<altura do vídeo em 1080 de largura>&cr=<crédito>` (fundo azul ONE, logo grande no alto, vídeo de `vy` a `vy+vh`, etiqueta vermelha, título em caixas brancas, barra "Acesse: www.portalonenews.com.br"). Montagem: `[0:v]scale=1080:<vh>,pad=1080:1920:0:<vy>` + overlay do PNG (Playwright, `omitBackground`) + `encerramento.py`. Primeiro uso: `videos/2026-11-24/1640_viatura_atropela_nilopolis.mp4`.
 - Continua valendo: vídeo que já chega na vertical recebe só a moldura de Reels padrão por cima.
 
+## 🏷️ PALAVRAS-CHAVE (TAGS) EM TODA MATÉRIA DO SITE (Israel, 30/11/2026)
+- Todo item que vai para o site leva o campo **`"tags"`**: lista de **3 a 6** palavras-chave, que aparecem no fim da matéria (botões azuis) e viram páginas que juntam tudo do assunto (ex.: portalonenews.com.br/tag/santa-luzia).
+- Use **sempre a mesma grafia**, com acento e iniciais maiúsculas: **cidade** ("Santa Luzia", "Belo Horizonte", "Vespasiano"), **bairro** quando houver ("São Benedito"), **pessoas e órgãos citados** ("Paulo Bigodinho", "Câmara de Santa Luzia", "PMMG", "Corpo de Bombeiros", "Cemig", "Copasa") e **o tema** ("Trânsito", "Chuva", "Black Friday", "Saúde", "Segurança", "Comércio", "Política").
+- Nada de tag genérica ou inventada ("notícia", "urgente", "hoje"), nem frase longa. Ex.: `"tags": ["Santa Luzia", "Avenida Brasília", "Black Friday", "Comércio"]`.
+- O `robo/site.py` avisa quando o item vem sem tags.
+
 ## ⚡ NOTÍCIA QUE O ISRAEL MANDA NA CONVERSA SAI NA HORA (Israel, 05/11/2026)
 - **"Portal Luziense" (ou Política, Comércio) quer dizer a moldura, não outra conta** (Israel, 10/11/2026): tudo é postado no **@portalonenews**, inclusive vídeo para Reels (`create_video_post`).
 - "Notícias que eu te mandar aqui você pode postar na hora, não precisa colocar em programação." Publique assim que preparar, **sem esperar o intervalo entre posts**. Se ele disser "só no site", vai só no site, também na hora; senão, Instagram e site. Continuam valendo as regras de moldura, título, foto e legenda.
