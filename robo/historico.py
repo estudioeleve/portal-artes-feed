@@ -14,12 +14,10 @@ if sys.argv[1]=='--cota':
     try: return calendar.timegm(time.strptime(h['data']+' '+h['hora'],'%Y-%m-%d %H:%M'))+3*3600
     except Exception: return 0
   ig=[h for h in H if h['media_id'] not in ('NAO_PUBLICADO_leva_teste','SITE')]
-  # 30/11/2026: corrigido. Antes contava a ULTIMA HORA (pegava os posts da rodada anterior) e guardava 10: o robo caiu para ~35 posts/dia.
-  d24=sum(1 for h in ig if agora-ts(h)<24*3600)
-  hh=time.strftime('%Y-%m-%d %H',time.gmtime(agora-3*3600)); dh=sum(1 for h in ig if (h['data']+' '+h['hora'][:2])==hh)
-  livre=max(0,100-d24); noticias=max(0,min(5-dh,livre-5)); reserva=min(5,livre)
-  print(f'Ultimas 24h: {d24} posts no Instagram | nesta hora (desde HH:00): {dh} | vagas livres: {livre}')
-  print(f'PODE POSTAR NESTA RODADA: {noticias} noticia(s) (teto 5 por hora) | reserva para denuncias e pedidos do Israel: {reserva}')
+  d24=sum(1 for h in ig if agora-ts(h)<24*3600); d1=sum(1 for h in ig if agora-ts(h)<3600)
+  livre=max(0,100-d24); noticias=max(0,min(4-d1,livre-10)); reserva=min(10,livre)
+  print(f'Ultimas 24h: {d24} posts no Instagram | ultima hora: {d1} | vagas livres: {livre}')
+  print(f'PODE POSTAR NESTA RODADA: {noticias} noticia(s) (teto 4 por hora) | reserva para denuncias e pedidos do Israel: {reserva}')
   sys.exit()
 if sys.argv[1]=='--resumo':
   d=[h for h in H if h['data']==hoje and h['media_id'] not in ('NAO_PUBLICADO_leva_teste','SITE')];from collections import Counter
