@@ -86126,5 +86126,33 @@
   "fonte": "",
   "arte": "",
   "media_id": "18112323458210703"
+ },
+ {
+  "id": "denuncia_12548",
+  "data": "2026-11-30",
+  "hora": "11:22",
+  "media_id": "17980745516933016",
+  "titulo": "Denúncia do leitor OC-2026-12548",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal ONE News",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:12548",
+  "arte": "artes/denuncias/2026-11-30/denuncia_12548.jpg"
+ },
+ {
+  "id": "denuncia_12544",
+  "data": "2026-11-30",
+  "hora": "11:23",
+  "media_id": "18103933487402328",
+  "titulo": "Denúncia do leitor OC-2026-12544",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal ONE News",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:12544",
+  "arte": "artes/denuncias/2026-11-30/denuncia_12544.jpg"
  }
 ]
