@@ -1,41 +1,40 @@
 [
  {
-  "id": 11357,
-  "protocolo": "OC-2026-11357",
+  "id": 12330,
+  "protocolo": "OC-2026-12330",
   "instagram_formato": "reels",
   "midia_tipo": "video",
-  "relato": "população da rua população da rua  iacaiaca numero145 São Cosme Pede uma poda de uma árvore população da rua iacaiaca 145 São Cosme Pede uma poda de uma árvore frutífera manga Ubá urgente tragédia anunciada",
-  "anonima": true,
-  "nome": "",
+  "relato": "Tragédia anunciada buraco muito grande .falta de canaletas .e meio fio",
+  "anonima": false,
+  "nome": "Fabricio Bom Pastor",
   "cidade": null,
   "bairro": null,
   "moldura": "Portal Luziense",
-  "titulo": "População de rua do São Cosme pede poda urgente de mangueira",
+  "titulo": "Fiscal do povo mostra buraco e falta de canaletas na Av. Senhor do Bonfim, em Santa Luzia",
   "data": null,
   "extra": {
-   "editoria": "Denúncia · São Cosme",
+   "editoria": "Denúncia · Santa Luzia",
    "tipo": "denuncia",
    "tipo_nome": "Denúncia",
    "cabecalho": "📢 DENÚNCIA DO LEITOR",
-   "assinatura": "",
-   "local": "Rua iacaica sao cosme",
+   "assinatura": "Denúncia feita por Fabricio Bom Pastor",
+   "local": "Av senhor do bom fim. Enfrente praça LINEAR",
    "posicionamento": "",
    "foto_url": "",
    "fotos_url": [],
    "videos_url": [
-    "https://portalonenews.com.br/wp-content/uploads/2026/11/20261126_133308.mp4",
-    "https://portalonenews.com.br/wp-content/uploads/2026/11/20261126_132717.mp4",
-    "https://portalonenews.com.br/wp-content/uploads/2026/11/20261126_134316.mp4"
+    "https://portalonenews.com.br/wp-content/uploads/2026/11/20261129_183215.mp4",
+    "https://portalonenews.com.br/wp-content/uploads/2026/11/20261129_182555.mp4"
    ],
-   "capa_site": "https://portalonenews.com.br/wp-content/uploads/denuncias/oc-2026-11357-1795792209-site.png",
-   "materia_url": "https://portalonenews.com.br/santa-luzia/populacao-de-rua-do-sao-cosme-pede-poda-urgente-de-mangueira/",
+   "capa_site": "https://portalonenews.com.br/wp-content/uploads/denuncias/oc-2026-12330-1796035313-site.png",
+   "materia_url": "https://portalonenews.com.br/santa-luzia/fiscal-do-povo-mostra-buraco-e-falta-de-canaletas-na-av-senhor-do-bonfim-em-santa-luzia/",
    "instagram": "pendente",
    "texto_jornalistico": ""
   },
-  "videos": 3,
-  "arquivo": "videos/2026-11-27/denuncia_11357.mp4",
-  "duracao": 124.4,
-  "quadro": "fotos/denuncias/11357_quadro.jpg",
+  "videos": 2,
+  "arquivo": "videos/2026-11-30/denuncia_12330.mp4",
+  "duracao": 108.1,
+  "quadro": "fotos/denuncias/12330_quadro.jpg",
   "acao": "create_video_post"
  }
 ]
