@@ -86392,5 +86392,19 @@
   "fonte": "RCWTV",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-11-30",
+  "hora": "12:36",
+  "id": "122037_157",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Mais de 500 cidades de Minas, incluindo BH, estão em alerta para temporal e granizo nesta segunda",
+  "titulo_orig": "Mais de 500 municípios mineiros podem registrar temporais nesta semana; veja lista",
+  "link": "https://bhaz.com.br/noticias/minas-gerais/alerta-chuva-bh-500-cidades-minas/",
+  "fonte": "bhaz.com.br",
+  "arte": "artes/2026-11-30/122037_157.jpg",
+  "media_id": "18356757997255417"
  }
 ]
