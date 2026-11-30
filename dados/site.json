@@ -1,17 +1,5 @@
 [
  {
-  "id": "231350_187",
-  "data": "2026-11-27T23:16:13-03:00",
-  "titulo": "Câmeras flagram despejo de entulho na avenida dos Andradas e PBH aplica multa de R$ 8,3 mil",
-  "linha_fina": "Multa por descarte irregular em BH vai de R$ 2 mil a R$ 16,7 mil; cidade tem 35 pontos para entregar entulho de graça.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Câmeras de monitoramento flagraram dois casos de despejo de entulho de obra na avenida dos Andradas, na região Leste de Belo Horizonte. As imagens foram divulgadas pela Prefeitura nesta sexta-feira (27/11), e um dos casos terminou em multa de R$ 8,3 mil.</p><p>A fiscalização é feita em conjunto pelas equipes de Controle Urbanístico e Ambiental e pelo Centro Integrado de Operações de Belo Horizonte (COP-BH). Na mesma região, outras duas pessoas foram identificadas jogando lixo doméstico na rua e também foram notificadas.</p><p>Pela Lei Municipal nº 10.534/2012, a multa por descarte irregular vai de R$ 2.095,05 a R$ 16.760,64, e o valor máximo vale para resíduos perigosos. De janeiro a outubro de 2026, a Prefeitura fez 9.384 vistorias ligadas ao descarte clandestino, com 1.626 notificações ou orientações e 201 multas.</p><p>A PBH orienta respeitar os dias e horários da coleta domiciliar. Entulho, madeira e restos de poda devem ser levados às Unidades de Recebimento de Pequenos Volumes (URPVs). São 35 unidades nas dez regionais, abertas de segunda a sexta, das 7h às 18h, e aos sábados e domingos, das 7h40 às 16h. Cada pessoa pode entregar de graça até 1 metro cúbico por dia.</p><p>As URPVs recebem tijolos, telhas sem amianto, concreto, azulejos, terra limpa e podas, entre outros materiais de pequenas reformas e limpeza de quintais.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-27/231350_187.jpg",
-  "credito_foto": "Foto: Reprodução/COP-BH",
-  "fonte": "Hoje em Dia",
-  "resumos": ""
- },
- {
   "id": "231408_160",
   "data": "2026-11-27T23:16:13-03:00",
   "titulo": "Nikolas fecha questão e manda vereadores do PL votarem em Wanderley Porto para presidir a Câmara de BH",
@@ -4798,5 +4786,24 @@
   "credito_foto": "Divulgação/CBMMG",
   "fonte": "Correio de Minas, com informações do Corpo de Bombeiros",
   "resumos": ""
+ },
+ {
+  "id": "111021_israel",
+  "data": "2026-11-30T11:10:42-03:00",
+  "titulo": "Mãe faz apelo após buffet contratado para a festa da filha não aparecer: \"Dói demais\"",
+  "linha_fina": "Em vídeo nas redes, Yanne conta que pagou tudo adiantado, a responsável não compareceu e ela teve de improvisar a festa com os convidados chegando.",
+  "categoria": "brasil",
+  "texto": "<p>Uma mãe identificada como Yanne viralizou nas redes sociais ao gravar um vídeo emocionado em que pede ajuda para divulgar o que aconteceu com a festa de aniversário da filha. Segundo ela, o buffet contratado e pago antecipadamente não apareceu no dia do evento.</p><p>No vídeo, Yanne conta que alugou um espaço com piscina e acertou tudo com a responsável pelo serviço, que teria respondido às mensagens pela manhã e depois parado de atender. Ela afirma que ligou várias vezes, sem retorno, e que chegou a ir até a casa da família da responsável em busca de uma explicação.</p><p>De acordo com o relato, esta seria a primeira festa da filha, que perdeu o pai. \"Não é apenas sobre dinheiro, é sobre a expectativa de uma criança, sobre um momento que deveria ser de alegria e acabou se transformando em tristeza. Como mãe, dói demais ver sua filha passar por isso\", escreveu a mãe na publicação.</p><p>Yanne diz que precisou improvisar tudo de última hora, com os convidados já chegando, e que ficou sem o dinheiro pago pelo buffet. Ela mostrou conversas e comprovantes de pagamento no vídeo e afirma ter ouvido de parentes da responsável que não seria a primeira vez que algo parecido acontece.</p><p>A mãe pede que o vídeo seja compartilhado para que outras famílias não passem pela mesma situação. A cidade onde o caso aconteceu não foi informada na publicação. O espaço está aberto para manifestação da responsável pelo buffet.</p><p>Quem paga por um serviço e não o recebe pode registrar boletim de ocorrência, guardar conversas e comprovantes e procurar o Procon ou o Juizado Especial Cível para pedir a devolução do valor e eventual indenização.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/111021_israel.jpg",
+  "credito_foto": "Reprodução/Redes sociais",
+  "fonte": "Redes sociais",
+  "resumos": "",
+  "tags": [
+   "buffet",
+   "festa infantil",
+   "golpe",
+   "consumidor",
+   "viralizou"
+  ]
  }
 ]
