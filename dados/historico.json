@@ -87022,5 +87022,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-11-30/171832_217.jpg",
   "media_id": "18111160415340305"
+ },
+ {
+  "data": "2026-11-30",
+  "hora": "17:36",
+  "id": "171842_15",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH instala 15 contêineres amarelos de 3.200 litros na Praça Sete e na Savassi contra lixo na rua",
+  "titulo_orig": "SLU instala novos contêineres para o descarte de resíduos no Centro e na Savassi",
+  "link": "https://prefeitura.pbh.gov.br/noticias/slu-instala-novos-conteineres-para-o-descarte-de-residuos-no-centro-e-na-savassi",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-11-30/171842_15.jpg",
+  "media_id": "17918971239548418"
  }
 ]
