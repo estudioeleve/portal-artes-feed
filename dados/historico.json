@@ -86070,5 +86070,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-11-30/102020_65.jpg",
   "media_id": "17957480388338990"
+ },
+ {
+  "data": "2026-11-30",
+  "hora": "10:35",
+  "id": "102025_49",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Mineira deixa a TI, monta queijaria no Serro e ganha ouro com queijo na França",
+  "titulo_orig": "Ela deixou a área de tecnologia para erguer uma queijaria do zero em MG - e já ganhou ouro na França | MilkPoint",
+  "link": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/ela-deixou-o-setor-de-software-herdou-terra-sem-estrutura-e-fez-um-queijo-premiado-na-franca-243099/",
+  "fonte": "MilkPoint",
+  "arte": "artes/2026-11-30/102025_49.jpg",
+  "media_id": "18355002220267686"
  }
 ]
