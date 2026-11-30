@@ -85608,5 +85608,19 @@
   "fonte": "Brasil 247",
   "arte": "artes/2026-11-30/071444_1.jpg",
   "media_id": "18119496509615268"
+ },
+ {
+  "id": "denuncia_12330",
+  "data": "2026-11-30",
+  "hora": "08:02",
+  "media_id": "18102598169108572",
+  "titulo": "Denúncia do leitor OC-2026-12330",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:12330",
+  "arte": "videos/2026-11-30/denuncia_12330.mp4"
  }
 ]
