@@ -1,17 +1,5 @@
 [
  {
-  "id": "201558_153",
-  "data": "2026-11-27T20:18:29-03:00",
-  "titulo": "Vale da Eletrônica, no Sul de Minas, projeta faturamento até 7,5% maior em 2026 e aposta em robôs",
-  "linha_fina": "Polo de Santa Rita do Sapucaí faturou R$ 3,2 bilhões em 2025 e cresce com automação, internet das coisas e robótica educacional",
-  "categoria": "comercio",
-  "texto": "<p>O Vale da Eletrônica, polo industrial de Santa Rita do Sapucaí, no Sul de Minas, deve fechar 2026 com crescimento de até 7,5% no faturamento, que chegou a R$ 3,2 bilhões em 2025. A projeção foi divulgada no ano em que o polo completa 40 anos.</p>\n<p>De acordo com Roberto de Souza Pinto, presidente do sindicato das indústrias eletroeletrônicas do Vale (Sindvel) e da associação industrial da cidade (AISRS), a alta é puxada pela procura por soluções de automação, internet das coisas (IoT) e robótica educacional.</p>\n<p>Segundo ele, o setor viveu forte expansão entre 2000 e 2014, depois desacelerou e chegou a recuar antes da pandemia. Desde então, vem se recuperando de forma gradual. A expectativa para este ano é de crescimento entre 7% e 7,5%, impulsionado pela necessidade das empresas de investir em automação para sustentar e ampliar a produção.</p>\n<p>Pinto afirma que empresas de todo o Brasil modernizaram suas operações com softwares, equipamentos e soluções desenvolvidos no polo mineiro.</p>\n<p>Para 2027, a aposta é ampliar a produção de robôs, incluindo modelos humanoides e equipamentos para executar tarefas em diferentes segmentos da economia. O movimento mostra que a tecnologia pode ser aliada também do pequeno empreendedor, que encontra no mercado soluções de automação cada vez mais acessíveis.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-27/201558_153.jpg",
-  "credito_foto": "Reprodução/Parque Tecnológico Santa Rita do Sapucaí",
-  "fonte": "Diário do Comércio",
-  "resumos": ""
- },
- {
   "id": "201624_438",
   "data": "2026-11-27T20:18:29-03:00",
   "titulo": "Buraco reaparece no Prado, em BH, no mesmo trecho onde cratera se abriu em 2024",
@@ -4797,6 +4785,18 @@
   "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/071549_107.jpg",
   "credito_foto": "Foto: Eduardo Anizelli/Folhapress",
   "fonte": "Folha de S.Paulo",
+  "resumos": ""
+ },
+ {
+  "id": "071845_62",
+  "data": "2026-11-30T07:18:58-03:00",
+  "titulo": "Cruzeiro tem a melhor campanha do returno do Brasileirão e chega à última rodada à frente do Flamengo",
+  "linha_fina": "Já garantido em 3º lugar, o time celeste soma 42 pontos no segundo turno, com sete vitórias seguidas, e recebe o Inter no encerramento.",
+  "categoria": "cruzeiro",
+  "texto": "<p>Já garantido no terceiro lugar do Campeonato Brasileiro, o Cruzeiro chegou à penúltima rodada com a melhor campanha do segundo turno, à frente até do campeão Flamengo. O time celeste soma 42 pontos em 18 jogos no returno, um a mais que o Rubro-Negro.</p><p>A vitória sobre o Fluminense, na última sexta-feira, fora de casa, colocou o Cruzeiro na liderança desse recorte. No segundo turno são 14 vitórias e quatro derrotas. O Flamengo, que empatou com o Coritiba, ficou com 41 pontos.</p><p>A equipe mineira vive a melhor fase da temporada: são sete vitórias consecutivas no Brasileiro. A última derrota foi em 12 de outubro, para o Bragantino, fora de casa.</p><p>Na tabela do returno, o Santos aparece em terceiro, com 32 pontos, seguido por Fluminense (31), Vasco e Palmeiras (30). O Atlético é o sétimo, com 27. Na outra ponta, Botafogo e Corinthians têm campanha de rebaixados no segundo turno, com 17 pontos, à frente apenas de Chapecoense (15) e Remo (14).</p><p>O Cruzeiro encerra a temporada recebendo o Internacional, que briga para fugir do rebaixamento, na última rodada. Uma vitória garante ao time celeste a melhor campanha do returno, independentemente do resultado do Flamengo.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/071845_62.jpg",
+  "credito_foto": "Foto: Jorge Rodrigues/AGIF",
+  "fonte": "UOL",
   "resumos": ""
  }
 ]
