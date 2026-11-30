@@ -1,17 +1,5 @@
 [
  {
-  "id": "131653_61",
-  "data": "2026-11-28T13:17:21-03:00",
-  "titulo": "Decoração de Natal de São Paulo vira alvo de críticas, e Ricardo Nunes admite: \"não ficou legal, vamos corrigir\"",
-  "linha_fina": "Painéis com Papai Noel e anjinhos nos postes da Paulista e da 23 de Maio foram ironizados nas redes; prefeito pediu troca pelos enfeites do ano passado",
-  "categoria": "brasil",
-  "texto": "<p>A decoração de Natal espalhada pelos postes de vias movimentadas de São Paulo, como a Avenida Paulista, o Viaduto do Chá e a Avenida 23 de Maio, virou alvo de críticas nas ruas e nas redes sociais. Os painéis ilustrados com velas, presentes, guirlandas e papais noéis fazem parte do Natal Iluminado 2026, promovido pela prefeitura, segundo a Agência Brasil.</p><p>Um vídeo publicado na terça-feira (24) pelo jornalista William De Lucca, no X, ultrapassou 64 mil visualizações ironizando o visual dos enfeites. Na gravação, ele afirma que a prefeitura teria gasto mais de R$ 7 milhões nessas peças, número que foi replicado por outros perfis, mas contestado pela administração municipal. Segundo a prefeitura, os painéis foram instalados por meio da concessão de iluminação pública com a empresa Ilumina SP, sem valor específico informado.</p><p>A programação natalina da cidade foi dividida em três frentes: o Natal Iluminado Paulista, do Instituto Girassol, que recebeu R$ 6,1 milhões da Secretaria de Cultura; o Natal no Centro Histórico, do Instituto Agon, que recebeu R$ 13,6 milhões da Secretaria de Turismo; e a ornamentação feita pela Ilumina SP.</p><p>Nas ruas, moradores ouvidos pela reportagem classificaram os enfeites como \"feios\" e reclamaram dos congestionamentos causados pela montagem. Um fotógrafo afirmou que o estilo dos desenhos não combina com a arquitetura da Paulista.</p><p>Na sexta-feira (27), o prefeito Ricardo Nunes disse que também não gostou do resultado. \"Se houve essa colocação do Papai Noel e do anjinho, que as pessoas não gostaram, eu também não gostei. A gente faz as coisas tentando acertar e não deu certo. Realmente não ficou legal. Vamos corrigir\", afirmou. Segundo ele, a concessionária foi orientada a trocar as peças pelos enfeites usados no ano passado.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-28/131653_61.jpg",
-  "credito_foto": "Paulo Pinto/Agência Brasil",
-  "fonte": "Agência Brasil",
-  "resumos": ""
- },
- {
   "id": "131702_33",
   "data": "2026-11-28T13:17:21-03:00",
   "titulo": "Governo estuda ampliar o Pé-de-Meia para alunos de até 29 anos da EJA, diz ministro da Educação",
@@ -5343,6 +5331,25 @@
    "Helicóptero",
    "Corpo de Bombeiros",
    "Cenipa"
+  ]
+ },
+ {
+  "id": "201637_6",
+  "data": "2026-11-30T20:21:28-03:00",
+  "titulo": "Fachin diz que plenário do STF vai decidir ainda este ano quem fica com a relatoria do caso Master",
+  "linha_fina": "Presidente do Supremo afirmou em Fortaleza que a relatoria pode voltar a André Mendonça ou ter outro encaminhamento",
+  "categoria": "politica",
+  "texto": "<p>O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou nesta segunda-feira (30) que o plenário da Corte vai decidir ainda em 2026 quem fica com a relatoria do caso que envolve o Banco Master.</p>\n<p>Hoje a condução do processo está temporariamente com a Presidência do STF. Desde fevereiro, o caso vinha sendo relatado pelo ministro André Mendonça, que foi afastado da função em setembro.</p>\n<p>Segundo Fachin, a situação atual é transitória. Ele disse que o plenário deve definir em breve se a relatoria volta para Mendonça, o relator original, ou se terá outro encaminhamento. A declaração foi dada a jornalistas em Fortaleza (CE), onde o ministro participou da abertura do 20º Encontro Nacional do Poder Judiciário.</p>\n<p>O afastamento de Mendonça aconteceu depois que o relator retirou o sigilo de um relatório da Polícia Federal que apontava o ministro Alexandre de Moraes como possível interlocutor do ex-banqueiro Daniel Vorcaro, dono do Master. O episódio abriu uma crise sem precedentes no tribunal.</p>\n<p>Em novembro, a defesa de Vorcaro também passou a questionar a condução do caso no Supremo. A decisão do plenário vai definir quem ficará responsável pelos próximos passos da investigação, que apura suspeitas envolvendo o banco e seus antigos controladores.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/201637_6.jpg",
+  "credito_foto": "Gabriela Biló/Folhapress",
+  "fonte": "Folha de S.Paulo",
+  "resumos": "",
+  "tags": [
+   "STF",
+   "Edson Fachin",
+   "André Mendonça",
+   "Banco Master",
+   "Política"
   ]
  }
 ]
