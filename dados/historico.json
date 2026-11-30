@@ -85776,5 +85776,19 @@
   "fonte": "Rádio CDL FM",
   "arte": "artes/2026-11-30/071457_11.jpg",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_12056",
+  "data": "2026-11-30",
+  "hora": "08:39",
+  "media_id": "18058141598828546",
+  "titulo": "Denúncia do leitor OC-2026-12056",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:12056",
+  "arte": "videos/2026-11-30/denuncia_12056.mp4"
  }
 ]
