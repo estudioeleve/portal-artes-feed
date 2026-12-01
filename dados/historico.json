@@ -89080,5 +89080,33 @@
   "fonte": "www.agenciaminas.mg.gov.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "13:15",
+  "id": "131509_2",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "PGR pede ao STF que aceite denúncia contra nove suspeitos de esquema de venda de decisões no STJ",
+  "titulo_orig": "PGR pede que STF aceite denúncia contra nove suspeitos de venda de sentenças no STJ",
+  "link": "https://jurinews.com.br/destaques-ultimas/pgr-pede-que-stf-aceite-denuncia-contra-nove-suspeitos-de-venda-de-sentencas-no-stj",
+  "fonte": "Jurinews",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "13:15",
+  "id": "131532_ais",
+  "bloco": "minas",
+  "portal": "politica",
+  "ed": "MINAS GERAIS",
+  "titulo": "Fim da escala 6x1: prefeituras de Minas se preparam e mudança pode custar R$ 6,6 bilhões por ano aos municípios",
+  "titulo_orig": "Municípios de Minas se preparam para mudanças na jornada de trabalho com o fim da escala 6x1  - Diário do Comércio",
+  "link": "https://diariodocomercio.com.br/politica/fim-escala-6x1-prefeituras-minas-gerais/",
+  "fonte": "diariodocomercio.com.br",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
