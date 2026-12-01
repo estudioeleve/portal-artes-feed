@@ -89724,5 +89724,19 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "artes/2026-12-01/171030_19.jpg",
   "media_id": "17969004480228935"
+ },
+ {
+  "id": "denuncia_13065",
+  "data": "2026-12-01",
+  "hora": "18:14",
+  "media_id": "17895978684617588",
+  "titulo": "Denúncia do leitor OC-2026-13065",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13065",
+  "arte": "videos/2026-12-01/denuncia_13065.mp4"
  }
 ]
