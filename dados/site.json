@@ -1,17 +1,5 @@
 [
  {
-  "id": "081257_98",
-  "data": "2026-11-29T08:16:47-03:00",
-  "titulo": "Cruzeiro torce contra o Flamengo para voltar a ser campeão de turno no Brasileiro após 13 anos",
-  "linha_fina": "Líder do returno com 42 pontos, Raposa pode depender só de si contra o Internacional se o Flamengo tropeçar no Coritiba.",
-  "categoria": "cruzeiro",
-  "texto": "<p>O Cruzeiro tem a chance de voltar a ser campeão de turno no Campeonato Brasileiro depois de 13 anos. Líder do segundo turno com 42 pontos, a Raposa torce neste domingo (29) por um tropeço do Flamengo, que tem dois pontos a menos no returno e enfrenta o Coritiba no Couto Pereira, em Curitiba.</p><p>Se o Flamengo perder, o time celeste garante o título simbólico do returno até com um empate contra o Internacional, na última rodada, marcada para quarta-feira. Isso porque o Cruzeiro tem 14 vitórias no returno, contra 12 do time carioca, e não poderia ser alcançado no critério de desempate, mesmo que o Flamengo vença a Chapecoense no Maracanã na rodada final.</p><p>Em caso de empate em Curitiba, o Cruzeiro fica com um ponto de vantagem e passa a depender apenas de si: precisará vencer o Internacional. Já se o Flamengo vencer o Coritiba, chega a 43 pontos no returno, e a Raposa terá de torcer por um tropeço carioca na despedida. Se o Flamengo perder no Maracanã, um empate basta; se empatar, o Cruzeiro precisa ganhar.</p><p>A boa fase é recente. O Cruzeiro acumula sete vitórias seguidas e engatou uma reação depois das eliminações na Libertadores e na Copa do Brasil. Sob o comando de Artur Jorge, o time deixou a lanterna da competição e garantiu o terceiro lugar na tabela.</p><p>Na era dos pontos corridos, o Cruzeiro terminou o returno com a melhor campanha em três ocasiões: 2003, 2009 e 2013. A equipe também foi campeã do primeiro turno em 2003, 2013 e 2014. Agora, a torcida celeste acompanha o jogo do rival carioca de olho em mais uma marca para fechar a temporada.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-29/081257_98.jpg",
-  "credito_foto": "Jorge Rodrigues/AGIF",
-  "fonte": "ge",
-  "resumos": ""
- },
- {
   "id": "081250_96",
   "data": "2026-11-29T08:16:47-03:00",
   "titulo": "GTA 6 vira febre entre adolescentes mesmo sendo indicado para maiores de 18 anos",
@@ -6116,6 +6104,25 @@
    "Jiboia",
    "Meio Ambiente",
    "Corpo de Bombeiros"
+  ]
+ },
+ {
+  "id": "120430_israel",
+  "data": "2026-12-01T12:20:27-03:00",
+  "titulo": "Glayson Johnny questiona por que médico deixaria salário maior para ser secretário de Saúde",
+  "linha_fina": "Presidente da Câmara de Santa Luzia disse que um médico ganharia de R$ 18 mil a R$ 20 mil e o cargo de secretário, R$ 13 mil a R$ 14 mil; ele mesmo chamou os valores de suposição.",
+  "categoria": "santa-luzia",
+  "texto": "<p>O presidente da Câmara Municipal de Santa Luzia, Glayson Johnny, voltou a comentar nesta terça-feira (1º/12), durante a 39ª reunião ordinária, a decisão do atual secretário municipal de Saúde de deixar a função de médico para assumir a pasta. Na avaliação do presidente, a troca não faria sentido do ponto de vista financeiro.</p>\n<p>O tema já havia sido debatido pelos vereadores ao longo da sessão, por causa da diferença entre a remuneração de um médico e o salário de secretário municipal.</p>\n<p>Glayson ressaltou que não sabe quanto um médico ganha de fato e classificou os valores como \"uma suposição, que a gente escuta\". Ao citar o vereador Juninho, que é da área da saúde, mencionou algo entre R$ 18 mil e R$ 20 mil por mês para um médico. Já o cargo de secretário pagaria, segundo ele, cerca de R$ 13 mil a R$ 14 mil.</p>\n<p>\"Ou seja, para voltar para um cargo para ganhar 13, 14, fica difícil. Ou pelo status de ser um secretário, né?\", afirmou o presidente.</p>\n<p>A discussão ocorreu na mesma sessão em que vereadores cobraram da Secretaria de Saúde a volta dos médicos da família às Unidades Básicas de Saúde, que, segundo os parlamentares, estão há cerca de 15 dias sem esses profissionais depois do vencimento do contrato e de atrasos salariais.</p>\n<p>Os valores citados no plenário não foram confirmados oficialmente. O Portal ONE News deixa o espaço aberto para o secretário de Saúde e a Prefeitura de Santa Luzia se manifestarem.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/120430_israel.jpg",
+  "credito_foto": "Reprodução/YouTube Câmara Municipal de Santa Luzia",
+  "fonte": "Câmara Municipal de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Câmara de Santa Luzia",
+   "Glayson Johnny",
+   "Secretaria de Saúde",
+   "Saúde"
   ]
  }
 ]
