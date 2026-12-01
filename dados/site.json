@@ -1,17 +1,5 @@
 [
  {
-  "id": "081250_96",
-  "data": "2026-11-29T08:16:47-03:00",
-  "titulo": "GTA 6 vira febre entre adolescentes mesmo sendo indicado para maiores de 18 anos",
-  "linha_fina": "Pesquisador da USP diz que não há prova de que violência nos games gere violência, mas defende acompanhamento dos pais.",
-  "categoria": "entretenimento",
-  "texto": "<p>O lançamento de Grand Theft Auto VI (GTA 6), um dos jogos mais aguardados dos últimos anos, reacendeu uma discussão antiga entre pais, responsáveis e educadores: crianças e adolescentes devem ter acesso a games que mostram violência, criminalidade, sexo e outros conteúdos voltados ao público adulto? Mesmo com classificação indicativa para maiores de 18 anos, o título tem atraído a atenção de muitos adolescentes.</p><p>O contato com o jogo não depende necessariamente de ter um videogame ou de comprar o game. Vídeos de partidas, transmissões ao vivo, cortes de streamers e publicações nas redes sociais fazem com que cenas e situações do jogo circulem amplamente pela internet e cheguem ao público mais jovem.</p><p>Para Daniel Abs, professor e pesquisador do Instituto de Psicologia da Universidade de São Paulo (USP), a discussão precisa ir além de uma avaliação isolada do jogo. Pesquisador de jogos digitais, ele afirma que não há comprovação científica de uma relação direta entre a violência apresentada nos videogames e a violência do cotidiano.</p><p>\"Não é porque tem um jogo de tiro que as pessoas vão sair dando tiro\", disse o pesquisador ao g1. Segundo ele, porém, isso não quer dizer que o conteúdo seja irrelevante nem que os adultos não precisem se preocupar com o que os jovens consomem.</p><p>Abs destaca que os jogos também são espaços de aprendizagem e experimentação, e que o ponto central é acompanhar como cada adolescente interpreta e vivencia essas experiências. Conversar sobre o que aparece na tela, conhecer o conteúdo e respeitar a classificação indicativa são caminhos apontados para que a família participe da rotina digital dos filhos.</p><p>O GTA 6 chegou ao Brasil em 19 de novembro e está entre os assuntos mais comentados nas redes desde então.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-29/081250_96.jpg",
-  "credito_foto": "Reuters",
-  "fonte": "g1",
-  "resumos": ""
- },
- {
   "id": "081239_2",
   "data": "2026-11-29T08:16:47-03:00",
   "titulo": "Governo federal atinge meta e oferece 95% dos serviços públicos em formato digital",
@@ -6123,6 +6111,24 @@
    "Glayson Johnny",
    "Secretaria de Saúde",
    "Saúde"
+  ]
+ },
+ {
+  "id": "130400_israel",
+  "data": "2026-12-01T13:04:32-03:00",
+  "titulo": "Prefeito diz que Natal de Santa Luzia será pago pela iniciativa privada, sem dinheiro público",
+  "linha_fina": "Em vídeo nas redes, Paulo Bigodinho afirma que nenhum centavo dos impostos será usado na programação; empresas e valores não foram informados",
+  "categoria": "santa-luzia",
+  "texto": "<p>O prefeito de Santa Luzia, Paulo Bigodinho, anunciou em vídeo publicado nas redes sociais que a programação de Natal de 2026 na cidade será realizada com recursos da iniciativa privada. Segundo ele, nenhum centavo de dinheiro público será usado para custear a festa.</p>\n<p>\"O Natal de Santa Luzia será realizado com recursos da iniciativa privada, sem gastar um centavo do dinheiro público! Isso significa que a nossa população poderá viver toda a magia, a alegria e o encanto do Natal, sem que nenhum centavo dos impostos dos luzienses seja utilizado para custear a programação\", escreveu o prefeito na publicação.</p>\n<p>No texto, Bigodinho afirma que a gestão trabalha \"buscando parcerias, fazendo acontecer e cuidando do dinheiro público com responsabilidade\" e encerra dizendo que \"Santa Luzia merece um Natal lindo\". O vídeo foi gravado à noite, em frente a uma área já decorada com luzes natalinas.</p>\n<p>A publicação não detalha quais empresas vão patrocinar a programação, quanto será investido nem o calendário completo das atrações. Entre os eventos já divulgados para o período estão o 21º Circuito de Presépios e o Trem Natalino, com a chegada do Papai Noel à Estaçãozinha no sábado, 5 de dezembro.</p>\n<p>O anúncio acontece em meio a uma série de cobranças à Prefeitura. Na reunião ordinária da Câmara Municipal desta terça-feira (1º), vereadores e representantes de servidores cobraram atrasos no pagamento de terceirizados, a falta de médicos da família nas unidades de saúde há cerca de 15 dias e a situação dos salários da educação no orçamento de 2027.</p>\n<p>O Portal ONE News segue acompanhando a programação de Natal e o espaço está aberto para a Prefeitura detalhar as parcerias e os custos do evento.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/130400_israel.jpg",
+  "credito_foto": "Reprodução/Redes sociais",
+  "fonte": "Prefeitura de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Paulo Bigodinho",
+   "Natal",
+   "Prefeitura de Santa Luzia"
   ]
  }
 ]
