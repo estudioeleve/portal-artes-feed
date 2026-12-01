@@ -1,17 +1,5 @@
 [
  {
-  "id": "231353_64",
-  "data": "2026-11-28T23:15:52-03:00",
-  "titulo": "Sargento veterano da PM é agredido e tem celular roubado em Sete Lagoas",
-  "linha_fina": "Policial voltava para casa quando foi atacado na Rua Tupiniquins; câmeras ajudaram a identificar o suspeito, que ainda é procurado.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Um terceiro-sargento veterano da Polícia Militar de Minas Gerais foi agredido e teve o celular roubado na noite de sexta-feira (27), na Rua Tupiniquins, no bairro Santa Luzia, em Sete Lagoas, na Região Central do estado.</p>\n<p>Segundo o relato da vítima à polícia, ele voltava para casa quando foi abordado por um suspeito, que o imobilizou com uma gravata, o derrubou no chão e o atingiu com vários socos e chutes, principalmente no rosto. Depois da agressão, o suspeito levou o celular do sargento e fugiu em direção à Rua Joaquim Cândido.</p>\n<p>O policial foi levado ao Hospital Municipal com ferimentos na cabeça, incluindo sangramento, e dores no tórax.</p>\n<p>Durante as buscas, a PM teve acesso a imagens de câmeras de monitoramento, que ajudaram a identificar o suspeito. Até a última atualização, as equipes seguiam em rastreamento para localizá-lo e recuperar o aparelho.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-28/231353_64.jpg",
-  "credito_foto": "Foto ilustrativa/Unsplash",
-  "fonte": "Conexão 424",
-  "resumos": ""
- },
- {
   "id": "061435_0",
   "data": "2026-11-29T06:18:42-03:00",
   "titulo": "Calor volta a BH neste domingo: máxima chega a 31ºC e semana tem previsão de pancadas de chuva",
@@ -5957,6 +5945,25 @@
    "Câmara de Santa Luzia",
    "Reunião ordinária",
    "Política"
+  ]
+ },
+ {
+  "id": "104200_israel",
+  "data": "2026-12-01T10:49:23-03:00",
+  "titulo": "Orçamento de 2027 não cobre salários da educação em Santa Luzia, alerta Thiago Mendes",
+  "linha_fina": "Na 39ª reunião, ele apontou que a LOA prevê R$ 184 milhões para a folha da educação, enquanto o gasto de 2026 já passa de R$ 190 milhões.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A previsão de gastos com os salários da educação no orçamento de 2027 de Santa Luzia foi questionada na tribuna da Câmara Municipal nesta terça-feira (1º/12). Durante a 39ª reunião ordinária, Thiago Mendes Oliveira afirmou que o valor reservado no Projeto de Lei Orçamentária Anual (LOA) para pagar os servidores da educação é menor do que o município já desembolsou neste ano.</p>\n<p>Segundo ele, o projeto fixa cerca de R$ 184 milhões para a folha de pagamento da educação em 2027. \"Será que isso dá?\", questionou aos vereadores. De acordo com Thiago, até 30 de novembro de 2026 a Prefeitura já havia gastado mais de R$ 190 milhões com salários de profissionais da educação contratados diretamente pelo município, sem incluir os trabalhadores terceirizados.</p>\n<p>Ele explicou que a folha tem um crescimento vegetativo, ou seja, aumenta naturalmente a cada ano por causa de quinquênios, progressões na carreira já concedidas e outros direitos dos servidores. Pelas contas apresentadas, esse crescimento é de pelo menos 1,5% ao ano. A esse valor, segundo ele, ainda devem ser somadas a recomposição das perdas inflacionárias em 2027 e um eventual reajuste do piso nacional do magistério, previsto na Lei Federal nº 11.738, de 2008.</p>\n<p>Thiago disse que não pôde participar da audiência pública sobre o orçamento, mas levou ao plenário problemas que, segundo ele, precisam ser analisados pela Casa. Entre eles, a valorização dos profissionais e a progressão na carreira, reivindicações que, de acordo com ele, a categoria apresenta com frequência tanto à Câmara quanto ao Executivo. O tema também havia sido citado por Edson, a quem ele se referiu como \"nosso presidente atual\".</p>\n<p>Apresentando-se como estudante assíduo de orçamento público e de financiamento da educação, Thiago lembrou que o projeto autoriza o remanejamento de até 30% das dotações, por meio de redução e suplementação, mecanismo que, segundo ele, já foi usado neste ano para cobrir a folha. O problema, alertou, é o que pode ser sacrificado para isso.</p>\n<p>\"Pode ser que um projeto de esporte, uma ação de saúde ou um projeto de assistência social seja sacrificado lá na frente para o pagamento de salários, se a gente não for discutir isso agora\", afirmou.</p>\n<p>O Projeto de Lei Orçamentária de 2027 está em tramitação na Câmara de Santa Luzia. O espaço está aberto para a Prefeitura se manifestar sobre os valores apresentados.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/104200_israel.jpg",
+  "credito_foto": "Reprodução/YouTube Câmara Municipal de Santa Luzia",
+  "fonte": "Câmara Municipal de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Câmara de Santa Luzia",
+   "Thiago Mendes Oliveira",
+   "Educação",
+   "Orçamento 2027"
   ]
  }
 ]
