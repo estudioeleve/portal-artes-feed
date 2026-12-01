@@ -1,17 +1,5 @@
 [
  {
-  "id": "221301_0",
-  "data": "2026-11-28T22:15:24-03:00",
-  "titulo": "Mulher de 25 anos é morta a facadas em Itaúna; companheiro rompe tornozeleira e foge",
-  "linha_fina": "Raíssa Talita Alves Parreiras da Cunha foi encontrada morta em casa no bairro Novo Horizonte; caso é investigado como feminicídio.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Uma mulher de 25 anos foi morta a facadas na manhã deste sábado (28) no bairro Novo Horizonte, em Itaúna, na Região Centro-Oeste de Minas Gerais. A vítima, Raíssa Talita Alves Parreiras da Cunha, foi encontrada caída no chão de um quarto da residência. O caso é investigado como feminicídio.</p>\n<p>O principal suspeito é o companheiro dela, um homem de 29 anos, pai dos três filhos do casal. De acordo com a Polícia Militar, ele usava tornozeleira eletrônica por determinação judicial e rompeu o equipamento antes de deixar a casa. A tornozeleira foi encontrada sobre uma mesa e recolhida pela perícia.</p>\n<p>A PM foi acionada pelo 190. Quando os militares chegaram, a vítima já apresentava rigidez cadavérica completa. Segundo informações repassadas pela perícia, o crime teria ocorrido pelo menos seis horas antes de o corpo ser encontrado, o que indica que o feminicídio pode ter acontecido durante a madrugada.</p>\n<p>Quem encontrou o corpo foi a mãe do suspeito. Ela foi conduzida à delegacia para prestar esclarecimentos, depois de apresentar versões divergentes sobre o ocorrido. A polícia apura se houve participação dela no crime ou ajuda na fuga do filho.</p>\n<p>A Polícia Militar faz rastreamento na região para localizar o suspeito. A Polícia Civil deve conduzir a investigação.</p>\n<p>Casos de violência contra a mulher podem ser denunciados pelo Ligue 180, que funciona 24 horas e é gratuito, ou pelo 190, em situações de emergência.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-28/221301_0.jpg",
-  "credito_foto": "Reprodução/Itatiaia",
-  "fonte": "Rádio Itatiaia",
-  "resumos": ""
- },
- {
   "id": "221258_20",
   "data": "2026-11-28T22:15:24-03:00",
   "titulo": "Supermercados BH divulga lista das 28 lojas que vão fechar aos domingos; Venda Nova, Neves e Sabará estão entre elas",
@@ -5874,6 +5862,25 @@
    "Chuva",
    "Minas Gerais",
    "Defesa Civil"
+  ]
+ },
+ {
+  "id": "092744_14",
+  "data": "2026-12-01T09:28:00-03:00",
+  "titulo": "Congresso cancela sessões desta terça após morte de Eunício Oliveira e adia votações importantes",
+  "linha_fina": "Luto oficial de três dias empurra para quarta projetos como o fim da quarentena nas agências reguladoras e duas medidas provisórias.",
+  "categoria": "politica",
+  "texto": "<p>A Câmara dos Deputados e o Senado cancelaram as sessões de votação marcadas para esta terça-feira (1º) por causa da morte do ex-senador Eunício Oliveira (MDB-CE). O Congresso decretou luto oficial de três dias, e as votações foram transferidas, inicialmente, para quarta-feira (2).</p>\n<p>Eunício morreu no domingo (29), aos 74 anos, em Brasília, onde fazia tratamento contra leucemia e mielodisplasia. Ex-presidente do Senado, ele chegou a anunciar candidatura ao cargo nas eleições deste ano, mas desistiu após o diagnóstico de uma anemia profunda.</p>\n<p>No Senado, saiu da pauta o projeto que acaba com a quarentena para indicações políticas a cargos de direção nas agências reguladoras federais. A proposta é um dos principais pontos de atrito entre governo e oposição, porque elimina o prazo de impedimento para dirigentes partidários e pessoas que trabalharam em campanhas eleitorais. A oposição avalia que a mudança pode facilitar a nomeação de aliados do presidente Lula no próximo mandato. A votação tinha sido marcada pelo presidente da Casa, Davi Alcolumbre (União-AP), depois da aprovação de urgência.</p>\n<p>Também foram adiadas a PEC sobre o Fundo Constitucional do Distrito Federal, a criação do Estatuto do Aprendiz e a inclusão da equoterapia entre os tratamentos oferecidos pelo SUS. Duas medidas provisórias passaram para quarta: uma libera R$ 6,6 bilhões em subsídios à produção e à importação de gasolina e diesel, e a outra destina R$ 300 milhões a ações de defesa civil em cidades atingidas por desastres climáticos. A instalação da comissão mista que vai analisar a cobrança do Imposto Seletivo, previsto na reforma tributária para 2027, também ficou para depois.</p>\n<p>Na Câmara, além das sessões, foram canceladas as reuniões de comissões. Estavam na agenda a apresentação do relatório da PEC que reduz a maioridade penal, pelo deputado Mendonça Filho (PL-PE), e a votação da regulamentação das grandes empresas de tecnologia, as big techs.</p>\n<p>A pausa acontece a poucas semanas do recesso parlamentar e em meio à negociação do Orçamento de 2027. Para quarta, o Senado mantém sessão deliberativa e prevê analisar propostas que tornam crime hediondo a adulteração de alimentos e bebidas com resultado de morte ou lesão grave e que mudam as regras de comunicação nos presídios.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/092744_14.jpg",
+  "credito_foto": "Andressa Anholete/Agência Senado",
+  "fonte": "Gazeta do Povo",
+  "resumos": "",
+  "tags": [
+   "Congresso Nacional",
+   "Senado",
+   "Câmara dos Deputados",
+   "Eunício Oliveira",
+   "Política"
   ]
  }
 ]
