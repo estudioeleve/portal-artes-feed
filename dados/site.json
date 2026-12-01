@@ -1,17 +1,5 @@
 [
  {
-  "id": "191733_52",
-  "data": "2026-11-28T19:18:35-03:00",
-  "titulo": "Título do Palmeiras na Libertadores abre o G7 e mantém vivo o sonho do Atlético por vaga em 2027",
-  "linha_fina": "Com o tetra do Verdão, a sétima colocação do Brasileirão passa a dar vaga na Libertadores; Galo tem 52 pontos e duas rodadas pela frente.",
-  "categoria": "atletico",
-  "texto": "<p>O título do Palmeiras na Libertadores, conquistado neste sábado (28) com vitória por 1 a 0 sobre o Estudiantes, no estádio Centenário, em Montevidéu, deu novo fôlego ao Atlético na briga por uma vaga na competição continental de 2027.</p>\n<p>Como o Verdão já tinha a vaga garantida pelo Campeonato Brasileiro, onde é o vice-campeão com 74 pontos, a conquista continental abre mais uma vaga pela tabela. Com isso, a sétima colocação do Brasileirão passa a valer lugar na Libertadores.</p>\n<p>O Atlético, que foi eliminado na semifinal da Copa do Brasil e perdeu a final da Copa Sul-Americana, soma 52 pontos e está justamente em sétimo. Para ficar com a vaga, o time de Eduardo Domínguez precisa se manter nessa posição até o fim do campeonato.</p>\n<p>O principal adversário direto é o Bahia, sexto colocado com 54 pontos, que entra em campo ainda neste sábado, às 21h, contra o Botafogo, no Estádio Nilton Santos. Outra situação acompanhada pelos atleticanos é a do Grêmio: finalista da Copa do Brasil e já classificado para a Libertadores, o time gaúcho luta contra o rebaixamento e, se cair, perde o direito de disputar o torneio, o que também mexe na distribuição das vagas.</p>\n<p>O Galo encara o Vasco neste domingo (29), na Arena MRV, e encerra a participação no Brasileirão na quarta-feira (2/12), diante do Bahia, na Arena Fonte Nova, em Salvador. Dependendo dos resultados, a última rodada pode virar uma decisão direta pela vaga.</p>\n<p>Com o tetra, o Palmeiras igualou o Flamengo como o clube brasileiro com mais títulos da Libertadores.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-28/191733_52.jpg",
-  "credito_foto": "Reprodução/O Tempo",
-  "fonte": "O Tempo e ge",
-  "resumos": ""
- },
- {
   "id": "191741_65",
   "data": "2026-11-28T19:18:35-03:00",
   "titulo": "Copiloto do helicóptero que levou o papa Leão XIV no Peru morre em queda de aeronave militar",
@@ -5677,6 +5665,25 @@
    "PMMG",
    "Rotam",
    "Tráfico de Drogas"
+  ]
+ },
+ {
+  "id": "070922_18",
+  "data": "2026-12-01T07:12:41-03:00",
+  "titulo": "Carro capota na saída do Túnel da Lagoinha e provoca mais de 3 km de lentidão rumo ao Centro de BH",
+  "linha_fina": "Acidente aconteceu no sentido Centro na manhã desta terça (1º); não há informação sobre feridos, e GCM e PM foram ao local",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Um carro capotou na saída do Túnel da Lagoinha, no sentido Centro de Belo Horizonte, na manhã desta terça-feira (1º), e provocou um congestionamento de mais de 3 quilômetros em um dos principais corredores de acesso à região central da capital.</p><p>Imagens divulgadas pela Itatiaia mostram o veículo, de cor branca, de rodas para cima no meio da pista, com a frente bastante danificada e peças espalhadas pelo asfalto. Cones foram colocados em volta do carro para sinalizar o trecho e evitar novos acidentes.</p><p>Até a última atualização, não havia informações sobre vítimas nem sobre a causa do capotamento. Equipes da Guarda Civil Municipal (GCM) e da Polícia Militar de Minas Gerais (PMMG) foram acionadas e estão no local para orientar o trânsito e atender a ocorrência.</p><p>O Túnel da Lagoinha faz parte do Complexo da Lagoinha, ligação importante entre a Região Norte, Venda Nova, a Pampulha e o hipercentro de BH. Por ali passam todos os dias milhares de carros, ônibus do sistema MOVE e veículos que chegam da Avenida Antônio Carlos e da Avenida Cristiano Machado. Por isso, qualquer interdição no trecho costuma refletir rapidamente em lentidão nos bairros vizinhos.</p><p>A orientação para quem precisa seguir em direção ao Centro é sair com antecedência, acompanhar as condições do trânsito pelos aplicativos e, se possível, usar rotas alternativas até a retirada do veículo e a liberação completa da pista.</p><p>O Portal ONE News acompanha a ocorrência e atualiza assim que houver informações sobre o estado de saúde do motorista e a causa do acidente.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/070922_18.jpg",
+  "credito_foto": "Reprodução/Itatiaia",
+  "fonte": "Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Lagoinha",
+   "Trânsito",
+   "Acidente",
+   "PMMG"
   ]
  }
 ]
