@@ -89850,5 +89850,19 @@
   "fonte": "g1.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_13035",
+  "data": "2026-12-01",
+  "hora": "18:17",
+  "media_id": "18140965210646102",
+  "titulo": "Denúncia do leitor 13035",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13035",
+  "arte": ""
  }
 ]
