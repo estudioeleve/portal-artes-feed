@@ -1,17 +1,5 @@
 [
  {
-  "id": "071355_35",
-  "data": "2026-11-29T07:15:46-03:00",
-  "titulo": "Cruzeiro vence todos os rivais do G6 no returno e iguala Palmeiras e Flamengo nos confrontos diretos",
-  "linha_fina": "Depois de somar só cinco pontos no 1º turno contra os seis primeiros, a Raposa ganhou os cinco duelos do returno.",
-  "categoria": "cruzeiro",
-  "texto": "<p>O Cruzeiro fechou o returno do Brasileirão de 2026 com 100% de aproveitamento contra os clubes que estão entre os seis primeiros da tabela. Com a vitória por 1 a 0 sobre o Fluminense, no Maracanã, pela 37ª rodada, a Raposa chegou a 20 pontos nesses confrontos diretos, a mesma marca de Palmeiras e Flamengo.</p>\n<p>A virada nesse recorte foi grande. No primeiro turno, o Cruzeiro tinha somado apenas cinco pontos contra os rivais do G6. No segundo, venceu Flamengo, Athletico-PR, Bahia, Palmeiras e Fluminense e conquistou os 15 pontos possíveis. A vitória no Rio também garantiu ao time o terceiro lugar na classificação geral, com 69 pontos.</p>\n<p>As duas derrotas nesses duelos aconteceram ainda com Tite no comando: 2 a 0 para o Flamengo, na quinta rodada, e 2 a 1 para o Athletico-PR, na sétima. Com Artur Jorge, o Cruzeiro devolveu os resultados em casa, com 2 a 1 sobre os cariocas e 3 a 1 sobre os paranaenses. O Bahia foi o único derrotado nos dois turnos.</p>\n<p>Contra Palmeiras e Fluminense, os jogos do primeiro turno terminaram 1 a 1. Na volta, o Cruzeiro bateu o Palmeiras por 2 a 1 em 18 de novembro e, nove dias depois, completou a série no Maracanã.</p>\n<p>Na conta entre os seis primeiros, Palmeiras, Flamengo e Cruzeiro têm seis vitórias, dois empates e duas derrotas cada, com 66,7% de aproveitamento. O Fluminense aparece com dez pontos, o Athletico-PR com oito e o Bahia com cinco.</p>\n<p>Sob o comando de Artur Jorge, em 29 rodadas, o Cruzeiro soma 21 vitórias, dois empates e seis derrotas, aproveitamento de 74,71%. O time se despede do Mineirão em 2026 contra o Internacional, já com o terceiro lugar garantido.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-29/071355_35.jpg",
-  "credito_foto": "Reprodução/Cruzeiro",
-  "fonte": "Brasileirão.com.br",
-  "resumos": ""
- },
- {
   "id": "071405_45",
   "data": "2026-11-29T07:15:46-03:00",
   "titulo": "Eleição de 2028 em BH: pré-candidatos já disputam a aproximação com o governador eleito Cleitinho",
@@ -6053,6 +6041,25 @@
    "Fernando de Ariston",
    "CPI da Saúde",
    "Licitação"
+  ]
+ },
+ {
+  "id": "120130_israel",
+  "data": "2026-12-01T12:09:47-03:00",
+  "titulo": "Rodrigo Reis pede recuo de canteiro na Rua Dom Pedro I, onde ônibus manobram 3 vezes na curva",
+  "linha_fina": "Vereador cobra do prefeito estudo técnico no Chácaras Del Rey para diminuir o passeio central e recuar o semáforo em via de acesso a BH.",
+  "categoria": "santa-luzia",
+  "texto": "<p>O vereador Rodrigo Reis pediu nesta terça-feira (1º/12), durante a 39ª reunião ordinária da Câmara Municipal de Santa Luzia, que a Prefeitura estude a redução do canteiro central da Rua Dom Pedro I, no bairro Chácaras Del Rey. Segundo ele, o trecho virou um ponto de transtorno para ônibus, caminhões e demais motoristas.</p>\n<p>De acordo com o vereador, veículos de grande porte não conseguem fazer a curva no local. \"Quando chega um ônibus ali, tem que manobrar duas, três vezes para fazer a conversão. Caminhões também. O GPS joga para ali e o motorista fica perdido\", relatou. A rua é uma via de acesso a Belo Horizonte e tem trânsito intenso, principalmente pela manhã e no fim do dia.</p>\n<p>A sugestão apresentada é que a equipe técnica da Prefeitura avalie a possibilidade de diminuir o passeio central e recuar o semáforo, abrindo mais espaço para as conversões. \"Eu tenho certeza que é um valor irrisório que vai ser investido, mas que vai trazer um grande resultado a todos os motoristas que por ali trafegam\", afirmou.</p>\n<p>Rodrigo Reis lembrou que já apresentou outras indicações para o mesmo ponto, como a reconstituição do passeio e a construção de uma rotatória, e que também vem cobrando melhorias na pavimentação e na manutenção da via. \"Eu venho aqui, em nome de todos os motoristas, usuários daquela via, pedir atenção, para que essa mensagem possa chegar ao prefeito\", disse.</p>\n<p>O vereador aproveitou para cobrar retorno do Executivo às indicações feitas pela Câmara. Ele contou que, na semana passada, perguntou ao prefeito e aos presentes se os pedidos dos vereadores ficam engavetados. \"A gente precisa de resposta. Quando a gente faz uma indicação aqui, é porque alguma coisa a gente vê na comunidade, as pessoas chegaram até a gente e foi feita a solicitação para que a gente possa interferir\", afirmou.</p>\n<p>O Portal ONE News deixa o espaço aberto para a Prefeitura de Santa Luzia informar se há estudo ou previsão de obra para o trecho.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/120130_israel.jpg",
+  "credito_foto": "Reprodução/YouTube Câmara Municipal de Santa Luzia",
+  "fonte": "Câmara Municipal de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Câmara de Santa Luzia",
+   "Rodrigo Reis",
+   "Chácaras Del Rey",
+   "Trânsito"
   ]
  }
 ]
