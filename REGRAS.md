@@ -42,6 +42,12 @@
 ## ✅ DENÚNCIA APROVADA SAI SEMPRE — NÃO SEGURAR (Israel, 24/11/2026 15h39; substitui as regras antigas de "segurar")
 - Não segure nem deixe de postar denúncia aprovada por causa de telefone, endereço, número de casa, placa ou nome no relato. Poste com o relato na íntegra. Única exceção: relato que exponha criança ou adolescente (não posta no Instagram e anota em dados/erros.txt).
 
+## ✍️ PORTUGUÊS CORRETO E PALAVRAS DO DIA A DIA (Israel, 01/12/2026 14h13, bronca: "escreveu ticket de refeição errado... inclusive no título da imagem... olha a gramática aí e tem que tomar cuidado com isso")
+- Antes de gerar a arte e postar, revisar título, texto e legenda: ortografia, acentos, concordância, crase. Título da arte é o que mais aparece — conferir duas vezes.
+- Usar a palavra que o povo usa e que está no dicionário: **vale-refeição** e **vale-alimentação** (nunca "tíquete-refeição", "ticket refeição" ou "tikt"). Mesmo cuidado com outras palavras que causam estranheza: preferir a forma comum e correta.
+- O relato do leitor vai na íntegra como ele escreveu (é a voz dele), mas o texto do Portal (título, panorama, legenda) nunca copia os erros do relato.
+- Nome de empresa/pessoa: usar como aparece no relato ou em fonte confirmada; não "corrigir" por conta própria.
+
 ## 📝 DENÚNCIAS: TEXTO JORNALÍSTICO, QUEM ENVIA E VÁRIOS VÍDEOS (Israel, 24/11/2026 15h10)
 - **Texto jornalístico**: o post não pode ser só o texto da pessoa. Antes de postar, se `texto_jornalistico` vier vazio na lista B, leia o relato (por menor que seja), o local, o título e, se houver vídeo, as falas transcritas, e escreva **2 a 4 parágrafos curtos**: lide com o fato principal (o quê, onde, quem relata), o contexto e o que aparece/é dito no vídeo. Neutro, com atribuição ("segundo o relato", "de acordo com"), sem afirmar como fato o que é só relato, sem acusar ninguém pelo nome, sem inventar nada fora do relato e do vídeo. Envie com `curl -s -X POST --data-urlencode texto@/tmp/texto-<id>.txt "https://portalonenews.com.br/wp-json/portalone/v1/denuncias/<id>/texto?chave=<CHAVE>"`: o site põe o texto na matéria, **antes do relato na íntegra**. Na legenda vai o mesmo texto e depois "Relato na íntegra:" com o relato entre aspas.
 - **Sugestão de pauta**: o texto apresenta o assunto sugerido (o que é, onde, por que interessa), sem tratar como denúncia.
