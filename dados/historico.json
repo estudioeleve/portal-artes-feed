@@ -89108,5 +89108,19 @@
   "fonte": "diariodocomercio.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_12942",
+  "data": "2026-12-01",
+  "hora": "14:10",
+  "media_id": "17982523133918442",
+  "titulo": "Denúncia do leitor 12942",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:12942",
+  "arte": ""
  }
 ]
