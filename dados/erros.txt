@@ -940,3 +940,4 @@
 01/12/2026 18:14 - Denúncia 13065: painel 'too many actions' (jsDelivr falhou antes); Reels saiu pelo Windsor sem collab (media 17895978684617588).
 2026-12-01 18:16 181112_248: painel 'too many actions'; publicado pelo Windsor COM collaborators=@portaluziense
 01/12/2026 18:17 - Denúncia 13035 (pauta, vídeo de 197 s resumido para 2m35): painel 'too many actions'; Reels saiu pelo Windsor sem collab (media 18140965210646102).
+2026-12-01 18:40 183804_israel (pedido do Israel, INTS): painel 'too many actions'; publicado pelo Windsor COM collaborators=@portaluziense; legenda reduzida para caber no limite de 2.200 caracteres do Instagram (nota na íntegra mantida)
