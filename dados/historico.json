@@ -89388,5 +89388,47 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-01/151107_84.jpg",
   "media_id": "18420596467081902"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "15:16",
+  "id": "151507_41",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Natal da Mineiridade tem cantatas, cortejos e oficinas gratuitas na Praça da Liberdade e no Mercado Central",
+  "titulo_orig": "Natal da Mineiridade 2026: confira a programação completa de apresentações e oficinas gratuitas em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/natal-da-mineiridade-2026-confira-a-programacao-completa-de-apresentacoes-e-oficinas-gratuitas-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "15:16",
+  "id": "151512_76",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Sesc lança catálogo com histórias de benzedeiras de BH, Contagem e Juatuba",
+  "titulo_orig": "Sesc-MG lança catálogo de benzedeiras de BH e Região Metropolitana - Portal do Comércio",
+  "link": "https://portaldocomercio.org.br/sistema-comercio/sesc-mg-lanca-catalogo-de-benzedeiras-de-bh-e-regiao-metropolitana/",
+  "fonte": "Portal do Comércio",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "15:16",
+  "id": "151516_130",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BETIM",
+  "titulo": "Betim, Moeda e Jaboticatubas estão entre os destinos em alta no Airbnb para as festas de fim de ano",
+  "titulo_orig": "Betim aparece entre dez destinos no Brasil em alta nas buscas do Airbnb para o fim de ano",
+  "link": "https://www.otempobetim.com.br/cidades/2026/12/1/betim-aparece-entre-dez-destinos-no-brasil-em-alta-nas-buscas-do-airbnb-para-o-fim-de-ano",
+  "fonte": "O TEMPO Betim",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
