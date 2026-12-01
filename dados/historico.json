@@ -89710,5 +89710,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-01/171018_86.jpg",
   "media_id": "17876798871601806"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "17:27",
+  "id": "171030_19",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Venda Nova ganha praça de R$ 5 milhões com brinquedos e jardins no bairro Santa Mônica, em BH",
+  "titulo_orig": "PBH investe R$ 5 milhões em novo espaço de lazer e convivência na Região de Venda Nova",
+  "link": "https://prefeitura.pbh.gov.br/noticias/pbh-investe-r-5-milhoes-em-novo-espaco-de-lazer-e-convivencia-na-regiao-de-venda-nova",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-01/171030_19.jpg",
+  "media_id": "17969004480228935"
  }
 ]
