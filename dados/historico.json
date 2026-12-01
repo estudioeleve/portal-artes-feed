@@ -90144,5 +90144,19 @@
   "fonte": "Jornal Correio",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "20:20",
+  "id": "201330_95",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Natal em BH: morador deve gastar R$ 165 por presente, 20% a mais que em 2025, aponta Ipead/UFMG",
+  "titulo_orig": "23% dos belo-horizontinos devem gastar mais de R$ 250 em cada presente de Natal, indica pesquisa",
+  "link": "https://www.otempo.com.br/economia/2026/12/1/23-dos-belo-horizontinos-devem-gastar-mais-de-r-250-em-cada-presente-de-natal-indica-pesquisa",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-01/201330_95.jpg",
+  "media_id": "18653040736053383"
  }
 ]
