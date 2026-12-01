@@ -1,17 +1,5 @@
 [
  {
-  "id": "061617_32",
-  "data": "2026-11-29T06:18:43-03:00",
-  "titulo": "Telefone sem limite, escolta e avião da FAB: as regalias de quem comanda Câmara e Senado",
-  "linha_fina": "Cargos na cúpula do Congresso dão acesso a verbas extras, equipes adicionais e até funcionários nas residências oficiais.",
-  "categoria": "politica",
-  "texto": "<p>Ocupar um cargo de comando no Congresso Nacional muda a rotina e o bolso dos parlamentares. Levantamento do Metrópoles mostra que integrantes da cúpula da Câmara e do Senado têm acesso a benefícios que vão de telefone sem limite de uso a escolta e aviões da Força Aérea Brasileira (FAB).</p><p>Na Câmara, um deputado que assume uma liderança ou um posto na Mesa Diretora passa a ter um regime próprio de telefonia, sem \"qualquer cota ou limite de utilização\", incluindo ligações e internet no exterior. Integrantes da Mesa podem usar até quatro linhas; líderes, duas. O aparelho pode ser fornecido pela Casa ou pela operadora. No Senado, a franquia residencial dobra para membros da direção e líderes de bancada.</p><p>Os cargos também garantem equipes adicionais e mais recursos. Nas presidências, os benefícios chegam à rotina doméstica: Câmara e Senado mantêm funcionários para preparar refeições, lavar e passar roupas e receber convidados nas residências oficiais. Parte dos gastos da presidência da Câmara pode ficar em sigilo.</p><p>Fora de casa, os presidentes das duas Casas contam com escolta e podem pedir aviões da FAB. O presidente do Senado tem ainda atendimento exclusivo para embarques e desembarques no aeroporto de Brasília. Desde outubro, uma regra permite manter escolta para ex-presidentes ameaçados em razão da função.</p><p>Esses benefícios foram criados e modificados ao longo dos anos por decisões dos próprios parlamentares e ajudam a explicar a disputa entre os partidos pelos postos de comando, que também dão influência sobre as votações e a administração do Congresso.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-29/061617_32.jpg",
-  "credito_foto": "Vinícius Schmidt/Metrópoles",
-  "fonte": "Metrópoles",
-  "resumos": ""
- },
- {
   "id": "061622_83",
   "data": "2026-11-29T06:18:44-03:00",
   "titulo": "Taiwan aprova em referendo o fim da política de desativação das usinas nucleares",
@@ -6025,6 +6013,25 @@
    "Gustavo Nunes",
    "TRE-MG",
    "Política"
+  ]
+ },
+ {
+  "id": "113500_israel",
+  "data": "2026-12-01T11:33:23-03:00",
+  "titulo": "Matozinhos chama famílias para audiência do Plano Municipal pela Primeira Infância",
+  "linha_fina": "Encontro será no dia 9 de dezembro, às 9h, na Câmara Municipal, e quer ouvir pais, responsáveis e gestantes.",
+  "categoria": "matozinhos",
+  "texto": "<p>A Prefeitura de Matozinhos, por meio da Secretaria de Desenvolvimento Social, convida a população para a audiência pública de construção do Plano Municipal pela Primeira Infância (PMPI). O encontro será no dia 9 de dezembro, às 9h, na Câmara Municipal de Matozinhos.</p>\n<p>A audiência quer ouvir principalmente pais e responsáveis por crianças de 0 a 6 anos, além de gestantes, para conhecer de perto as necessidades das famílias da cidade. As contribuições vão ajudar a definir as ações que farão parte do plano.</p>\n<p>O Plano Municipal pela Primeira Infância é um planejamento de 10 anos que reúne diferentes setores do município, como saúde, educação e assistência social, para desenvolver ações que garantam a proteção, os direitos e o desenvolvimento integral das crianças de 0 a 6 anos.</p>\n<p>Segundo a Prefeitura, o envolvimento das famílias é fundamental para identificar desafios e necessidades e para ajudar na elaboração de medidas que contribuam para a garantia de direitos e para a melhoria da qualidade de vida das crianças e de suas famílias.</p>\n<p>A primeira infância é considerada a fase mais importante para o desenvolvimento físico, emocional e cognitivo. Por isso, a participação de quem convive diariamente com as crianças é vista como essencial para que o plano reflita a realidade dos bairros e das comunidades de Matozinhos.</p>\n<p>A audiência é aberta ao público. Quem não puder comparecer pode procurar a Secretaria de Desenvolvimento Social para saber como contribuir com o plano.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/113500_israel.jpg",
+  "credito_foto": "Divulgação/Prefeitura de Matozinhos",
+  "fonte": "Prefeitura de Matozinhos",
+  "resumos": "",
+  "tags": [
+   "Matozinhos",
+   "Prefeitura de Matozinhos",
+   "Câmara de Matozinhos",
+   "Primeira Infância",
+   "Audiência pública"
   ]
  }
 ]
