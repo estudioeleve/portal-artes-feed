@@ -1,17 +1,5 @@
 [
  {
-  "id": "151446_75",
-  "data": "2026-11-29T15:17:51-03:00",
-  "titulo": "Vacina contra a covid para adultos passa a ser aplicada em 44 centros de saúde de BH a partir desta segunda",
-  "linha_fina": "Prefeitura concentra as doses para evitar perdas; vacinação de crianças de 6 meses a menores de 5 anos segue nos mesmos locais.",
-  "categoria": "saude",
-  "texto": "<p>A partir desta segunda-feira (30), a vacina contra a covid-19 para o público adulto passa a ser aplicada em 44 centros de saúde de Belo Horizonte, distribuídos por todas as regionais. Segundo a Prefeitura, a mudança é para organizar os estoques e evitar a perda de doses.</p><p>Para as crianças de 6 meses a menores de 5 anos, nada muda: a vacinação continua nos centros de saúde que já eram referência para esse público. A lista com endereços e horários está no site da Prefeitura.</p><p>Em 2026, BH já aplicou mais de 250 mil doses da vacina, e cerca de 25% delas só em novembro. \"A redução da disponibilidade de doses também reflete um cenário positivo. A população está atendendo ao chamado\", afirmou o secretário municipal de Saúde, Miguel Duarte. O município aguarda novas remessas do Ministério da Saúde para voltar a distribuir as doses em todas as unidades.</p><p>A vacina faz parte do calendário de rotina para crianças de 6 meses a menores de 5 anos, gestantes e pessoas com 60 anos ou mais, e é recomendada também para profissionais de saúde e pessoas com condições clínicas especiais, entre outros grupos prioritários. É preciso levar documento com foto, CPF e cartão de vacinação.</p><p>Neste ano, a capital registrou 837 casos confirmados de covid-19 e 13 mortes pela doença, 12 delas de pessoas com 60 anos ou mais, o grupo mais vulnerável a complicações.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-29/151446_75.jpg",
-  "credito_foto": "Divulgação/PBH",
-  "fonte": "Prefeitura de Belo Horizonte",
-  "resumos": ""
- },
- {
   "id": "151502_166",
   "data": "2026-11-29T15:17:51-03:00",
   "titulo": "Incêndio atinge borracharia no bairro Duque de Caxias, em Betim, durante a madrugada",
@@ -6596,6 +6584,25 @@
    "Fhemig",
    "Ipsemg",
    "Política"
+  ]
+ },
+ {
+  "id": "200500_volpi",
+  "data": "2026-12-01T20:11:54-03:00",
+  "titulo": "GCM Volpi se diz \"fantoche\" e expõe racha no comando da Guarda Municipal de Santa Luzia",
+  "linha_fina": "GCM Volpi disse que praticamente não tem poder sobre a tropa e que até as escalas passam pelo secretário, comandante Sintra.",
+  "categoria": "santa-luzia",
+  "texto": "<p>O comandante da Guarda Civil Municipal de Santa Luzia, GCM Volpi, usou a audiência pública realizada na Câmara Municipal nesta segunda-feira (30) para expor publicamente o desgaste na relação entre a corporação e o secretário municipal de Segurança, comandante Sintra.</p>\n<p>Segundo Volpi, ele praticamente não tem poder de comando sobre a tropa. De acordo com o comandante, até as escalas de serviço precisam ser enviadas ao secretário, que é quem toma as principais decisões sobre a Guarda. Em determinado momento da fala, Volpi chegou a dizer que se sente como um \"fantoche\", já que as decisões não passam por ele.</p>\n<p>O comandante também falou sobre armamento e sobre decisões tomadas na área que, segundo ele, seriam inconstitucionais e não teriam sentido.</p>\n<p>Desde o início da gestão do prefeito Paulo Bigodinho, circulavam rumores de que a relação entre o comando da Guarda Municipal e a Secretaria de Segurança não era boa. A declaração feita na Câmara torna o racha público e indica que o problema é maior do que se imaginava, com reflexos no dia a dia da corporação.</p>\n<p>A categoria cobra, além de reajuste salarial, armamento, equipamentos de proteção individual (EPIs), manutenção da frota e combustível para as viaturas.</p>\n<p>O Portal ONE News deixa o espaço aberto para a Secretaria de Segurança e a Prefeitura de Santa Luzia se manifestarem sobre as declarações.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/200500_volpi.jpg",
+  "credito_foto": "Foto: Reprodução/Câmara Municipal de Santa Luzia",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Guarda Civil Municipal",
+   "Câmara de Santa Luzia",
+   "Segurança",
+   "Paulo Bigodinho"
   ]
  }
 ]
