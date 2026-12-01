@@ -142,7 +142,7 @@ function po_arte_denuncia( $d, $saida ) {
 
 	// escuro da moldura
 	if ( 'reels' === $f ) po_arte_degrade_v( $im, $W, $H, array( 0, 0, 0 ), array( array( 0, 0 ), array( 0.40, 0 ), array( 0.55, 0.35 ), array( 0.72, 0.75 ), array( 1, 0.92 ) ) );
-	elseif ( 'feed' === $f ) po_arte_degrade_v( $im, $W, $H, array( 0, 0, 0 ), array( array( 0, 0 ), array( 0.34, 0 ), array( 0.52, 0.55 ), array( 0.70, 0.9 ), array( 1, 0.96 ) ) );
+	elseif ( 'feed' === $f ) po_arte_degrade_v( $im, $W, $H, array( 0, 0, 0 ), array( array( 0, 0 ), array( 0.333, 0 ), array( 0.444, 0.04 ), array( 0.533, 0.15 ), array( 0.607, 0.32 ), array( 0.667, 0.5 ), array( 0.726, 0.68 ), array( 0.793, 0.86 ), array( 0.859, 0.95 ), array( 0.926, 0.99 ), array( 1, 1 ) ) ); /* mesmo degradê da moldura do robô (padrão do feed, Israel 01/12) */
 	else { po_arte_degrade_h( $im, $W, $H, array( 0, 0, 0 ), array( array( 0, 0.95 ), array( 0.40, 0.85 ), array( 0.75, 0.25 ), array( 1, 0 ) ) ); po_arte_degrade_v( $im, $W, $H, array( 0, 0, 0 ), array( array( 0, 0 ), array( 0.5, 0 ), array( 1, 0.6 ) ) ); }
 
 	// aba do portal

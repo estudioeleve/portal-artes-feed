@@ -42,6 +42,12 @@
 ## ✅ DENÚNCIA APROVADA SAI SEMPRE — NÃO SEGURAR (Israel, 24/11/2026 15h39; substitui as regras antigas de "segurar")
 - Não segure nem deixe de postar denúncia aprovada por causa de telefone, endereço, número de casa, placa ou nome no relato. Poste com o relato na íntegra. Única exceção: relato que exponha criança ou adolescente (não posta no Instagram e anota em dados/erros.txt).
 
+## 🎚️ TRANSPARÊNCIA PRETA DA ARTE: UM PADRÃO SÓ (Israel, 01/12/2026 18h46, bronca: "a transparência preta está praticamente no meio da matéria... cada hora está de um jeito. Nós temos que ter padrão... Corrija isso aí urgentemente")
+- TODA arte de feed (rodada normal, pedido do Israel `_israel`, comunicado, print, documento) sai SÓ pelo `node robo/artes.js` com `robo/modelo/moldura.html`. Proibido montar arte "na mão" (HTML/Python próprio) ou mexer no degradê `.gr` da moldura.
+- O padrão é o da moldura: transparente até 1/3 da altura, escurece devagar e só fica preto perto do rodapé (ex.: post "Trânsito de BH opera perto do limite", 01/12 18h27). O errado: o do comunicado do INTS (01/12 18h40), preto já no meio da arte.
+- As artes de denúncia que o site gera usam o mesmo degradê (corrigido no tema em 01/12, arquivo inc/denuncia-arte.php).
+- Conferência antes de postar: com foto clara, a faixa logo acima da editoria (y≈760) tem que continuar clara (cinza, não preta). Se estiver preta, a arte saiu fora do padrão: refazer pelo artes.js.
+
 ## ✍️ PORTUGUÊS CORRETO E PALAVRAS DO DIA A DIA (Israel, 01/12/2026 14h13, bronca: "escreveu ticket de refeição errado... inclusive no título da imagem... olha a gramática aí e tem que tomar cuidado com isso")
 - Antes de gerar a arte e postar, revisar título, texto e legenda: ortografia, acentos, concordância, crase. Título da arte é o que mais aparece — conferir duas vezes.
 - Usar a palavra que o povo usa e que está no dicionário: **vale-refeição** e **vale-alimentação** (nunca "tíquete-refeição", "ticket refeição" ou "tikt"). Mesmo cuidado com outras palavras que causam estranheza: preferir a forma comum e correta.
