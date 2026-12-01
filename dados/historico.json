@@ -89892,5 +89892,19 @@
   "fonte": "Comunicado do INTS",
   "arte": "artes/2026-12-01/183804_israel.jpg",
   "media_id": "18361897357216951"
+ },
+ {
+  "id": "denuncia_13131",
+  "data": "2026-12-01",
+  "hora": "19:13",
+  "media_id": "17886435636536233",
+  "titulo": "Denúncia do leitor 13131",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13131",
+  "arte": ""
  }
 ]

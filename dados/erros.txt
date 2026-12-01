@@ -941,3 +941,4 @@
 2026-12-01 18:16 181112_248: painel 'too many actions'; publicado pelo Windsor COM collaborators=@portaluziense
 01/12/2026 18:17 - Denúncia 13035 (pauta, vídeo de 197 s resumido para 2m35): painel 'too many actions'; Reels saiu pelo Windsor sem collab (media 18140965210646102).
 2026-12-01 18:40 183804_israel (pedido do Israel, INTS): painel 'too many actions'; publicado pelo Windsor COM collaborators=@portaluziense; legenda reduzida para caber no limite de 2.200 caracteres do Instagram (nota na íntegra mantida)
+2026-12-01 19:13 denúncia OC-2026-13131: painel bloqueado (too many actions) 2x; Reels publicado pelo Windsor SEM collab (create_video_post não aceita collaborators), media 17886435636536233
