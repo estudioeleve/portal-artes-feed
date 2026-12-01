@@ -90186,5 +90186,19 @@
   "fonte": "Cenário Minas",
   "arte": "artes/2026-12-01/201519_90.jpg",
   "media_id": "18030825179869370"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "20:52",
+  "id": "den-13155",
+  "bloco": "denuncia",
+  "portal": "luziense",
+  "ed": "Denúncia · Santa Luzia",
+  "titulo": "Leitor relata queda de árvores sobre academia em praça na Av. Senhor do Bonfim",
+  "titulo_orig": "",
+  "link": "https://portalonenews.com.br/santa-luzia/leitor-relata-queda-de-arvores-sobre-academia-em-praca-na-av-senhor-do-bonfim/",
+  "fonte": "denúncia do leitor",
+  "arte": "dados/reels/den-13155.mp4",
+  "media_id": "18381985696301013"
  }
 ]
