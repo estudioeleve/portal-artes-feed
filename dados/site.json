@@ -1,17 +1,5 @@
 [
  {
-  "id": "231403_136",
-  "data": "2026-11-28T23:15:52-03:00",
-  "titulo": "Governo entrega títulos a 17 territórios quilombolas e assina 19 decretos na segunda-feira",
-  "linha_fina": "Ato no Palácio do Planalto, no Mês da Consciência Negra, beneficia 2.947 famílias em 17 estados.",
-  "categoria": "brasil",
-  "texto": "<p>O Governo Federal promove na segunda-feira (30), no Palácio do Planalto, um ato de entregas para comunidades quilombolas e povos e comunidades tradicionais. A cerimônia marca o Mês da Consciência Negra e deve reunir o presidente Luiz Inácio Lula da Silva, a primeira-dama Janja, a ministra do Desenvolvimento Agrário, Fernanda Machiaveli, e o presidente do Incra, Cesar Aldrighi.</p>\n<p>Segundo a Agência Gov, serão entregues 26 títulos de domínio a 17 territórios quilombolas, beneficiando 1.251 famílias em uma área de cerca de 11,8 mil hectares. Também serão assinados 19 decretos de interesse social de territórios quilombolas, que alcançam 1.696 famílias em aproximadamente 38,3 mil hectares.</p>\n<p>No total, as ações beneficiam 2.947 famílias em 17 estados, entre eles Paraíba, Sergipe, Santa Catarina e Pará. Os decretos de interesse social são uma etapa do processo que permite a desapropriação de áreas para a titulação definitiva das comunidades.</p>\n<p>O pacote inclui ainda medidas para agilizar a regularização fundiária, fortalecer a produção quilombola e garantir direitos territoriais a povos e comunidades tradicionais, de acordo com o governo.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-28/231403_136.jpg",
-  "credito_foto": "Divulgação/Agência Gov",
-  "fonte": "Agência Gov",
-  "resumos": ""
- },
- {
   "id": "231353_64",
   "data": "2026-11-28T23:15:52-03:00",
   "titulo": "Sargento veterano da PM é agredido e tem celular roubado em Sete Lagoas",
@@ -5951,6 +5939,24 @@
    "Sul de Minas",
    "Perícia",
    "Segurança"
+  ]
+ },
+ {
+  "id": "102700_israel",
+  "data": "2026-12-01T10:25:58-03:00",
+  "titulo": "Câmara de Santa Luzia realiza a 39ª reunião ordinária de 2026 com transmissão ao vivo pelo YouTube",
+  "linha_fina": "Sessão acontece nesta terça-feira (1º/12) e pode ser acompanhada em tempo real no canal oficial da Câmara.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A Câmara Municipal de Santa Luzia realiza nesta terça-feira (1º/12) a 39ª reunião ordinária de 2026. A sessão está em andamento e é transmitida ao vivo pelo canal oficial da Câmara no YouTube.</p>\n<p>A transmissão permite que qualquer morador acompanhe, em tempo real, os debates, os pronunciamentos dos vereadores e a votação dos projetos que estão em pauta. Para assistir, basta acessar o endereço <a href=\"https://www.youtube.com/watch?v=VZYJ3DfQk3E\" target=\"_blank\" rel=\"noopener\">youtube.com/watch?v=VZYJ3DfQk3E</a>.</p>\n<p>As reuniões ordinárias são o principal espaço de trabalho do Legislativo municipal. É nelas que os vereadores apresentam requerimentos e indicações, cobram respostas da Prefeitura e votam leis que afetam diretamente o dia a dia da cidade.</p>\n<p>O Portal ONE News acompanha a sessão e volta a publicar caso haja decisões ou debates de destaque para a população de Santa Luzia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/102700_israel.jpg",
+  "credito_foto": "Reprodução/YouTube Câmara Municipal de Santa Luzia",
+  "fonte": "Câmara Municipal de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Câmara de Santa Luzia",
+   "Reunião ordinária",
+   "Política"
   ]
  }
 ]
