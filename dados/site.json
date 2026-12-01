@@ -1,17 +1,5 @@
 [
  {
-  "id": "061826_13",
-  "data": "2026-11-29T06:18:44-03:00",
-  "titulo": "Senado vota na terça mudança nas regras de indicação para estatais e agências reguladoras",
-  "linha_fina": "Relatório de Eliziane Gama mantém quarentena de três anos para políticos em estatais e flexibiliza regra só para agências como Anatel, Anvisa e Aneel.",
-  "categoria": "politica",
-  "texto": "<p>O plenário do Senado deve votar na terça-feira (1º de dezembro) a proposta que muda as regras de indicação de dirigentes para empresas estatais e agências reguladoras. Na semana passada, os senadores aprovaram regime de urgência para o texto, que já havia passado pela Câmara dos Deputados em dezembro de 2022.</p><p>Pela versão aprovada pelos deputados, dirigentes de partidos e pessoas que trabalharam em campanhas eleitorais poderiam assumir a diretoria e a presidência de estatais se deixassem essas atividades 30 dias antes. Hoje, a Lei das Estatais exige uma quarentena de três anos.</p><p>A relatora no Senado, senadora Eliziane Gama (PSD-MA), apresentou um relatório que mantém a quarentena de três anos para as estatais e flexibiliza a regra apenas para as agências reguladoras, como Anatel, Anvisa e Aneel. Se esse texto for aprovado, a proposta terá de voltar para a Câmara por causa das alterações.</p><p>Segundo o jornal O Otimista, a retomada do projeto está ligada à intenção do governo de acomodar aliados em cargos de estatais e agências. Entre eles está o deputado federal José Guimarães (PT-CE), que deixou a Secretaria de Relações Institucionais em novembro e é cotado para presidir o Banco do Nordeste (BNB). Com a quarentena mantida, ele ficaria impedido de assumir o banco até 2029.</p><p>O tema divide os senadores e entidades da sociedade civil, que criticam a flexibilização das regras criadas para reduzir a influência política na gestão das empresas públicas e dos órgãos reguladores.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-29/061826_13.jpg",
-  "credito_foto": "Reprodução/O Otimista",
-  "fonte": "O Otimista",
-  "resumos": ""
- },
- {
   "id": "071400_43",
   "data": "2026-11-29T07:15:46-03:00",
   "titulo": "Túnel da Lagoinha ganha pinturas que contam a história das lavadeiras e dos rios de BH",
@@ -6039,6 +6027,25 @@
    "Fernando de Ariston",
    "Orçamento 2027",
    "Terceirizados"
+  ]
+ },
+ {
+  "id": "113950_israel",
+  "data": "2026-12-01T11:50:04-03:00",
+  "titulo": "\"Já são 15 dias sem médico da família\", cobra André Leite ao secretário de Saúde de Santa Luzia",
+  "linha_fina": "Na Câmara, vereador diz que o contrato foi publicado, mas os médicos ainda não foram chamados de volta, e afirma que o Mais Médicos não substitui a equipe.",
+  "categoria": "santa-luzia",
+  "texto": "<p>\"Já são 15 dias sem médico da família.\" Com essa cobrança, o vereador André Leite cobrou nesta terça-feira (1º/12), na 39ª reunião ordinária da Câmara Municipal de Santa Luzia, uma solução imediata do novo secretário municipal de Saúde, Dr. André, para a volta dos médicos às unidades de saúde da cidade.</p>\n<p>O vereador começou dizendo que quer acreditar no trabalho do secretário, que assumiu a pasta há pouco tempo. Mas fez um alerta direto: \"Doutor André, não faça eu acreditar que Vossa Excelência é mais um mentiroso que está nessa secretaria.\"</p>\n<h3>Promessas e o contrato</h3>\n<p>Segundo André Leite, quando os médicos deixaram os postos, há cerca de 15 dias, por causa do atraso de salários, o secretário se comprometeu a resolver a situação do contrato o mais rápido possível. De acordo com o relato do vereador, na última sexta-feira o secretário disse que o contrato estava pronto e assinado e que seria publicado no Diário Oficial do Município (DOM) no mesmo dia. Mais tarde, teria informado que ajustes impediam a publicação, prevista então para segunda-feira — o que, segundo o vereador, também não aconteceu.</p>\n<p>Ainda conforme André Leite, a publicação só apareceu agora. Pelo que relatou no plenário, uma das empresas, a BG, assinou o contrato, enquanto a outra, a Prime, não quis assinar.</p>\n<p>\"O contrato está assinado, por que ainda não entrou em contato com os médicos? Está esperando o que acontecer na cidade?\", questionou. O vereador também perguntou o que está travando a Secretaria: \"Tem mais secretário envolvido? Tem procuradoria envolvida?\".</p>\n<h3>\"Médico da família é da família mesmo\"</h3>\n<p>André Leite rebateu o argumento de que os profissionais do programa federal Mais Médicos resolveriam a falta. Segundo ele, a população tem cobrado a volta dos médicos de família, que em muitos casos acompanham os mesmos pacientes há dois, três ou cinco anos e conhecem o histórico de saúde de cada um. \"Eles não vão atender igual o médico da família atende. E o médico da família realmente é da família mesmo\", disse, ressaltando que a dificuldade não é culpa dos profissionais do Mais Médicos, que chegam sem esse acompanhamento.</p>\n<p>\"Chega de mentira. Para de ficar ludibriando essa casa. Essa casa foi eleita para representar o povo e ser voz do cidadão\", afirmou. O vereador pediu que o secretário diga quem é o responsável pelo atraso e por que os médicos ainda não voltaram aos postos. \"Doutor André, eu continuo acreditando no senhor. Não me faça fazer juízo de valores do senhor.\"</p>\n<p>O Portal ONE News deixa o espaço aberto para a Secretaria Municipal de Saúde de Santa Luzia e as empresas citadas se manifestarem.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/113950_israel.jpg",
+  "credito_foto": "Reprodução/YouTube Câmara Municipal de Santa Luzia",
+  "fonte": "Câmara Municipal de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Câmara de Santa Luzia",
+   "André Leite",
+   "Saúde",
+   "Médicos da família"
   ]
  }
 ]
