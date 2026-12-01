@@ -1,17 +1,5 @@
 [
  {
-  "id": "221323_185",
-  "data": "2026-11-28T22:15:23-03:00",
-  "titulo": "Fim da escala 6x1: lojistas de shopping querem reduzir horário, mas esbarram nos contratos",
-  "linha_fina": "Associação de lojistas diz que administradoras não abriram diálogo; nova jornada chega ao varejo em 16 de dezembro, no pico do Natal.",
-  "categoria": "comercio",
-  "texto": "<p>Com o fim da escala 6x1, a principal saída para boa parte do comércio deve ser reduzir o horário de funcionamento em alguns dias ou fechar as portas nos dias de vendas mais fracas. Para quem tem loja em shopping center, porém, essa alternativa esbarra no contrato: o horário é definido pelo empreendimento, e o lojista que o descumpre fica sujeito a multa.</p>\n<p>Segundo a Associação Brasileira dos Lojistas Satélites (Ablos), as administradoras dos centros de compras ainda não aceitaram negociar uma flexibilização. O presidente da entidade, Mauro Franco, afirma que manter equipes completas com jornada menor e cobrir todo o horário do shopping pode elevar muito os custos e exigir novas contratações, impacto difícil de absorver para pequenos e médios lojistas.</p>\n<p>Franco diz que a Ablos procura a Associação Brasileira de Shopping Centers (Abrasce) desde antes da votação da mudança, sem abertura para a discussão. A Abrasce foi procurada pela reportagem de origem e não quis se manifestar.</p>\n<p>Entre as propostas dos lojistas estão a redução do expediente pela manhã, quando o fluxo de clientes é baixo, e tornar facultativa a abertura aos domingos e feriados, o que ajudaria na organização das escalas.</p>\n<p>O presidente da Associação Comercial de São Paulo, Alfredo Cotait Neto, considera a situação do lojista de shopping a mais complexa do varejo. Para mudar o horário, seria preciso alterar o contrato por aditivo ou, nos shoppings em condomínio, por assembleia. Na avaliação dele, o shopping tende a manter o horário, e o lojista terá de ajustar a escala, com equipe reduzida nos momentos de menor movimento e mais vendedores nos picos, além da escala 12x36 onde ela se aplica.</p>\n<p>A nova jornada chega às lojas em 16 de dezembro, no auge das vendas de Natal. A orientação para o pequeno lojista é revisar o contrato e as normas do shopping e buscar a associação de lojistas antes de fazer qualquer mudança.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-28/221323_185.jpg",
-  "credito_foto": "Imagem ilustrativa/Diário do Comércio",
-  "fonte": "Diário do Comércio / Estadão Conteúdo",
-  "resumos": ""
- },
- {
   "id": "221301_0",
   "data": "2026-11-28T22:15:24-03:00",
   "titulo": "Mulher de 25 anos é morta a facadas em Itaúna; companheiro rompe tornozeleira e foge",
@@ -5867,6 +5855,25 @@
    "São Paulo",
    "Música",
    "Entretenimento"
+  ]
+ },
+ {
+  "id": "091515_0",
+  "data": "2026-12-01T09:16:28-03:00",
+  "titulo": "Idosa de 91 anos ilhada em casa é resgatada pelos Bombeiros durante temporal em São Lourenço",
+  "linha_fina": "Homem de 79 anos e um cachorro também foram retirados de imóveis alagados na região central da cidade do Sul de Minas.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Uma mulher de 91 anos precisou ser resgatada pelo Corpo de Bombeiros Militar de Minas Gerais (CBMMG) depois de ficar ilhada dentro de casa durante o temporal que atingiu São Lourenço, no Sul de Minas, na noite dessa segunda-feira (30/11).</p>\n<p>A chuva forte provocou alagamentos em ruas e residências da região central da cidade. Os bombeiros foram acionados por volta das 21h50 e seguiram para as ruas Roque Pinheiro e Adelaide Vassalo, onde encontraram as vias tomadas pela água. Vários moradores não conseguiam sair de casa com segurança.</p>\n<p>Além da idosa, que foi retirada sentada em uma cadeira pelos militares, um homem de 79 anos também precisou de ajuda para deixar o imóvel. Durante uma das operações, a equipe ainda salvou um cachorro, que foi levado para fora da casa junto com a tutora.</p>\n<p>A Defesa Civil de São Lourenço foi mobilizada e providenciou abrigo temporário para uma das famílias atingidas. Outros moradores foram acolhidos na casa de parentes, em locais seguros. O número total de pessoas resgatadas e o balanço dos estragos não foram detalhados pela corporação.</p>\n<p>O Corpo de Bombeiros orienta que, em períodos de chuva intensa, a população evite andar por ruas alagadas, não tente atravessar áreas com correnteza e procure um lugar seguro ao menor sinal de inundação. Em caso de emergência, o telefone é o 193.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/091515_0.jpg",
+  "credito_foto": "Divulgação/CBMMG",
+  "fonte": "Corpo de Bombeiros (CBMMG)",
+  "resumos": "",
+  "tags": [
+   "São Lourenço",
+   "Corpo de Bombeiros",
+   "Chuva",
+   "Minas Gerais",
+   "Defesa Civil"
   ]
  }
 ]
