@@ -91012,5 +91012,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "08:24",
+  "id": "081545_86",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Lula deve anunciar novo ministério em live no sábado; Camilo Santana é cotado para a Casa Civil",
+  "titulo_orig": "Lula deve anunciar novo ministério em live | Coluna do Túlio | SBT News",
+  "link": "https://sbtnews.sbt.com.br/colunas/coluna-do-tulio/lula-deve-anunciar-novo-ministerio-em-live",
+  "fonte": "SBT News",
+  "arte": "artes/2026-12-02/081545_86.jpg",
+  "media_id": "18179640247456365"
  }
 ]
