@@ -565,3 +565,11 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
   (legenda = título + 1º parágrafo + hashtags, até 2.150 caracteres). O site não manda o mesmo vídeo duas vezes.
 - Enquanto o TikTok não aprovar o app, o vídeo chega como **rascunho** na caixa de entrada do app do TikTok do Portal (resposta `"privacidade":"RASCUNHO"`) e o Israel publica pelo celular. Isso é regra do TikTok, não erro do robô.
 - Status: GET `https://portalonenews.com.br/wp-json/po/v1/tiktok-status?chave=<CHAVE>`. Erro: anote em `dados/erros.txt` e siga a rodada.
+
+## 🖼️➡️🎬 POST DE IMAGEM TAMBÉM VAI PRO TIKTOK, COMO VÍDEO (Israel, 01/12/2026 22h24, aprovado)
+- Toda arte de feed (imagem) pode virar vídeo vertical 1080x1920 com a MESMA moldura de Reels (`robo/modelo/reels.html`), sem distorcer: foto cheia com zoom lento de 7 s, trilha fixa do Portal bem baixa e o encerramento do portal no fim.
+  `python3 robo/estatico_video.py --foto <foto do lote> --portal <one|luziense|politica|comercio> --ed "<EDITORIA>" --ti "<título>" --foco <x,y do lote> --saida videos/<data>/tt-<id>.mp4`
+  Faça commit do mp4 e mande pro TikTok pelo `tiktok-fila` (POST `https://portalonenews.com.br/wp-json/po/v1/tiktok-fila?chave=<CHAVE>` com `{"itens":[{"url":"<raw do mp4>","legenda":"<título + 1º parágrafo + Mais em portalonenews.com.br + hashtags>"}]}`): a fila do site solta 1 por hora e respeita os limites do TikTok sozinha.
+- **Limite do TikTok: no máximo ~15 por dia** (e, enquanto o app não for aprovado, só 5 rascunhos esperando). Prioridade, nesta ordem: 1) todos os Reels de vídeo (inclusive denúncias); 2) imagens de Santa Luzia e região (Luziense); 3) as notícias mais fortes do dia, até completar 15. Conte os do dia em `dados/tiktok-hoje.json` (`{"data":"AAAA-MM-DD","total":n}`) e pare em 15.
+- **YouTube: só vídeos de verdade (Reels), sem as imagens convertidas.** A cota grátis do YouTube é de ~6 envios por dia; quando acaba, o site guarda na fila e manda no dia seguinte (não reenvie à mão).
+- Antes de mandar, olhe um quadro do vídeo (Read): título com 3 linhas, sem texto em cima de rosto/cabeça.
