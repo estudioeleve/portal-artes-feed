@@ -582,4 +582,5 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 
 ## 🖼️ MATÉRIA NO SITE NUNCA SEM FOTO DE DESTAQUE (Israel, 02/12/2026 10h11)
 - 02/12 09h16 a matéria "Desaprovação de Lula cai para 49,2%..." (post 13332) entrou no carrossel da home sem foto (fundo azul vazio). Corrigido com a foto da pesquisa AtlasIntel anterior (mídia 5365).
+- 02/12 13h14 de novo ("Ribeirão das Neves ganha cinco unidades do Supermercados BH", post 13429): a foto estava no site.json mas o site não conseguiu baixar. Corrigido e, a partir de 02/12 14h50, O PRÓPRIO SITE SE PROTEGE: matéria do robô que chegar sem foto entra em RASCUNHO (não aparece no site) e o site tenta baixar a foto de novo a cada leitura do site.json; quando consegue, publica sozinho. Então mantenha sempre o campo `foto` no site.json (não apague) para ela ser publicada.
 - Depois de publicar no site, confira `featured_media` do post (GET /wp-json/wp/v2/posts/<id>): se vier 0, suba a foto (da matéria original, ou uma já usada no site no mesmo assunto) e defina como destaque na hora. Sem foto boa, deixe o post em rascunho; nunca publicado sem imagem.
