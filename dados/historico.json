@@ -92118,5 +92118,19 @@
   "fonte": "ES Brasil",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_13432",
+  "data": "2026-12-02",
+  "hora": "15:22",
+  "media_id": "17914384824480693",
+  "titulo": "Denúncia do leitor 13432",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13432",
+  "arte": ""
  }
 ]
