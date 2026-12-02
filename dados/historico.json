@@ -90298,5 +90298,19 @@
   "fonte": "OneFootball",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "22:20",
+  "id": "221146_22",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "REGIÃO METROPOLITANA",
+  "titulo": "Temporal deixa 35 mil clientes sem luz em Vespasiano e Lagoa Santa, e Cemig prevê volta só na quarta",
+  "titulo_orig": "Tempestade causa alagamentos, destelha casas e deixa 34 mil clientes sem energia na Grande BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/tempestade-causa-alagamentos-destelha-casas-e-deixa-34-mil-clientes-sem-energia-na-grande-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-01/221146_22.jpg",
+  "media_id": "17872813833658316"
  }
 ]
