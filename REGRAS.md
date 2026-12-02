@@ -557,3 +557,11 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 - Resposta com `"ok":true` e o link youtube.com/shorts/<id>. Erro: anote em `dados/erros.txt` e siga a rodada.
 - Status e últimos envios: GET `https://portalonenews.com.br/wp-json/po/v1/youtube-status?chave=<CHAVE>`.
 - Enquanto o Google não aprovar a auditoria do app, o YouTube pode deixar os vídeos como privados: isso é do Google, não é erro do robô.
+
+## 🎵 TIKTOK: TODO REELS VAI TAMBÉM PRO TIKTOK (Israel, 01/12/2026 22h10)
+- Custo zero: API oficial do TikTok pelo próprio site (menu "TikTok" do painel; conta Portal One News já conectada). Chaves só no site, nunca no repositório nem na conversa.
+- **Depois de cada Reels postado no Instagram**, além do YouTube, mande pro TikTok:
+  `curl -s -X POST --data-urlencode "url=https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/<commit>/dados/reels/<arquivo>.mp4" --data-urlencode "legenda@/tmp/leg-tt.txt" "https://portalonenews.com.br/wp-json/po/v1/tiktok-enviar?chave=<CHAVE>"`
+  (legenda = título + 1º parágrafo + hashtags, até 2.150 caracteres). O site não manda o mesmo vídeo duas vezes.
+- Enquanto o TikTok não aprovar o app, o vídeo chega como **rascunho** na caixa de entrada do app do TikTok do Portal (resposta `"privacidade":"RASCUNHO"`) e o Israel publica pelo celular. Isso é regra do TikTok, não erro do robô.
+- Status: GET `https://portalonenews.com.br/wp-json/po/v1/tiktok-status?chave=<CHAVE>`. Erro: anote em `dados/erros.txt` e siga a rodada.
