@@ -1,23 +1,5 @@
 [
  {
-  "id": "112639_7",
-  "data": "2026-11-30T11:28:18-03:00",
-  "titulo": "Moradores do bairro Nova York, em Vespasiano, reclamam de lixo, mau cheiro e insetos em área de descarte irregular",
-  "linha_fina": "Entulho acumulado na Rua José Alves atrai insetos e gera fumaça; moradores pedem solução definitiva para o terreno.",
-  "categoria": "vespasiano",
-  "texto": "<p>Moradores da Rua José Alves, no bairro Nova York, em Vespasiano, na Grande BH, reclamam do descarte irregular de lixo e entulho em uma área da região. Segundo eles, o acúmulo de material provoca mau cheiro, atrai insetos e outros animais e virou motivo de preocupação para quem vive no entorno.</p><p>De acordo com reportagem exibida pela RecordTV Minas nesta segunda-feira (30), há também relatos de fumaça causada pela queima de materiais descartados no local. A situação se repete mesmo depois das limpezas feitas pela Prefeitura: segundo os moradores, pouco tempo depois a sujeira volta a se acumular.</p><p>Além do lixo, a comunidade aponta outros problemas no trecho, como iluminação precária e mato alto, que, na avaliação dos moradores, aumentam a sensação de insegurança, principalmente à noite.</p><p>Uma das moradoras, Rosemary, lembra que já houve promessa de construir um equipamento público no terreno, o que nunca saiu do papel. \"A gente quer uma solução para fechar esse negócio aqui\", disse ela à reportagem. A expectativa dos moradores é que a área ganhe uma destinação definitiva, para impedir que volte a ser usada como ponto de descarte.</p><p>O descarte irregular de lixo e entulho em vias e terrenos públicos é proibido e pode render multa. Em caso de flagrante, a orientação é registrar a ocorrência junto à Prefeitura de Vespasiano, que também é responsável pela limpeza urbana e pela fiscalização no município.</p><p>O Portal ONE News segue acompanhando o caso. O espaço está aberto para a Prefeitura de Vespasiano se manifestar sobre a situação da Rua José Alves.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/112639_7.jpg",
-  "credito_foto": "Reprodução/RecordTV Minas",
-  "fonte": "R7",
-  "resumos": "",
-  "tags": [
-   "Vespasiano",
-   "Nova York",
-   "Lixo",
-   "Meio Ambiente"
-  ]
- },
- {
   "id": "112645_5",
   "data": "2026-11-30T11:28:18-03:00",
   "titulo": "Carreata Iluminada de Natal com Papai Noel chega a Ribeirão das Neves nos dias 7 e 8 de dezembro",
@@ -7485,6 +7467,26 @@
    "Coleta de Lixo",
    "Aterro Sanitário",
    "Serviços"
+  ]
+ },
+ {
+  "id": "151059_html",
+  "data": "2026-12-02T15:11:45-03:00",
+  "titulo": "Palhinha, ídolo do São Paulo e campeão da Libertadores pelo Cruzeiro, morre aos 58 anos",
+  "linha_fina": "Mineiro de Carangola, ex-atacante perdeu o controle do carro e bateu num poste na Rodovia SP-333, em Guarantã, no interior paulista.",
+  "categoria": "esporte",
+  "texto": "<p>O ex-atacante Palhinha, ídolo do São Paulo e campeão da Copa Libertadores pelo Cruzeiro, morreu nesta quarta-feira (2), aos 58 anos, em um acidente de carro na Rodovia SP-333 (Dona Leonor Mendes de Barros), em Guarantã, no interior de São Paulo, a cerca de 400 quilômetros da capital.</p>\n<p>De acordo com a Artesp, a agência reguladora de transportes do estado, Jorge Ferreira da Silva perdeu o controle da BMW X5 que dirigia, por motivo ainda desconhecido, e o veículo atingiu um poste no canteiro lateral da pista, na altura do km 279. Ele chegou a ser socorrido, mas não resistiu aos ferimentos. A morte foi confirmada por volta do meio-dia.</p>\n<p>Nascido em Carangola, na Zona da Mata mineira, Palhinha começou a carreira profissional no América-MG, em 1988, e ganhou projeção nacional no São Paulo comandado por Telê Santana. Entre 1992 e 1995, marcou 71 gols em 232 partidas pelo clube paulista, foi bicampeão da Libertadores e do Mundial e terminou como artilheiro da Libertadores de 1992.</p>\n<p>No Cruzeiro, onde jogou em 1996 e 1997, somou 22 gols em 70 jogos e fez parte do elenco campeão da Libertadores de 1997. O atacante também defendeu Flamengo, Grêmio, Mallorca, da Espanha, Sporting Cristal e Alianza Lima, do Peru, entre outros clubes, até encerrar a carreira em 2006. Pela Seleção Brasileira, disputou a Copa América e marcou cinco gols em 16 partidas.</p>\n<p>Depois de pendurar as chuteiras, Palhinha foi presidente e técnico do Boston City FC, dos Estados Unidos, até 2018, e no ano seguinte comprou o União de Almeirim, de Portugal. Atualmente, era um dos representantes de uma empresa de agenciamento de atletas focada em jogadores de base.</p>\n<p>Na terça-feira (1º), um dia antes do acidente, o ex-jogador tinha participado em Franca de um evento de apresentação do elenco da Francana para a Série A3 do Campeonato Paulista e a Copinha. As informações sobre velório e sepultamento ainda não haviam sido divulgadas até a publicação desta matéria.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/151059_html.jpg",
+  "credito_foto": "Foto: Divulgação/São Paulo FC",
+  "fonte": "ge",
+  "resumos": "",
+  "tags": [
+   "Palhinha",
+   "São Paulo",
+   "Cruzeiro",
+   "América-MG",
+   "Futebol",
+   "Luto"
   ]
  }
 ]
