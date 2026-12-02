@@ -91698,5 +91698,19 @@
   "fonte": "Prefeitura de Santa Luzia",
   "arte": "artes/2026-12-02/125000_israel.jpg",
   "media_id": "18177123940460800"
+ },
+ {
+  "id": "denuncia_13408",
+  "data": "2026-12-02",
+  "hora": "12:56",
+  "media_id": "18150198322569736",
+  "titulo": "Denúncia do leitor 13408",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13408",
+  "arte": ""
  }
 ]
