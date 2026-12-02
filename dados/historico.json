@@ -91194,5 +91194,19 @@
   "fonte": "Transmissão Política",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "09:49",
+  "id": "091900_israel",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "PM apreende fuzil e prende suspeito em Itaúna; arma seria vendida por R$ 65 mil, segundo ele",
+  "titulo_orig": "PMMG apreende fuzil e prende suspeito durante operação policial em Itaúna",
+  "link": "israel:pmmg-fuzil-itauna-2026-12-02",
+  "fonte": "PMMG",
+  "arte": "artes/2026-12-02/091900_israel.jpg",
+  "media_id": "18079917878588994"
  }
 ]
