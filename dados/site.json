@@ -1,17 +1,5 @@
 [
  {
-  "id": "092154_51",
-  "data": "2026-11-30T09:23:12-03:00",
-  "titulo": "Projeto na Câmara de BH prevê multa de até R$ 1 mil para quem ouvir música alta dentro do ônibus",
-  "linha_fina": "Texto do vereador Neném da Farmácia proíbe caixa de som, apresentações e discursos amplificados nos coletivos da capital.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Um projeto de lei protocolado na semana passada na Câmara Municipal de Belo Horizonte quer punir com multa de até R$ 1 mil o passageiro que perturbar o sossego de outros usuários do transporte coletivo da capital, como quem ouve música alta sem fone dentro do ônibus.</p><p>A proposta é do vereador Neném da Farmácia (Mobiliza). Pelo texto, ficaria proibido usar aparelhos de som em volume que incomode os demais passageiros, levar caixas de som ou amplificadores, fazer apresentações musicais ou artísticas e promover discursos com amplificação sonora dentro dos veículos e nas instalações do sistema de transporte.</p><p>As punições seriam graduais: primeiro, orientação e advertência; depois, a retirada do infrator do veículo; e, por fim, multa administrativa. O valor começa em R$ 250 na primeira infração, passa para R$ 500 se houver reincidência em 12 meses e chega a R$ 1 mil numa nova reincidência no mesmo período.</p><p>A fiscalização ficaria a cargo dos agentes públicos competentes e, conforme regulamento, dos responsáveis pela operação do transporte coletivo. As empresas de ônibus teriam de colocar avisos com as regras dentro dos veículos e nos locais de circulação de passageiros.</p><p>Na justificativa, o autor afirma que o uso coletivo do ônibus exige regras mínimas de convivência e que o passageiro deve poder fazer a viagem sem ser submetido, contra a vontade, a música em volume elevado ou outras formas de barulho.</p><p>O projeto ainda precisa passar pelas comissões e ser votado em dois turnos no plenário da Câmara antes de seguir para sanção ou veto do prefeito.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/092154_51.jpg",
-  "credito_foto": "Reprodução/Itatiaia",
-  "fonte": "Rádio Itatiaia",
-  "resumos": ""
- },
- {
   "id": "092033_103",
   "data": "2026-11-30T09:23:12-03:00",
   "titulo": "Mulher de 29 anos é encontrada morta pelo irmão em casa no bairro Lago Azul, em Ibirité; polícia investiga homicídio",
@@ -7350,6 +7338,25 @@
    "Tecnologia",
    "Inteligência Artificial",
    "Prefeituras"
+  ]
+ },
+ {
+  "id": "125000_israel",
+  "data": "2026-12-02T12:51:14-03:00",
+  "titulo": "Santa Luzia conquista de novo o Selo Compromisso Nacional Criança Alfabetizada do MEC",
+  "linha_fina": "Resultado preliminar do MEC dá 147 pontos e medalha de prata à rede municipal; resultado final sai em abril de 2027.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A rede municipal de Santa Luzia conquistou, mais uma vez, o Selo do Compromisso Nacional Criança Alfabetizada (CNCA), concedido pelo Ministério da Educação (MEC). O anúncio foi feito pela Secretaria Municipal de Educação nesta quarta-feira (2).</p>\n<p>De acordo com o resultado preliminar divulgado pelo MEC, o município alcançou 147 pontos, o que corresponde, nesta edição, à medalha de prata.</p>\n<p><strong>Resultado final em abril</strong></p>\n<p>A classificação ainda não é definitiva. Segundo a Secretaria, o resultado final vai considerar também a participação e a proficiência dos estudantes do 2º ano da rede municipal no Simave, o sistema de avaliação da educação básica de Minas Gerais, e será divulgado em abril de 2027.</p>\n<p>O Compromisso Nacional Criança Alfabetizada é o programa do governo federal que reúne União, estados e municípios com o objetivo de garantir que todas as crianças estejam alfabetizadas ao fim do 2º ano do ensino fundamental. O selo reconhece as redes que se destacam nas ações de alfabetização.</p>\n<p><strong>Reconhecimento aos profissionais</strong></p>\n<p>Na publicação, a Secretaria Municipal de Educação dedicou a conquista aos profissionais da rede. \"Nosso reconhecimento e agradecimento a cada profissional da Educação que, com dedicação, competência, responsabilidade e compromisso, constrói diariamente uma educação pública de qualidade\", diz o texto.</p>\n<p>A pasta citou o trabalho coletivo desde a Educação Infantil até os anos finais, com planejamento, acolhimento e intervenções pedagógicas, e reconheceu os desafios da caminhada. \"A alfabetização transforma vidas, e cada criança que aprende representa uma conquista de todos nós\", afirma a Secretaria.</p>\n<p>O selo chega num momento em que a educação municipal está em debate na Câmara de Santa Luzia, com discussões sobre o orçamento de 2027 para a área e sobre a valorização dos servidores.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/125000_israel.jpg",
+  "credito_foto": "Foto: Divulgação/Prefeitura de Santa Luzia",
+  "fonte": "Secretaria Municipal de Educação de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Educação",
+   "Alfabetização",
+   "MEC",
+   "Secretaria Municipal de Educação"
   ]
  }
 ]
