@@ -957,3 +957,4 @@
 2026-12-02 09:06 090357_vre (pedido do Israel, papel higiênico Black Friday): painel bloqueado; publicado pelo Windsor COM collaborators=@portallcomercio
 2026-12-02 10:16 101200_282: painel 'too many actions'; publicado pelo Windsor COM collaborators=@portaluziense
 2026-12-02 10:27 101213_0 (caminhão Vila da Luz): links.py ASSUNTO NA BORDA; ficou só no site
+2026-12-02 10:27 101229_79: painel 'too many actions'; publicado pelo Windsor COM collaborators=@portallcomercio
