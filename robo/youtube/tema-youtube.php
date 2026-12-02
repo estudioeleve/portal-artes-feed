@@ -139,7 +139,7 @@ function po_yt_enviar( $req ) {
 		'body'    => wp_json_encode( $meta ),
 	) );
 	$loc = is_wp_error( $ini ) ? '' : wp_remote_retrieve_header( $ini, 'location' );
-	if ( ! $loc && ! is_wp_error( $ini ) && false !== strpos( wp_remote_retrieve_body( $ini ), 'quotaExceeded' ) ) { @unlink( $arq ); return new WP_Error( 'yt_quota', 'Cota diária do YouTube atingida (volta a liberar às 5h)', array( 'status' => 429 ) ); }
+	if ( ! $loc && ! is_wp_error( $ini ) && preg_match( '/quotaExceeded|uploadLimitExceeded|exceeded the number of videos/', wp_remote_retrieve_body( $ini ) ) ) { @unlink( $arq ); return new WP_Error( 'yt_quota', 'Limite diário do YouTube atingido (tenta de novo mais tarde)', array( 'status' => 429 ) ); }
 	if ( ! $loc ) { @unlink( $arq ); $e = is_wp_error( $ini ) ? $ini->get_error_message() : wp_remote_retrieve_body( $ini ); po_yt_log( current_time( 'd/m H:i' ) . ' ERRO ao iniciar: ' . mb_substr( $e, 0, 200 ) ); return new WP_Error( 'yt', 'Falha ao iniciar envio', array( 'status' => 500, 'detalhe' => $e ) ); }
 	$up = wp_remote_request( $loc, array( 'method' => 'PUT', 'timeout' => 600, 'headers' => array( 'Authorization' => 'Bearer ' . $tok, 'Content-Type' => 'video/mp4', 'Content-Length' => $tam ), 'body' => file_get_contents( $arq ) ) );
 	@unlink( $arq );
@@ -175,10 +175,12 @@ add_action( 'rest_api_init', function () {
 		$itens = $req->get_param( 'itens' );
 		if ( ! is_array( $itens ) ) return new WP_Error( 'yt', 'Mande itens', array( 'status' => 400 ) );
 		$f = (array) get_option( 'po_youtube_fila', array() );
+		$frente = array();
 		foreach ( $itens as $i ) {
 			if ( empty( $i['url'] ) || empty( $i['titulo'] ) ) continue;
-			$f[] = array( 'url' => esc_url_raw( $i['url'] ), 'titulo' => sanitize_text_field( $i['titulo'] ), 'descricao' => sanitize_textarea_field( isset( $i['descricao'] ) ? $i['descricao'] : '' ) );
+			$frente[] = array( 'url' => esc_url_raw( $i['url'] ), 'titulo' => sanitize_text_field( $i['titulo'] ), 'descricao' => sanitize_textarea_field( isset( $i['descricao'] ) ? $i['descricao'] : '' ) );
 		}
+		$f = $req->get_param( 'frente' ) ? array_merge( $frente, $f ) : array_merge( $f, $frente );
 		update_option( 'po_youtube_fila', $f, false );
 		return array( 'ok' => true, 'na_fila' => count( $f ), 'proximo' => wp_next_scheduled( 'po_yt_fila_tick' ) );
 	}, 'permission_callback' => function ( $req ) { return current_user_can( 'manage_options' ) || hash_equals( po_denuncia_chave(), (string) $req->get_param( 'chave' ) ); } ) );
