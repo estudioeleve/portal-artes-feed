@@ -1,24 +1,5 @@
 [
  {
-  "id": "171853_68",
-  "data": "2026-11-30T17:22:50-03:00",
-  "titulo": "Caravana de Natal da Coca-Cola passa por Betim nesta sexta com cinco caminhões iluminados",
-  "linha_fina": "Desfile gratuito sai às 17h do Mart Minas da Avenida Edmeia Mattos Lazzarotti e vai até o Jardim Alterosa; BH, Contagem e Neves também estão na rota.",
-  "categoria": "betim",
-  "texto": "<p>A Caravana de Natal da Coca-Cola FEMSA Brasil passa por Betim, na Grande BH, nesta sexta-feira (4 de dezembro), a partir das 17h. O desfile terá cinco caminhões temáticos, cenários iluminados e personagens natalinos, como o Casal Noel e os Ursos Patinadores. A entrada é gratuita.</p>\n<p>O comboio vai sair do supermercado Mart Minas, na Avenida Edmeia Mattos Lazzarotti, 3.152, e seguir até o bairro Jardim Alterosa, nas proximidades da Avenida Campos de Ourique, 1.253.</p>\n<p>Nesta edição, cada caminhão representa um capítulo de uma história contada em movimento, com cenografia, iluminação e recursos audiovisuais. As atrações são a Fábrica da Magia, a Vila do Casal Noel, os Ursos Patinadores, a Mágica ao Vivo e O Presente.</p>\n<p>A caravana vai percorrer 94 cidades de sete estados até 22 de dezembro. Em Minas Gerais, além de Betim, estão na programação Belo Horizonte, Contagem, Nova Lima, Ribeirão das Neves, Juiz de Fora, Itabirito e Divinópolis.</p>\n<p>A operação é dividida em duas comitivas: uma percorre o Sudeste, o Centro-Oeste e o norte do Paraná, e a outra passa pelo Sul do país.</p>\n<p>Para quem pretende acompanhar, a dica é chegar cedo aos pontos do trajeto, levar as crianças com atenção ao movimento de veículos e conferir eventuais mudanças no trânsito da região no horário do desfile.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/171853_68.jpg",
-  "credito_foto": "Arquivo/PMB",
-  "fonte": "Portal Agita e Prefeitura de Betim",
-  "resumos": "",
-  "tags": [
-   "Betim",
-   "Natal",
-   "Caravana de Natal",
-   "Coca-Cola",
-   "Região Metropolitana"
-  ]
- },
- {
   "id": "172032_259",
   "data": "2026-11-30T17:22:50-03:00",
   "titulo": "Gastrô Macacos reúne 11 restaurantes com pratos feitos com cerveja artesanal de Nova Lima até 8 de dezembro",
@@ -7507,6 +7488,24 @@
    "Pampulha",
    "Animais",
    "Segurança"
+  ]
+ },
+ {
+  "id": "202117_14",
+  "data": "2026-12-02T20:21:31-03:00",
+  "titulo": "Projeto na ALMG pode proibir vendedores e agências de modelos de abordar alunos dentro das escolas de Minas",
+  "linha_fina": "Texto ganhou nova versão na Comissão do Trabalho e ainda passa pela Comissão de Educação antes do plenário.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Um projeto em análise na Assembleia Legislativa de Minas Gerais (ALMG) pode proibir a entrada de vendedores de produtos e serviços voltados a crianças e adolescentes nas escolas públicas e particulares do estado. A proposta avançou nesta quarta-feira (2) com a aprovação de um novo texto na Comissão do Trabalho, da Previdência e da Assistência Social.</p><p>O Projeto de Lei 277/2023, do deputado estadual Charles Santos (Republicanos), previa originalmente apenas impedir a atuação de representantes de agências de modelos dentro das escolas, principalmente em ações de recrutamento de alunos.</p><p>O relator, deputado Betão (PT), ampliou a restrição para vendedores de produtos e serviços direcionados ao público infantojuvenil e para quem entra nas escolas interessado em cadastrar futuros clientes. A ideia, segundo a justificativa, é proteger os estudantes de abordagens comerciais inadequadas, preservar o ambiente escolar e evitar prejuízos financeiros para as famílias.</p><p>Se aprovada e sancionada, a regra vai valer para as instituições de ensino de todo o estado, incluindo Belo Horizonte, a Região Metropolitana e o interior.</p><p>Antes de ir ao plenário para o primeiro turno, o projeto ainda precisa passar pela Comissão de Educação, Ciência e Tecnologia. Por enquanto, a restrição não está em vigor.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/202117_14.jpg",
+  "credito_foto": "Reprodução/ALMG",
+  "fonte": "DF Soberano / ALMG",
+  "resumos": "",
+  "tags": [
+   "ALMG",
+   "Educação",
+   "Minas Gerais",
+   "Escolas"
   ]
  }
 ]
