@@ -1,24 +1,5 @@
 [
  {
-  "id": "111021_israel",
-  "data": "2026-11-30T11:10:42-03:00",
-  "titulo": "Mãe faz apelo após buffet contratado para a festa da filha não aparecer: \"Dói demais\"",
-  "linha_fina": "Em vídeo nas redes, Yanne conta que pagou tudo adiantado, a responsável não compareceu e ela teve de improvisar a festa com os convidados chegando.",
-  "categoria": "brasil",
-  "texto": "<p>Uma mãe identificada como Yanne viralizou nas redes sociais ao gravar um vídeo emocionado em que pede ajuda para divulgar o que aconteceu com a festa de aniversário da filha. Segundo ela, o buffet contratado e pago antecipadamente não apareceu no dia do evento.</p><p>No vídeo, Yanne conta que alugou um espaço com piscina e acertou tudo com a responsável pelo serviço, que teria respondido às mensagens pela manhã e depois parado de atender. Ela afirma que ligou várias vezes, sem retorno, e que chegou a ir até a casa da família da responsável em busca de uma explicação.</p><p>De acordo com o relato, esta seria a primeira festa da filha, que perdeu o pai. \"Não é apenas sobre dinheiro, é sobre a expectativa de uma criança, sobre um momento que deveria ser de alegria e acabou se transformando em tristeza. Como mãe, dói demais ver sua filha passar por isso\", escreveu a mãe na publicação.</p><p>Yanne diz que precisou improvisar tudo de última hora, com os convidados já chegando, e que ficou sem o dinheiro pago pelo buffet. Ela mostrou conversas e comprovantes de pagamento no vídeo e afirma ter ouvido de parentes da responsável que não seria a primeira vez que algo parecido acontece.</p><p>A mãe pede que o vídeo seja compartilhado para que outras famílias não passem pela mesma situação. A cidade onde o caso aconteceu não foi informada na publicação. O espaço está aberto para manifestação da responsável pelo buffet.</p><p>Quem paga por um serviço e não o recebe pode registrar boletim de ocorrência, guardar conversas e comprovantes e procurar o Procon ou o Juizado Especial Cível para pedir a devolução do valor e eventual indenização.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/111021_israel.jpg",
-  "credito_foto": "Reprodução/Redes sociais",
-  "fonte": "Redes sociais",
-  "resumos": "",
-  "tags": [
-   "buffet",
-   "festa infantil",
-   "golpe",
-   "consumidor",
-   "viralizou"
-  ]
- },
- {
   "id": "112639_7",
   "data": "2026-11-30T11:28:18-03:00",
   "titulo": "Moradores do bairro Nova York, em Vespasiano, reclamam de lixo, mau cheiro e insetos em área de descarte irregular",
@@ -7485,6 +7466,25 @@
    "IEF",
    "Animais Silvestres",
    "Meio Ambiente"
+  ]
+ },
+ {
+  "id": "144000_israel",
+  "data": "2026-12-02T14:33:14-03:00",
+  "titulo": "Rota de coleta de lixo que falhou na terça em Santa Luzia será feita na quinta à noite",
+  "linha_fina": "Segundo a Prefeitura, problema operacional no aterro sanitário impediu uma das rotas na noite de terça (1º); serviço já foi normalizado nesta quarta (2).",
+  "categoria": "santa-luzia",
+  "texto": "<p>A Prefeitura de Santa Luzia informou nesta quarta-feira (2) que um problema operacional no aterro sanitário prejudicou a coleta de lixo na noite de terça-feira (1º) e impediu a execução de uma das rotas programadas na cidade.</p>\n<p>Segundo a nota, o serviço de coleta já foi normalizado nesta quarta. A rota que ficou sem atendimento na noite anterior será feita excepcionalmente nesta quinta-feira (3), no período noturno.</p>\n<p>A Prefeitura explicou que não foi possível repor a rota durante a manhã desta quarta por questões de logística operacional, de organização das escalas de trabalho das equipes e de disponibilidade dos equipamentos.</p>\n<p>A nota não informa quais bairros fazem parte da rota afetada nem qual foi o problema registrado no aterro sanitário. Moradores que ficaram sem a coleta devem manter o lixo bem acondicionado e só colocá-lo para fora no horário da coleta de quinta à noite, para evitar sacos rasgados por animais e lixo espalhado pelas ruas.</p>\n<p>O Portal ONE News segue acompanhando o caso. O espaço está aberto para mais informações da Prefeitura.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/144000_israel.jpg",
+  "credito_foto": "Foto: Divulgação/Prefeitura de Santa Luzia",
+  "fonte": "Prefeitura de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Prefeitura de Santa Luzia",
+   "Coleta de Lixo",
+   "Aterro Sanitário",
+   "Serviços"
   ]
  }
 ]
