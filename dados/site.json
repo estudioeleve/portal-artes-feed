@@ -1,17 +1,5 @@
 [
  {
-  "id": "081759_56",
-  "data": "2026-11-30T08:19:12-03:00",
-  "titulo": "Minas vai perder ao menos R$ 220 milhões por ano com corte nos repasses da Lei Kandir",
-  "linha_fina": "Ajuste fiscal sancionado pelo governo federal reduz pela metade a compensação aos estados em 2027; recomposição fica para 2028 a 2030.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Minas Gerais deve deixar de receber pelo menos R$ 220 milhões por ano com a mudança nos repasses da Lei Kandir prevista no ajuste fiscal do governo federal, aprovado pelo Congresso e sancionado na última terça-feira. O impacto acumulado em três anos pode chegar perto de R$ 750 milhões.</p><p>A medida altera o calendário de transferências da União aos estados e corta pela metade o valor previsto: os pagamentos caem de R$ 4 bilhões para R$ 2 bilhões por ano. O que deixar de ser repassado em 2027 será recomposto em parcelas entre 2028 e 2030, mas a lei não fixa um valor mínimo para cada parcela.</p><p>Embora o dinheiro não tenha sido cancelado, o adiamento complica o planejamento financeiro do estado num momento de pressão sobre as contas. Minas acumula uma dívida de R$ 188,2 bilhões com a União e tenta renegociar as condições de pagamento. A mudança chega como mais um desafio para o governador eleito Cleitinho Azevedo (Republicanos), que assume em janeiro.</p><p>Criada em 1996, a Lei Kandir isentou de ICMS as exportações de produtos primários e semielaborados. A medida estimulou as vendas ao exterior, mas reduziu a arrecadação dos estados produtores, como Minas, onde a mineração tem grande peso. A lei previa compensação da União, mas os repasses ficaram abaixo das perdas ao longo dos anos.</p><p>Em 2020, Minas aceitou um acordo de compensação bem inferior ao que estimava ter perdido desde a criação da lei. Agora, com o novo corte, o estado volta a ver reduzida uma receita com a qual contava para os próximos anos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/081759_56.jpg",
-  "credito_foto": "Foto: Ricardo Stuckert/PR",
-  "fonte": "N3 News",
-  "resumos": ""
- },
- {
   "id": "092154_51",
   "data": "2026-11-30T09:23:12-03:00",
   "titulo": "Projeto na Câmara de BH prevê multa de até R$ 1 mil para quem ouvir música alta dentro do ônibus",
@@ -7343,6 +7331,25 @@
    "Indústria",
    "Economia",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "121655_31",
+  "data": "2026-12-02T12:17:12-03:00",
+  "titulo": "Prodemge e Google lançam plataforma para levar tecnologia e inteligência artificial às prefeituras de Minas",
+  "linha_fina": "Plataforma ProTIC permite que prefeituras e órgãos públicos contratem soluções sob demanda, com assessoria técnica da estatal mineira.",
+  "categoria": "minas-gerais",
+  "texto": "<p>A Companhia de Tecnologia da Informação de Minas Gerais (Prodemge) e o Google fecharam parceria para lançar a ProTIC, plataforma que leva soluções de tecnologia e de inteligência artificial às prefeituras e a outros órgãos públicos do estado. A informação é da Agência Minas.</p>\n<p>A proposta é reunir vários serviços num só contrato: portfólio de ferramentas, contratação sob demanda, assessoria e coordenação técnica, disponibilidade, escalabilidade e segurança jurídica. A contratação é feita por meio da Prodemge, que responde pela consultoria e pelo acompanhamento de cada projeto. No governo estadual, a Secretaria de Educação (SEE-MG) já usa o serviço.</p>\n<p><strong>O que está no pacote</strong></p>\n<p>A parceria oferece ferramentas do Google Workspace, como editor de textos, planilhas, e-mail, apresentações e assistente de inteligência artificial, além da versão voltada para escolas, o Google Workspace for Education. Segundo o superintendente de Negócios da Prodemge, Marcelo Damazio, a plataforma disponibiliza créditos que podem ser usados para contratar soluções de colaboração e produtividade com serviços de inteligência artificial.</p>\n<p>O modelo é flexível e pode ser ajustado à realidade de cada município, de acordo com o tamanho da prefeitura e com novas demandas que surgirem.</p>\n<p><strong>Prefeituras interessadas</strong></p>\n<p>Em novembro, Prodemge, Google e a Calriz, parceira credenciada do Google, fizeram um evento de lançamento para equipes de tecnologia de prefeituras da capital e do interior. Representantes de Congonhas, Patos de Minas e da BHTrans participaram.</p>\n<p>A diretora de Integridade Governamental de Congonhas, Cristiane Araújo, disse que o município busca ferramentas de inteligência artificial para acelerar processos e melhorar a entrega de serviços. Já o analista da BHTrans Leonardo Almeida afirmou que o objetivo do órgão é buscar inovação e informação em tempo real para melhorar a gestão do trânsito em Belo Horizonte.</p>\n<p>Para o cidadão, a expectativa é que a modernização se traduza em atendimento mais rápido, menos papel e mais serviços disponíveis pela internet.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/121655_31.jpg",
+  "credito_foto": "Foto: Prodemge/Divulgação",
+  "fonte": "Agência Minas",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "Prodemge",
+   "Tecnologia",
+   "Inteligência Artificial",
+   "Prefeituras"
   ]
  }
 ]
