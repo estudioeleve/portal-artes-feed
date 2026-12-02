@@ -90424,5 +90424,19 @@
   "fonte": "BH 24 Horas",
   "arte": "artes/2026-12-01/221409_120.jpg",
   "media_id": "18119099021155654"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "22:29",
+  "id": "222937_71",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "STF deve julgar na próxima semana liminar de Dino sobre a escala 5x2; ponto polêmico é o adiamento de folgas",
+  "titulo_orig": "STF deve julgar a escala de trabalho na próxima semana",
+  "link": "https://jurinews.com.br/coluna/joao-ferreira/stf-deve-julgar-a-escala-de-trabalho-na-proxima-semana",
+  "fonte": "Jurinews",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

@@ -1,17 +1,5 @@
 [
  {
-  "id": "181536_105",
-  "data": "2026-11-29T18:17:58-03:00",
-  "titulo": "Jogador amador de 36 anos morre após passar mal durante partida em Araçariguama (SP)",
-  "linha_fina": "Zagueiro pediu substituição, teve convulsões no banco e morreu antes de chegar ao hospital; clube diz que o Samu levou 20 minutos",
-  "categoria": "brasil",
-  "texto": "<p>Um jogador de futebol amador de 36 anos morreu após passar mal durante uma partida amistosa na manhã deste domingo (29), no Estádio Municipal Targino Félix, a Arena Araçarizão, em Araçariguama, no interior de São Paulo.</p>\n<p>Evilázio Nascimento Silva, conhecido como \"Latinha\", chegou a ser socorrido pelo Serviço de Atendimento Móvel de Urgência (Samu), mas não resistiu. O jogo era entre as equipes do Amigos FC e do Bahia.</p>\n<p>Segundo o dirigente do Amigos FC, Antônio Luiz da Costa Neto, o atleta jogava como zagueiro e pediu para ser substituído no segundo tempo. Já no banco de reservas, reclamou de cansaço, passou mal e teve convulsões. Ele chegou a ser reanimado, mas voltou a desmaiar. De acordo com o dirigente, o Samu levou cerca de 20 minutos para chegar, e um carro particular entrou no gramado para tentar ajudar no socorro.</p>\n<p>O clube, fundado em 2019 por moradores da cidade naturais do Rio Grande do Norte, lamentou a morte nas redes sociais. \"Latinha, você fez parte da nossa história, dentro e fora de campo\", publicou.</p>\n<p>A Prefeitura de Araçariguama informou que apenas cedeu o espaço público para o lazer da população e que, por não se tratar de competição oficial, não havia obrigação de manter ambulância no local. A Secretaria de Esportes divulgou nota de pesar.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-29/181536_105.jpg",
-  "credito_foto": "Divulgação/Amigos FC",
-  "fonte": "g1",
-  "resumos": ""
- },
- {
   "id": "181539_5",
   "data": "2026-11-29T18:17:58-03:00",
   "titulo": "Alison dos Santos, o Piu, é eleito o melhor atleta do ano no atletismo mundial",
@@ -6789,6 +6777,24 @@
    "Montes Claros",
    "Violência Política",
    "Política"
+  ]
+ },
+ {
+  "id": "222937_71",
+  "data": "2026-12-01T22:29:48-03:00",
+  "titulo": "STF deve julgar na próxima semana liminar de Dino sobre a escala 5x2; ponto polêmico é o adiamento de folgas",
+  "linha_fina": "Plenário vai analisar decisão que permitiu jornada diária de até 8h24 e o adiamento de folgas; lojistas acompanham às vésperas do Natal.",
+  "categoria": "comercio",
+  "texto": "<p>O Supremo Tribunal Federal (STF) deve levar ao plenário na próxima semana as ações que tratam do fim da escala 6x1. Os ministros vão analisar a decisão liminar do ministro Flávio Dino que permitiu o aumento da jornada diária para até 8 horas e 24 minutos, com dois dias de descanso por semana.</p>\n<p>O ponto de maior polêmica é o trecho que autoriza as empresas a adiar folgas por tempo indeterminado. Na prática, isso abre espaço para jornadas de seis ou sete dias seguidos, com compensação posterior.</p>\n<p>Parte dos ministros avalia que esse trecho contraria a emenda constitucional aprovada sobre o tema e a própria Constituição de 1988, que garante ao menos um dia de folga por semana ao trabalhador.</p>\n<p>O prazo para a Procuradoria-Geral da República (PGR) se manifestar sobre o assunto termina nesta semana. Também não está descartado que o próprio ministro Flávio Dino apresente uma proposta diferente da liminar inicial.</p>\n<p>O julgamento interessa diretamente ao comércio. A nova escala 5x2 passa a valer no dia 16 de dezembro, em pleno movimento de Natal, e lojistas de todo o país, inclusive de Belo Horizonte e da Grande BH, estão reorganizando as escalas de funcionários. A possibilidade de adiar folgas era vista por parte dos empresários como uma saída para atravessar o pico de vendas do fim de ano.</p>\n<p>Até o julgamento, a orientação de entidades do comércio é que as empresas mantenham as escalas de acordo com a liminar em vigor, registrem as compensações e acompanhem a decisão do plenário, que pode mudar as regras para os próximos meses.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/222937_71.jpg",
+  "credito_foto": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil",
+  "fonte": "Jurinews",
+  "resumos": "",
+  "tags": [
+   "STF",
+   "Flávio Dino",
+   "Escala 5x2",
+   "Comércio"
   ]
  }
 ]
