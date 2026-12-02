@@ -90592,5 +90592,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-01/231400_255.jpg",
   "media_id": "17916519846479146"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "23:34",
+  "id": "231235_109",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "POLÍCIA",
+  "titulo": "Trio é preso em BH suspeito de vender mel como \"garrafada milagrosa\" para enganar idosos",
+  "titulo_orig": "Golpe da garrafada milagrosa: trio é preso por enganar idosos | G1",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/01/trio-e-preso-suspeito-de-aplicar-golpes-em-idosos-com-falsa-garrafada-milagrosa.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-01/231235_109.jpg",
+  "media_id": "18122714825109011"
  }
 ]
