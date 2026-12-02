@@ -92440,5 +92440,19 @@
   "fonte": "BHAZ",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "17:26",
+  "id": "171325_420",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "PRF acha dois jabutis enrolados em plástico dentro de mala de passageiro de ônibus em Minas",
+  "titulo_orig": "Dois jabutis são encontrados dentro de mala em bagageiro de ônibus em Minas Gerais",
+  "link": "https://noticias.r7.com/minas-gerais/dois-jabutis-sao-encontrados-dentro-de-mala-em-bagageiro-de-onibus-em-minas-gerais-02122026/",
+  "fonte": "R7",
+  "arte": "artes/2026-12-02/171325_420.jpg",
+  "media_id": "18021401354743224"
  }
 ]

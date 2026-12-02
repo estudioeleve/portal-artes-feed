@@ -973,3 +973,4 @@
 2026-12-02 16:22 161533_76 (farmácias CPF): painel 'too many actions' (2 links); publicado pelo Windsor COM collaborators=@portallpolitica, media 18155121076555751
 2026-12-02 16:45 OC-2026-13487: painel (publicar.py) deu "Connection reset by peer" 2x; Reels publicado pelo Windsor (sem collab).
 2026-12-02 17:14 171200_israel (homicídio Vila Nova Esperança, pedido do Israel): painel 'too many actions'; publicado pelo Windsor COM collaborators=@portaluziense, media 18016576043764277
+2026-12-02 17:26 171325_420 (jabutis): painel 'too many actions' (Meta sem chave, 2 links); publicado pelo Windsor (moldura one, sem collab necessária)
