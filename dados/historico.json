@@ -92874,5 +92874,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-02/201306_35.jpg",
   "media_id": "18111680939213178"
+ },
+ {
+  "id": "denuncia_13562",
+  "data": "2026-12-02",
+  "hora": "20:45",
+  "media_id": "18162850714511880",
+  "titulo": "Leitor denuncia lixo acumulado e falta de coleta na Rua Margaridas, no Duquesa 2",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13562",
+  "arte": ""
  }
 ]
