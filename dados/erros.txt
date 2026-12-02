@@ -953,3 +953,4 @@
 2026-12-02 08:12 denúncia 13244: painel 'too many actions' (Meta sem chave); carrossel publicado pelo Windsor COM collaborators=@portaluziense
 2026-12-02 08:24 081545_86: painel 'too many actions' (Meta sem chave); publicado pelo Windsor COM collaborators=@portallpolitica
 2026-12-02 08:35 081627_95: painel bloqueado (too many actions); publicado pelo Windsor COM collaborators=@portallpolitica
+2026-12-02 08:51 083800_israel (pedido do Israel, GCM São Benedito): painel bloqueado; publicado pelo Windsor COM collaborators=@portaluziense
