@@ -90578,5 +90578,19 @@
   "fonte": "Estado de Minas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "23:21",
+  "id": "231400_255",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Caravana de Natal da Coca-Cola percorre 30 km de BH neste sábado; veja trajeto e horário",
+  "titulo_orig": "Caravana de Natal da Coca-Cola traz 'magia itinerante' a BH no sábado; veja mapa interativo",
+  "link": "https://www.otempo.com.br/cidades/2026/12/1/caravana-de-natal-da-coca-cola-traz-magia-itinerante-a-bh-no-sabado-veja-mapa-interativo",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-01/231400_255.jpg",
+  "media_id": "17916519846479146"
  }
 ]

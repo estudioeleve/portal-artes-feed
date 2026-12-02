@@ -947,3 +947,4 @@
 01/12/2026 20:52 denúncia 13155: publicar.py falhou (jsDelivr: mídia não preparada; raw: 'User is performing too many actions'); Reels publicado pelo Windsor sem collab.
 2026-12-01 22:20 painel: 'too many actions' (Meta sem chave); notícias publicadas pelo Windsor. Windsor COM collaborators quando a moldura tiver collab.
 2026-12-01 22:53 221447_188 (Feira Hippie) pelo Windsor COM collaborators=@portallcomercio (painel bloqueado: too many actions).
+2026-12-01 23:21 231400_255: painel 'too many actions' (Meta API sem chave); publicado pelo Windsor (moldura ONE, sem collab necessária)
