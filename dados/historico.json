@@ -90382,5 +90382,33 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "22:21",
+  "id": "222058_62",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "ENTRETENIMENTO",
+  "titulo": "BH celebra o Dia Nacional do Samba com festa gratuita na Lagoinha e show de Nilze Carvalho no domingo",
+  "titulo_orig": "BH celebra Dia Nacional do Samba com evento gratuito e show de Nilze Carvalho neste domingo",
+  "link": "https://tmc.com.br/brasil/bh-celebra-dia-nacional-do-samba-com-evento-gratuito-e-show-de-nilze-carvalho-neste-domingo/",
+  "fonte": "tmc.com.br",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "22:21",
+  "id": "222107_45",
+  "bloco": "minas",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Vereadora de Montes Claros agredida em carreata relata sequelas na ALMG; mulheres cobram punição por violência política",
+  "titulo_orig": "Mulheres vítimas de violência política cobram punição aos culpados",
+  "link": "https://conexao424.com.br/mulheres-vitimas-de-violencia-politica-cobram-punicao-aos-culpados/",
+  "fonte": "Conexão 424",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
