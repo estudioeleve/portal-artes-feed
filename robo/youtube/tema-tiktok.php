@@ -163,5 +163,13 @@ add_action( 'po_tt_fila_tick', function () {
 	$req = new WP_REST_Request( 'POST', '/po/v1/tiktok-enviar' );
 	foreach ( (array) $item as $k => $v ) $req->set_param( $k, $v );
 	$r = po_tt_enviar( $req );
-	if ( is_wp_error( $r ) ) po_tt_log( current_time( 'd/m H:i' ) . ' ERRO (fila): ' . $r->get_error_message() );
+	if ( is_wp_error( $r ) ) {
+		if ( false !== strpos( $r->get_error_message(), 'too_many_pending' ) ) {
+			/* limite do TikTok: no máximo 5 rascunhos esperando publicação; volta pra fila e tenta na próxima hora */
+			array_unshift( $f, $item ); update_option( 'po_tiktok_fila', $f, false );
+			po_tt_log( current_time( 'd/m H:i' ) . ' AGUARDANDO: já há 5 rascunhos no app do TikTok esperando publicação' );
+		} else {
+			po_tt_log( current_time( 'd/m H:i' ) . ' ERRO (fila): ' . $r->get_error_message() );
+		}
+	}
 } );
