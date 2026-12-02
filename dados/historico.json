@@ -92468,5 +92468,19 @@
   "fonte": "Metrópoles",
   "arte": "artes/2026-12-02/180200_israel.jpg",
   "media_id": "18205559383381100"
+ },
+ {
+  "id": "denuncia_13518",
+  "data": "2026-12-02",
+  "hora": "18:13",
+  "media_id": "18115267751133628",
+  "titulo": "Denúncia do leitor 13518",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13518",
+  "arte": ""
  }
 ]
