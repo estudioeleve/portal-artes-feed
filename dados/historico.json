@@ -91516,5 +91516,33 @@
   "fonte": "Moon BH",
   "arte": "artes/2026-12-02/111337_33.jpg",
   "media_id": "18038587655888961"
+ },
+ {
+  "id": "denuncia_13362",
+  "data": "2026-12-02",
+  "hora": "11:47",
+  "media_id": "17932233465186344",
+  "titulo": "Denúncia do leitor 13362",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13362",
+  "arte": ""
+ },
+ {
+  "id": "denuncia_13359",
+  "data": "2026-12-02",
+  "hora": "11:47",
+  "media_id": "18079911650759638",
+  "titulo": "Denúncia do leitor 13359",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13359",
+  "arte": ""
  }
 ]

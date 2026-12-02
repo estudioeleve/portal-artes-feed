@@ -960,3 +960,4 @@
 2026-12-02 10:27 101229_79: painel 'too many actions'; publicado pelo Windsor COM collaborators=@portallcomercio
 2026-12-02 11:29 092800_israel (pedido do Israel, visitação presépios): painel bloqueado; publicado pelo Windsor COM collaborators=@portaluziense
 2026-12-02 11:30 111337_33: painel 'too many actions' (Meta sem chave); publicado pelo Windsor (moldura ONE, sem collab necessária)
+02/12/2026 11:47 - Denúncias: painel bloqueado ('too many actions') -> 13362 (feed, ônibus 113 Santa Rita) saiu pelo Windsor COM collaborators=@portaluziense (media 17932233465186344); 13359 (Reels, coleta de lixo, sem local -> moldura ONE) saiu pelo Windsor (media 18079911650759638) com link raw (jsDelivr 403 em arquivo >20 MB). Transcrição falhou (faster_whisper ausente); vídeos somam 16 s e entraram inteiros. historico.py exige dados/lote.json: registro feito direto no historico.json.
