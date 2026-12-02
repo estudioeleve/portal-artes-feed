@@ -1,17 +1,5 @@
 [
  {
-  "id": "231522_25",
-  "data": "2026-11-29T23:17:44-03:00",
-  "titulo": "Fred pede desculpas à torcida após décimo jogo sem vitória do Atlético: \"Situação muito difícil\"",
-  "linha_fina": "Camisa 7 diz que não falta raça ao elenco e cobra reação na última rodada, contra o Bahia, pela vaga na Libertadores.",
-  "categoria": "atletico",
-  "texto": "<p>Depois da derrota por 2 a 0 para o Vasco, neste domingo (29/11), na Arena MRV, o meio-campista Fred admitiu a fase ruim do Atlético e pediu desculpas à torcida. O resultado levou o Galo a dez jogos sem vitória e aumentou a pressão na reta final do Campeonato Brasileiro.</p>\n<p>\"É uma situação muito difícil. Estamos tentando todo jogo. Antes, jogávamos mal e ganhávamos. Agora, infelizmente, estamos jogando bem e pecando nas últimas bolas. A sorte virou, mas temos que seguir acreditando\", disse o jogador em entrevista ao Première.</p>\n<p>O camisa 7 reconheceu a insatisfação dos atleticanos, que vaiaram o time na despedida da temporada em casa, mas defendeu a entrega do elenco. \"O torcedor está impaciente, com razão, mas estamos dando raça. Raça não está faltando. Corremos até o final, todo mundo saiu exausto. Pedimos desculpa à nossa torcida\", afirmou.</p>\n<p>Fred também lamentou as chances desperdiçadas e contestou a arbitragem no lance do segundo gol do Vasco. Para ele, o time tem criado oportunidades, mas falha na conclusão das jogadas.</p>\n<p>Agora, o Atlético decide o futuro na última rodada, contra o Bahia, fora de casa. O time precisa vencer para manter vivas as chances de vaga na Copa Libertadores de 2027. \"Vamos buscar até o final\", garantiu o meio-campista.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-29/231522_25.jpg",
-  "credito_foto": "Foto: Pedro Souza/Atlético-MG",
-  "fonte": "Terra",
-  "resumos": ""
- },
- {
   "id": "231448_9",
   "data": "2026-11-29T23:17:44-03:00",
   "titulo": "Domínguez lamenta finalizações do Galo e assume responsabilidade: \"Mais do que nunca, acreditar no grupo\"",
@@ -7075,6 +7063,25 @@
    "GCM",
    "UPA São Benedito",
    "Segurança"
+  ]
+ },
+ {
+  "id": "090357_vre",
+  "data": "2026-12-02T09:05:36-03:00",
+  "titulo": "Papel higiênico é o produto mais vendido da Black Friday no Mercado Livre e supera eletrônicos",
+  "linha_fina": "Itens de supermercado dominam a lista dos mais vendidos, segundo o líder da empresa no Brasil, Fernando Yunes.",
+  "categoria": "comercio",
+  "texto": "<p>O produto mais vendido na Black Friday deste ano no Mercado Livre não foi celular, televisão nem geladeira: foi o papel higiênico. A informação foi revelada por Fernando Yunes, líder da empresa no Brasil, em entrevista ao InvestNews.</p><p>Segundo o executivo, depois do papel higiênico aparecem vários outros itens de supermercado entre os campeões de venda da plataforma. Há dois anos, o destaque da data foi o leite condensado; em 2025, a creatina ficou em primeiro lugar.</p><p>\"Já faz uns 3 anos que começou essa mudança de sair na cabeça das pessoas que Black Friday é televisão, geladeira, lavadora, celular\", afirmou Yunes.</p><p>Nesta edição, o Mercado Livre investiu em descontos para moda, beleza, esporte, casa e decoração, além de supermercados. O resultado reforça a tendência de o consumidor usar a data para estocar produtos de uso recorrente, como o papel higiênico, que precisa ser reposto o tempo todo.</p><p><strong>O que isso diz ao lojista:</strong> a Black Friday deixou de ser só para produtos de alto valor. Mercados, mercearias, farmácias e lojas de bairro podem aproveitar a data com promoções em itens do dia a dia, kits e embalagens maiores, além de entrega em casa, que ajudam a atrair o cliente que quer economizar nas compras do mês.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/090357_vre.jpg",
+  "credito_foto": "Foto: Mwinog2777/Wikimedia Commons (CC BY-SA 4.0)",
+  "fonte": "Revista Oeste, com informações do InvestNews",
+  "resumos": "",
+  "tags": [
+   "Black Friday",
+   "Mercado Livre",
+   "Varejo",
+   "Supermercado",
+   "Comércio"
   ]
  }
 ]
