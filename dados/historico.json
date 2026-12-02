@@ -92258,5 +92258,19 @@
   "fonte": "Mega Cidade",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "16:22",
+  "id": "161533_76",
+  "bloco": "minas",
+  "portal": "politica",
+  "ed": "MINAS GERAIS",
+  "titulo": "ALMG aprova projeto que proíbe farmácias de exigir CPF para dar desconto sem avisar o cliente",
+  "titulo_orig": "Lei que proíbe farmácias em Minas Gerais de exigir CPF dos clientes sem transparência é aprovada na ALMG",
+  "link": "https://bhaz.com.br/noticias/politica/farmacias-minas-gerais-ser-proibidas-exigir-cpf/",
+  "fonte": "BHAZ",
+  "arte": "artes/2026-12-02/161533_76.jpg",
+  "media_id": "18155121076555751"
  }
 ]
