@@ -966,3 +966,4 @@
 2026-12-02 12:51 125000_israel (Selo CNCA) pelo Windsor COM collaborators=@portaluziense (painel bloqueado)
 2026-12-02 14:13 121342_22 (pendente): painel 'too many actions' (Meta sem chave); publicado pelo Windsor (moldura ONE, sem collab)
 2026-12-02 14:25 141317_36: painel bloqueado; publicado pelo Windsor (moldura ONE, sem collab)
+2026-12-02 14:33 144000_israel (pedido do Israel, coleta de lixo Santa Luzia): painel bloqueado; publicado pelo Windsor COM collaborators=@portaluziense
