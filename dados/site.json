@@ -1,17 +1,5 @@
 [
  {
-  "id": "061239_60",
-  "data": "2026-11-30T06:15:51-03:00",
-  "titulo": "Fim da produção da Gerdau deve tirar R$ 5,6 milhões por mês da economia de Divinópolis",
-  "linha_fina": "Prefeitura estima queda de 15% no ICMS e diz que mais de 2 mil empresas, quase todas microempresas, podem ser afetadas.",
-  "categoria": "comercio",
-  "texto": "<p>O fim da produção de aço da Gerdau em Divinópolis, no Centro-Oeste de Minas, deve fazer com que R$ 5,6 milhões em salários deixem de circular todos os meses na economia da cidade, segundo estimativa da Prefeitura. O município também projeta queda de 15% na arrecadação do Imposto sobre Circulação de Mercadorias e Serviços (ICMS).</p>\n<p>Os números foram apresentados pelo assessor jurídico da Prefeitura, Felipe Soalheiro Israel, em audiência pública na Assembleia Legislativa de Minas Gerais (ALMG) na quinta-feira (26), que discutiu a crise na cadeia do ferro e do aço. Considerando as demissões já comunicadas, a estimativa é de que cerca de 4 mil pessoas sejam atingidas, entre trabalhadores e familiares.</p>\n<p>De acordo com o Sindicato dos Metalúrgicos de Divinópolis e Região, cerca de 300 trabalhadores foram demitidos pela siderúrgica e outros 120 receberam propostas de transferência para unidades da empresa em outras cidades. Um levantamento da Prefeitura aponta que mais de 2 mil empresas no entorno da fábrica podem ser afetadas, e 93% delas são microempresas.</p>\n<p>\"Esse salário vai para o mercadinho, pro açougue, para a farmácia, para movimentar a economia local\", afirmou o assessor. Para reduzir os prejuízos, a Prefeitura diz apoiar os trabalhadores demitidos com feiras de emprego e programas de incentivo ao empreendedorismo, e busca envolver cidades vizinhas, como Carmo do Cajuru e Cláudio, que também podem sentir os efeitos. Segundo ele, porém, a margem de ação do município é limitada, já que medidas de proteção ao mercado e questões tributárias dependem dos governos estadual e federal.</p>\n<p>O presidente do sindicato, Anderson William dos Santos, afirmou que a preocupação vai além da recolocação no mercado e envolve o impacto social sobre as famílias.</p>\n<p>Ao anunciar o encerramento da produção, em 3 de novembro, a Gerdau atribuiu a decisão à perda de competitividade da operação, à dificuldade de acesso a minério de ferro a preços competitivos, ao avanço das importações de aço e às condições desfavoráveis do mercado internacional. A empresa informou que avalia transferir parte dos funcionários e oferece cursos de qualificação e workshops para ajudar na recolocação.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/061239_60.jpg",
-  "credito_foto": "Foto: Reprodução/g1",
-  "fonte": "g1",
-  "resumos": ""
- },
- {
   "id": "061233_39",
   "data": "2026-11-30T06:15:51-03:00",
   "titulo": "Pilotos de helicóptero da PM de Minas relatam exaustão, e Anac reabre apuração sobre jornada",
@@ -7133,6 +7121,25 @@
    "AtlasIntel",
    "Pesquisa",
    "Política"
+  ]
+ },
+ {
+  "id": "091900_israel",
+  "data": "2026-12-02T09:48:27-03:00",
+  "titulo": "PM apreende fuzil e prende suspeito em Itaúna; arma seria vendida por R$ 65 mil, segundo ele",
+  "linha_fina": "Batalhão de Choque encontrou o fuzil calibre 5.56 e dois carregadores no povoado de Cachoeirinha, na madrugada desta quarta.",
+  "categoria": "minas-gerais",
+  "texto": "<p>A Polícia Militar de Minas Gerais apreendeu um fuzil calibre 5.56 e dois carregadores e prendeu um homem na madrugada desta quarta-feira (2), durante uma operação no povoado de Cachoeirinha, em Itaúna, na região Centro-Oeste do estado.</p><p>A ação foi feita por militares do Batalhão de Polícia de Choque (BPChq), com apoio da equipe de Inteligência da PM. Segundo a corporação, a operação começou depois que os policiais receberam informações sobre a venda ilegal de um fuzil no município.</p><p>Durante as diligências, os militares abordaram um homem que estava com o armamento. De acordo com a PM, o suspeito contou que guardava a arma para entregá-la a outra pessoa, que pagaria R$ 65 mil pelo fuzil.</p><p>O homem foi preso e levado, junto com o material apreendido, para a Delegacia de Polícia Civil, onde o caso segue para as providências legais. A identidade do suspeito não foi divulgada.</p><p>A apreensão de armas de grosso calibre, como fuzis, é uma das prioridades das forças de segurança no combate ao crime organizado em Minas Gerais.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/091900_israel.jpg",
+  "credito_foto": "Foto: Divulgação/PMMG",
+  "fonte": "Polícia Militar de Minas Gerais",
+  "resumos": "",
+  "tags": [
+   "Itaúna",
+   "PMMG",
+   "Batalhão de Choque",
+   "Segurança",
+   "Minas Gerais"
   ]
  }
 ]
