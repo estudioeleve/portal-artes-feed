@@ -139,6 +139,7 @@ function po_yt_enviar( $req ) {
 		'body'    => wp_json_encode( $meta ),
 	) );
 	$loc = is_wp_error( $ini ) ? '' : wp_remote_retrieve_header( $ini, 'location' );
+	if ( ! $loc && ! is_wp_error( $ini ) && false !== strpos( wp_remote_retrieve_body( $ini ), 'quotaExceeded' ) ) { @unlink( $arq ); return new WP_Error( 'yt_quota', 'Cota diária do YouTube atingida (volta a liberar às 5h)', array( 'status' => 429 ) ); }
 	if ( ! $loc ) { @unlink( $arq ); $e = is_wp_error( $ini ) ? $ini->get_error_message() : wp_remote_retrieve_body( $ini ); po_yt_log( current_time( 'd/m H:i' ) . ' ERRO ao iniciar: ' . mb_substr( $e, 0, 200 ) ); return new WP_Error( 'yt', 'Falha ao iniciar envio', array( 'status' => 500, 'detalhe' => $e ) ); }
 	$up = wp_remote_request( $loc, array( 'method' => 'PUT', 'timeout' => 600, 'headers' => array( 'Authorization' => 'Bearer ' . $tok, 'Content-Type' => 'video/mp4', 'Content-Length' => $tam ), 'body' => file_get_contents( $arq ) ) );
 	@unlink( $arq );
@@ -163,7 +164,11 @@ function po_yt_fila_rodar() {
 	$req = new WP_REST_Request( 'POST', '/po/v1/youtube-enviar' );
 	foreach ( (array) $item as $k => $v ) $req->set_param( $k, $v );
 	$r = po_yt_enviar( $req );
-	if ( is_wp_error( $r ) ) po_yt_log( current_time( 'd/m H:i' ) . ' ERRO (fila): ' . $r->get_error_message() . ' | ' . ( isset( $item['titulo'] ) ? $item['titulo'] : '' ) );
+	if ( is_wp_error( $r ) && 'yt_quota' === $r->get_error_code() ) {
+		array_unshift( $f, $item ); update_option( 'po_youtube_fila', $f, false ); /* cota do dia acabou: tenta de novo mais tarde */
+	} elseif ( is_wp_error( $r ) ) {
+		po_yt_log( current_time( 'd/m H:i' ) . ' ERRO (fila): ' . $r->get_error_message() . ' | ' . ( isset( $item['titulo'] ) ? $item['titulo'] : '' ) );
+	}
 }
 add_action( 'rest_api_init', function () {
 	register_rest_route( 'po/v1', '/youtube-fila', array( 'methods' => 'POST', 'callback' => function ( $req ) {
