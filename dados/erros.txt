@@ -959,3 +959,4 @@
 2026-12-02 10:27 101213_0 (caminhão Vila da Luz): links.py ASSUNTO NA BORDA; ficou só no site
 2026-12-02 10:27 101229_79: painel 'too many actions'; publicado pelo Windsor COM collaborators=@portallcomercio
 2026-12-02 11:29 092800_israel (pedido do Israel, visitação presépios): painel bloqueado; publicado pelo Windsor COM collaborators=@portaluziense
+2026-12-02 11:30 111337_33: painel 'too many actions' (Meta sem chave); publicado pelo Windsor (moldura ONE, sem collab necessária)

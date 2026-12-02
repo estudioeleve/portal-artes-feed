@@ -91502,5 +91502,19 @@
   "fonte": "Prefeitura de Santa Luzia",
   "arte": "artes/2026-12-02/092800_israel.jpg",
   "media_id": "18041010350891696"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "11:30",
+  "id": "111337_33",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Metrô de BH deve fechar 2026 com 16 trens novos rodando, seis a mais do que a meta prevista",
+  "titulo_orig": "Metrô de BH prevê 16 trens novos em operação, 60% acima da meta inicial",
+  "link": "https://moonbh.com.br/bh-news/2026/12/02/metro-bh-16-trens-novos-operacao-meta-inicial-dezembro-2026/",
+  "fonte": "Moon BH",
+  "arte": "artes/2026-12-02/111337_33.jpg",
+  "media_id": "18038587655888961"
  }
 ]
