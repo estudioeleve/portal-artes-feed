@@ -91978,5 +91978,33 @@
   "fonte": "Prefeitura de Santa Luzia",
   "arte": "artes/2026-12-02/144000_israel.jpg",
   "media_id": "18508615147108025"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "14:43",
+  "id": "141401_56",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Golpe do Pix de 1 centavo: empresário de MG é investigado por enganar atacadistas",
+  "titulo_orig": "Empresário de Janaúba é investigado por aplicar golpes com Pix falso  | G1",
+  "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/02/empresario-de-janauba-e-investigado-por-aplicar-golpes-com-pix-falso-contra-comerciantes-de-pernambuco.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-02/141401_56.jpg",
+  "media_id": "18120517070014562"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "14:43",
+  "id": "141428_197",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "ENTRETENIMENTO",
+  "titulo": "Ana Maria Braga elogia Natal de BH ao vivo e brinca que cidade maior pode fazer melhor",
+  "titulo_orig": "Ana Maria Braga elogia decoração de Natal de Belo Horizonte e manda indireta para Ricardo Nunes - Jornal de Brasília",
+  "link": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/ana-maria-braga-elogia-decoracao-de-natal-de-belo-horizonte-e-manda-indireta-para-ricardo-nunes/",
+  "fonte": "Jornal de Brasília",
+  "arte": "artes/2026-12-02/141428_197.jpg",
+  "media_id": "SITE"
  }
 ]
