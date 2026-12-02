@@ -977,3 +977,4 @@
 2026-12-02 18:05 180200_israel (pedido do Israel, caso Beatriz Vitória): painel 'too many actions' (Meta sem chave); publicado pelo Windsor (moldura one, sem collab necessária)
 2026-12-02 18:13 painel: too many actions (2x) na denúncia OC-2026-13518; publicada pelo Windsor (carrossel, moldura one, sem collab).
 02/12/2026 19:33 191528_81: painel deu 'too many actions' (2 tentativas); publicado pelo Windsor (moldura one, sem collab).
+02/12/2026 19:43 191533_43: painel bloqueado (too many actions) nesta sessão; publicado pelo Windsor COM collaborators=@portallpolitica.
