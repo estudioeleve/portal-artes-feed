@@ -1,17 +1,5 @@
 [
  {
-  "id": "071845_62",
-  "data": "2026-11-30T07:18:58-03:00",
-  "titulo": "Cruzeiro tem a melhor campanha do returno do Brasileirão e chega à última rodada à frente do Flamengo",
-  "linha_fina": "Já garantido em 3º lugar, o time celeste soma 42 pontos no segundo turno, com sete vitórias seguidas, e recebe o Inter no encerramento.",
-  "categoria": "cruzeiro",
-  "texto": "<p>Já garantido no terceiro lugar do Campeonato Brasileiro, o Cruzeiro chegou à penúltima rodada com a melhor campanha do segundo turno, à frente até do campeão Flamengo. O time celeste soma 42 pontos em 18 jogos no returno, um a mais que o Rubro-Negro.</p><p>A vitória sobre o Fluminense, na última sexta-feira, fora de casa, colocou o Cruzeiro na liderança desse recorte. No segundo turno são 14 vitórias e quatro derrotas. O Flamengo, que empatou com o Coritiba, ficou com 41 pontos.</p><p>A equipe mineira vive a melhor fase da temporada: são sete vitórias consecutivas no Brasileiro. A última derrota foi em 12 de outubro, para o Bragantino, fora de casa.</p><p>Na tabela do returno, o Santos aparece em terceiro, com 32 pontos, seguido por Fluminense (31), Vasco e Palmeiras (30). O Atlético é o sétimo, com 27. Na outra ponta, Botafogo e Corinthians têm campanha de rebaixados no segundo turno, com 17 pontos, à frente apenas de Chapecoense (15) e Remo (14).</p><p>O Cruzeiro encerra a temporada recebendo o Internacional, que briga para fugir do rebaixamento, na última rodada. Uma vitória garante ao time celeste a melhor campanha do returno, independentemente do resultado do Flamengo.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/071845_62.jpg",
-  "credito_foto": "Foto: Jorge Rodrigues/AGIF",
-  "fonte": "UOL",
-  "resumos": ""
- },
- {
   "id": "081648_2",
   "data": "2026-11-30T08:19:02-03:00",
   "titulo": "Matias Barbosa suspende aulas em escolas e creches e decreta emergência após temporal",
@@ -7289,6 +7277,25 @@
    "Violência de gênero",
    "Racismo",
    "Política"
+  ]
+ },
+ {
+  "id": "092800_israel",
+  "data": "2026-12-02T11:29:10-03:00",
+  "titulo": "Circuito de Presépios de Santa Luzia abre visitas com ônibus às terças, quartas e quintas",
+  "linha_fina": "Agendamento do ônibus é feito só pelo WhatsApp (31) 99187-3094, segundo a Secretaria de Cultura e Turismo.",
+  "categoria": "santa-luzia",
+  "texto": "<p>O 21º Circuito de Presépios de Santa Luzia está com visitações abertas ao público. Segundo a Prefeitura, por meio da Secretaria Municipal de Cultura e Turismo, as visitas acontecem às terças, quartas e quintas-feiras.</p><p>Quem quiser fazer o percurso de ônibus precisa agendar. O agendamento é feito exclusivamente pelo WhatsApp (31) 99187-3094.</p><p>O circuito reúne presépios montados pela cidade e é uma das tradições mais conhecidas do Natal em Santa Luzia, que ganhou o título de Cidade dos Presépios. A proposta, segundo a Prefeitura, é preservar a identidade cultural e religiosa do município e levar moradores e visitantes a viver a magia do Natal.</p><p>A abertura oficial da 21ª edição foi feita no dia 26 de novembro, no Teatro Municipal Antônio Roberto de Almeida. O circuito faz parte da programação de 2026/2027.</p><p>A Prefeitura convida as famílias e grupos de amigos a participar. Mais informações podem ser obtidas pelo mesmo número de WhatsApp.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/092800_israel.jpg",
+  "credito_foto": "Foto: Divulgação/Prefeitura de Santa Luzia",
+  "fonte": "Prefeitura de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Circuito de Presépios",
+   "Natal",
+   "Cultura",
+   "Turismo"
   ]
  }
 ]
