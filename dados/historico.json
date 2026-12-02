@@ -92286,5 +92286,19 @@
   "fonte": "Faça sua denúncia",
   "link": "denuncia:13484",
   "arte": "artes/denuncias/2026-12-02/denuncia_13484.jpg"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "16:34",
+  "id": "161516_24",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Jacaré fujão passa cinco dias no Parque Ecológico e é levado de volta à Lagoa da Pampulha",
+  "titulo_orig": "Fujão! Após cinco dias, jacaré é resgatado e devolvido à Lagoa da Pampulha; veja vídeo",
+  "link": "https://bhaz.com.br/noticias/jacare-lagoa-da-pampulha-resgatado-apos-cinco-dias/",
+  "fonte": "BHAZ",
+  "arte": "artes/2026-12-02/161516_24.jpg",
+  "media_id": "SITE"
  }
 ]
