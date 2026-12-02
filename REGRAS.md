@@ -551,7 +551,7 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 
 ## ▶️ YOUTUBE SHORTS: TODO REELS VAI TAMBÉM PRO YOUTUBE (Israel, 01/12/2026 21h40)
 - Custo zero: API oficial do YouTube pelo próprio site (menu do painel "YouTube Shorts", canal Portal ONE News já conectado). As chaves do Google ficam só no site, nunca no repositório nem na conversa.
-- **Depois de cada Reels postado no Instagram** (create_video_post), mande o mesmo vídeo pro YouTube:
+- **Depois de cada Reels postado no Instagram** (create_video_post) — vale para TODOS: denúncias (den-*.mp4), matérias, resumos, colunas e qualquer vídeo do robô — mande o mesmo vídeo pro YouTube:
   `curl -s -X POST --data-urlencode "url=https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/<commit>/dados/reels/<arquivo>.mp4" --data-urlencode "titulo=<título curto da matéria, até 90 caracteres>" --data-urlencode "descricao@/tmp/desc-yt.txt" "https://portalonenews.com.br/wp-json/po/v1/youtube-enviar?chave=<CHAVE>"`
   (mesma chave das denúncias). A descrição é a legenda do Instagram + "Mais notícias em portalonenews.com.br". O site põe " #Shorts" no título sozinho e não manda o mesmo vídeo duas vezes.
 - Resposta com `"ok":true` e o link youtube.com/shorts/<id>. Erro: anote em `dados/erros.txt` e siga a rodada.
@@ -560,7 +560,7 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 
 ## 🎵 TIKTOK: TODO REELS VAI TAMBÉM PRO TIKTOK (Israel, 01/12/2026 22h10)
 - Custo zero: API oficial do TikTok pelo próprio site (menu "TikTok" do painel; conta Portal One News já conectada). Chaves só no site, nunca no repositório nem na conversa.
-- **Depois de cada Reels postado no Instagram**, além do YouTube, mande pro TikTok:
+- **Depois de cada Reels postado no Instagram** (inclusive denúncias e todo vídeo do robô), além do YouTube, mande pro TikTok:
   `curl -s -X POST --data-urlencode "url=https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/<commit>/dados/reels/<arquivo>.mp4" --data-urlencode "legenda@/tmp/leg-tt.txt" "https://portalonenews.com.br/wp-json/po/v1/tiktok-enviar?chave=<CHAVE>"`
   (legenda = título + 1º parágrafo + hashtags, até 2.150 caracteres). O site não manda o mesmo vídeo duas vezes.
 - Enquanto o TikTok não aprovar o app, o vídeo chega como **rascunho** na caixa de entrada do app do TikTok do Portal (resposta `"privacidade":"RASCUNHO"`) e o Israel publica pelo celular. Isso é regra do TikTok, não erro do robô.
