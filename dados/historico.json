@@ -90704,5 +90704,33 @@
   "fonte": "CNN Brasil",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "06:19",
+  "id": "061926_73",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH celebra 20 anos de política climática com evento aberto ao público no dia 9; inscrições estão abertas",
+  "titulo_orig": "Evento marca 20 anos da política climática municipal de Belo Horizonte | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/meio-ambiente/evento-marca-20-anos-da-politica-climatica-municipal-de-belo-horizonte/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "06:19",
+  "id": "061931_53",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Vereadores do PL resistem à ordem de Nikolas Ferreira na disputa pela presidência da Câmara de BH",
+  "titulo_orig": "Crise no PL: Vereadores desafiam ordem de Nikolas Ferreira em BH",
+  "link": "https://capitalpolitica.com.br/nikolas-ferreira-camara-bh-pl/",
+  "fonte": "Capital Política",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
