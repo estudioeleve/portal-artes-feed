@@ -90760,5 +90760,19 @@
   "fonte": "Diário do Comércio",
   "arte": "artes/2026-12-02/061302_15.jpg",
   "media_id": "18177286045403082"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "06:51",
+  "id": "061309_0",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Ataque hacker ao TJMG pode ter exposto processos sigilosos de família e da infância, diz relatório",
+  "titulo_orig": "Ataque hacker ao TJMG: arquivos sigilosos podem ter sido capturados | G1",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/02/processos-sigilosos-podem-estar-entre-arquivos-capturados-em-ataque-hacker-ao-tjmg-aponta-relatorio.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-02/061309_0.jpg",
+  "media_id": "18191597689419389"
  }
 ]
