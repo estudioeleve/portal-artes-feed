@@ -91334,5 +91334,19 @@
   "fonte": "BH 24 Horas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "10:27",
+  "id": "101213_0",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Caminhão carregado de tijolos invade três casas na Vila da Luz, às margens do Anel, em BH",
+  "titulo_orig": "Caminhão invade três casas às margens do Anel Rodoviário, em BH | G1",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/02/caminhao-carregado-de-tijolos-invade-tres-casas-as-margens-do-anel-rodoviario-em-bh.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-02/101213_0.jpg",
+  "media_id": "SITE"
  }
 ]
