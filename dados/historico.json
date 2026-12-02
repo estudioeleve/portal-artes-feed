@@ -90410,5 +90410,19 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-01",
+  "hora": "22:29",
+  "id": "221409_120",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Dois suspeitos morrem após trocar tiros com a PM durante patrulhamento no Belmonte, em BH",
+  "titulo_orig": "Dois suspeitos morrem após confronto com a PM durante patrulhamento no bairro Belmonte, em BH - BH 24 Horas",
+  "link": "https://bh24horas.com.br/minas-gerais/dois-suspeitos-morrem-apos-confronto-com-a-pm-durante-patrulhamento-no-bairro-belmonte-em-bh/",
+  "fonte": "BH 24 Horas",
+  "arte": "artes/2026-12-01/221409_120.jpg",
+  "media_id": "18119099021155654"
  }
 ]
