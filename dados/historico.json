@@ -92272,5 +92272,19 @@
   "fonte": "BHAZ",
   "arte": "artes/2026-12-02/161533_76.jpg",
   "media_id": "18155121076555751"
+ },
+ {
+  "id": "denuncia_13484_refeita",
+  "data": "2026-12-02",
+  "hora": "16:26",
+  "media_id": "18115901258462569",
+  "titulo": "Médicos da UPA São Benedito sem salário desde agosto iniciam operação tartaruga",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13484",
+  "arte": "artes/denuncias/2026-12-02/denuncia_13484.jpg"
  }
 ]
