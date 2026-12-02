@@ -1,17 +1,5 @@
 [
  {
-  "id": "231530_5",
-  "data": "2026-11-29T23:17:44-03:00",
-  "titulo": "Moradores de Paracatu ligam alta de casos de câncer à mineração de ouro; empresa nega relação",
-  "linha_fina": "Cidade do Noroeste de Minas registrou 1.667 diagnósticos em 11 anos; Kinross diz que relação com a mina \"não procede\".",
-  "categoria": "minas-gerais",
-  "texto": "<p>Moradores de Paracatu, no Noroeste de Minas Gerais, relatam preocupação com o aumento de casos de câncer na cidade e atribuem o problema à mineração de ouro feita pela Kinross Brasil Mineração. A empresa nega qualquer relação entre a atividade e o adoecimento da população.</p>\n<p>De acordo com dados da Secretaria de Estado de Saúde (SES-MG) citados em reportagem do Metrópoles, o município registrou 1.667 diagnósticos de câncer nos últimos 11 anos. O ano com mais casos foi 2023, com 254 registros. Em 2024 foram 179, e em 2025, 162.</p>\n<p>Quem mora em ruas próximas à mina conta que há casos da doença em várias famílias e reclama da poeira e das explosões diárias usadas para desmontar a rocha, feitas no meio da tarde. Um pesquisador ouvido pela reportagem afirma que a mineração em rocha com arsenopirita pode liberar arsênio, substância que a Organização Mundial da Saúde associa ao câncer. Especialistas, porém, ressaltam que a doença tem múltiplas causas e que não é possível atribuir os casos a um único fator.</p>\n<p>A Kinross afirma que a ligação entre os casos e a mineração \"não procede\", que o arsênio está presente naturalmente no solo da região e que segue padrões nacionais e internacionais de monitoramento do ar e da água, com dados auditados.</p>\n<p>A Secretaria de Estado de Meio Ambiente (Semad) informou que o empreendimento tem licenciamento aprovado e que os programas de automonitoramento estão em execução. Já a SES-MG reconhece o aumento de casos, mas diz que os dados disponíveis não permitem estabelecer relação de causa e efeito com fatores ambientais.</p>\n<p>Paracatu não oferece tratamento oncológico, e os pacientes precisam viajar para Patos de Minas, Belo Horizonte ou Barretos, no interior de São Paulo. A Prefeitura informou que trabalha com a perspectiva de instalar um centro oncológico no município.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-29/231530_5.jpg",
-  "credito_foto": "Foto: Paracatu.net/Reprodução",
-  "fonte": "Metrópoles",
-  "resumos": ""
- },
- {
   "id": "231522_25",
   "data": "2026-11-29T23:17:44-03:00",
   "titulo": "Fred pede desculpas à torcida após décimo jogo sem vitória do Atlético: \"Situação muito difícil\"",
@@ -7068,6 +7056,25 @@
    "Polícia Civil",
    "Furto de Gado",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "083800_israel",
+  "data": "2026-12-02T08:50:50-03:00",
+  "titulo": "GCM presta primeiros socorros a homem atacado por mulher após briga em bar no São Benedito",
+  "linha_fina": "Vítima foi ferida com arma branca na noite de terça-feira e levada pelo Samu à UPA São Benedito.",
+  "categoria": "santa-luzia",
+  "texto": "<p>Uma tentativa de homicídio foi registrada na noite desta terça-feira (1º) na região do São Benedito, em Santa Luzia. Ao atender a ocorrência, a Guarda Civil Municipal (GCM) precisou prestar os primeiros socorros à vítima.</p><p>Segundo as informações, o homem foi atacado com uma arma branca por uma mulher depois de um desentendimento entre os dois, que estavam em um bar da região.</p><p>Os guardas municipais fizeram o atendimento inicial no local, e o homem foi levado pelo Samu até a UPA São Benedito.</p><p>Até a publicação desta reportagem, não havia mais informações sobre o estado de saúde da vítima nem sobre a prisão de algum suspeito.</p><p>O Portal ONE News segue acompanhando o caso.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/083800_israel.jpg",
+  "credito_foto": "Foto: Reprodução",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "São Benedito",
+   "GCM",
+   "UPA São Benedito",
+   "Segurança"
   ]
  }
 ]
