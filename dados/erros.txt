@@ -945,4 +945,4 @@
 2026-12-01 20:11 Reels do Israel (comandante Volpi, Guarda de Santa Luzia): painel bloqueado (too many actions); publicado pelo Windsor SEM COLLAB, faltou @portaluziense, media 18114164747222678
 01/12/2026 20:20 201330_95: painel 'too many actions' (2 tentativas); publicado pelo Windsor COM collaborators=@portallcomercio
 01/12/2026 20:52 denúncia 13155: publicar.py falhou (jsDelivr: mídia não preparada; raw: 'User is performing too many actions'); Reels publicado pelo Windsor sem collab.
-2026-12-01 22:20 painel: 'too many actions' (Meta sem chave); notícias publicadas pelo Windsor. Comércio 221447_188 SEM COLLAB @portallcomercio se sair pelo Windsor sem collaborators.
+2026-12-01 22:20 painel: 'too many actions' (Meta sem chave); notícias publicadas pelo Windsor. Windsor COM collaborators quando a moldura tiver collab.
