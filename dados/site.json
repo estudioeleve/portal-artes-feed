@@ -1,17 +1,5 @@
 [
  {
-  "id": "061233_39",
-  "data": "2026-11-30T06:15:51-03:00",
-  "titulo": "Pilotos de helicóptero da PM de Minas relatam exaustão, e Anac reabre apuração sobre jornada",
-  "linha_fina": "Relatos citam jornadas longas, falta de pessoal e chamados nas folgas; PM afirma que cumpre as normas de jornada.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Pilotos do Comando de Aviação do Estado (Comave), braço aéreo da Polícia Militar de Minas Gerais, relataram jornadas exaustivas, falta de pessoal e acionamentos durante as folgas. As denúncias voltaram a ser apuradas pela Agência Nacional de Aviação Civil (Anac) na sexta-feira (27), depois que o órgão reviu a decisão de arquivar o caso. As informações foram divulgadas pelo site O Fator.</p>\n<p>O processo reúne duas manifestações. Segundo os relatos, pilotos eram chamados por telefone mesmo nos dias de folga, e o remanejamento entre bases fazia com que militares passassem até nove dias longe da família. Uma das manifestações afirma que a carga horária dos pilotos já tinha sido denunciada em 2024, sem retorno.</p>\n<p>Na quinta-feira (26), a Anac havia encerrado a apuração citando dois processos do Corpo de Bombeiros Militar de Minas Gerais, um sobre inspeção de segurança operacional e outro sobre a manutenção de um helicóptero. As denúncias sobre jornada e descanso dos pilotos da PM ficaram sem análise naquela decisão.</p>\n<p>Depois de questionada, a agência reabriu o caso. No novo despacho, o coordenador que havia autorizado o arquivamento reconheceu que a unidade aérea da PM tem estrutura independente da aviação dos bombeiros. O processo voltou ao setor de fiscalização, que ainda não informou quais medidas serão tomadas nem estabeleceu prazo para concluir a apuração.</p>\n<p>Em nota, a Polícia Militar de Minas Gerais afirmou que cumpre as normas de jornada de trabalho e de condições de serviço dos militares. A corporação não respondeu às perguntas sobre o número de pilotos, o controle de escalas e folgas e a existência de um programa de gestão de fadiga.</p>\n<p>O tema é sensível porque a fadiga é apontada pela aviação como um dos fatores de risco para a segurança de voo. Os helicópteros da PM atuam em resgates, patrulhamento e apoio a ocorrências em todo o estado.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/061233_39.jpg",
-  "credito_foto": "Foto: Reprodução/Regionalzão",
-  "fonte": "O Fator",
-  "resumos": ""
- },
- {
   "id": "061308_6",
   "data": "2026-11-30T06:15:51-03:00",
   "titulo": "Cruzeiro deve receber ofertas por destaques e jovens; valores podem passar de 20 milhões de euros",
@@ -7140,6 +7128,25 @@
    "Batalhão de Choque",
    "Segurança",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "101229_79",
+  "data": "2026-12-02T10:15:04-03:00",
+  "titulo": "Comércio de BH pode abrir no feriado de 8 de dezembro; veja as regras para lojistas e horários",
+  "linha_fina": "Lojas de rua e shoppings podem funcionar na Imaculada Conceição, desde que cumpram jornada, adicional de 70% e folga compensatória.",
+  "categoria": "comercio",
+  "texto": "<p>O comércio de Belo Horizonte poderá funcionar normalmente na próxima terça-feira (8), feriado de Imaculada Conceição, padroeira da capital. Lojas de rua e shoppings estão autorizados a abrir, desde que cumpram as regras previstas para o trabalho dos empregados na data, conforme orientação da Câmara de Dirigentes Lojistas de Belo Horizonte (CDL/BH), divulgada pela Itatiaia.</p>\n<p>O lojista que decidir abrir com funcionários deve respeitar jornada diária de até 8 horas, com pelo menos uma hora de intervalo, e pagar adicional de 70% sobre as horas extras trabalhadas. Também é obrigatório o pagamento de R$ 70 referentes à alimentação, até o 5º dia útil do mês seguinte, além do fornecimento regular de vale-transporte.</p>\n<p>Outra exigência é a folga compensatória, que deve ser concedida em até 75 dias. Se o prazo não for cumprido, o empregador terá de pagar as horas trabalhadas no feriado como extras, com adicional de 100%.</p>\n<p>Nos shopping centers, o comércio geral vai funcionar das 14h às 20h. As exceções são os shoppings Cidade, Norte e Anchieta Garden, que vão operar em horário especial, das 10h às 16h.</p>\n<p>O feriado cai no início da reta final das vendas de Natal, período em que muitos lojistas reforçam equipes e ampliam horários. Para o pequeno comerciante, a recomendação é planejar a escala com antecedência, registrar a folga compensatória de cada funcionário e conferir a convenção coletiva da categoria antes de abrir as portas, para evitar passivos trabalhistas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/101229_79.jpg",
+  "credito_foto": "Breno Pataro/PBH",
+  "fonte": "Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Comércio",
+   "Feriado",
+   "CDL-BH",
+   "Natal"
   ]
  }
 ]
