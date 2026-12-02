@@ -91824,5 +91824,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "14:13",
+  "id": "121342_22",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Funcionários denunciam atraso do 13º e do FGTS no Hospital Belo Horizonte",
+  "titulo_orig": "Funcionários do Hospital Belo Horizonte denunciam atraso no 13º salário e temem novos calotes",
+  "link": "https://bhaz.com.br/noticias/bh/funcionarios-do-hospital-belo-horizonte-denunciam-atraso-no-13o-salario-e-temem-novos-calotes/",
+  "fonte": "BHAZ",
+  "arte": "artes/2026-12-02/121342_22.jpg",
+  "media_id": "18132704177493527"
  }
 ]

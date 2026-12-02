@@ -964,3 +964,4 @@
 2026-12-02 12:31 painel 'too many actions' (Meta API sem chave); 121347_29 saiu pelo Windsor (moldura one, sem collab)
 2026-12-02 12:41 121317_20 pelo Windsor COM collaborators=@portallcomercio (painel bloqueado)
 2026-12-02 12:51 125000_israel (Selo CNCA) pelo Windsor COM collaborators=@portaluziense (painel bloqueado)
+2026-12-02 14:13 121342_22 (pendente): painel 'too many actions' (Meta sem chave); publicado pelo Windsor (moldura ONE, sem collab)
