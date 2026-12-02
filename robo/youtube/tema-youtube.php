@@ -83,7 +83,7 @@ function po_yt_pagina() {
 add_action( 'rest_api_init', function () {
 	register_rest_route( 'po/v1', '/youtube-retorno', array( 'methods' => 'GET', 'permission_callback' => '__return_true', 'callback' => 'po_yt_retorno' ) );
 	register_rest_route( 'po/v1', '/youtube-enviar', array( 'methods' => 'POST', 'callback' => 'po_yt_enviar',
-		'permission_callback' => function ( $req ) { return hash_equals( po_denuncia_chave(), (string) $req->get_param( 'chave' ) ); } ) );
+		'permission_callback' => function ( $req ) { return current_user_can( 'manage_options' ) || hash_equals( po_denuncia_chave(), (string) $req->get_param( 'chave' ) ); } ) );
 	register_rest_route( 'po/v1', '/youtube-status', array( 'methods' => 'GET', 'callback' => function () {
 		return array( 'conectado' => (bool) po_yt_opt( 'refresh' ), 'canal' => po_yt_opt( 'canal' ), 'log' => array_slice( (array) get_option( 'po_youtube_log', array() ), 0, 10 ) );
 	}, 'permission_callback' => function ( $req ) { return hash_equals( po_denuncia_chave(), (string) $req->get_param( 'chave' ) ); } ) );

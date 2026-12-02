@@ -547,3 +547,13 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
    de cima, 1080x1920) e acelera só se precisar.
 4. Conferir antes de postar: assistir 3–4 quadros (rosto enquadrado, cabeça não cortada) e transcrever o resultado
    para checar que nenhuma frase ficou pela metade.
+
+
+## ▶️ YOUTUBE SHORTS: TODO REELS VAI TAMBÉM PRO YOUTUBE (Israel, 01/12/2026 21h40)
+- Custo zero: API oficial do YouTube pelo próprio site (menu do painel "YouTube Shorts", canal Portal ONE News já conectado). As chaves do Google ficam só no site, nunca no repositório nem na conversa.
+- **Depois de cada Reels postado no Instagram** (create_video_post), mande o mesmo vídeo pro YouTube:
+  `curl -s -X POST --data-urlencode "url=https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/<commit>/dados/reels/<arquivo>.mp4" --data-urlencode "titulo=<título curto da matéria, até 90 caracteres>" --data-urlencode "descricao@/tmp/desc-yt.txt" "https://portalonenews.com.br/wp-json/po/v1/youtube-enviar?chave=<CHAVE>"`
+  (mesma chave das denúncias). A descrição é a legenda do Instagram + "Mais notícias em portalonenews.com.br". O site põe " #Shorts" no título sozinho e não manda o mesmo vídeo duas vezes.
+- Resposta com `"ok":true` e o link youtube.com/shorts/<id>. Erro: anote em `dados/erros.txt` e siga a rodada.
+- Status e últimos envios: GET `https://portalonenews.com.br/wp-json/po/v1/youtube-status?chave=<CHAVE>`.
+- Enquanto o Google não aprovar a auditoria do app, o YouTube pode deixar os vídeos como privados: isso é do Google, não é erro do robô.
