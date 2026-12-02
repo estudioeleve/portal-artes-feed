@@ -37,7 +37,7 @@ function po_tt_pagina() {
 		} elseif ( 'conectar' === $acao ) {
 			$st = wp_generate_password( 32, false );
 			set_transient( 'po_tt_estado_' . $st, get_current_user_id(), 900 );
-			$url = 'https://www.tiktok.com/v2/auth/authorize/?' . http_build_query( array( 'client_key' => po_tt_opt( 'ckey' ), 'scope' => 'user.info.basic,video.publish', 'response_type' => 'code', 'redirect_uri' => PO_TT_RET, 'state' => $st ) );
+			$url = 'https://www.tiktok.com/v2/auth/authorize/?' . http_build_query( array( 'client_key' => po_tt_opt( 'ckey' ), 'scope' => 'user.info.basic,video.publish,video.upload', 'response_type' => 'code', 'redirect_uri' => PO_TT_RET, 'state' => $st ) );
 			echo '<p>Abrindo o TikTok...</p><script>location.href=' . wp_json_encode( $url ) . ';</script></div>';
 			return;
 		} elseif ( 'desconectar' === $acao ) {
@@ -127,7 +127,12 @@ function po_tt_enviar( $req ) {
 		'post_info'   => array( 'title' => $leg, 'privacy_level' => $priv, 'disable_comment' => false, 'disable_duet' => false, 'disable_stitch' => false ),
 		'source_info' => array( 'source' => 'FILE_UPLOAD', 'video_size' => $tam, 'chunk_size' => $chunk, 'total_chunk_count' => $n ),
 	), $tok );
-	if ( empty( $ini['data']['upload_url'] ) ) { @unlink( $arq ); $e = isset( $ini['error']['message'] ) ? $ini['error']['message'] : 'sem resposta'; po_tt_log( current_time( 'd/m H:i' ) . ' ERRO ao iniciar: ' . $e ); return new WP_Error( 'tt', 'Falha ao iniciar: ' . $e, array( 'status' => 500 ) ); }
+	if ( empty( $ini['data']['upload_url'] ) && isset( $ini['error']['code'] ) && 'unaudited_client_can_only_post_to_private_accounts' === $ini['error']['code'] ) {
+		/* app ainda sem aprovação do TikTok: manda como rascunho para a caixa de entrada do app (publica com 1 toque no celular) */
+		$ini = po_tt_api( 'https://open.tiktokapis.com/v2/post/publish/inbox/video/init/', array( 'source_info' => array( 'source' => 'FILE_UPLOAD', 'video_size' => $tam, 'chunk_size' => $chunk, 'total_chunk_count' => $n ) ), $tok );
+		$priv = 'RASCUNHO';
+	}
+	if ( empty( $ini['data']['upload_url'] ) ) { @unlink( $arq ); $e = ( isset( $ini['error']['code'] ) ? $ini['error']['code'] . ': ' : '' ) . ( isset( $ini['error']['message'] ) ? $ini['error']['message'] : 'sem resposta' ); po_tt_log( current_time( 'd/m H:i' ) . ' ERRO ao iniciar: ' . $e ); return new WP_Error( 'tt', 'Falha ao iniciar: ' . $e, array( 'status' => 500 ) ); }
 	$up = $ini['data']['upload_url']; $pid = $ini['data']['publish_id'];
 	$fh = fopen( $arq, 'rb' );
 	for ( $i = 0; $i < $n; $i++ ) {
@@ -143,7 +148,7 @@ function po_tt_enviar( $req ) {
 	$feitos[ $h ] = $pid;
 	update_option( 'po_tiktok_feitos', array_slice( $feitos, -300, null, true ), false );
 	$tit = strtok( $leg, "\n" );
-	po_tt_log( current_time( 'd/m H:i' ) . ' ' . mb_substr( $tit, 0, 90 ) . ' | ' . ( 'SELF_ONLY' === $priv ? 'privado (app ainda sem aprovação do TikTok)' : 'público' ) );
+	po_tt_log( current_time( 'd/m H:i' ) . ' ' . mb_substr( $tit, 0, 90 ) . ' | ' . ( 'RASCUNHO' === $priv ? 'rascunho no app do TikTok (falta aprovação do TikTok)' : ( 'SELF_ONLY' === $priv ? 'privado (app ainda sem aprovação do TikTok)' : 'público' ) ) );
 	return array( 'ok' => true, 'publish_id' => $pid, 'privacidade' => $priv );
 }
 
