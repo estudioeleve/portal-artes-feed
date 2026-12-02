@@ -968,3 +968,4 @@
 2026-12-02 14:25 141317_36: painel bloqueado; publicado pelo Windsor (moldura ONE, sem collab)
 2026-12-02 14:33 144000_israel (pedido do Israel, coleta de lixo Santa Luzia): painel bloqueado; publicado pelo Windsor COM collaborators=@portaluziense
 2026-12-02 14:43 141401_56: painel bloqueado; publicado pelo Windsor COM collaborators=@portallcomercio. 141428_197 (Ana Maria Braga) ficou só no site (cota da hora)
+02/12/2026 15:12 151059_html (Palhinha, pedido do Israel): painel 'too many actions'; publicado pelo Windsor (moldura one, sem collab)
