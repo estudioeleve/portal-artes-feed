@@ -150,3 +150,31 @@ function po_yt_enviar( $req ) {
 	po_yt_log( current_time( 'd/m H:i' ) . ' ' . $tit . ' | youtu.be/' . $j['id'] . ' | ' . $vis );
 	return array( 'ok' => true, 'id' => $j['id'], 'link' => 'https://youtube.com/shorts/' . $j['id'], 'privacidade' => $vis );
 }
+
+/* ===== YouTube Shorts: fila para postar aos poucos (1 vídeo por hora, pelo próprio site) ===== */
+add_filter( 'cron_schedules', function ( $s ) { $s['po_yt_hora'] = array( 'interval' => 3600, 'display' => 'A cada hora (YouTube)' ); return $s; } );
+add_action( 'init', function () { if ( ! wp_next_scheduled( 'po_yt_fila_tick' ) ) wp_schedule_event( time() + 120, 'po_yt_hora', 'po_yt_fila_tick' ); } );
+add_action( 'po_yt_fila_tick', 'po_yt_fila_rodar' );
+function po_yt_fila_rodar() {
+	$f = (array) get_option( 'po_youtube_fila', array() );
+	if ( ! $f ) return;
+	$item = array_shift( $f );
+	update_option( 'po_youtube_fila', $f, false );
+	$req = new WP_REST_Request( 'POST', '/po/v1/youtube-enviar' );
+	foreach ( (array) $item as $k => $v ) $req->set_param( $k, $v );
+	$r = po_yt_enviar( $req );
+	if ( is_wp_error( $r ) ) po_yt_log( current_time( 'd/m H:i' ) . ' ERRO (fila): ' . $r->get_error_message() . ' | ' . ( isset( $item['titulo'] ) ? $item['titulo'] : '' ) );
+}
+add_action( 'rest_api_init', function () {
+	register_rest_route( 'po/v1', '/youtube-fila', array( 'methods' => 'POST', 'callback' => function ( $req ) {
+		$itens = $req->get_param( 'itens' );
+		if ( ! is_array( $itens ) ) return new WP_Error( 'yt', 'Mande itens', array( 'status' => 400 ) );
+		$f = (array) get_option( 'po_youtube_fila', array() );
+		foreach ( $itens as $i ) {
+			if ( empty( $i['url'] ) || empty( $i['titulo'] ) ) continue;
+			$f[] = array( 'url' => esc_url_raw( $i['url'] ), 'titulo' => sanitize_text_field( $i['titulo'] ), 'descricao' => sanitize_textarea_field( isset( $i['descricao'] ) ? $i['descricao'] : '' ) );
+		}
+		update_option( 'po_youtube_fila', $f, false );
+		return array( 'ok' => true, 'na_fila' => count( $f ), 'proximo' => wp_next_scheduled( 'po_yt_fila_tick' ) );
+	}, 'permission_callback' => function ( $req ) { return current_user_can( 'manage_options' ) || hash_equals( po_denuncia_chave(), (string) $req->get_param( 'chave' ) ); } ) );
+} );
