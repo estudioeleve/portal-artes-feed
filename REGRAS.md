@@ -576,3 +576,7 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 - **Limite do TikTok: no máximo ~15 por dia** (e, enquanto o app não for aprovado, só 5 rascunhos esperando). Prioridade, nesta ordem: 1) todos os Reels de vídeo (inclusive denúncias); 2) imagens de Santa Luzia e região (Luziense); 3) as notícias mais fortes do dia, até completar 15. Conte os do dia em `dados/tiktok-hoje.json` (`{"data":"AAAA-MM-DD","total":n}`) e pare em 15.
 - **YouTube: só vídeos de verdade (Reels), sem as imagens convertidas.** A cota grátis do YouTube é de ~6 envios por dia; quando acaba, o site guarda na fila e manda no dia seguinte (não reenvie à mão).
 - Antes de mandar, olhe um quadro do vídeo (Read): título com 3 linhas, sem texto em cima de rosto/cabeça.
+
+## 🖼️ MATÉRIA NO SITE NUNCA SEM FOTO DE DESTAQUE (Israel, 02/12/2026 10h11)
+- 02/12 09h16 a matéria "Desaprovação de Lula cai para 49,2%..." (post 13332) entrou no carrossel da home sem foto (fundo azul vazio). Corrigido com a foto da pesquisa AtlasIntel anterior (mídia 5365).
+- Depois de publicar no site, confira `featured_media` do post (GET /wp-json/wp/v2/posts/<id>): se vier 0, suba a foto (da matéria original, ou uma já usada no site no mesmo assunto) e defina como destaque na hora. Sem foto boa, deixe o post em rascunho; nunca publicado sem imagem.
