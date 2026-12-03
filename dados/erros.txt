@@ -990,3 +990,4 @@
 2026-12-03 11:50 114857_ade (pedido do Israel, Avante/TSE): painel bloqueado (too many actions); publicado pelo Windsor COM collaborators=@portallpolitica, media 18046569740633211
 2026-12-03 12:16 121257_99 (Covid BH): painel deu 'Only photo or video can be accepted' no link jsDelivr; publicado no 2º link (raw), media 17888880195513631
 2026-12-03 13:33 133000_israel (incêndio Assaí, pedido do Israel): Reels publicado pelo painel (media 17870226384679569); YouTube na fila; TikTok recusou (spam_risk_too_many_pending_share: muitos rascunhos pendentes no app do TikTok)
+2026-12-03 13:56 134500_israel (novas imagens incêndio Assaí): Reels pelo painel (media 18123025271099577); YouTube na fila; TikTok não enviado (rascunhos pendentes no app, spam_risk_too_many_pending_share)
