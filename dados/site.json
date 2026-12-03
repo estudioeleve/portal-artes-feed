@@ -1,24 +1,5 @@
 [
  {
-  "id": "111032_67",
-  "data": "2026-12-01T11:12:58-03:00",
-  "titulo": "Vendas de fim de ano fazem lojistas de Minas investirem mais em câmeras, alarmes e monitoramento",
-  "linha_fina": "Empresas de segurança relatam alta forte em novembro, puxada por pequenos e médios negócios que reforçam estoque para o Natal.",
-  "categoria": "comercio",
-  "texto": "<p>O movimento maior nas lojas e o reforço dos estoques para o Natal estão levando comerciantes de Minas Gerais a investir mais em segurança. Empresas do setor de monitoramento relatam crescimento na procura por câmeras, alarmes, botões de pânico e outras soluções de prevenção de furtos neste fim de ano.</p>\n<p>No Grupo Emive&Co, as vendas de soluções de segurança em todo o país cresceram 111% em novembro, na comparação com o mesmo mês de 2025, segundo o diretor de Marketing e Produto, Augusto Conde. Ainda de acordo com ele, o resultado do mês ficou 53,8% acima da média mensal registrada entre janeiro e outubro, puxado principalmente por pequenas e médias empresas, que representam cerca de 70% da carteira de clientes.</p>\n<p>A principal preocupação dos lojistas, segundo o executivo, é evitar invasões durante o fechamento e furtos durante o funcionamento das lojas. Entre as novidades estão sistemas com inteligência artificial capazes de informar o fluxo de clientes, a movimentação nas filas e o acesso a áreas restritas, como o estoque.</p>\n<p>Na Hit Maker Monitoramento 24 Horas, que atua em sete estados, a procura cresceu 12% em novembro, e cerca de 10% desse aumento veio do comércio. O CEO Rodrigo Guerra afirma que o comerciante passou a olhar também para a segurança do entorno da loja, com totens de monitoramento colaborativo instalados nas ruas.</p>\n<p>Para o pequeno lojista, a dica é planejar antes do pico de vendas: revisar fechaduras e iluminação, conferir se as câmeras gravam e cobrem caixa, entrada e estoque, combinar com os vizinhos ações conjuntas na rua e orientar os funcionários sobre como agir em caso de suspeita. Associações comerciais e CDLs costumam ter parcerias com empresas do setor e com as polícias para campanhas de prevenção no fim de ano.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/111032_67.jpg",
-  "credito_foto": "Divulgação/Emive&Co",
-  "fonte": "Diário do Comércio",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "Comércio",
-   "Segurança",
-   "Natal",
-   "Pequenas empresas"
-  ]
- },
- {
   "id": "111036_116",
   "data": "2026-12-01T11:12:58-03:00",
   "titulo": "Rodoviária de BH muda de nome e vai receber R$ 22 milhões em melhorias em acordo de naming rights",
@@ -7499,6 +7480,25 @@
    "Seca",
    "Queimadas",
    "Defesa Civil"
+  ]
+ },
+ {
+  "id": "143507_israel",
+  "data": "2026-12-03T14:35:54-03:00",
+  "titulo": "Praça do Fórum, no Centro Histórico de Santa Luzia, será reinaugurada no dia 11, às 18h",
+  "linha_fina": "Praça Modestino Gonçalves, na Rua Direita, foi revitalizada e será entregue à população na sexta-feira (11), segundo a Prefeitura.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A Prefeitura de Santa Luzia vai reinaugurar a Praça Modestino Gonçalves, conhecida pelos moradores como Praça do Fórum, na sexta-feira, 11 de dezembro, às 18h. A praça fica na Rua Direita, no Centro Histórico da cidade.</p><p>O convite para a cerimônia foi feito pela Secretaria Municipal da Cultura e do Turismo, que chama toda a população para participar. Segundo a Prefeitura, a praça foi revitalizada para ser um espaço de convivência, lazer e valorização da história de Santa Luzia, recebendo as famílias luzienses e proporcionando novos momentos de encontro e integração.</p><p>A imagem de divulgação, uma projeção do espaço, mostra piso renovado, área com jatos d’água, bancos, canteiros com árvores e postes de iluminação em estilo antigo, além de uma estátua no centro da praça.</p><p>A Rua Direita é um dos endereços mais tradicionais da cidade e reúne casarões e construções do período colonial. A Praça do Fórum fica nesse trecho e é ponto de passagem de moradores e visitantes do Centro Histórico.</p><p>\"Um novo capítulo na história de Santa Luzia! Venha celebrar conosco mais essa conquista para a nossa cidade\", diz o convite da Prefeitura.</p><p><strong>Serviço</strong><br>Reinauguração da Praça Modestino Gonçalves (Praça do Fórum)<br>Quando: sexta-feira, 11 de dezembro, às 18h<br>Onde: Rua Direita, Centro Histórico de Santa Luzia<br>Aberto ao público</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/143507_israel.jpg",
+  "credito_foto": "Foto: Divulgação/Prefeitura de Santa Luzia",
+  "fonte": "Prefeitura de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Praça do Fórum",
+   "Rua Direita",
+   "Centro Histórico",
+   "Prefeitura de Santa Luzia"
   ]
  }
 ]
