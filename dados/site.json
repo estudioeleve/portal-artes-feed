@@ -1,24 +1,5 @@
 [
  {
-  "id": "141644_67",
-  "data": "2026-12-01T14:19:16-03:00",
-  "titulo": "China testou arma no espaço capaz de atingir satélites, diz agência; Trump afirma que EUA também testam",
-  "linha_fina": "Teste teria ocorrido no fim de outubro em órbita baixa; Pentágono confirma que sabia e diz que o espaço virou domínio de combate",
-  "categoria": "mundo",
-  "texto": "<p>A China testou nas últimas semanas uma arma espacial na órbita da Terra, o que alarmou autoridades dos Estados Unidos, segundo quatro fontes ouvidas pela agência Reuters. Depois da reportagem, o presidente americano, Donald Trump, disse que o país dele também faz testes no espaço. As informações são do g1.</p>\n<p>De acordo com as fontes, que falaram sob anonimato, o teste aconteceu no fim de outubro em órbita terrestre baixa, a algumas centenas de quilômetros do planeta. O equipamento faria parte de um sistema de armas cinéticas, capaz de atacar outro satélite com um míssil ou projétil.</p>\n<p>Ainda segundo as fontes, o teste não gerou nuvem de detritos que pudesse colocar outras espaçonaves em risco.</p>\n<p>Um representante do Pentágono confirmou que o departamento sabia do teste. \"Este evento demonstra que o espaço é amplamente reconhecido e tratado como um domínio de combate\", afirmou, acrescentando que os Estados Unidos também têm armas no espaço.</p>\n<p>O Ministério da Defesa da China não respondeu à Reuters. Um porta-voz da Embaixada chinesa em Washington disse não ter conhecimento do teste e não respondeu se o país tem armas espaciais.</p>\n<p>O caso reforça a preocupação com a militarização do espaço. China, Estados Unidos e Rússia disputam o desenvolvimento de equipamentos capazes de desativar ou destruir satélites usados em comunicações, navegação, vigilância e infraestrutura.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/141644_67.jpg",
-  "credito_foto": "Foto: Charles Dharapak/AP Photo",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "China",
-   "Estados Unidos",
-   "Donald Trump",
-   "Pentágono",
-   "Mundo"
-  ]
- },
- {
   "id": "151107_84",
   "data": "2026-12-01T15:14:10-03:00",
   "titulo": "Polícia Civil prende suspeitos de sequestrar empresário em falsa blitz em Santa Luzia",
@@ -7492,6 +7473,25 @@
    "Saulo Fernandes",
    "Tuca Fernandes",
    "Carnaval"
+  ]
+ },
+ {
+  "id": "181627_39",
+  "data": "2026-12-03T18:16:37-03:00",
+  "titulo": "Betim recebe 1º Festival de Pequi com mais de 20 pratos, shows e entrada gratuita neste fim de semana",
+  "linha_fina": "Evento no Partage vai de sexta (4) a domingo (6), com concurso de quem come mais pequi e espaço para empreendedores locais",
+  "categoria": "betim",
+  "texto": "<p>Amado por uns e evitado por outros, o pequi vai ser a estrela de um festival gastronômico inédito em Betim, na Grande BH. O 1º Festival de Pequi da cidade acontece desta sexta-feira (4) até domingo (6), no Partage, com entrada gratuita e mais de 20 pratos e produtos feitos com o fruto típico do Cerrado.</p>\n<p>O cardápio inclui arroz com costelinha e pequi, suã com pequi, galinhada, cuscuz, pastel e carne de sol com pequi. Para quem gosta de experimentar, haverá ainda doces, licores, chope e até sorvete de pequi.</p>\n<p>A programação também tem música ao vivo nos três dias, com a banda Ferviana, os cantores Andre Leonel, Fernando Fernandes e JuJu Pauline e a dupla Arthur e Gabriel.</p>\n<p>Um concurso promete animar o público: vence quem conseguir comer mais pequi em menos tempo. As inscrições são feitas pelo perfil do festival no Instagram. O primeiro colocado leva R$ 250 em dinheiro, e o segundo ganha R$ 100 em consumação.</p>\n<p>Segundo a organizadora, Raquel Silva Bicalho, a ideia é valorizar a culinária mineira e movimentar o comércio da cidade. \"Queremos levar para Betim eventos que movimentem a economia local, valorizem nossa culinária, gerem oportunidades para os empreendedores e proporcionem momentos de lazer para as famílias\", afirmou.</p>\n<p>Para pequenos produtores e comerciantes de alimentos, eventos temáticos como esse costumam ser uma vitrine para novos produtos e uma chance de vender mais no fim de ano.</p>\n<p><strong>Serviço</strong><br>1º Festival de Pequi de Betim<br>Onde: Partage, Betim<br>Quando: sexta (4), das 17h às 22h; sábado (5), das 12h às 22h; domingo (6), das 10h às 22h<br>Entrada: gratuita</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/181627_39.jpg",
+  "credito_foto": "Reprodução/O Tempo Betim",
+  "fonte": "O Tempo Betim",
+  "resumos": "",
+  "tags": [
+   "Betim",
+   "Festival de Pequi",
+   "Gastronomia",
+   "Empreendedorismo",
+   "Comércio"
   ]
  }
 ]
