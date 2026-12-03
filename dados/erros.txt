@@ -984,3 +984,4 @@
 2026-12-02 22:30 221319_96: painel bloqueado nesta sessão (too many actions); publicado pelo Windsor COM collaborators=@portallpolitica
 2026-12-03 06:17 061202_10: painel 'too many actions' (2 tentativas); publicado pelo Windsor COM collaborators=@portallcomercio
 2026-12-03 08:17 081310_27 (franquias): painel 'too many actions' (2 links); publicado pelo Windsor COM collaborators=@portallcomercio
+2026-12-03 08:40 081303_30 (PBH ônibus): painel bloqueado (too many actions); publicado pelo Windsor COM collaborators=@portallpolitica
