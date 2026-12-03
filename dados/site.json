@@ -1,24 +1,5 @@
 [
  {
-  "id": "081104_60",
-  "data": "2026-12-01T08:15:16-03:00",
-  "titulo": "Kim Jong-un chega a Pequim de trem blindado para a primeira visita de Estado de um líder norte-coreano à China em 44 anos",
-  "linha_fina": "Líder da Coreia do Norte foi recebido por Xi Jinping; última visita oficial foi a do avô, Kim Il-sung, em 1982.",
-  "categoria": "mundo",
-  "texto": "<p>O líder norte-coreano, Kim Jong-un, chegou a Pequim nesta terça-feira (1º/12) para a primeira visita de Estado de um líder da Coreia do Norte à China em mais de quatro décadas. A viagem acontece em um momento em que Pyongyang busca fortalecer os laços com seu maior parceiro comercial.</p>\n<p>Segundo a agência estatal chinesa Xinhua, Kim desembarcou na capital chinesa por volta das 3h (horário de Brasília), depois de cerca de oito horas de viagem a partir de Pyongyang no seu tradicional trem blindado. Ele foi recebido pelo presidente Xi Jinping no Grande Palácio do Povo.</p>\n<p>Kim viajou acompanhado da ministra das Relações Exteriores, Choe Son Hui, do secretário do partido Jo Yong Won e de outras autoridades. A mulher dele, Ri Sol Ju, também aparece em fotografia divulgada pela agência estatal norte-coreana KCNA.</p>\n<p>É a primeira visita oficial de Estado de um líder norte-coreano à China desde 1982, quando o avô de Kim e fundador do país, Kim Il-sung, esteve em Pequim. Kim Jong-un já foi ao território chinês outras vezes nos últimos anos, mas nunca com esse caráter oficial.</p>\n<p>O encontro desta semana será o segundo entre Kim e Xi em 2026, o que, segundo analistas, indica uma retomada da aproximação vista em 2019. Especialistas avaliam que a visita pode ampliar o poder de negociação de Pyongyang antes de uma possível retomada da diplomacia com os Estados Unidos.</p>\n<p>O Ministério das Relações Exteriores da China afirmou que as relações entre os dois países entraram em \"uma nova era\" e disse apoiar uma solução política para a Península Coreana.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/081104_60.jpg",
-  "credito_foto": "REUTERS/Florence Lo",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Coreia do Norte",
-   "China",
-   "Kim Jong-un",
-   "Xi Jinping",
-   "Mundo"
-  ]
- },
- {
   "id": "081108_134",
   "data": "2026-12-01T08:15:17-03:00",
   "titulo": "Jensen Huang, da Nvidia, depõe hoje no Congresso dos EUA sobre suspeita de desvio de chips para a China",
@@ -7499,6 +7480,25 @@
    "Solidariedade",
    "Cláusula de Barreira",
    "Política"
+  ]
+ },
+ {
+  "id": "121257_99",
+  "data": "2026-12-03T12:15:25-03:00",
+  "titulo": "Casos de Covid sobem 40% em cinco dias em BH; vacina agora é aplicada em 44 centros de saúde",
+  "linha_fina": "Capital passou de 837 para 1.177 casos em 2026 entre domingo e quarta; 12 das 13 mortes do ano foram de pessoas com 60 anos ou mais.",
+  "categoria": "saude",
+  "texto": "<p>Os casos de Covid-19 em Belo Horizonte cresceram 40% em apenas cinco dias. Segundo o boletim epidemiológico divulgado pela Prefeitura na quarta-feira (2), a capital soma 1.177 infecções confirmadas em 2026. No domingo (29), o número era de 837.</p><p>O levantamento também registra 13 mortes pela doença neste ano. Doze das vítimas tinham 60 anos ou mais, faixa etária mais vulnerável a complicações e prioritária na vacinação.</p><p>Para evitar o desperdício de doses, a Prefeitura reorganizou a aplicação das vacinas. Desde segunda-feira (30), o imunizante contra a Covid-19 passou a ser oferecido em 44 centros de saúde da cidade. A medida concentra os estoques e melhora o aproveitamento dos frascos. A vacinação infantil, para crianças de 6 meses a menores de 5 anos, continua nos mesmos locais.</p><p>De acordo com a PBH, mais de 250 mil doses foram aplicadas em BH em 2026, cerca de um quarto delas apenas em novembro, mês em que a procura aumentou.</p><p>A orientação é que as pessoas dos grupos prioritários mantenham a vacinação em dia e consultem os canais oficiais da Prefeitura para saber os critérios e os endereços dos centros de saúde que aplicam a dose.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/121257_99.jpg",
+  "credito_foto": "Foto: Reprodução/Portal UAI",
+  "fonte": "Portal UAI / Prefeitura de Belo Horizonte",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Covid-19",
+   "Saúde",
+   "Vacinação",
+   "PBH"
   ]
  }
 ]
