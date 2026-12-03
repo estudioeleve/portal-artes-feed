@@ -95352,5 +95352,19 @@
   "fonte": "Câmera corporal PMMG",
   "link": "",
   "arte": "dados/reels/especial-2026-12-03-incendio-supermercado-pm-parte2.mp4"
+ },
+ {
+  "id": "denuncia_13938",
+  "data": "2026-12-03",
+  "hora": "19:42",
+  "media_id": "18139305373675536",
+  "titulo": "Lixeiras cheias acumulam lixo na Rua das Araras, no Duquesa 1, após falha na coleta",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13938",
+  "arte": "https://portalonenews.com.br/wp-content/uploads/denuncias/oc-2026-13938-1796337607-feed.jpg"
  }
 ]
