@@ -1,24 +1,5 @@
 [
  {
-  "id": "101231_5",
-  "data": "2026-12-01T10:14:43-03:00",
-  "titulo": "Polícia Civil prende em Passos homem investigado por homicídio no Pará ligado a disputa entre facções",
-  "linha_fina": "Mandado de prisão preventiva foi cumprido em ação conjunta das polícias de Minas e do Pará; crime ocorreu em maio, em Castanhal.",
-  "categoria": "minas-gerais",
-  "texto": "<p>A Polícia Civil de Minas Gerais prendeu em Passos, no Sul de Minas, um homem investigado por homicídio qualificado cometido no Pará. O mandado de prisão preventiva foi cumprido nesta segunda-feira (30/11).</p>\n<p>A ação foi feita pela 3ª Delegacia Regional de Passos, ligada ao 18º Departamento de Polícia Civil, em conjunto com a Polícia Civil do Pará e com a Agência de Inteligência de Passos. Segundo a corporação, a troca de informações entre as equipes dos dois estados permitiu localizar o suspeito.</p>\n<p>O homem é apontado como envolvido em um homicídio ocorrido em maio de 2026 em Castanhal, cidade paraense onde a investigação é conduzida pela polícia local.</p>\n<p>De acordo com a Polícia Civil, as apurações indicam ainda que o suspeito tem ligação com uma organização criminosa que atua no Pará e teria participado de ações ligadas à disputa entre facções rivais pelo controle do tráfico de drogas em Castanhal.</p>\n<p>Depois da prisão, ele foi colocado à disposição da Justiça. O nome do investigado não foi divulgado. O caso segue sob responsabilidade da Polícia Civil do Pará.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/101231_5.jpg",
-  "credito_foto": "Divulgação/Polícia Civil",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Passos",
-   "Polícia Civil",
-   "Pará",
-   "Homicídio",
-   "Segurança"
-  ]
- },
- {
   "id": "101159_28",
   "data": "2026-12-01T10:14:44-03:00",
   "titulo": "Seis são presos em Araguari após furto de vaca prenhe; grupo foi flagrado assando a carne em churrasqueira improvisada",
@@ -7504,6 +7485,25 @@
    "Transparência",
    "Atricon",
    "Política"
+  ]
+ },
+ {
+  "id": "133000_israel",
+  "data": "2026-12-03T13:31:19-03:00",
+  "titulo": "Incêndio de grandes proporções atinge o Assaí da área hospitalar de Belo Horizonte",
+  "linha_fina": "Coluna de fumaça preta pode ser vista de longe nesta quinta-feira (3); ainda não há informações sobre feridos nem sobre a causa do fogo.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Um incêndio de grandes proporções atinge, na tarde desta quinta-feira (3), a unidade do Assaí Atacadista da área hospitalar de Belo Horizonte. O fogo foi registrado em vídeo por um leitor do Portal ONE News, que enviou as imagens à redação.</p>\n<p>As imagens mostram uma grande coluna de fumaça preta subindo sobre a região, visível a distância, inclusive da avenida às margens do Ribeirão Arrudas.</p>\n<p>Até o momento, ainda não há informações oficiais sobre a causa do incêndio, sobre feridos ou sobre a extensão dos danos na loja.</p>\n<p>O Portal ONE News acompanha o caso de perto e procura o Corpo de Bombeiros e a rede Assaí para mais informações. Esta matéria será atualizada.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/133000_israel.jpg",
+  "credito_foto": "Foto: Reprodução/vídeo enviado por leitor",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Área Hospitalar",
+   "Assaí",
+   "Incêndio",
+   "Corpo de Bombeiros"
   ]
  }
 ]
