@@ -95170,5 +95170,19 @@
   "fonte": "O TEMPO Betim",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_13832",
+  "data": "2026-12-03",
+  "hora": "18:18",
+  "media_id": "18122029346051933",
+  "titulo": "Denúncia do leitor 13832",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13832",
+  "arte": ""
  }
 ]
