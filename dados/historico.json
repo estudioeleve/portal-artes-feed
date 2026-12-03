@@ -93308,5 +93308,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-02/233858_25.jpg",
   "media_id": "17968487361227836"
+ },
+ {
+  "data": "2026-12-02",
+  "hora": "23:50",
+  "id": "233901_4",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "ATLÉTICO",
+  "titulo": "Galo tem gol anulado pelo VAR no fim, perde para o Bahia por 2 a 1 e encerra o Brasileirão",
+  "titulo_orig": "Árbitro termina 1º tempo em contra-ataque do Galo e gera revolta | Ge",
+  "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/02/arbitro-termina-etapa-em-contra-ataque-do-atletico-mg-e-gera-revolta-assista.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "artes/2026-12-02/233901_4.jpg",
+  "media_id": "18136167394811654"
  }
 ]
