@@ -1,24 +1,5 @@
 [
  {
-  "id": "161147_24",
-  "data": "2026-12-01T16:15:22-03:00",
-  "titulo": "ALMG vota nesta quarta projeto que amplia diagnóstico precoce de Alzheimer pelo SUS",
-  "linha_fina": "Proposta prevê tecnologias de diagnóstico molecular ultrassensível na rede pública, com prioridade para pacientes a partir de 55 anos",
-  "categoria": "saude",
-  "texto": "<p>A Assembleia Legislativa de Minas Gerais (ALMG) deve votar nesta quarta-feira (2), em primeiro turno, o Projeto de Lei 4.835/2025, que prevê o uso de tecnologias de diagnóstico molecular ultrassensível na rede pública para identificar mais cedo casos de Alzheimer e outras demências. A proposta original também incluía o diagnóstico de Parkinson.</p><p>De autoria do deputado Lucas Lasmar (Rede), o projeto cria o Programa de Diagnóstico Molecular Precoce da Doença de Alzheimer e outras Demências, ligado à Secretaria de Estado de Saúde. A execução seria feita pelo Serviço Integrado de Diagnóstico Molecular Ultrassensível (Sidmus), em parceria com o Centro de Tecnologia em Medicina Molecular da Universidade Federal de Minas Gerais (UFMG).</p><p>A implantação seria gradual, começando por um projeto-piloto em regiões selecionadas, com prioridade para pessoas a partir de 55 anos encaminhadas pelo Sistema Único de Saúde (SUS).</p><p>O substitutivo nº 1, que deve ir a votação, muda a forma de aplicar a medida. Em vez de criar um programa específico, o texto inclui na legislação estadual o direito dos usuários do SUS a contar com essas tecnologias de diagnóstico no atendimento. Os recursos poderiam ser incorporados às diferentes etapas do cuidado, conforme regulamentação.</p><p>O diagnóstico precoce é apontado por especialistas como importante para iniciar o acompanhamento mais cedo e planejar o cuidado dos pacientes e das famílias. Se aprovado em primeiro turno, o projeto volta às comissões antes da votação em segundo turno e da sanção do governador.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/161147_24.jpg",
-  "credito_foto": "Ramon Bitencourt/ALMG",
-  "fonte": "Itatiaia",
-  "resumos": "",
-  "tags": [
-   "ALMG",
-   "Alzheimer",
-   "SUS",
-   "Saúde",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "161241_32",
   "data": "2026-12-01T16:15:22-03:00",
   "titulo": "ALMG aprova em 1º turno projeto que regulamenta escalas dos plantonistas da Fhemig e do Ipsemg",
@@ -7493,6 +7474,24 @@
    "Servidores",
    "Câmara de Contagem",
    "Política"
+  ]
+ },
+ {
+  "id": "201428_352",
+  "data": "2026-12-03T20:16:43-03:00",
+  "titulo": "Motociclista de aplicativo persegue suspeitos e recupera celular roubado de dentista em BH",
+  "linha_fina": "Crime foi na Rua José Cleto, no bairro Santa Cruz; dupla em moto largou o aparelho ao ter a passagem fechada pelo motociclista.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Um motociclista de aplicativo perseguiu dois suspeitos e recuperou o celular roubado de uma dentista de 28 anos na manhã desta quinta-feira (3), no bairro Santa Cruz, Região Nordeste de Belo Horizonte. Ele era justamente o motorista da corrida que a vítima havia chamado para ir ao trabalho.</p>\n<p>O crime aconteceu por volta das 9h, na Rua José Cleto. A dentista Jéssica Souza usava o celular para responder à mensagem de um paciente enquanto esperava a corrida. Segundo ela, dois homens chegaram em uma moto. O garupa desceu, puxou o aparelho e saiu correndo. Imagens de uma câmera de segurança registraram a fuga.</p>\n<p>\"Foi o momento que ele pegou meu celular e correu, e aí eu corri atrás\", contou. Na tentativa de alcançar o suspeito, ela caiu, sofreu escoriações e rasgou a roupa.</p>\n<p>O motociclista que faria a corrida também foi atrás da dupla. De acordo com a vítima, ele alcançou os suspeitos e fechou a passagem deles em uma rua. Os homens deixaram o celular no chão e fugiram. O motociclista recolheu o aparelho e o devolveu à dentista. \"Eu só lembro dele voltando com meu celular na mão\", disse.</p>\n<p>Depois do susto, Jéssica precisou trocar de roupa antes de seguir para o consultório. Ela registrou boletim de ocorrência. Até a última atualização, não havia informação sobre a prisão dos suspeitos.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/201428_352.jpg",
+  "credito_foto": "Foto: Reprodução/câmera de segurança",
+  "fonte": "g1 Minas",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Santa Cruz",
+   "Segurança",
+   "Roubo de celular"
   ]
  }
 ]
