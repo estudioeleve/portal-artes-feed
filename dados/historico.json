@@ -93728,5 +93728,19 @@
   "fonte": "agência eixos",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-03",
+  "hora": "08:29",
+  "id": "081324_28",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "BRASIL",
+  "titulo": "Armadilha digital registra 30 mil ataques de hackers a uma \"falsa\" Itaipu em apenas 24 horas",
+  "titulo_orig": "Armadilha identifica 30 mil ataques hackers a \"falsa\" Itaipu em 24h",
+  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/armadilha-identifica-30-mil-ataques-hackers-falsa-itaipu-em-24h",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2026-12-03/081324_28.jpg",
+  "media_id": "18343962982302793"
  }
 ]
