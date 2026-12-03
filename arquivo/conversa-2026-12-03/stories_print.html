@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset=utf8><style>
+@font-face{font-family:PP;font-weight:400;src:url(../fonts/poppins-latin-400-normal.woff2)}
+@font-face{font-family:PP;font-weight:700;src:url(../fonts/poppins-latin-700-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+/* Stories com print de mensagem recebida (Portal Luziense), 1080x1920 */
+.s{position:relative;width:1080px;height:1920px;overflow:hidden;background:linear-gradient(180deg,#00238A 0%,#06153E 100%);color:#fff}
+.tab{position:absolute;left:96px;top:0;width:70px;height:380px;background:#fff}
+.lg{position:absolute;left:210px;top:300px;display:flex;align-items:baseline;gap:10px}
+.lg img{height:46px}.lg span{font:400 43px/1 PP;letter-spacing:-.01em}
+.pr{position:absolute;left:96px;right:96px;top:520px;display:flex;justify-content:center}
+.pr img{width:100%;border-radius:46px;box-shadow:0 24px 60px rgba(0,0,0,.45);display:block}
+.leg{position:absolute;left:96px;right:96px;text-align:center;font:400 34px/1.3 PP}
+.leg b{font-weight:700}
+</style></head><body><section class="s" id="arte">
+<div class="tab"></div>
+<div class="lg"><img src="portal.png"><span>luziense</span></div>
+<div class="pr"><img id="im" src="print_tmp.png"></div>
+<div class="leg" id="leg">Recebido no direct do <b>Portal Luziense</b></div>
+<script>const im=document.getElementById('im');im.onload=()=>{const r=im.getBoundingClientRect();document.getElementById('leg').style.top=(r.bottom+50)+'px'};</script>
+</section></body></html>
