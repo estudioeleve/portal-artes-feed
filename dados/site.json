@@ -1,24 +1,5 @@
 [
  {
-  "id": "191500_244",
-  "data": "2026-11-30T19:18:06-03:00",
-  "titulo": "Mercado Pago é condenado a pagar R$ 15 mil por bloquear dinheiro de vaquinha para velório em MG",
-  "linha_fina": "Moradora de Pedra Azul arrecadou doações por Pix para trazer o corpo do irmão e pagar o funeral, mas conta foi bloqueada por \"movimentação atípica\"",
-  "categoria": "minas-gerais",
-  "texto": "<p>O Mercado Pago foi condenado a pagar R$ 15 mil de indenização por danos morais a uma moradora de Pedra Azul, no Vale do Jequitinhonha, que teve bloqueado o dinheiro de uma vaquinha feita para custear o velório e o transporte do corpo do irmão. A decisão foi divulgada nesta segunda-feira (30) pelo Tribunal de Justiça de Minas Gerais (TJMG).</p>\n<p>Segundo o processo, após a morte do irmão, a mulher organizou uma arrecadação entre amigos, por Pix, e usou a conta digital no Mercado Pago para receber os valores. O dinheiro serviria para pagar o translado do corpo a partir de Teófilo Otoni, no Vale do Mucuri, e o funeral.</p>\n<p>A consumidora relatou que a conta e o saldo foram bloqueados de forma repentina, sob a alegação de \"movimentação atípica\". No dia seguinte, ela abriu protocolo informando a morte do irmão, a origem lícita das transferências e a urgência da liberação. A resposta, conforme a autora, foi de que a conta estava \"bloqueada permanentemente\".</p>\n<p>Sem acesso ao dinheiro, ela precisou pedir empréstimo e só conseguiu a liberação duas semanas depois, após registrar reclamação na plataforma Consumidor.gov.br.</p>\n<p>Ao condenar a empresa, o TJMG reconheceu que o bloqueio cautelar e temporário de contas digitais é uma medida preventiva legítima diante de movimentações bruscas, mas entendeu que isso não autoriza a instituição a reter os valores de forma definitiva sem comprovação concreta de fraude.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/191500_244.jpg",
-  "credito_foto": "Foto ilustrativa: Mercado Pago/Divulgação",
-  "fonte": "BHAZ",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "Pedra Azul",
-   "Mercado Pago",
-   "TJMG",
-   "Direito do Consumidor"
-  ]
- },
- {
   "id": "191504_34",
   "data": "2026-11-30T19:18:06-03:00",
   "titulo": "Cemig avança em licitação de microrredes com energia solar e baterias e quer levar sistema a mais 12 cidades",
@@ -7514,6 +7495,25 @@
    "PCMG",
    "Saúde",
    "Segurança"
+  ]
+ },
+ {
+  "id": "221744_81",
+  "data": "2026-12-02T22:17:58-03:00",
+  "titulo": "Polícia de Luxemburgo troca por areia 506 kg de cocaína escondidos em transformador enviado do Brasil",
+  "linha_fina": "Carga foi monitorada com câmera e rastreador até a Holanda, onde dois homens acabaram presos; detalhes vieram à tona agora.",
+  "categoria": "mundo",
+  "texto": "<p>Autoridades de Luxemburgo apreenderam 506 quilos de cocaína escondidos em um transformador elétrico enviado do Brasil e colocaram sacos de areia no lugar da droga para acompanhar a carga até o destino, na Holanda. A estratégia permitiu que a polícia seguisse os responsáveis e prendesse dois homens.</p><p>A ação, batizada de Operação Umbria, foi feita em conjunto com autoridades holandesas. Segundo o Ministério Público de Luxemburgo, a carga chegou ao aeroporto de Findel em janeiro. Os detalhes só foram divulgados nesta terça-feira (1º) pelo jornal luxemburguês Virgule, que teve acesso a duas sentenças do Tribunal de Roterdã.</p><p>O transformador foi aberto em 20 de janeiro. Dentro dele, os agentes encontraram 471 pacotes de cocaína. O equipamento tinha sido declarado como um objeto industrial de cerca de 3,3 toneladas, com destino a uma empresa na Holanda; Luxemburgo seria apenas ponto de passagem.</p><p>Depois da apreensão, os policiais encheram o compartimento com areia, remontaram o equipamento e reproduziram os lacres da caixa. Investigadores holandeses instalaram uma câmera, um gravador de áudio e um rastreador. A carga seguiu de caminhão pela Bélgica e chegou à Holanda no dia seguinte.</p><p>A empresa que receberia o transformador já estava no radar da polícia holandesa e havia aparecido em outras investigações como possível empresa de fachada. Em novembro de 2025, ela mudou de nome, passou a declarar atuação no comércio de energia solar e encomendou o transformador a uma fabricante brasileira. Segundo a reportagem, não foi possível identificar quem financiou o envio da droga nem quem mandou escondê-la no equipamento no Brasil.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/221744_81.jpg",
+  "credito_foto": "Virgule/Reprodução (via g1)",
+  "fonte": "g1 / Virgule",
+  "resumos": "",
+  "tags": [
+   "Luxemburgo",
+   "Holanda",
+   "Cocaína",
+   "Tráfico de Drogas",
+   "Mundo"
   ]
  }
 ]
