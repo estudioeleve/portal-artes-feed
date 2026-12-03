@@ -1,24 +1,5 @@
 [
  {
-  "id": "181709_40",
-  "data": "2026-11-30T18:20:19-03:00",
-  "titulo": "Governo de Minas corrige relatório e reduz em R$ 3,1 bilhões a dívida do estado após divergência sobre precatórios",
-  "linha_fina": "Equipe de Cleitinho recebeu valor de R$ 3,85 bi em precatórios, mas relatório oficial falava em R$ 7,59 bi; retificação saiu no Diário Oficial",
-  "categoria": "politica",
-  "texto": "<p>O Governo de Minas publicou uma nova versão do Relatório de Gestão Fiscal para corrigir um erro e atualizar o valor dos precatórios vencidos e não pagos pelo estado. A retificação saiu no Diário Oficial do último sábado (28), depois que o jornal O Tempo apontou diferença entre os números repassados à equipe de transição do governador eleito, Cleitinho Azevedo (Republicanos), e os dados oficiais da Secretaria de Estado de Fazenda.</p><p>À equipe de Cleitinho, a Advocacia-Geral do Estado informou um saldo de R$ 3,85 bilhões em precatórios. Já o relatório da Fazenda referente ao segundo quadrimestre de 2026, publicado no fim de setembro, indicava R$ 7,59 bilhões vencidos e não pagos, uma diferença de R$ 3,74 bilhões.</p><p>Com a correção, a Dívida Consolidada Líquida de Minas caiu cerca de R$ 3,1 bilhões, de R$ 173,16 bilhões para R$ 170,02 bilhões. Segundo o governo, o erro foi contábil: os valores depositados em contas judiciais destinadas ao pagamento de precatórios haviam sido somados ao passivo, quando deveriam ser abatidos dele.</p><p>O Executivo afirmou que a mudança segue o Manual de Demonstrativos Fiscais da Secretaria do Tesouro Nacional. Em nota anterior, de 17 de novembro, a Fazenda não havia explicado o aumento do saldo e disse apenas que os pagamentos seguem as regras da Constituição e os planos anuais apresentados ao Tribunal de Justiça de Minas Gerais.</p><p>A situação das contas do estado tem sido um dos principais temas da transição para o novo governo, que assume em janeiro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/181709_40.jpg",
-  "credito_foto": "Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "Governo de Minas",
-   "Cleitinho",
-   "Precatórios",
-   "Política"
-  ]
- },
- {
   "id": "181713_51",
   "data": "2026-11-30T18:20:19-03:00",
   "titulo": "Comissão da Assembleia aprova teto de gastos do Propag e passe livre em ônibus metropolitanos aos domingos",
@@ -7508,6 +7489,25 @@
    "Ministério de Minas e Energia",
    "Alexandre Silveira",
    "Política"
+  ]
+ },
+ {
+  "id": "212340_israel",
+  "data": "2026-12-02T21:23:59-03:00",
+  "titulo": "Ventania derruba eucalipto sobre fios no Duquesa 2, em Santa Luzia, e Bombeiros fazem a remoção",
+  "linha_fina": "Árvore caiu sobre a fiação da Rua Orquídea e teria derrubado um poste; ainda não há confirmação de falta de energia.",
+  "categoria": "santa-luzia",
+  "texto": "<p>O Corpo de Bombeiros foi acionado na noite desta quarta-feira (2) para remover uma árvore de eucalipto que caiu na Rua Orquídea, no bairro Duquesa 2, em Santa Luzia, na Grande BH. A queda aconteceu depois da ventania que atingiu a cidade.</p><p>Segundo informações apuradas pelo Portal ONE News, a árvore caiu sobre a fiação elétrica e teria derrubado um poste. Até a publicação desta matéria, não havia confirmação se o bairro ficou sem energia.</p><p>Equipes dos Bombeiros estavam no local fazendo a remoção do eucalipto. Imagens feitas pela reportagem mostram a viatura e os militares trabalhando na via.</p><p>A Defesa Civil de Belo Horizonte mantém alerta para chuvas intensas, com raios e rajadas de vento de até 50 km/h, válido até as 8h desta quinta-feira (3).</p><p>A orientação é evitar a área durante o trabalho das equipes e nunca se aproximar de fios caídos. Em caso de cabos rompidos ou falta de energia, o morador deve ligar para a Cemig, pelo 116, ou para a Defesa Civil, pelo 199. Em situações de risco, o Corpo de Bombeiros atende pelo 193.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/212340_israel.jpg",
+  "credito_foto": "Portal Luziense",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Duquesa",
+   "Corpo de Bombeiros",
+   "Chuva",
+   "Cemig"
   ]
  }
 ]
