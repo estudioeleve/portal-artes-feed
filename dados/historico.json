@@ -95324,5 +95324,33 @@
   "fonte": "ge.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "especial_incendio_pm_parte1",
+  "data": "2026-12-03",
+  "hora": "19:30",
+  "media_id": "18479533558142908",
+  "titulo": "Câmera de policial mostra PM combatendo incêndio em supermercado de BH",
+  "titulo_orig": "",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "MATÉRIA ESPECIAL",
+  "fonte": "Câmera corporal PMMG",
+  "link": "",
+  "arte": "dados/reels/especial-2026-12-03-incendio-supermercado-pm-parte1.mp4"
+ },
+ {
+  "id": "especial_incendio_pm_parte2",
+  "data": "2026-12-03",
+  "hora": "19:30",
+  "media_id": "18103577570535409",
+  "titulo": "PM isola a área e retira pessoas durante incêndio em supermercado de BH",
+  "titulo_orig": "",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "MATÉRIA ESPECIAL",
+  "fonte": "Câmera corporal PMMG",
+  "link": "",
+  "arte": "dados/reels/especial-2026-12-03-incendio-supermercado-pm-parte2.mp4"
  }
 ]
