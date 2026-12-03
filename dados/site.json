@@ -1,23 +1,5 @@
 [
  {
-  "id": "181706_84",
-  "data": "2026-11-30T18:20:19-03:00",
-  "titulo": "Roma pede informações sobre Kauã Pascini, lateral do Atlético com multa de 50 milhões de euros",
-  "linha_fina": "Clube italiano monitora o lateral-esquerdo para janeiro, mas ainda não fez proposta; contrato com o Galo vai até 2030",
-  "categoria": "atletico",
-  "texto": "<p>O lateral-esquerdo Kauã Pascini, do Atlético, entrou no radar da Roma, da Itália, para a janela de transferências de janeiro. Segundo o portal Terra, o clube italiano procurou o estafe do jogador para entender a situação dele, e o nome foi aprovado pelo técnico Gian Piero Gasperini.</p><p>Ainda não há proposta oficial. De acordo com a reportagem, o atleta não é prioridade da Roma, que busca reforços prontos para jogar de imediato, e a pouca rodagem entre os profissionais pode esfriar o interesse. A direção italiana pretende contratar pelo menos dois jogadores na próxima janela.</p><p>Revelado na base do Flamengo e contratado pelo Atlético em 2022, Pascini foi incorporado ao elenco principal nesta temporada e soma 19 jogos e um gol. O contrato com o Galo foi renovado até dezembro de 2030, com multa rescisória de 50 milhões de euros, cerca de R$ 303 milhões.</p><p>A diretoria alvinegra já sabe do interesse europeu, mas ainda não definiu um valor para negociar os direitos econômicos do lateral. O clube aguarda um contato formal dos interessados antes de se posicionar.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-11-30/181706_84.jpg",
-  "credito_foto": "Pedro Souza/Atlético",
-  "fonte": "Terra",
-  "resumos": "",
-  "tags": [
-   "Atlético",
-   "Kauã Pascini",
-   "Roma",
-   "Mercado da bola"
-  ]
- },
- {
   "id": "181709_40",
   "data": "2026-11-30T18:20:19-03:00",
   "titulo": "Governo de Minas corrige relatório e reduz em R$ 3,1 bilhões a dívida do estado após divergência sobre precatórios",
@@ -7507,6 +7489,25 @@
    "CNDL",
    "SPC Brasil",
    "Varejo"
+  ]
+ },
+ {
+  "id": "211713_86",
+  "data": "2026-12-02T21:17:26-03:00",
+  "titulo": "Lula escolhe Rui Costa para o Ministério de Minas e Energia; futuro de Alexandre Silveira ainda está indefinido",
+  "linha_fina": "Senador eleito pela Bahia e ex-ministro da Casa Civil vai comandar pasta ligada aos minerais críticos e à transição energética.",
+  "categoria": "politica",
+  "texto": "<p>O presidente Luiz Inácio Lula da Silva decidiu que o senador eleito Rui Costa (PT-BA) será o novo ministro de Minas e Energia, segundo informações publicadas nesta quarta-feira (2). A pasta é considerada uma das mais estratégicas do governo federal, por estar ligada à agenda dos minerais críticos e da transição energética.</p><p>Ex-governador da Bahia, Rui Costa foi ministro da Casa Civil no atual mandato de Lula e deixou o cargo para disputar o Senado. Mesmo eleito senador, ele deve voltar a ocupar uma função de comando no Executivo.</p><p>A importância do ministério cresceu com o interesse de países como Estados Unidos e China pelos minerais críticos, como as terras raras, usados na fabricação de eletrônicos, equipamentos de energia e tecnologias de ponta. O tema interessa diretamente a Minas Gerais, estado com grandes reservas minerais e projetos ligados ao lítio no Vale do Jequitinhonha.</p><p>O atual ministro, o mineiro Alexandre Silveira (PSD), ainda não teve o futuro anunciado. Aliados do presidente afirmam que ele mantém a confiança de Lula e deve ser acomodado em outra função no governo. Silveira vinha enfrentando desgaste político, inclusive com o presidente do Senado, Davi Alcolumbre (União Brasil-AP), por divergências sobre indicações para agências reguladoras.</p><p>A troca em Minas e Energia faz parte do redesenho da equipe ministerial para o próximo período do governo, que também deve ter mudanças na Casa Civil.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/211713_86.jpg",
+  "credito_foto": "Reprodução/Jornal do Brasil",
+  "fonte": "Jornal do Brasil",
+  "resumos": "",
+  "tags": [
+   "Rui Costa",
+   "Lula",
+   "Ministério de Minas e Energia",
+   "Alexandre Silveira",
+   "Política"
   ]
  }
 ]
