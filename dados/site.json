@@ -1,24 +1,5 @@
 [
  {
-  "id": "151107_84",
-  "data": "2026-12-01T15:14:10-03:00",
-  "titulo": "Polícia Civil prende suspeitos de sequestrar empresário em falsa blitz em Santa Luzia",
-  "linha_fina": "Operação Vale das Sombras cumpriu mandados em BH, Santa Luzia, Contagem e Taquaraçu de Minas; vítima ficou cerca de 40 horas em cativeiro em 2025",
-  "categoria": "santa-luzia",
-  "texto": "<p>A Polícia Civil de Minas Gerais prendeu nesta terça-feira (1º) suspeitos de participação no sequestro de um empresário do ramo de transportes ocorrido em abril de 2025 em Santa Luzia, na Região Metropolitana de Belo Horizonte. Segundo a investigação, o grupo montou uma blitz falsa, com integrantes se passando por policiais, para render a vítima e exigir R$ 3 milhões da família como resgate.</p><p>A ação, batizada de Operação Vale das Sombras, foi conduzida pela Delegacia Especializada Antissequestro, ligada ao Departamento Estadual de Operações Especiais (Deoesp). Foram cumpridos cinco mandados de prisão temporária e seis de busca e apreensão em Belo Horizonte, Santa Luzia, Contagem e Taquaraçu de Minas. Quatro pessoas foram presas nesta terça, e o suposto mentor do crime, que já estava preso, também foi alvo de mandado.</p><p>De acordo com o delegado Murillo Ribeiro, o empresário foi monitorado antes do crime e levado para um cativeiro em um subsolo, onde permaneceu por cerca de 40 horas. A polícia afirma que a vítima e os familiares sofreram tortura psicológica, com ameaças de morte caso o valor não fosse pago. Com o avanço rápido das buscas, os criminosos abandonaram o local e libertaram o homem às margens da BR-381, sem receber o resgate.</p><p>\"Eles são muito organizados, planejaram esse crime anteriormente, fizeram levantamentos da vítima, usaram equipamentos de comunicação mais restrita\", disse o delegado. Para a polícia, houve divisão de tarefas entre mandante, logística, comunicação e guarda do cativeiro, e por isso os suspeitos também serão indiciados por organização criminosa, além de extorsão mediante sequestro.</p><p>Na casa do suposto mentor, conhecido como \"Bebê\", a mulher dele foi presa por suspeita de envolvimento. Os policiais apreenderam um veículo blindado, drones, rádios comunicadores, celulares, câmeras e equipamentos de filmagem. Segundo a Polícia Civil, o material indica que o grupo poderia estar planejando um novo sequestro.</p><p>Os presos têm passagens por crimes como roubo e tráfico de drogas. A prisão temporária é de 30 dias e pode ser prorrogada ou convertida em preventiva. Os suspeitos ficam à disposição da Justiça.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/151107_84.jpg",
-  "credito_foto": "Foto: Divulgação/PCMG",
-  "fonte": "O Tempo e Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Santa Luzia",
-   "Polícia Civil",
-   "Sequestro",
-   "Taquaraçu de Minas",
-   "Segurança"
-  ]
- },
- {
   "id": "151114_61",
   "data": "2026-12-01T15:14:10-03:00",
   "titulo": "Poste cai e deixa fios no chão na Rua Serrano, no bairro Itatiaia, na Pampulha",
@@ -7492,6 +7473,25 @@
    "Gastronomia",
    "Empreendedorismo",
    "Comércio"
+  ]
+ },
+ {
+  "id": "182800_israel",
+  "data": "2026-12-03T18:29:14-03:00",
+  "titulo": "Comandante dos Bombeiros detalha combate ao incêndio no Assaí da área hospitalar de BH",
+  "linha_fina": "Coronel Amanda Cristina Miranda diz que fogo teria começado na academia; 38 bombeiros e 13 viaturas atuam no local, com temperaturas acima de 550 graus",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A coronel Amanda Cristina Miranda, do Corpo de Bombeiros Militar de Minas Gerais, comandante da operação de combate ao incêndio no Assaí Atacadista da área hospitalar de Belo Horizonte, deu detalhes nesta quinta-feira (3) sobre o trabalho das equipes desde a chegada ao local. O fogo começou no início da tarde e destruiu praticamente todo o atacadista e também uma academia que funciona no mesmo prédio.</p>\n<p>Segundo a comandante, os relatos iniciais indicam que o incêndio teria começado dentro da academia e depois passou para o supermercado. A causa ainda não foi confirmada.</p>\n<p>No momento da entrevista, 38 bombeiros e 13 viaturas estavam no local, incluindo uma auto escada usada no combate pelo alto. Drones com câmera térmica ajudavam a localizar os pontos de calor. Havia três linhas de combate ativas e uma linha preventiva instalada perto das duas centrais de gás (GLP) do prédio, que os bombeiros tentam preservar.</p>\n<p>A coronel afirmou que ainda existe risco estrutural: parte do telhado entrou em colapso, e a câmera térmica registrava temperaturas acima de 550 graus em alguns pontos, principalmente onde a plataforma da auto escada atuava.</p>\n<p>Sobre as vítimas, a comandante explicou que houve uma primeira informação sobre possíveis pessoas no local, mas contagens feitas pelos funcionários do supermercado e da academia descartaram essa possibilidade. As vítimas registradas até então inalaram fumaça e procuraram atendimento por conta própria. O setor de inteligência e os militares da corporação fazem o levantamento para identificar quem foi atendido.</p>\n<p>O incêndio provocou interdições no trânsito da região hospitalar e mobilizou a atenção de quem passava pela área ao longo de toda a tarde. Os bombeiros seguem no local, focados no combate e no rescaldo.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/182800_israel.jpg",
+  "credito_foto": "Reprodução de vídeo/Portal ONE News",
+  "fonte": "Portal ONE News, com informações do Corpo de Bombeiros Militar de Minas Gerais",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Assaí",
+   "Incêndio",
+   "Corpo de Bombeiros",
+   "Área Hospitalar"
   ]
  }
 ]
