@@ -1,24 +1,5 @@
 [
  {
-  "id": "091017_35",
-  "data": "2026-12-01T09:13:33-03:00",
-  "titulo": "Grupo goiano e construtora mineira vão reformar o Edifício Credireal e apostam na volta do comércio ao Centro de BH",
-  "linha_fina": "Prédio de 1948 vai receber a CasaCor Minas em 2027 e deve virar empreendimento misto, com moradias e lojas.",
-  "categoria": "comercio",
-  "texto": "<p>O Grupo Mauá, de Goiás, se uniu à mineira BBM Construções para criar a GROOVE Evolução Urbana, empresa que pretende recuperar prédios abandonados e valorizar áreas centrais de Belo Horizonte. O primeiro projeto é a reforma do histórico Edifício Credireal, no coração da capital.</p>\n<p>Construído a partir de projeto de 1948 do escritório Alfredo Carneiro Santiago & Cia., o edifício foi sede do Banco de Crédito Real de Minas Gerais, instituição fundada em Juiz de Fora em 1889. O prédio tem 15 andares e cerca de 15,7 mil metros quadrados, com saguão revestido em mármore, ornamentos em estilo Art Déco e painéis que retratam atividades econômicas da história mineira. Esses detalhes, segundo a empresa, serão preservados.</p>\n<p>O plano é transformar o imóvel em um empreendimento misto, com apartamentos e espaços comerciais, para atrair moradores e lojas de volta ao Centro. A nova empresa junta a força financeira do grupo goiano, que tem mais de 30 anos no mercado imobiliário, com a experiência da BBM em recuperação de edifícios.</p>\n<p>Antes mesmo das grandes obras, o Credireal vai receber a 32ª edição da CasaCor Minas, marcada para 10 de agosto a 26 de setembro de 2027. A mostra de arquitetura e decoração costuma atrair milhares de visitantes.</p>\n<p>Para quem tem comércio no Centro de BH, o movimento é visto como uma chance de aumentar o fluxo de pessoas na região, que há anos convive com imóveis vazios e lojas fechadas. Projetos de retrofit, que reaproveitam prédios antigos para novos usos, têm sido apontados como um caminho para trazer de volta moradores e consumidores às áreas centrais das grandes cidades.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/091017_35.jpg",
-  "credito_foto": "Reprodução/bra1",
-  "fonte": "bra1",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Centro de BH",
-   "Edifício Credireal",
-   "CasaCor Minas",
-   "Comércio"
-  ]
- },
- {
   "id": "091050_51",
   "data": "2026-12-01T09:13:34-03:00",
   "titulo": "Bon Jovi é confirmado no The Town 2027 e fará show único no Brasil em 5 de setembro, em São Paulo",
@@ -7503,6 +7484,26 @@
    "Saúde",
    "Conselho Municipal de Saúde",
    "Espaço Acolher"
+  ]
+ },
+ {
+  "id": "122838_israel",
+  "data": "2026-12-03T12:29:03-03:00",
+  "titulo": "Santa Luzia faz mutirão de vacina contra a Covid neste sábado em duas UBS e com o Vacimóvel",
+  "linha_fina": "Vacinação neste sábado (5) é para quem tem a partir de 6 meses, com reforço para grupos prioritários, nas UBS Caribe e São Geraldo e em dois pontos do Vacimóvel.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A Prefeitura de Santa Luzia, por meio da Secretaria Municipal de Saúde, realiza neste sábado (5) uma ação de intensificação da vacinação contra a Covid-19. O objetivo é ampliar o acesso à imunização e garantir mais proteção à população num momento em que os casos da doença voltam a crescer na Grande BH.</p><p>A vacina é oferecida para pessoas a partir de 6 meses de idade, com dose de reforço para os grupos prioritários.</p><p>Duas Unidades Básicas de Saúde vão funcionar das 8h às 13h: a UBS Caribe, na Rua Pará de Minas, 2333, no bairro São Benedito, e a UBS São Geraldo, na Avenida Raul Teixeira da Costa Sobrinho, 741, na região de Camelos.</p><p>Além das unidades, o Vacimóvel vai circular com equipes de saúde fazendo bloqueio vacinal em dois pontos. Das 8h às 10h, a unidade móvel fica na Praça Bom Destino, perto da BR-381 e das ruas dos Jequitibás e das Cabiúnas. Das 11h às 13h, o atendimento é em Pinhões, na Praça Nana Bahia, entre a Rua Manuel Félix Homem e a Rua Heli Alencar da Silveira.</p><p>A Secretaria de Saúde reforça que a vacinação é a principal forma de prevenir casos graves da doença e pede que os moradores aproveitem o sábado para colocar a caderneta em dia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/122838_israel.jpg",
+  "credito_foto": "Foto: Divulgação/Prefeitura de Santa Luzia",
+  "fonte": "Prefeitura de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Covid-19",
+   "Vacinação",
+   "Secretaria Municipal de Saúde",
+   "Vacimóvel",
+   "Saúde"
   ]
  }
 ]
