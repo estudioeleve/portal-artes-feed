@@ -94008,5 +94008,19 @@
   "fonte": "R7",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_13728",
+  "data": "2026-12-03",
+  "hora": "10:39",
+  "media_id": "17917319055287496",
+  "titulo": "Denúncia do leitor 13728",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:13728",
+  "arte": ""
  }
 ]
