@@ -1,23 +1,5 @@
 [
  {
-  "id": "071106_20",
-  "data": "2026-12-01T07:13:55-03:00",
-  "titulo": "Fome, frio e ratos: família de jogadora brasileira presa na Rússia relata condições da prisão",
-  "linha_fina": "Letícia Villar, estrela do futebol de areia, cumpre pena de 5 anos e 2 meses por 6 gramas de haxixe; mãe diz temer pela vida da filha",
-  "categoria": "mundo",
-  "texto": "<p>A família da jogadora brasileira de futebol de areia Letícia Villar, de 33 anos, relata que ela enfrenta fome, frio e ratos na cela da prisão onde cumpre pena na Rússia. Lelê, como é conhecida, foi uma das melhores atletas da modalidade no mundo e está presa desde julho de 2025.</p><p>Ela foi detida na fronteira entre a Estônia e a Rússia com seis gramas de haxixe, droga derivada da maconha, e acabou condenada a cinco anos e dois meses de prisão por contrabando e posse ilegal de drogas. Em 27 de agosto, foi transferida para a colônia penal feminina IK-2, em Yavas, na República da Mordóvia, a cerca de 500 quilômetros de Moscou, unidade com histórico de denúncias de violência.</p><p>Desde a transferência, Letícia conseguiu mandar só duas cartas curtas à família. Em uma delas, escreveu: \"A fome, o frio, os pés roxos, o corpo todo doendo, a ansiedade, a falta de ar\". Ela também relata ameaças e preconceito por ser brasileira e lésbica, além de jornadas de trabalho que podem chegar a 16 horas por dia, inclusive na confecção de uniformes para soldados russos.</p><p>A mãe, Joelma Villar, diz temer pela vida da filha. \"Ela reconheceu o erro, ela sabe que errou, mas não é justo ela pagar um preço tão alto\", afirmou. Segundo a família, a atleta acorda às 4h para treinar no banheiro da unidade e tentar manter o corpo e a cabeça.</p><p>Em 5 de novembro, Letícia escreveu uma carta ao presidente Lula pedindo ajuda. O advogado dela diz ter recebido de um diplomata russo a informação sobre uma possível troca de brasileiros presos na Rússia pelo espião russo Sergei Cherkasov, detido no Brasil, o que não foi confirmado pelo governo russo.</p><p>Em nota, o Itamaraty informou que a Embaixada do Brasil em Moscou acompanha o caso desde o início e presta assistência consular à jogadora e à família.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/071106_20.jpg",
-  "credito_foto": "Reprodução/g1",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Rússia",
-   "Letícia Villar",
-   "Itamaraty",
-   "Futebol de Areia"
-  ]
- },
- {
   "id": "071126_16",
   "data": "2026-12-01T07:13:56-03:00",
   "titulo": "Cruzeiro x Inter: torcida colorada entra pelo Mineirinho; veja portões e horários do jogo no Mineirão",
@@ -7499,6 +7481,25 @@
    "Bairro das Indústrias",
    "Dengue",
    "PBH"
+  ]
+ },
+ {
+  "id": "111500_israel",
+  "data": "2026-12-03T11:15:17-03:00",
+  "titulo": "Paulo Cabeção é indicado ao Grande Colar do Mérito Legislativo, maior honraria da Câmara de BH",
+  "linha_fina": "Vereador luziense foi indicado por Tileléu e divide a lista de homenageados com Jair Bolsonaro e Jorge Messias; entrega será em 9 de dezembro.",
+  "categoria": "santa-luzia",
+  "texto": "<p>O vereador de Santa Luzia Paulo Cabeção foi indicado para receber o Grande Colar do Mérito Legislativo, a principal honraria concedida pela Câmara Municipal de Belo Horizonte. A indicação partiu do vereador da capital mineira Tileléu e coloca o parlamentar luziense entre os nomes que serão homenageados pelo Legislativo de BH neste fim de ano.</p>\n<p>A cerimônia de entrega da condecoração está marcada para o dia 9 de dezembro de 2026, no plenário da Câmara Municipal de Belo Horizonte.</p>\n<p>O Grande Colar do Mérito Legislativo é a mais alta distinção da Câmara da capital. A honraria é destinada a personalidades que, na avaliação dos vereadores que fazem as indicações, se destacaram por sua atuação e por serviços prestados à sociedade. Por isso, receber o colar é considerado um reconhecimento de peso no meio político mineiro.</p>\n<p>Paulo Cabeção divide a lista de homenageados com personalidades da política nacional. Entre elas estão o ex-presidente Jair Bolsonaro, indicado pelo vereador Vile Santos (PL), e Jorge Messias, indicado pelo vereador Pedro Rousseff (PT). A presença de um vereador de Santa Luzia ao lado desses nomes dá projeção ao parlamentar luziense e à própria cidade fora dos limites do município.</p>\n<p>A informação foi divulgada pelo portal O Fator nesta quarta-feira (2). A publicação não detalha os motivos que levaram Tileléu a indicar o parlamentar luziense para receber a homenagem.</p>\n<p>A entrega das condecorações acontece em sessão solene no dia 9, quando os homenageados devem receber o colar no plenário da Câmara de Belo Horizonte. O Portal Luziense vai acompanhar a cerimônia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/111500_israel.jpg",
+  "credito_foto": "Portal Política",
+  "fonte": "O Fator",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Paulo Cabeção",
+   "Câmara de Belo Horizonte",
+   "Grande Colar do Mérito Legislativo",
+   "Política"
   ]
  }
 ]
