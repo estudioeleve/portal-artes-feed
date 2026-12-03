@@ -2357,6 +2357,7 @@ function po_yt_enviar( $req ) {
 	$tok = po_yt_token();
 	if ( is_wp_error( $tok ) ) return $tok;
 	require_once ABSPATH . 'wp-admin/includes/file.php';
+	$url = preg_replace( '#^https://cdn\.jsdelivr\.net/gh/([^/]+/[^@/]+)@([^/]+)/#', 'https://raw.githubusercontent.com/$1/$2/', $url ); /* jsDelivr recusa arquivo > 20 MB (Forbidden) */
 	$arq = download_url( $url, 300 );
 	if ( is_wp_error( $arq ) ) return $arq;
 	$tam = filesize( $arq );
@@ -2505,7 +2506,7 @@ add_action( 'rest_api_init', function () {
 		if ( ! is_array( $itens ) ) return new WP_Error( 'tt', 'Mande itens', array( 'status' => 400 ) );
 		$f = (array) get_option( 'po_tiktok_fila', array() );
 		$frente = array();
-		foreach ( $itens as $i ) { if ( ! empty( $i['url'] ) && ! empty( $i['legenda'] ) ) $frente[] = array( 'url' => esc_url_raw( $i['url'] ), 'legenda' => sanitize_textarea_field( $i['legenda'] ) ); }
+		foreach ( $itens as $i ) { if ( empty( $i['legenda'] ) && ! empty( $i['titulo'] ) ) $i['legenda'] = $i['titulo']; if ( ! empty( $i['url'] ) && ! empty( $i['legenda'] ) ) $frente[] = array( 'url' => esc_url_raw( $i['url'] ), 'legenda' => sanitize_textarea_field( $i['legenda'] ) ); }
 		$f = $req->get_param( 'frente' ) ? array_merge( $frente, $f ) : array_merge( $f, $frente );
 		update_option( 'po_tiktok_fila', $f, false );
 		return array( 'ok' => true, 'na_fila' => count( $f ) );
@@ -2548,6 +2549,7 @@ function po_tt_enviar( $req ) {
 	$sem_coment = (bool) $req->get_param( 'sem_comentario' ); $sem_duet = (bool) $req->get_param( 'sem_duet' ); $sem_stitch = (bool) $req->get_param( 'sem_stitch' );
 	$marca = (bool) $req->get_param( 'conteudo_marca' ); $propria = (bool) $req->get_param( 'marca_propria' );
 	require_once ABSPATH . 'wp-admin/includes/file.php';
+	$url = preg_replace( '#^https://cdn\.jsdelivr\.net/gh/([^/]+/[^@/]+)@([^/]+)/#', 'https://raw.githubusercontent.com/$1/$2/', $url ); /* jsDelivr recusa arquivo > 20 MB (Forbidden) */
 	$arq = download_url( $url, 300 );
 	if ( is_wp_error( $arq ) ) return $arq;
 	$tam = filesize( $arq );
