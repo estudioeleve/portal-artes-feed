@@ -1,24 +1,5 @@
 [
  {
-  "id": "081101_9",
-  "data": "2026-12-01T08:15:16-03:00",
-  "titulo": "Dirceu Lopes, filho de Pedro Leopoldo, relembra os 60 anos dos 6 a 2 do Cruzeiro sobre o Santos de Pelé",
-  "linha_fina": "Ídolo cruzeirense diz que a Taça Brasil de 1966 transformou o clube e elogia o trabalho de Artur Jorge.",
-  "categoria": "pedro-leopoldo",
-  "texto": "<p>Natural de Pedro Leopoldo, na Grande BH, o ídolo cruzeirense Dirceu Lopes relembrou os 60 anos de uma das vitórias mais marcantes da história do Cruzeiro: os 6 a 2 sobre o Santos de Pelé, no primeiro jogo da final da Taça Brasil de 1966, no Mineirão.</p>\n<p>O resultado abriu caminho para o primeiro título nacional da Raposa, confirmado com nova vitória, por 3 a 2, no jogo de volta, disputado no Pacaembu, em São Paulo.</p>\n<p>Em entrevista ao O Tempo Sports, o ex-camisa 10, conhecido como \"Príncipe\", destacou o peso daquela conquista para o clube e para o futebol mineiro. \"De um time praticamente desconhecido, aquele título transformou o Cruzeiro nos maiores clubes do mundo\", afirmou.</p>\n<p>Dirceu também comentou a temporada de 2026 e elogiou o trabalho do técnico Artur Jorge. Para ele, o Cruzeiro tem condições de brigar por títulos na próxima temporada.</p>\n<p>Considerado um dos maiores jogadores da história do Cruzeiro, Dirceu Lopes é motivo de orgulho para Pedro Leopoldo, cidade onde nasceu e onde segue sendo lembrado como um dos grandes nomes do esporte da região.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/081101_9.jpg",
-  "credito_foto": "Bruno Daniel/O Tempo Sports",
-  "fonte": "O Tempo Sports",
-  "resumos": "",
-  "tags": [
-   "Pedro Leopoldo",
-   "Cruzeiro",
-   "Dirceu Lopes",
-   "Taça Brasil 1966",
-   "Esporte"
-  ]
- },
- {
   "id": "081104_60",
   "data": "2026-12-01T08:15:16-03:00",
   "titulo": "Kim Jong-un chega a Pequim de trem blindado para a primeira visita de Estado de um líder norte-coreano à China em 44 anos",
@@ -7498,6 +7479,26 @@
    "Shopping Del Rey",
    "Natal",
    "Cultura"
+  ]
+ },
+ {
+  "id": "114857_ade",
+  "data": "2026-12-03T11:49:42-03:00",
+  "titulo": "TSE libera Avante na federação com PRD e Solidariedade, e grupo pode superar cláusula de barreira",
+  "linha_fina": "Liminar de Estela Aranha soma os votos dos três partidos: a federação sai de 1,86% para 3,46% dos votos válidos para a Câmara.",
+  "categoria": "politica",
+  "texto": "<p>A ministra Estela Aranha, do Tribunal Superior Eleitoral (TSE), autorizou nesta quarta-feira (2), em caráter liminar, a entrada do Avante na federação formada por PRD e Solidariedade, batizada de Renovação Solidária, para efeito da análise da cláusula de barreira.</p><p>O julgamento definitivo sobre o ingresso do Avante na federação está suspenso por um pedido de vista do ministro André Mendonça. Antes da interrupção, Estela Aranha, que é a relatora do caso, já havia votado a favor da inclusão. Como relatora, ela pode decidir sobre pedidos de urgência.</p><p>A medida cautelar foi pedida pela federação na terça-feira (1º). Os partidos argumentaram que a demora no julgamento poderia comprometer a soma dos votos das três legendas e o acesso aos recursos públicos, como o fundo partidário. Segundo PRD e Solidariedade, se a mudança só fosse aprovada depois do início da próxima legislatura, em 1º de fevereiro de 2027, os resultados eleitorais dos três partidos poderiam deixar de ser considerados em conjunto pelos próximos quatro anos.</p><p>Os números explicam a pressa. Sozinhos, PRD e Solidariedade somam 1,86% dos votos válidos para a Câmara dos Deputados, abaixo do mínimo exigido pela cláusula de desempenho. Com o Avante, o percentual sobe para 3,46%, e a federação também passa a cumprir a exigência de votação mínima em pelo menos 10 estados.</p><p>Na decisão, a ministra afirmou que, se a alteração for aprovada, os efeitos valem para a legislatura de 2027 a 2031, mas ressaltou que o cumprimento efetivo da cláusula só será verificado pela Justiça Eleitoral no momento da distribuição dos recursos e benefícios partidários.</p><p>A cláusula de barreira também já mexe com a política mineira. A deputada estadual reeleita Carol Caran conseguiu na Justiça Eleitoral uma liminar para deixar o Avante antes mesmo da diplomação. A juíza Cláudia Helena Batista, relatora do caso, considerou “fato notório” que o Avante não alcançou a cláusula de desempenho sozinho, o que permite a desfiliação.</p><p>O Avante é presidido por Luis Tibé e teve o psiquiatra e escritor Augusto Cury como candidato à Presidência da República nas eleições deste ano.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/114857_ade.jpg",
+  "credito_foto": "Divulgação",
+  "fonte": "O Fator",
+  "resumos": "",
+  "tags": [
+   "TSE",
+   "Avante",
+   "PRD",
+   "Solidariedade",
+   "Cláusula de Barreira",
+   "Política"
   ]
  }
 ]
