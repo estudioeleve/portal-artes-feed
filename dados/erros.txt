@@ -986,3 +986,4 @@
 2026-12-03 08:17 081310_27 (franquias): painel 'too many actions' (2 links); publicado pelo Windsor COM collaborators=@portallcomercio
 2026-12-03 08:40 081303_30 (PBH ônibus): painel bloqueado (too many actions); publicado pelo Windsor COM collaborators=@portallpolitica
 2026-12-03 10:39 OC-2026-13728: Reels publicado pelo painel COM collab @portaluziense (media 17917319055287496). Envio ao YouTube (youtube-fila) e TikTok (tiktok-enviar) bloqueado pelo controle de permissões da sessão: não enviado; link raw: commit 7bbfa1d, dados/reels/den-13728.mp4
+2026-12-03 11:16 111500_israel (pedido do Israel, Paulo Cabeção): painel 'too many actions' (2 links); publicado pelo Windsor COM collaborators=@portaluziense, media 18138024965495200
