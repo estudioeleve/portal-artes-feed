@@ -1,24 +1,5 @@
 [
  {
-  "id": "151507_41",
-  "data": "2026-12-01T15:16:17-03:00",
-  "titulo": "Natal da Mineiridade tem cantatas, cortejos e oficinas gratuitas na Praça da Liberdade e no Mercado Central",
-  "linha_fina": "Programação da Cemig vai até janeiro de 2027 e reúne corais e bandas de várias cidades mineiras, inclusive da Grande BH",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Belo Horizonte recebe até janeiro de 2027 a programação do Natal da Mineiridade, com apresentações musicais, cantatas, cortejos e oficinas gratuitas. As atividades estão espalhadas pela Praça da Liberdade, pelo Mercado Central e pela sede da Cemig, na Avenida Barbacena, na região Centro-Sul.</p><p>Na Praça da Liberdade, o Coreto Musical recebe atrações até 20 de dezembro, com corais, bandas, apresentações temáticas e cortejos com o Papai Noel. O público também pode participar de oficinas de confecção de enfeites natalinos, sem custo.</p><p>A agenda reúne grupos de diferentes cidades mineiras. Nesta sexta-feira (4), a partir das 19h, se apresentam o Coral Divino Som e o Coral Capim Branco. No sábado (5), é a vez da Cantata Coral Mil Vozes. No domingo (6), a partir das 18h30, tem o Show do Noel e as Fadinhas e a cantata do Coral Vozes de Cristo, da Paróquia de São Sebastião, de Várzea, em Lagoa Santa.</p><p>A programação foi divulgada pela Cemig e é aberta a todos os públicos. Todas as atividades são gratuitas. A Praça da Liberdade também está com decoração especial e iluminação de Natal, que costuma atrair famílias para fotos no fim da tarde e à noite.</p><p>Quem pretende ir deve consultar a programação completa de cada dia e chegar com antecedência, já que os fins de semana de dezembro costumam ter grande movimento na região.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/151507_41.jpg",
-  "credito_foto": "Foto: Reprodução/@peagadrone e @belohorizontecity",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Natal",
-   "Praça da Liberdade",
-   "Cemig",
-   "Cultura"
-  ]
- },
- {
   "id": "151512_76",
   "data": "2026-12-01T15:16:17-03:00",
   "titulo": "Sesc lança catálogo com histórias de benzedeiras de BH, Contagem e Juatuba",
@@ -7489,6 +7470,26 @@
    "Matheus Pereira",
    "Bola de Prata",
    "Brasileirão"
+  ]
+ },
+ {
+  "id": "191538_95",
+  "data": "2026-12-03T19:15:48-03:00",
+  "titulo": "Cafu e Cerezo se despedem de Palhinha, campeão da Libertadores pelo Cruzeiro, em velório em Marília",
+  "linha_fina": "\"Um cara ímpar\", disse o capitão do Penta; ex-jogador mineiro morreu aos 58 anos em acidente de carro na SP-333.",
+  "categoria": "cruzeiro",
+  "texto": "<p>Os ex-jogadores Cafu e Toninho Cerezo estiveram nesta quinta-feira (3) no velório de Palhinha, em Marília, no interior de São Paulo, para uma última homenagem ao ex-meia-atacante. Mineiro de Carangola, Palhinha foi ídolo do São Paulo e campeão da Libertadores de 1997 pelo Cruzeiro.</p><p>Jorge Ferreira da Silva morreu na quarta-feira (2), aos 58 anos, em um acidente de carro na Rodovia Dona Leonor Mendes de Barros (SP-333), em Guarantã. Ele dirigia uma BMW X5 que, por motivos ainda desconhecidos, capotou e bateu em um poste no canteiro lateral, na altura do quilômetro 279. Palhinha ficou preso às ferragens e não resistiu. Não havia passageiros no carro.</p><p>Campeões mundiais e da Libertadores ao lado dele no São Paulo, Cafu e Cerezo falaram rapidamente com a imprensa na saída. O capitão do Penta chamou o amigo de \"um cara ímpar\" e lembrou o jeito alegre do ex-companheiro: \"O Brasil e o mundo não perderam só um jogador de futebol. Perderam um homem, um cara guerreiro, sempre disponível a ajudar todo mundo\".</p><p>Cafu contou que conviveu com Palhinha por mais de seis anos, na Seleção Brasileira e no São Paulo, e disse que fica a lembrança da alegria de viver e dos gols marcados por onde passou. Cerezo foi breve: \"Pessoa boa demais. Eu já não entendo mais nada\".</p><p>No momento do acidente, Palhinha voltava de Franca, onde tinha participado de um evento no dia anterior, para Marília, cidade onde morava.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/191538_95.jpg",
+  "credito_foto": "Foto: Reprodução/TV TEM",
+  "fonte": "ge",
+  "resumos": "",
+  "tags": [
+   "Palhinha",
+   "Cruzeiro",
+   "São Paulo",
+   "Cafu",
+   "Toninho Cerezo",
+   "Luto"
   ]
  }
 ]
