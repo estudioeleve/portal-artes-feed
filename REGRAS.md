@@ -253,6 +253,7 @@
   - O fundo desfocado com o vídeo no meio **só** quando o vídeo for horizontal/quadrado ou quando ele pedir (foi o caso de Jacobina, `videos/2026-11-14/1830_jacobina_viralizou.mp4`).
   - Item que o Israel manda e que a trava barraria por tema parecido (fato novo): marque `"pedido_israel": true` no lote (só o link igual barra).
   - 10/11/2026 12h: laudo do caso Beatriz Vitória (Jaboticatubas, "enterrada viva") já saiu no Instagram e no site a pedido dele. **Não repetir** se aparecer em outro veículo.
+  - 03/12/2026 ~15h45: programação de Natal "Laços de Natal Matozinhos" (Prefeitura de Matozinhos): Acender das Luzes sáb 5/12 19h; Trem Natalino da VLI sex 11/12 19h, Praça da Estação; Especial de Natal sáb 12/12 19h, Praça Bom Jesus (2 cards mandados por ele; id `154500_israel`): site + carrossel ONE de 2 artes, etiqueta MATOZINHOS. **Não repetir** (só fato novo: cobertura dos eventos).
 
 ## 🎯 PONTO PRINCIPAL SEMPRE NO CENTRO DA ARTE (Israel, 07/11/2026 10h54, bronca: "Quantas vezes eu vou ter que pedir... o ponto principal centralizado?")
 - Saiu o post do Prospera MEI (09h35) com a pilha de moedas colada na borda esquerda e o resto da arte vazio. **Não pode mais.**
