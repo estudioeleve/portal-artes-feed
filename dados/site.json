@@ -1,24 +1,5 @@
 [
  {
-  "id": "120130_israel",
-  "data": "2026-12-01T12:09:47-03:00",
-  "titulo": "Rodrigo Reis pede recuo de canteiro na Rua Dom Pedro I, onde ônibus manobram 3 vezes na curva",
-  "linha_fina": "Vereador cobra do prefeito estudo técnico no Chácaras Del Rey para diminuir o passeio central e recuar o semáforo em via de acesso a BH.",
-  "categoria": "santa-luzia",
-  "texto": "<p>O vereador Rodrigo Reis pediu nesta terça-feira (1º/12), durante a 39ª reunião ordinária da Câmara Municipal de Santa Luzia, que a Prefeitura estude a redução do canteiro central da Rua Dom Pedro I, no bairro Chácaras Del Rey. Segundo ele, o trecho virou um ponto de transtorno para ônibus, caminhões e demais motoristas.</p>\n<p>De acordo com o vereador, veículos de grande porte não conseguem fazer a curva no local. \"Quando chega um ônibus ali, tem que manobrar duas, três vezes para fazer a conversão. Caminhões também. O GPS joga para ali e o motorista fica perdido\", relatou. A rua é uma via de acesso a Belo Horizonte e tem trânsito intenso, principalmente pela manhã e no fim do dia.</p>\n<p>A sugestão apresentada é que a equipe técnica da Prefeitura avalie a possibilidade de diminuir o passeio central e recuar o semáforo, abrindo mais espaço para as conversões. \"Eu tenho certeza que é um valor irrisório que vai ser investido, mas que vai trazer um grande resultado a todos os motoristas que por ali trafegam\", afirmou.</p>\n<p>Rodrigo Reis lembrou que já apresentou outras indicações para o mesmo ponto, como a reconstituição do passeio e a construção de uma rotatória, e que também vem cobrando melhorias na pavimentação e na manutenção da via. \"Eu venho aqui, em nome de todos os motoristas, usuários daquela via, pedir atenção, para que essa mensagem possa chegar ao prefeito\", disse.</p>\n<p>O vereador aproveitou para cobrar retorno do Executivo às indicações feitas pela Câmara. Ele contou que, na semana passada, perguntou ao prefeito e aos presentes se os pedidos dos vereadores ficam engavetados. \"A gente precisa de resposta. Quando a gente faz uma indicação aqui, é porque alguma coisa a gente vê na comunidade, as pessoas chegaram até a gente e foi feita a solicitação para que a gente possa interferir\", afirmou.</p>\n<p>O Portal ONE News deixa o espaço aberto para a Prefeitura de Santa Luzia informar se há estudo ou previsão de obra para o trecho.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/120130_israel.jpg",
-  "credito_foto": "Reprodução/YouTube Câmara Municipal de Santa Luzia",
-  "fonte": "Câmara Municipal de Santa Luzia",
-  "resumos": "",
-  "tags": [
-   "Santa Luzia",
-   "Câmara de Santa Luzia",
-   "Rodrigo Reis",
-   "Chácaras Del Rey",
-   "Trânsito"
-  ]
- },
- {
   "id": "121037_114",
   "data": "2026-12-01T12:14:53-03:00",
   "titulo": "Oito em cada dez consumidores de BH vão comprar presentes de Natal em lojas físicas, aponta CDL",
@@ -7495,6 +7476,25 @@
    "Câmara de Ribeirão das Neves",
    "Cota de Gênero",
    "Política"
+  ]
+ },
+ {
+  "id": "154500_israel",
+  "data": "2026-12-03T15:48:14-03:00",
+  "titulo": "Matozinhos divulga programação de Natal com luzes, trem natalino e chegada do Papai Noel",
+  "linha_fina": "Acendimento das luzes é no sábado (5); trem natalino da VLI chega no dia 11 e o Papai Noel desembarca na Praça Bom Jesus no dia 12, sempre às 19h.",
+  "categoria": "matozinhos",
+  "texto": "<p>A Prefeitura de Matozinhos, no Vetor Norte da Região Metropolitana de Belo Horizonte, divulgou a programação de Natal deste ano. Batizada de \"Laços de Natal Matozinhos\", com o tema \"O que nos une faz o Natal\", a agenda reúne três eventos em dezembro, todos a partir das 19h.</p>\n<p>A abertura será no sábado (5), com o Acender das Luzes. Nesse dia, a iluminação e a decoração natalina serão ligadas em diversos pontos da cidade.</p>\n<p>Na sexta-feira, 11 de dezembro, é a vez do Trem Natalino da VLI, na Praça da Estação. O trem decorado chega à Estação Ferroviária de Matozinhos trazendo o Papai Noel, uma das atrações mais esperadas pelas crianças da região.</p>\n<p>No dia seguinte, sábado, 12 de dezembro, a Praça Bom Jesus recebe o Especial de Natal, com nova chegada do Papai Noel e a abertura da casinha de Natal, montada para que moradores e visitantes façam fotos com a família.</p>\n<p>Segundo a Prefeitura, a programação foi pensada para toda a família, com música, luzes, apresentações e muita emoção. A organização é das secretarias municipais de Governo e de Cultura, Esporte, Turismo e Lazer.</p>\n<p>Programação de Natal em Matozinhos:</p>\n<p>• 5/12 (sábado), 19h – Acender das Luzes, em diversos pontos da cidade<br>• 11/12 (sexta), 19h – Trem Natalino da VLI, na Praça da Estação<br>• 12/12 (sábado), 19h – Especial de Natal, na Praça Bom Jesus</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/154500_israel.jpg",
+  "credito_foto": "Foto: Divulgação/Prefeitura de Matozinhos",
+  "fonte": "Prefeitura de Matozinhos",
+  "resumos": "",
+  "tags": [
+   "Matozinhos",
+   "Prefeitura de Matozinhos",
+   "Natal",
+   "VLI",
+   "Trem Natalino"
   ]
  }
 ]
