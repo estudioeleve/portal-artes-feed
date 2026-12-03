@@ -1,24 +1,5 @@
 [
  {
-  "id": "101159_28",
-  "data": "2026-12-01T10:14:44-03:00",
-  "titulo": "Seis são presos em Araguari após furto de vaca prenhe; grupo foi flagrado assando a carne em churrasqueira improvisada",
-  "linha_fina": "Polícia Civil achou restos do animal e um bezerro morto perto de uma mata, além de carne fresca em geladeira e carreta.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Seis pessoas, com idades entre 21 e 50 anos, foram presas em flagrante na zona rural de Araguari, no Triângulo Mineiro, depois de uma denúncia de furto de uma vaca. A ação foi da Polícia Civil de Minas Gerais nesta segunda-feira (30/11).</p>\n<p>Segundo a corporação, policiais da Delegacia Especializada de Repressão a Crimes Rurais encontraram, perto de uma mata, os restos da vaca e, ao lado, um bezerro morto, o que indica que o animal estava prenhe.</p>\n<p>Em uma propriedade rural da região, a equipe flagrou os suspeitos bebendo e comendo carne assada em uma churrasqueira improvisada. Em um canto do local havia um bezerro com poucos dias de vida.</p>\n<p>Na frente do galpão onde o grupo estava, os policiais viram um trator engatado a uma carreta. Dentro dela havia restos de pele e de carne. Em um alojamento próximo, uma geladeira guardava carne bovina fresca em um balde, em sacolas e direto nas prateleiras.</p>\n<p>Os seis foram autuados e levados para o sistema prisional. A Polícia Civil não divulgou os nomes dos suspeitos nem informou quem é o dono do animal.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/101159_28.jpg",
-  "credito_foto": "Divulgação/PCMG",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Araguari",
-   "Triângulo Mineiro",
-   "Polícia Civil",
-   "Crimes rurais",
-   "Segurança"
-  ]
- },
- {
   "id": "101235_289",
   "data": "2026-12-01T10:14:44-03:00",
   "titulo": "Juiz de Fora: barranco invade cozinha e comerciantes limpam ruas por conta própria no bairro Santa Luzia após temporal",
@@ -7496,6 +7477,25 @@
   "texto": "<p>Um incêndio de grandes proporções atinge, na tarde desta quinta-feira (3), a unidade do Assaí Atacadista da área hospitalar de Belo Horizonte. O fogo foi registrado em vídeo por um leitor do Portal ONE News, que enviou as imagens à redação.</p>\n<p>As imagens mostram uma grande coluna de fumaça preta subindo sobre a região, visível a distância, inclusive da avenida às margens do Ribeirão Arrudas.</p>\n<p>Até o momento, ainda não há informações oficiais sobre a causa do incêndio, sobre feridos ou sobre a extensão dos danos na loja.</p>\n<p>O Portal ONE News acompanha o caso de perto e procura o Corpo de Bombeiros e a rede Assaí para mais informações. Esta matéria será atualizada.</p>",
   "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/133000_israel.jpg",
   "credito_foto": "Foto: Reprodução/vídeo enviado por leitor",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Área Hospitalar",
+   "Assaí",
+   "Incêndio",
+   "Corpo de Bombeiros"
+  ]
+ },
+ {
+  "id": "134500_israel",
+  "data": "2026-12-03T13:55:04-03:00",
+  "titulo": "Bombeiros combatem incêndio no Assaí da área hospitalar de BH; novas imagens mostram desespero e destruição",
+  "linha_fina": "Vídeo enviado ao Portal mostra pessoas e funcionários do atacadista diante do fogo; ainda não há informação sobre vítimas nem se o incêndio está controlado.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>O Corpo de Bombeiros já está no local do incêndio que atinge, na tarde desta quinta-feira (3), a unidade do Assaí Atacadista da área hospitalar de Belo Horizonte. Novas imagens enviadas ao Portal ONE News mostram a dimensão do fogo e o desespero de pessoas e funcionários do atacadista.</p>\n<p>No vídeo, uma grande nuvem de fumaça cinza e preta cobre a região e pode ser vista entre os prédios do entorno. Em outro trecho, pessoas aparecem na área externa da loja olhando para o interior, onde é possível ver o clarão das chamas pelas vidraças.</p>\n<p>Até o momento, não há informações oficiais sobre vítimas, sobre a causa do incêndio nem se o fogo já foi controlado.</p>\n<p>As primeiras imagens do incêndio foram enviadas por um leitor do Portal mais cedo. O Portal ONE News segue acompanhando o caso e procura o Corpo de Bombeiros e a rede Assaí para mais informações. Esta matéria será atualizada.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/134500_israel.jpg",
+  "credito_foto": "Foto: Reprodução/vídeo enviado ao Portal ONE News",
   "fonte": "Portal ONE News",
   "resumos": "",
   "tags": [
