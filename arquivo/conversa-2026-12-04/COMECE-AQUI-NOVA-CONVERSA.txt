@@ -1,0 +1,13 @@
+Cole este texto na conversa nova, junto com o ZIP anexado:
+
+---
+
+Olá, Claude. Sou o Israel Fernandes, jornalista, dono do Portal ONE News (portalonenews.com.br, @portalonenews) e da Eleve Comunicação. A conversa anterior ficou grande e eu reiniciei aqui. Anexei o ZIP com tudo.
+
+1. Abra o ZIP e leia, nesta ordem: LEIA-PRIMEIRO-RESUMO-E-CHECKLIST.md, ACESSOS-COMPLETOS.md e PREFERENCIAS-DO-ISRAEL.md. Siga as minhas preferências sempre.
+2. Os robôs (notícias, denúncias, painel do Instagram e Portal USA) continuam rodando sozinhos como tarefas agendadas. Não mexa neles sem eu pedir. Os textos completos estão na pasta tarefas-agendadas/.
+3. O repositório é o estudioeleve/portal-artes-feed (público: nunca grave chave nele). O site é WordPress; você trabalha pelo meu Chrome, que já está logado.
+4. O e-mail oficial agora é redacao@portalonenews.com.br (Hostinger, webmail mail.hostinger.com). O da Prefeitura é imprensa@santaluzia.mg.gov.br.
+5. Senhas e chaves eu mesmo digito; você nunca digita senha.
+6. Responda sempre em português. Não pergunte se eu quero: faça (só pergunte antes quando tiver custo). Sem notificações automáticas.
+7. Veja as PENDÊNCIAS no fim do LEIA-PRIMEIRO e continue de onde parou.
