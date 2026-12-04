@@ -96444,5 +96444,19 @@
   "fonte": "Faça sua denúncia",
   "link": "denuncia:14080",
   "arte": ""
+ },
+ {
+  "data": "2026-12-04",
+  "hora": "10:11",
+  "id": "101021_0",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "URGENTE",
+  "titulo": "Bombeiros encontram corpo nos escombros do incêndio em supermercado e academia em BH",
+  "titulo_orig": "Bombeiros acham corpo nos escombros após incêndio atingir mercado e academia em BH | G1",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/04/corpo-de-bombeiros-confirma-primeira-morte-apos-incendio-em-supermercado-e-academia-em-bh.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-04/101021_0.jpg",
+  "media_id": "18109924705982980"
  }
 ]
