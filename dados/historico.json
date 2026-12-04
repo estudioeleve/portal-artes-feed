@@ -96668,5 +96668,33 @@
   "fonte": "Guia da Farmácia",
   "arte": "artes/2026-12-04/111143_10.jpg",
   "media_id": "17941572405125972"
+ },
+ {
+  "data": "2026-12-04",
+  "hora": "11:16",
+  "id": "111527_2",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "ENTRETENIMENTO",
+  "titulo": "Atriz Aline Fanju, de 47 anos, revela que está com mieloma múltiplo: \"Meu prognóstico é muito bom\"",
+  "titulo_orig": "Aos 47 anos, atriz da Globo revela diagnóstico de câncer: 'Descobri botando o narizinho para fora'",
+  "link": "https://www.correio24horas.com.br/em-alta/aos-47-anos-atriz-da-globo-revela-diagnostico-de-cancer-descobri-botando-o-narizinho-para-fora-1226",
+  "fonte": "Jornal Correio",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-04",
+  "hora": "11:16",
+  "id": "111555_79",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "PM recupera moto furtada escondida no mato e apreende submetralhadora artesanal em Nova Serrana",
+  "titulo_orig": "PM apreende submetralhadora e recupera moto em Nova Serrana",
+  "link": "https://portalgerais.com/pm-apreende-submetralhadora-e-recupera-moto-em-nova-serrana/",
+  "fonte": "Portal Gerais",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
