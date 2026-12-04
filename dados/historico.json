@@ -96052,5 +96052,19 @@
   "fonte": "Conexão 424",
   "arte": "artes/2026-12-04/061033_70.jpg",
   "media_id": "17925421470530119"
+ },
+ {
+  "data": "2026-12-04",
+  "hora": "06:52",
+  "id": "061049_23",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Marinheiro dado como morto no Titanic nunca embarcou, e número de vítimas pode cair para 1.495",
+  "titulo_orig": "Mistério envolvendo marinheiro pode mudar número de vítimas do Titanic | G1",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/04/como-misterio-envolvendo-marinheiro-pode-mudar-o-numero-oficial-de-vitimas-do-titanic.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-04/061049_23.jpg",
+  "media_id": "18499353247111816"
  }
 ]
