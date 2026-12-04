@@ -96136,5 +96136,19 @@
   "fonte": "GZH",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-04",
+  "hora": "08:15",
+  "id": "081129_9",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "SABARÁ",
+  "titulo": "Acidente com carros e caminhões fecha a BR-381 nos dois sentidos em Ravena, distrito de Sabará",
+  "titulo_orig": "BR-381: acidente com caminhão interdita dois sentidos na Grande BH",
+  "link": "https://www.em.com.br/gerais/2026/12/7549030-br-381-acidente-com-caminhao-interdita-dois-sentidos-na-grande-bh.html",
+  "fonte": "Estado de Minas",
+  "arte": "artes/2026-12-04/081129_9.jpg",
+  "media_id": "18149798800580205"
  }
 ]
