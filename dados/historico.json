@@ -95982,5 +95982,47 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-04",
+  "hora": "06:16",
+  "id": "061604_99",
+  "bloco": "brasil",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Flávio Bolsonaro critica Valdemar e diz que o PL não vai apoiar indicações de Lula ao STF",
+  "titulo_orig": "Flávio critica Valdemar e rejeita aproximação do PL com Lula",
+  "link": "https://www.poder360.com.br/poder-partidos-politicos/flavio-critica-valdemar-e-rejeita-aproximacao-do-pl-com-lula/",
+  "fonte": "Poder360",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-04",
+  "hora": "06:16",
+  "id": "061608_20",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Depois de passar na Câmara com folga, PL das big techs não tem data para ser votado no Senado",
+  "titulo_orig": "PL das big techs avança, mas votação no Senado neste ano é incerta | CNN Brasil",
+  "link": "https://www.cnnbrasil.com.br/politica/pl-das-big-techs-avanca-mas-votacao-no-senado-neste-ano-e-incerta/",
+  "fonte": "CNN Brasil",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-04",
+  "hora": "06:16",
+  "id": "061610_57",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "ENTRETENIMENTO",
+  "titulo": "Irlandesa CMAT estreia no Brasil no Primavera Sound e critica obsessão por números na música pop",
+  "titulo_orig": "Diva indie country vem ao Brasil e critica mania de números no pop: 'Não sei quantos streams eu tenho' | G1",
+  "link": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/04/diva-indie-country-vem-ao-brasil-e-critica-mania-de-numeros-no-pop-nao-sei-quantos-streams-eu-tenho.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
