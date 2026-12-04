@@ -1,23 +1,5 @@
 [
  {
-  "id": "081605_37",
-  "data": "2026-12-02T08:19:53-03:00",
-  "titulo": "Papa Leão XIV condena ataques \"racistas\" de colonos israelenses contra igrejas cristãs na Cisjordânia",
-  "linha_fina": "Pontífice pediu liberdade religiosa para os palestinos depois de incêndio em igreja e ataque a mosteiro do século 4.",
-  "categoria": "mundo",
-  "texto": "<p>O papa Leão XIV condenou nesta quarta-feira (2) o que chamou de ataques \"racistas\" e \"anticristãos\" cometidos por colonos israelenses contra igrejas cristãs palestinas na Cisjordânia ocupada. A declaração foi feita ao fim da audiência semanal com peregrinos, no Vaticano.</p><p>O pontífice disse sentir \"particular proximidade\" com as comunidades cristãs palestinas cujos locais de culto foram profanados nos últimos dias e pediu que os cristãos e todos os palestinos tenham a liberdade religiosa garantida, além do direito de viver em paz e com dignidade em sua terra.</p><p>Na terça-feira (1º), o secretário de Estado do Vaticano, cardeal Pietro Parolin, já havia condenado os ataques em entrevista à emissora italiana RAI. Ele classificou as ações como \"incompreensíveis\" e disse esperar que parem. Segundo Parolin, a hostilidade crescente ameaça a permanência dos cristãos na Terra Santa.</p><p>Na terça, militantes israelenses incendiaram a porta principal da Igreja Greco-Católica Melquita em Taybeh, a única vila totalmente cristã da Cisjordânia, e o carro de um padre. Outro grupo tentou incendiar um mosteiro ortodoxo fundado por volta do ano 330.</p><p>As Forças Armadas de Israel condenaram o ataque e informaram que procuram os responsáveis. A violência de colonos na Cisjordânia tem aumentado nos últimos anos, segundo autoridades e organizações internacionais.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/081605_37.jpg",
-  "credito_foto": "Foto: John Wessels/AFP",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Papa Leão XIV",
-   "Vaticano",
-   "Cisjordânia",
-   "Mundo"
-  ]
- },
- {
   "id": "081552_21",
   "data": "2026-12-02T08:19:53-03:00",
   "titulo": "Morre aos 93 anos o francês Alain Carpentier, pioneiro da cirurgia cardíaca e criador de coração artificial",
@@ -7503,6 +7485,25 @@
    "ALMG",
    "Concurso",
    "Secretaria de Estado de Saúde"
+  ]
+ },
+ {
+  "id": "121656_48",
+  "data": "2026-12-04T12:17:07-03:00",
+  "titulo": "Lula veta auxílio-moradia para pensionistas de policiais e bombeiros militares do DF",
+  "linha_fina": "Governo diz que a extensão, aprovada pelo Congresso em medida provisória, não tinha estimativa de impacto nas contas públicas.",
+  "categoria": "politica",
+  "texto": "<p>O presidente Luiz Inácio Lula da Silva (PT) vetou a extensão do auxílio-moradia aos pensionistas de policiais e bombeiros militares do Distrito Federal, aprovada pelo Congresso Nacional. O veto foi publicado nesta quinta-feira (3). Hoje, o benefício pode chegar a R$ 4.475,61 por mês.</p><p>A ampliação tinha sido incluída pelo senador Eduardo Gomes (PL-TO) no relatório de uma medida provisória que tratava de outros temas ligados a servidores federais, como indenizações pelo trabalho em regiões de fronteira. O texto aprovado passava a definir o auxílio como direito do militar na ativa, na inatividade e também do pensionista, com valores a serem regulamentados depois.</p><p>Na mensagem enviada ao Congresso, o governo apresentou três motivos para o veto: a falta de estimativa de impacto orçamentário e financeiro, a inclusão de um assunto estranho ao objetivo original da medida provisória e o desvio da finalidade do auxílio-moradia. A decisão foi recomendada pela Advocacia-Geral da União e pelos ministérios da Fazenda, do Planejamento e Orçamento e da Gestão.</p><p>\"A ampliação de despesa prevista no dispositivo não está acompanhada de estimativa de impacto orçamentário e financeiro\", diz o governo na justificativa. Embora façam parte das forças de segurança do DF, policiais e bombeiros militares da capital federal são pagos com recursos da União.</p><p>A tentativa de estender o benefício não é nova. Em dezembro de 2025, o senador Izalci Lucas (PL-DF) apresentou emenda com o mesmo objetivo. Durante a tramitação na Câmara, a deputada Erika Kokay (PT-DF) também defendeu a inclusão dos pensionistas, com o argumento de que o auxílio compõe a renda da família e que sua perda após a morte do militar reduz o orçamento doméstico.</p><p>O veto agora será analisado pelo Congresso, que pode mantê-lo ou derrubá-lo em sessão conjunta de deputados e senadores.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-04/121656_48.jpg",
+  "credito_foto": "Foto: Ton Molina/Agência Senado",
+  "fonte": "ICL Notícias / Diário Oficial da União",
+  "resumos": "",
+  "tags": [
+   "Lula",
+   "Congresso Nacional",
+   "Auxílio-Moradia",
+   "Distrito Federal",
+   "Política"
   ]
  }
 ]
