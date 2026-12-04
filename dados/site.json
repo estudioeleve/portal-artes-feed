@@ -1,23 +1,5 @@
 [
  {
-  "id": "231438_51",
-  "data": "2026-12-01T23:17:38-03:00",
-  "titulo": "Conselho do Atlético amplia mandato e Sérgio Coelho segue presidente da associação até o fim de 2027",
-  "linha_fina": "Reforma do estatuto passa mandatos de três para quatro anos e adia a eleição para dezembro de 2027; conselho também aprovou orçamento.",
-  "categoria": "atletico",
-  "texto": "<p>O Conselho Deliberativo do Atlético aprovou nesta terça-feira (1º/12), em reunião na Arena MRV, uma reforma do estatuto que amplia de três para quatro anos o mandato do presidente e do vice-presidente da associação.</p>\n<p>O texto inclui uma regra de transição que mantém a atual diretoria, formada por Sérgio Coelho e Márcio André de Brito, no cargo até o fim de 2027. Sem a mudança, o clube teria de fazer nova eleição ainda neste mês, ao fim do mandato 2024–2026. Agora, o próximo pleito será em dezembro de 2027, já valendo para quatro anos.</p>\n<p>A alteração também vale para os conselheiros eleitos, o presidente e o vice do Conselho Deliberativo e os integrantes dos conselhos Fiscal e de Ética e Disciplina.</p>\n<p>Na mesma reunião, os conselheiros aprovaram um empréstimo de até R$ 15 milhões para obras nos clubes Labareda e Vila Olímpica, com destaque para a construção da Arena das Vingadoras, e a proposta de orçamento da associação para 2027. Todos os itens foram aprovados pelos presentes.</p>\n<p>Dentro de campo, o Galo encerra a temporada nesta quarta-feira (2/12), às 19h30, contra o Bahia, em Salvador, pela 38ª rodada do Brasileirão. Para garantir vaga na pré-Libertadores, o time precisa vencer e torcer por um tropeço do Santos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/231438_51.jpg",
-  "credito_foto": "Foto: Paulo Henrique França/Atlético",
-  "fonte": "ge",
-  "resumos": "",
-  "tags": [
-   "Atlético",
-   "Sérgio Coelho",
-   "Arena MRV",
-   "Esporte"
-  ]
- },
- {
   "id": "231447_260",
   "data": "2026-12-01T23:17:38-03:00",
   "titulo": "Latam terá voo direto entre Guarulhos e Ipatinga a partir de setembro de 2027 e amplia rotas no Triângulo",
@@ -7513,6 +7495,25 @@
    "Assaí",
    "Corpo de Bombeiros",
    "Trânsito"
+  ]
+ },
+ {
+  "id": "091429_6",
+  "data": "2026-12-04T09:14:42-03:00",
+  "titulo": "Uemg passa de 20,9 mil para 23 mil alunos desde 2023, e Unimontes cria seis novos cursos de graduação",
+  "linha_fina": "Balanço do Governo de Minas cita nova sede da Uemg em Araguari, reformas em Poços de Caldas e Ubá e cursos como Inteligência Artificial na Unimontes.",
+  "categoria": "educacao",
+  "texto": "<p>A Universidade do Estado de Minas Gerais (Uemg) passou de 20.934 estudantes matriculados no primeiro semestre de 2023 para 23.021 no mesmo período de 2026. O dado faz parte do balanço do Governo de Minas sobre o ensino superior público estadual, divulgado pela Agência Minas.</p>\n<p>Criada em 1989, a Uemg tem atuação descentralizada e hoje está presente em 18 municípios. Em Araguari, no Triângulo Mineiro, a unidade ganhou sede própria em 2026. A universidade chegou à cidade em 2023, funcionando em parceria com a Escola Estadual Raul Soares, e hoje oferece o curso de Direito no período noturno.</p>\n<p>Segundo o governo, a Secretaria de Estado de Educação destinou cerca de R$ 750 mil, em maio de 2025, para a reforma da unidade de Poços de Caldas e aproximadamente R$ 7 milhões, em abril de 2026, para reestruturar a unidade de Ubá, atingida pelas fortes chuvas do início do ano.</p>\n<p>Na Universidade Estadual de Montes Claros (Unimontes), seis cursos de graduação foram criados entre 2023 e 2026: Psicologia, Farmácia, Cinema e Audiovisual, Inteligência Artificial, Engenharia Elétrica/Eletrônica e Arquitetura e Urbanismo. Os programas de pós-graduação stricto sensu passaram de 17 para 23.</p>\n<p>A Unimontes também desenvolve pesquisas com impacto regional, como o Projeto Ovitrack, do Laboratório de Inteligência Computacional Aplicada, tecnologia que usa inteligência artificial em ações de monitoramento.</p>\n<p>\"Investir nessas instituições significa ampliar as oportunidades de formação em diferentes regiões do estado\", afirmou a assessora-chefe de Ensino Superior da Secretaria de Educação, Leandra Martins. O balanço é parte da prestação de contas do governo sobre o período de 2023 a 2026.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-04/091429_6.jpg",
+  "credito_foto": "Uemg/Divulgação",
+  "fonte": "Agência Minas",
+  "resumos": "",
+  "tags": [
+   "Uemg",
+   "Unimontes",
+   "Ensino Superior",
+   "Educação",
+   "Minas Gerais"
   ]
  }
 ]
