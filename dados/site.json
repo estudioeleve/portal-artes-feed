@@ -1,23 +1,5 @@
 [
  {
-  "id": "231447_260",
-  "data": "2026-12-01T23:17:38-03:00",
-  "titulo": "Latam terá voo direto entre Guarulhos e Ipatinga a partir de setembro de 2027 e amplia rotas no Triângulo",
-  "linha_fina": "Serão sete voos semanais para o Vale do Aço; Uberaba e Uberlândia também ganham mais frequências.",
-  "categoria": "minas-gerais",
-  "texto": "<p>A Latam Brasil vai criar uma rota direta entre o Aeroporto de Guarulhos (SP) e Ipatinga, no Vale do Aço, e aumentar a frequência de voos para Uberaba e Uberlândia, no Triângulo Mineiro. O anúncio foi divulgado pelo Governo de Minas.</p>\n<p>A ligação com Ipatinga terá sete voos semanais, com início previsto para 1º de setembro de 2027. A rota deve facilitar o acesso ao Vale do Aço, região de forte presença industrial, e conectar os passageiros locais aos destinos nacionais e internacionais que partem de Guarulhos.</p>\n<p>As rotas entre Guarulhos e as cidades do Triângulo também terão mais frequências, o que deve favorecer o turismo e as viagens de negócios.</p>\n<p>Segundo o governo estadual, a expansão é resultado de articulação da Secretaria de Estado de Desenvolvimento Econômico (Sede-MG) e da Invest Minas. \"A conectividade aérea é um ativo estratégico para a competitividade de Minas Gerais\", afirmou a secretária Mila Corrêa da Costa.</p>\n<p>As novas operações fazem parte da segunda fase de expansão da Latam com aviões Embraer E195-E2, com capacidade para 136 passageiros. O plano da companhia prevê a incorporação de 24 aeronaves desse modelo.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-01/231447_260.jpg",
-  "credito_foto": "Foto: Divulgação/Latam",
-  "fonte": "Agência Minas",
-  "resumos": "",
-  "tags": [
-   "Latam",
-   "Ipatinga",
-   "Aviação",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "231559_210",
   "data": "2026-12-01T23:17:38-03:00",
   "titulo": "Bombeiros resgatam jiboia a cinco metros de altura em árvore dentro de escola em Lagoa Formosa",
@@ -7514,6 +7496,25 @@
    "Ensino Superior",
    "Educação",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "101021_0",
+  "data": "2026-12-04T10:11:20-03:00",
+  "titulo": "Bombeiros encontram corpo nos escombros do incêndio em supermercado e academia em BH",
+  "linha_fina": "É a primeira morte confirmada após o fogo que atingiu o Assaí e uma academia no Santa Efigênia, na área hospitalar; buscas continuam.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>O Corpo de Bombeiros encontrou, na manhã desta sexta-feira (4), um corpo nos escombros do complexo atingido pelo incêndio que destruiu um supermercado da rede Assaí e uma academia no bairro Santa Efigênia, na área hospitalar de Belo Horizonte. É a primeira morte confirmada desde o início do fogo, na tarde de quinta-feira (3).</p>\n<p>Segundo a corporação, o corpo estava dentro do estabelecimento. Até a última atualização, não havia informações sobre a identidade da vítima nem sobre as circunstâncias da morte. Em entrevista coletiva, os bombeiros informaram que as equipes seguem com buscas e varreduras no local.</p>\n<p>A causa do incêndio ainda não foi esclarecida. De acordo com testemunhas, as chamas teriam começado na academia, uma unidade da Smart Fit que funciona no mesmo complexo do supermercado. Em nota, o Assaí afirmou que, segundo informações preliminares, o fogo começou na área de lojistas e que o estabelecimento foi evacuado imediatamente. A empresa disse que acompanha a ocorrência junto às autoridades. A Smart Fit declarou que colabora com as investigações para esclarecer as causas.</p>\n<p>Sobre a documentação de segurança, os bombeiros informaram que o Auto de Vistoria (AVCB) do supermercado é válido até 2028. A documentação da academia estava em processo de regularização. O AVCB atesta se o imóvel cumpre as normas de segurança contra incêndio e pânico.</p>\n<p>O incêndio teve reflexos em toda a região. Ambulatórios do Hospital das Clínicas da UFMG foram evacuados por causa da fumaça, e cerca de mil pessoas precisaram ser remanejadas para outras áreas do complexo hospitalar. Segundo o hospital, o prédio principal, onde ficam as internações, não foi atingido. O expediente do Departamento Estadual de Combate à Corrupção e a Fraudes (Deccof), da Polícia Civil, também foi suspenso temporariamente.</p>\n<p>No trânsito, a Avenida Francisco Sales, entre a Rua Conselheiro Rocha e a Avenida Bernardo Monteiro, e o Viaduto Francisco Sales foram interditados no sentido da área hospitalar. O fogo foi controlado por volta das 18h30 de quinta, mas a fumaça permaneceu durante a noite.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-04/101021_0.jpg",
+  "credito_foto": "CBMMG/Divulgação",
+  "fonte": "g1 Minas",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Santa Efigênia",
+   "Assaí",
+   "Incêndio",
+   "Corpo de Bombeiros"
   ]
  }
 ]
