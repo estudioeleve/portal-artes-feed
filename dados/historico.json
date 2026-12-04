@@ -96416,5 +96416,33 @@
   "fonte": "www.agenciaminas.mg.gov.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_14120",
+  "data": "2026-12-04",
+  "hora": "09:52",
+  "media_id": "18242177014316075",
+  "titulo": "Denúncia do leitor 14120",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:14120",
+  "arte": ""
+ },
+ {
+  "id": "denuncia_14080",
+  "data": "2026-12-04",
+  "hora": "09:52",
+  "media_id": "18083762903384034",
+  "titulo": "Denúncia do leitor 14080",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:14080",
+  "arte": ""
  }
 ]
