@@ -2678,6 +2678,7 @@ function po_auto_palavras_padrao() {
 add_action( 'phpmailer_init', function ( $m ) {
 	$senha = (string) get_option( 'po_smtp_senha', '' );
 	if ( '' === $senha ) return;
+	if ( ! get_option( 'po_smtp_ok' ) && empty( $GLOBALS['po_smtp_testando'] ) ) return; // só usa depois de um teste certo
 	$m->isSMTP();
 	$m->Host       = 'smtp.hostinger.com';
 	$m->Port       = 465;
@@ -2721,7 +2722,7 @@ function po_auto_e_prefeitura( $id ) {
 function po_auto_enviar( $id ) {
 	$id = (int) $id;
 	if ( ! $id || 'po_denuncia' !== get_post_type( $id ) ) return;
-	if ( ! get_option( 'po_auto_ligado' ) || '' === (string) get_option( 'po_smtp_senha', '' ) ) return;
+	if ( ! get_option( 'po_auto_ligado' ) || ! get_option( 'po_smtp_ok' ) ) return;
 	if ( get_post_meta( $id, 'dc_posic_auto', true ) ) return;
 	$apr = get_post_meta( $id, 'dc_aprovada', true );
 	if ( ! $apr || (string) $apr < (string) get_option( 'po_auto_desde', '9999' ) ) return; // nada de antes de ligar
@@ -2772,7 +2773,7 @@ function po_auto_pagina() {
 	$msg = '';
 	if ( isset( $_POST['po_auto_nonce'] ) && wp_verify_nonce( $_POST['po_auto_nonce'], 'po_auto' ) ) {
 		$s = (string) wp_unslash( $_POST['po_smtp_senha'] ?? '' );
-		if ( '' !== $s ) { update_option( 'po_smtp_senha', $s, false ); $msg .= 'Senha salva. '; }
+		if ( '' !== $s ) { update_option( 'po_smtp_senha', trim( $s ), false ); update_option( 'po_smtp_ok', 0, false ); $msg .= 'Senha salva. '; }
 		$lig = ! empty( $_POST['po_auto_ligado'] );
 		if ( $lig && ! get_option( 'po_auto_ligado' ) ) update_option( 'po_auto_desde', current_time( 'mysql' ), false );
 		update_option( 'po_auto_ligado', $lig ? 1 : 0, false );
@@ -2781,7 +2782,10 @@ function po_auto_pagina() {
 		$msg .= 'Configurações salvas.';
 		if ( ! empty( $_POST['po_teste'] ) ) {
 			delete_option( 'po_smtp_ultimo_erro' );
+			$GLOBALS['po_smtp_testando'] = true;
 			$ok = wp_mail( PO_SMTP_USER, 'Teste do e-mail automático · Portal ONE News', '<p>Se você recebeu este e-mail, o site está enviando pela caixa redacao@portalonenews.com.br. ✅</p>', array( 'Content-Type: text/html; charset=UTF-8' ) );
+			$GLOBALS['po_smtp_testando'] = false;
+			update_option( 'po_smtp_ok', $ok ? 1 : 0, false );
 			$msg .= $ok ? ' ✅ E-mail de teste ENVIADO para redacao@ — a senha está certa.' : ' ❌ O teste NÃO saiu: ' . esc_html( get_option( 'po_smtp_ultimo_erro', 'senha errada?' ) );
 		}
 	}
@@ -2798,7 +2802,7 @@ function po_auto_pagina() {
 				<tr><th>E-mail</th><td><b><?php echo esc_html( PO_SMTP_USER ); ?></b> <span style="color:#646970">(Hostinger)</span></td></tr>
 				<tr><th><label for="po_smtp_senha">Senha do e-mail</label></th><td>
 					<input type="password" id="po_smtp_senha" name="po_smtp_senha" class="regular-text" autocomplete="new-password" placeholder="<?php echo $tem ? '•••••••• (já salva — deixe em branco para manter)' : 'digite a senha da caixa redacao@'; ?>">
-					<p class="description"><?php echo $tem ? '<b style="color:#1e7e34">✅ Senha salva.</b>' : '<b style="color:#b32d2e">Ainda sem senha.</b>'; ?> É a mesma senha que você usa no webmail da Hostinger.</p>
+					<p class="description"><?php echo ! $tem ? '<b style="color:#b32d2e">Ainda sem senha.</b>' : ( get_option( 'po_smtp_ok' ) ? '<b style="color:#1e7e34">✅ Senha salva e testada: funcionando.</b>' : '<b style="color:#b32d2e">❌ Senha salva, mas a Hostinger recusou. Digite de novo.</b>' ); ?> É a mesma senha que você usa no webmail da Hostinger.</p>
 				</td></tr>
 			</table>
 			<h2>2. Pedido de posicionamento automático para a Prefeitura</h2>
