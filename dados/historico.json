@@ -99384,5 +99384,47 @@
   "fonte": "Tecle Mídia",
   "arte": "artes/2026-12-05/161431_68.jpg",
   "media_id": "17919814563495139"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "17:16",
+  "id": "171305_61",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "POLÍCIA",
+  "titulo": "PM prende 'Gagau', apontado como integrante do Comando Vermelho, no Aglomerado da Serra, em BH",
+  "titulo_orig": "PM prende 'Gagau', membro do Comando Vermelho, no Aglomerado da Serra, em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/pm-prende-gagau-membro-do-comando-vermelho-no-aglomerado-da-serra-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-05/171305_61.jpg",
+  "media_id": "18053390756819776"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "17:16",
+  "id": "171310_6",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "SAÚDE",
+  "titulo": "Pirapora confirma caso de mpox em paciente que esteve em Belo Horizonte nos últimos 15 dias",
+  "titulo_orig": "Prefeitura de Pirapora confirma caso de Mpox  | G1",
+  "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/05/prefeitura-de-pirapora-confirma-caso-de-mpox-em-paciente-que-esteve-em-belo-horizonte.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-05/171310_6.jpg",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "17:16",
+  "id": "171350_108",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Emissão de alvarás de funcionamento em BH fica fora do ar nesta terça (8) para manutenção",
+  "titulo_orig": "Sistema de emissão alvarás de BH ficará indisponível nesta terça-feira (8) para receber melhorias",
+  "link": "https://prefeitura.pbh.gov.br/noticias/sistema-de-emissao-alvaras-de-bh-ficara-indisponivel-nesta-terca-feira-8-para-receber",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-05/171350_108.jpg",
+  "media_id": "SITE"
  }
 ]
