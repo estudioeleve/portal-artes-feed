@@ -98334,5 +98334,19 @@
   "fonte": "g1.globo.com",
   "arte": "artes/2026-12-05/081215_20.jpg",
   "media_id": "18020535578751017"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "09:14",
+  "id": "091045_4",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Ônibus que ia de Niterói para São João del-Rei capota na BR-040 em Juiz de Fora e deixa 4 mortos",
+  "titulo_orig": "Acidente fatal na BR-040, em Juiz de Fora: vítimas foram arremessadas para fora do ônibus | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/acidente-fatal-na-br-040-em-juiz-de-fora-vitimas-foram-arremessadas-para-fora-do-onibus/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-05/091045_4.jpg",
+  "media_id": "17991498965878153"
  }
 ]
