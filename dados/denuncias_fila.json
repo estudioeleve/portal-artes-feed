@@ -41,5 +41,44 @@
   "duracao": 42.5,
   "quadro": "fotos/denuncias/14438_quadro.jpg",
   "acao": "create_video_post"
+ },
+ {
+  "id": 14359,
+  "protocolo": "OC-2026-14359",
+  "instagram_formato": "reels",
+  "midia_tipo": "video",
+  "relato": "A MAIS DE 40 ANOS MORADORES DA RUA IBIRAPUERA.,ESPERANDO UMA SOLUÇÃO. POPULAÇÃO PEDE UM SOCORRO..JA PASSOU VARIOS PREFEITO NADA FEZ.",
+  "anonima": false,
+  "nome": "Fabricio Bom Pastor",
+  "cidade": null,
+  "bairro": null,
+  "moldura": "Portal Luziense",
+  "titulo": "Fiscal do povo mostra Rua Ibirapuera, no São Cosme, à espera de solução há mais de 40 anos",
+  "data": null,
+  "extra": {
+   "editoria": "Enviado pelo leitor · São Cosme",
+   "tipo": "materia",
+   "tipo_nome": "Matéria enviada",
+   "cabecalho": "📩 ENVIADO PELO LEITOR",
+   "assinatura": "Enviada por Fabricio Bom Pastor",
+   "local": "Rua ,IBIRAPUERA.SAO COSME",
+   "posicionamento": "",
+   "foto_url": "",
+   "fotos_url": [],
+   "videos_url": [
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/20261203_100035.mp4",
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/20261203_102834.mp4"
+   ],
+   "arte_feed_print": "",
+   "capa_site": "https://portalonenews.com.br/wp-content/uploads/denuncias/oc-2026-14359-1796476285-site.png",
+   "materia_url": "https://portalonenews.com.br/santa-luzia/fiscal-do-povo-mostra-rua-ibirapuera-no-sao-cosme-a-espera-de-solucao-ha-mais-de-40-anos/",
+   "instagram": "pendente",
+   "texto_jornalistico": ""
+  },
+  "videos": 2,
+  "arquivo": "videos/2026-12-05/denuncia_14359.mp4",
+  "duracao": 124.8,
+  "quadro": "fotos/denuncias/14359_quadro.jpg",
+  "acao": "create_video_post"
  }
 ]
