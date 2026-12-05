@@ -1,23 +1,5 @@
 [
  {
-  "id": "131205_61",
-  "data": "2026-12-02T13:14:00-03:00",
-  "titulo": "BH é a segunda grande metrópole que mais abriu empresas no país em 12 meses: foram 92,9 mil",
-  "linha_fina": "Capital mineira teve 38,5 novas empresas por mil habitantes e só ficou atrás de São Paulo entre as cidades com mais de 2 milhões de moradores",
-  "categoria": "comercio",
-  "texto": "<p>Belo Horizonte ficou em segundo lugar entre as cidades brasileiras com mais de 2 milhões de habitantes que mais abriram empresas nos últimos 12 meses. Foram 92.914 novos negócios no período, o equivalente a 38,5 empresas por mil habitantes, segundo levantamento do Portal Brasil Responde divulgado pela Prefeitura de Belo Horizonte.</p>\n<p>A capital mineira fica atrás apenas de São Paulo, que registrou 493.124 empresas abertas no mesmo período, ou 41,4 por mil habitantes. Na proporção pela população, BH aparece à frente de Brasília (32,6 por mil habitantes), Fortaleza (27,9) e Rio de Janeiro (26,7).</p>\n<p>O secretário municipal de Desenvolvimento Econômico e Trabalho, Adriano Faria, atribui o resultado à localização da cidade e à integração entre setor produtivo, indústria, tecnologia e universidades. Segundo ele, a posição geográfica facilita o escoamento da produção, e a presença das instituições de ensino ajuda na qualificação da mão de obra.</p>\n<p>O mesmo levantamento coloca Belo Horizonte no pódio do Índice de Desenvolvimento Humano Municipal (IDHM) entre as grandes metrópoles. Com índice de 0,810, a capital fica atrás de Brasília (0,824) e à frente de São Paulo (0,805), Rio de Janeiro (0,799) e Salvador (0,759). O IDHM reúne dados de renda, educação e expectativa de vida.</p>\n<p>Para quem pensa em abrir o próprio negócio, o número mostra um ambiente movimentado, mas também mais concorrência. Antes de formalizar a empresa, o empreendedor pode buscar orientação gratuita no Sebrae Minas e nos pontos de atendimento ao MEI, que ajudam a escolher o tipo de empresa, entender os impostos e planejar o capital de giro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/131205_61.jpg",
-  "credito_foto": "Foto: Prefeitura de Belo Horizonte/Divulgação",
-  "fonte": "Prefeitura de Belo Horizonte",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Empreendedorismo",
-   "Comércio",
-   "Economia"
-  ]
- },
- {
   "id": "131209_47",
   "data": "2026-12-02T13:14:00-03:00",
   "titulo": "Minas deve bater recorde na produção de grãos e colher 19,6 milhões de toneladas na safra 2026/2027",
@@ -7493,6 +7475,25 @@
    "Futebol amador",
    "Várzea",
    "Belo Horizonte"
+  ]
+ },
+ {
+  "id": "220100_israel",
+  "data": "2026-12-04T22:02:21-03:00",
+  "titulo": "Bigodinho reúne vereadores e promete regularizar pagamento dos médicos na próxima semana",
+  "linha_fina": "Encontro ocorre em meio a atrasos com médicos e terceirizados; prefeito também falou do leilão de imóveis públicos e de financiamento com a Caixa.",
+  "categoria": "santa-luzia",
+  "texto": "<p>O prefeito de Santa Luzia, Paulo Bigodinho, se reuniu na tarde desta sexta-feira (4) com vereadores da cidade. A foto do encontro foi divulgada pelo próprio prefeito nas redes sociais. Na publicação, ele agradeceu nominalmente a presença de 13 parlamentares: André Leite, Fernando de Ariston, Suzane, Reginaldo do Gás, Tupa, Bruno Figueiredo, Bruno Negão, Nandinho, Banana, Dú do Salão, Gedeon, Paulo Pretão e Paulo Cabeção. A Câmara tem 21 vereadores.</p>\n<p>A reunião gera expectativa porque acontece num dos momentos mais críticos da administração. Médicos que prestam serviço ao município estão sem receber. Funcionários de empresas terceirizadas relatam que não receberam a 1ª parcela do 13º salário nem o vale-alimentação, e há trabalhadores colocados em aviso prévio, o que aumenta o temor de demissões em massa. A cidade também enfrentou falhas na coleta de lixo nos últimos dias. Os atrasos já vinham sendo cobrados por vereadores na tribuna da Câmara nas últimas semanas.</p>\n<p>Segundo o texto publicado pelo prefeito, o objetivo do encontro foi conversar sobre \"os desafios que temos enfrentado no município e as medidas que estamos tomando para manter os serviços e abrir espaço para novos investimentos\".</p>\n<p>Entre os temas, Bigodinho citou o projeto de lei que está na Câmara para votação e prevê o leilão de imóveis públicos. De acordo com ele, a proposta é atrair empresas e gerar mais empregos na cidade. O prefeito também falou de um financiamento com a Caixa Econômica Federal, que, segundo ele, será destinado a investimentos no município. Os valores e os imóveis envolvidos não foram detalhados na publicação.</p>\n<p>O prefeito afirmou ainda que a nova empresa de limpeza urbana, vencedora da licitação, começa a trabalhar na próxima semana. Ele também disse ter reafirmado o compromisso de regularizar, na próxima semana, todas as pendências com as empresas que prestam serviços médicos ao município.</p>\n<p>\"Prefeitura e Câmara têm responsabilidades diferentes, mas compartilham o compromisso de cuidar de Santa Luzia e dar respostas à nossa população\", escreveu.</p>\n<p>A publicação não trata da situação dos terceirizados com 13º e vale-alimentação atrasados nem dos funcionários em aviso prévio. O Portal ONE News vai acompanhar se os pagamentos prometidos para a próxima semana serão feitos, o início da nova empresa de limpeza e a votação do projeto de leilão de imóveis na Câmara.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-04/220100_israel.jpg",
+  "credito_foto": "Reprodução/Instagram Paulo Bigodinho",
+  "fonte": "Redes sociais do prefeito Paulo Bigodinho",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Paulo Bigodinho",
+   "Câmara de Santa Luzia",
+   "Saúde",
+   "Limpeza Urbana"
   ]
  }
 ]
