@@ -1004,3 +1004,4 @@
 2026-12-05 13:08 130500_israel (Ford Ka Conjunto Cristina): TikTok recusou - spam_risk_too_many_pending_share (rascunhos pendentes no app). YouTube entrou na fila.
 2026-12-05 14:09 140700_israel (Bella/Cacau Show): TikTok recusou (spam_risk_too_many_pending_share, rascunhos pendentes); YouTube na fila; Reels saiu na 2ª tentativa (1ª pelo jsDelivr deu ERROR).
 2026-12-05 19:57 195700_israel (carrossel Estaçãozinha, pedido do Israel): painel deu ERRO HTTP 502 duas vezes; publicado pelo Windsor COM collaborators=@portaluziense
+2026-12-05 19:57 195700_israel (carrossel Estaçãozinha, pedido do Israel): painel deu ERRO HTTP 502 duas vezes; publicado pelo Windsor COM collaborators=@portaluziense
