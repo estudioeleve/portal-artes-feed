@@ -1,23 +1,5 @@
 [
  {
-  "id": "201326_221",
-  "data": "2026-12-02T20:16:08-03:00",
-  "titulo": "Natal 2026 deve ter mais pedidos e compras mais baratas nos marketplaces; veja o que o lojista pode fazer",
-  "linha_fina": "Analista projeta tíquete médio entre R$ 240 e R$ 270; Black Friday antecipou compras de maior valor.",
-  "categoria": "comercio",
-  "texto": "<p>O Natal de 2026 deve trazer mais pedidos para as lojas virtuais e marketplaces do Brasil, mas com o consumidor gastando menos em cada compra. A projeção é do analista de marketplaces Thiago Trincas, CEO da Seconds Tecnologia, que estima um valor médio por pedido entre R$ 240 e R$ 270.</p><p>Segundo ele, o movimento é explicado pela mudança no comportamento de consumo, pela concorrência maior entre as plataformas, com a chegada das varejistas asiáticas, e pela antecipação das compras em datas como o 11.11 e a Black Friday, que concentraram parte dos presentes de maior valor.</p><p>Na prática, dezembro tende a ter mais vendas de menor valor, o que pode aumentar o número de transações sem o mesmo crescimento no faturamento. Por isso, o especialista recomenda atenção ao planejamento de estoque e às margens.</p><p>O prazo de entrega também deve pesar na decisão do cliente. Perto das festas, o consumidor olha não só o preço, mas a garantia de receber antes do Natal. Para o pequeno lojista, isso significa deixar claro o prazo de entrega, oferecer retirada na loja quando possível e reforçar a logística nas últimas semanas do ano.</p><p>Para quem vende também na loja física, a dica é aproveitar o movimento do 13º salário com kits, presentes de valor menor e atendimento rápido, já que o cliente tende a comprar mais itens com tíquete mais baixo.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/201326_221.jpg",
-  "credito_foto": "Reprodução/All Connected",
-  "fonte": "All Connected",
-  "resumos": "",
-  "tags": [
-   "Natal",
-   "Comércio",
-   "Comércio Eletrônico",
-   "Varejo"
-  ]
- },
- {
   "id": "201402_19",
   "data": "2026-12-02T20:16:08-03:00",
   "titulo": "Projeto do governo de Minas que tira status de 12 reservas biológicas trava na ALMG após reação da oposição",
@@ -7488,6 +7470,26 @@
    "Fiol",
    "Ferrovia",
    "Bahia"
+  ]
+ },
+ {
+  "id": "111106_4",
+  "data": "2026-12-05T11:14:13-03:00",
+  "titulo": "Viaduto Francisco Sales é liberado após quase 48 horas fechado por incêndio na região hospitalar",
+  "linha_fina": "Trânsito voltou a fluir na manhã deste sábado (5); BHTrans avisa que o trecho pode ser fechado de novo, por pouco tempo, para retirar uma placa metálica.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>O trânsito no viaduto Francisco Sales, na região Centro-Sul de Belo Horizonte, foi liberado na manhã deste sábado (5), depois de quase 48 horas de interdição por causa do incêndio que atingiu um complexo comercial na região hospitalar da capital na quinta-feira (3). Com a liberação, a cidade não tem mais pontos de bloqueio ligados à ocorrência.</p>\n<p>Segundo agentes da BHTrans que estavam no local, o trecho ainda pode ser fechado novamente a qualquer momento para a retirada de uma placa metálica que corre risco de cair do prédio atingido. Se isso acontecer, a interdição deve ser rápida. Os motoristas que passam pela região devem ficar atentos à sinalização e às orientações dos agentes.</p>\n<p>O fogo começou em uma unidade da academia Smart Fit e se espalhou para uma loja do Assaí Atacadista na avenida Francisco Sales, no bairro Santa Efigênia. A fumaça pôde ser vista de vários pontos da capital, e 13 pessoas foram levadas ao Hospital João XXIII depois de inalar fumaça. Ambulatórios do Hospital das Clínicas da UFMG próximos ao local foram evacuados de forma preventiva, sem registro de danos estruturais.</p>\n<p>Na sexta-feira (4), o Corpo de Bombeiros encontrou o corpo de uma vítima, ainda não identificada, em uma área de circulação do supermercado, perto dos caixas, sob estruturas que desabaram do teto. Até agora, é a única morte confirmada. O incêndio foi controlado ainda na quinta, por volta das 18h30, mas o rescaldo continua por causa de bolsões de calor sob os escombros e entrou neste sábado no terceiro dia.</p>\n<p>Em nota, a Smart Fit informou que ninguém ficou ferido na academia e que colabora com as autoridades para esclarecer as causas. O Assaí Atacadista disse que a loja foi evacuada imediatamente e que a prioridade é a segurança das pessoas. As causas do incêndio ainda são investigadas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/111106_4.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Viaduto Francisco Sales",
+   "BHTrans",
+   "Incêndio",
+   "Trânsito",
+   "Corpo de Bombeiros"
   ]
  }
 ]
