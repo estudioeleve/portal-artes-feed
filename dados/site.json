@@ -1,24 +1,5 @@
 [
  {
-  "id": "071518_16",
-  "data": "2026-12-03T07:16:41-03:00",
-  "titulo": "Ex-general que liderou tentativa de golpe na Bolívia em 2024 é condenado a 15 anos de prisão",
-  "linha_fina": "Juan José Zúñiga cercou a sede do governo com blindados em La Paz; defesa vai recorrer da sentença de primeira instância.",
-  "categoria": "mundo",
-  "texto": "<p>Um tribunal da Bolívia condenou nesta quarta-feira (2) o ex-general Juan José Zúñiga a 15 anos de prisão por liderar, em junho de 2024, a tentativa de golpe militar contra o então presidente Luis Arce. Ele foi condenado por terrorismo, na condição de cúmplice, e levante armado, segundo o advogado de defesa, Eduardo León.</p>\n<p>Na época comandante do Exército, Zúñiga chegou com veículos blindados à Praça Murillo, no centro de La Paz, e tentou derrubar as portas da sede da Presidência. A ação fracassou e, horas depois, ele foi preso com outros 20 militares e civis.</p>\n<p>Na mesma decisão, o ativista Fernando Hamdan, apontado como um dos articuladores, recebeu pena de cinco anos. O ex-comandante da Força Aérea Marcelo Zegarra foi condenado a três anos por violação de deveres.</p>\n<p>Zúñiga nega que quisesse derrubar o governo. Segundo ele, a ação teria sido combinada com Arce para melhorar a imagem do presidente, desgastada pela crise econômica. \"Simplesmente cumprimos uma ordem do mais alto escalão\", disse após a condenação. Arce sempre negou a versão.</p>\n<p>O ex-general estava em prisão domiciliar desde julho e volta para a penitenciária de San Pedro, em La Paz, onde Arce está preso desde dezembro de 2025, acusado em um caso de corrupção da época em que era ministro da Economia. A defesa de Zúñiga vai recorrer, já que a sentença é de primeira instância.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/071518_16.jpg",
-  "credito_foto": "Foto: Juan Karita/AP",
-  "fonte": "g1 / AFP",
-  "resumos": "",
-  "tags": [
-   "Bolívia",
-   "Juan José Zúñiga",
-   "Luis Arce",
-   "Golpe de Estado",
-   "Mundo"
-  ]
- },
- {
   "id": "071524_24",
   "data": "2026-12-03T07:16:41-03:00",
   "titulo": "Governo Lula troca nove conselheiros do Conselho Nacional de Educação; Alcolumbre emplaca um nome",
@@ -7477,6 +7458,25 @@
    "Alvará",
    "Comércio",
    "MEI"
+  ]
+ },
+ {
+  "id": "171305_61",
+  "data": "2026-12-05T17:16:22-03:00",
+  "titulo": "PM prende 'Gagau', apontado como integrante do Comando Vermelho, no Aglomerado da Serra, em BH",
+  "linha_fina": "Lucas da Silva Mesquita, de 37 anos, tinha mandado de prisão em aberto por tráfico; segundo a polícia, ele esteve recentemente no Complexo do Alemão",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A Polícia Militar prendeu na tarde deste sábado (5) um homem de 37 anos apontado pela polícia como integrante da facção criminosa Comando Vermelho (CV). A captura aconteceu na Vila Pau Comeu, no Aglomerado da Serra, Região Centro-Sul de Belo Horizonte, e foi feita por militares do Grupo Especializado em Patrulhamento em Áreas de Risco (GEPAR 7), do 22º Batalhão.</p>\n<p>O suspeito foi identificado como Lucas da Silva Mesquita, conhecido pelo apelido de \"Gagau\". Segundo a PM, havia contra ele um mandado de prisão em aberto, decorrente de uma condenação por tráfico de drogas.</p>\n<p>De acordo com levantamentos das forças de segurança, ele esteve recentemente no Complexo do Alemão, na Zona Norte do Rio de Janeiro. Registros obtidos pela polícia mostram o suspeito posando ao lado de outros homens armados com fuzis na comunidade carioca.</p>\n<p>Ainda segundo a corporação, Lucas acumula passagens por tentativa de homicídio, seis ocorrências por tráfico de drogas, além de registros por lesão corporal e ameaça. Ele já tinha sido preso em 27 de dezembro do ano passado, também na Vila Pau Comeu, mas foi colocado em liberdade depois.</p>\n<p>A prisão acontece em um momento de tensão na capital mineira. Nos últimos dias, a disputa entre facções criminosas em Belo Horizonte tem sido apontada pelas autoridades como motivo de mortes em diferentes regiões da cidade, e a Secretaria de Estado de Justiça e Segurança Pública (Sejusp) afirma ter reforçado as ações de policiamento.</p>\n<p>Depois da abordagem, o suspeito foi levado para a delegacia e ficou à disposição da Justiça. A Polícia Civil deve dar continuidade aos procedimentos do caso.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/171305_61.jpg",
+  "credito_foto": "Foto: Reprodução/Itatiaia",
+  "fonte": "Rádio Itatiaia, com informações da PMMG",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Aglomerado da Serra",
+   "PMMG",
+   "Comando Vermelho",
+   "Segurança"
   ]
  }
 ]
