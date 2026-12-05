@@ -1,24 +1,5 @@
 [
  {
-  "id": "211555_0901",
-  "data": "2026-12-02T21:16:00-03:00",
-  "titulo": "ExpoVetor reúne negócios, palestras e shows em Lagoa Santa de sexta a domingo, com entrada gratuita na feira",
-  "linha_fina": "Evento vai de 4 a 6 de dezembro na Arena Expo Center, antigo Mercadão, com estandes, Imóvel Day e feira de orquídeas.",
-  "categoria": "lagoa-santa",
-  "texto": "<p>Lagoa Santa recebe de sexta-feira (4) a domingo (6) a ExpoVetor 2026, feira de fim de ano que reúne negócios, empreendedorismo, cultura e lazer. O evento será na Arena Expo Center, o antigo Mercadão, na Avenida das Árvores, 290, no bairro Jardim Ipê. A abertura oficial está marcada para as 14h de sexta.</p><p>Durante os três dias, o público poderá visitar estandes de empresas da região, conhecer produtos e serviços e aproveitar a praça de alimentação. A programação inclui o feirão de imóveis Imóvel Day, feira de orquídeas, exposição de artesanato e atividades culturais.</p><p>Para os empresários, o destaque é o Arena Talks, ciclo de palestras feito em parceria com a CDL Lagoa Santa. Na sexta, a partir das 15h, os temas vão de como reagir quando o planejamento falha a como aumentar o faturamento gastando menos com marketing, além do uso da inteligência artificial nos negócios e da educação empreendedora.</p><p>À noite, a partir das 19h, a programação musical tem Fabiano Cabodé, com sertanejo raiz, Gabi Soares, atração principal, e o DJ Fábio Mattos no encerramento.</p><p>A entrada na feira é gratuita, com retirada de ingresso, mas os shows e algumas atividades são pagos. Para a apresentação de Gabi Soares, os ingressos estão à venda na plataforma Sympla a partir de R$ 50, mais taxa de serviço. As novidades são divulgadas no perfil oficial do evento no Instagram, @expovetor.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/211555_0901.jpg",
-  "credito_foto": "Divulgação/ExpoVetor",
-  "fonte": "Organização da ExpoVetor",
-  "resumos": "",
-  "tags": [
-   "Lagoa Santa",
-   "ExpoVetor",
-   "Comércio",
-   "CDL Lagoa Santa",
-   "Empreendedorismo"
-  ]
- },
- {
   "id": "211258_13",
   "data": "2026-12-02T21:16:00-03:00",
   "titulo": "Cleitinho define os presidentes da Codemge, Prodemge e BDMG para o governo que começa em 2027",
@@ -7490,6 +7471,26 @@
    "Rick Sollo",
    "Sertanejo",
    "Música"
+  ]
+ },
+ {
+  "id": "113500_israel",
+  "data": "2026-12-05T11:34:18-03:00",
+  "titulo": "PM prende suspeito de fabricar remédios clandestinos para emagrecer em Ribeirão das Neves",
+  "linha_fina": "Militares do 40º BPM acharam no bairro Veneza equipamentos de envase, insumos químicos e embalagens de retatrutida, além de caderno com registros de vendas.",
+  "categoria": "ribeirao-das-neves",
+  "texto": "<p>A Polícia Militar de Minas Gerais, por meio do 40º Batalhão (40º BPM), localizou nesta sexta-feira (4) uma estrutura com indícios de fabricação clandestina e venda de substâncias para emagrecimento e anabolizantes no bairro Veneza, em Ribeirão das Neves, na Grande BH. Um homem foi preso em flagrante.</p>\n<p>Segundo a PM, os militares chegaram ao local depois de receber uma denúncia. No imóvel, foram encontrados e apreendidos equipamentos de envase e lacração, diversos insumos químicos, frascos, rótulos e embalagens de retatrutida, além de um caderno com registros de vendas e um celular.</p>\n<p>Imagens da ocorrência mostram caixas com frascos, cartelas de etiquetas impressas, embalagens prontas e pacotes de insumos, material que, de acordo com a polícia, seria usado para produzir e embalar os produtos vendidos.</p>\n<p>O homem foi preso suspeito do crime de falsificação de produtos destinados a fins terapêuticos ou medicinais. Ele e todo o material apreendido foram levados à Polícia Civil, que vai dar continuidade à investigação.</p>\n<p>Produtos sem registro e de origem desconhecida podem trazer riscos sérios à saúde, porque não há garantia sobre o que contêm, a dose nem as condições de fabricação. Medicamentos para emagrecer só devem ser usados com prescrição e acompanhamento médico.</p>\n<p>Denúncias sobre venda ou fabricação irregular de medicamentos podem ser feitas à Polícia Militar pelo 190 ou de forma anônima pelo Disque-Denúncia 181.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/113500_israel.jpg",
+  "credito_foto": "Reprodução/PMMG",
+  "fonte": "Polícia Militar de Minas Gerais (40º BPM)",
+  "resumos": "",
+  "tags": [
+   "Ribeirão das Neves",
+   "Veneza",
+   "PMMG",
+   "Retatrutida",
+   "Remédios para Emagrecer",
+   "Segurança"
   ]
  }
 ]
