@@ -99188,5 +99188,61 @@
   "fonte": "g1.globo.com",
   "arte": "artes/2026-12-05/141426_80.jpg",
   "media_id": "18149368198606668"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "15:17",
+  "id": "151451_17",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "SÃO JOSÉ DA LAPA",
+  "titulo": "PM prende mulher com revólver, drogas e rádios comunicadores em apartamento de São José da Lapa",
+  "titulo_orig": "Mulher é presa com drogas, revólver e diversos materiais em operação da PM em São José da Lapa",
+  "link": "https://pordentrodetudo.com.br/mulher-e-presa-com-drogas-revolver-e-diversos-materiais-em-operacao-da-pm-em-sao-jose-da-lapa/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-12-05/151451_17.jpg",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "15:17",
+  "id": "151504_22",
+  "bloco": "minas",
+  "portal": "politica",
+  "ed": "MINAS GERAIS",
+  "titulo": "Matias Cardoso será a capital simbólica de Minas nesta terça (8), no Dia dos Gerais",
+  "titulo_orig": "Matias Cardoso é escolhida como capital simbólica de Minas Gerais no Dia dos Gerais - BH 24 Horas",
+  "link": "https://bh24horas.com.br/politica/matias-cardoso-e-escolhida-como-capital-simbolica-de-minas-gerais-no-dia-dos-gerais/",
+  "fonte": "BH 24 Horas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "15:17",
+  "id": "151508_28",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Peixe arranca parte do dedo do pé de banhista na Praia Municipal de Lagoa da Prata",
+  "titulo_orig": "Ataque de peixe deixa homem com parte do dedo do pé amputada em praia de Lagoa da Prata - BH 24 Horas",
+  "link": "https://bh24horas.com.br/minas-gerais/ataque-de-peixe-deixa-homem-com-parte-do-dedo-do-pe-amputada-em-praia-de-lagoa-da-prata/",
+  "fonte": "BH 24 Horas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "15:17",
+  "id": "151519_118",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "ENTRETENIMENTO",
+  "titulo": "Letícia Spiller confirma presença no show de Xuxa no Maracanã e diz que se emocionou nos ensaios",
+  "titulo_orig": "Letícia Spiller se emociona durante ensaio para show histórico de Xuxa | Gshow",
+  "link": "https://gshow.globo.com/google/amp/cultura-pop/famosos/noticia/leticia-spiller-confirma-participacao-em-show-de-xuxa-no-maracana-emocionada-so-de-ensaiar.ghtml",
+  "fonte": "Gshow",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
