@@ -98292,5 +98292,19 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "08:17",
+  "id": "081127_6",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Venda de brinquedos cai 45% na Black Friday e lojistas temem reflexo no Natal, diz Abrinq",
+  "titulo_orig": "Brinquedos registram queda de 45% nas vendas na Black Friday de 2026 e setor teme impacto nas compras de Natal",
+  "link": "https://natalemfoco.com.br/noticia/13555/brinquedos-registram-queda-de-45-nas-vendas-na-black-friday-de-2026-e-setor-teme-impacto-nas-compras-de-natal",
+  "fonte": "Natal em Foco",
+  "arte": "artes/2026-12-05/081127_6.jpg",
+  "media_id": "18117965429624081"
  }
 ]
