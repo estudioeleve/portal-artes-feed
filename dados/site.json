@@ -1,23 +1,5 @@
 [
  {
-  "id": "101355_73",
-  "data": "2026-12-03T10:18:09-03:00",
-  "titulo": "Polícia prende dois suspeitos de furtar apartamento da deputada Ana Paula Leão em Uberlândia",
-  "linha_fina": "Homem e mulher foram presos em São Paulo; outros dois suspeitos estão foragidos. Bótons parlamentares e relógios foram levados.",
-  "categoria": "minas-gerais",
-  "texto": "<p>A Polícia Civil de Minas Gerais prendeu, na manhã desta quinta-feira (3), um homem e uma mulher suspeitos de envolvimento na invasão e no furto do apartamento da deputada federal Ana Paula Junqueira Leão (PP), em Uberlândia, no Triângulo Mineiro. As prisões foram feitas no estado de São Paulo.</p><p>Segundo a corporação, quatro suspeitos foram identificados durante as investigações. Até agora, foram cumpridos dois mandados de prisão preventiva e seis de busca e apreensão, e um veículo usado no crime foi apreendido. Os outros dois suspeitos estão foragidos. A polícia não informou os nomes dos presos nem a cidade paulista onde os mandados foram cumpridos.</p><p>O furto aconteceu em 20 de novembro. De acordo com o registro policial, foram levados quatro bótons parlamentares da deputada e outros seis do marido dela, o ex-prefeito de Uberlândia Odelmo Leão, já falecido. Também sumiram 20 relógios, cerca de R$ 10 mil em dinheiro, roupas e joias.</p><p>O crime foi descoberto quando um funcionário da empresa de monitoramento do condomínio foi chamado para verificar a porta arrombada de um morador de 78 anos, que não teve nada levado. Ao vistoriar os demais apartamentos, ele encontrou o imóvel da deputada também arrombado, com praticamente todos os cômodos revirados.</p><p>Imagens das câmeras de segurança do prédio ajudaram a identificar a dupla. Outras pessoas ainda estão sendo ouvidas pela Polícia Civil, e as buscas pelos suspeitos foragidos continuam.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/101355_73.jpg",
-  "credito_foto": "Foto: Reprodução/g1",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Uberlândia",
-   "Ana Paula Leão",
-   "Polícia Civil",
-   "Segurança"
-  ]
- },
- {
   "id": "101406_54",
   "data": "2026-12-03T10:18:09-03:00",
   "titulo": "Segunda etapa do ajuste fiscal vai testar apoio do Centrão a Lula; corte nas emendas é o ponto mais polêmico",
@@ -7481,6 +7463,25 @@
    "Trânsito",
    "Elevado Mediolli",
    "Ecos"
+  ]
+ },
+ {
+  "id": "195700_israel",
+  "data": "2026-12-05T19:53:03-03:00",
+  "titulo": "Luzes de Natal acendem na antiga estaçãozinha de Santa Luzia e reúnem centenas de famílias",
+  "linha_fina": "Imagens exclusivas mostram a Estaçãozinha iluminada na noite deste sábado (5); crianças fizeram fila para tirar foto com o Papai Noel.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A antiga estaçãozinha de trem de Santa Luzia ganhou as luzes de Natal na noite deste sábado (5). Imagens exclusivas do Portal ONE News, feitas pelo fotógrafo Gustavo Maciel, mostram a estação, a grande árvore de Natal iluminada e a decoração espalhada pelas árvores do entorno.</p>\n<p>Centenas de pessoas aguardaram o momento das luzes acesas e levaram as crianças para tirar foto com o Papai Noel. A fila para o registro com o Bom Velhinho se formou em frente à antiga estação Rio das Velhas, toda contornada por pisca-piscas.</p>\n<p>A noite fez parte do Trem Natalino – Magia que Conecta 2026, iniciativa da VLI com a Prefeitura de Santa Luzia, por meio da Secretaria de Cultura e Turismo, que trouxe o Papai Noel de trem até a Estaçãozinha, com programação gratuita a partir das 18h. A locomotiva enfeitada com luzes, a árvore de Natal e até uma árvore iluminada em rosa viraram cenário para as fotos das famílias.</p>\n<p>Ambulantes com balões coloridos e barracas de comida completaram o clima de festa no espaço, que ficou cheio durante toda a noite.</p>\n<p>Para muitas famílias luzienses, a chegada do Papai Noel à Estaçãozinha marca o início das comemorações de fim de ano na cidade.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/195700_israel.jpg",
+  "credito_foto": "Gustavo Maciel | @gsm.clicks",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Natal",
+   "Estaçãozinha",
+   "Trem Natalino",
+   "VLI"
   ]
  }
 ]
