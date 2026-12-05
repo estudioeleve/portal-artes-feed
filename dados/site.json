@@ -1,24 +1,5 @@
 [
  {
-  "id": "151439_30",
-  "data": "2026-12-02T15:16:45-03:00",
-  "titulo": "Trecho de 1 km na Praça Lagoa Seca, em BH, é o 3º percurso de corrida mais percorrido do mundo no Strava",
-  "linha_fina": "Segmento \"Tiro de 1 km\", no Belvedere, só fica atrás de percursos na Indonésia e na Tailândia no relatório anual do aplicativo.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Um trecho de apenas 1 quilômetro na Praça Lagoa Seca, no bairro Belvedere, na região Centro-Sul de Belo Horizonte, está entre os percursos de corrida mais completados do mundo. O segmento chamado \"Tiro de 1 km\" aparece em terceiro lugar no ranking global do Strava, aplicativo de registro de atividades físicas, segundo o relatório anual Year in Sport 2026, divulgado na terça-feira (1º).</p>\n<p>O trecho de BH só fica atrás do GBK Loop, em Gelora, na Indonésia, e de um percurso no Parque Lumpini, na Tailândia. Logo depois vêm um trecho do Central Park, em Nova York, e outro nas Filipinas. O ranking leva em conta quantas vezes os usuários passaram pelos percursos registrados na plataforma.</p>\n<p>O resultado não significa que Belo Horizonte seja a terceira cidade com mais corredores do planeta, mas que um trecho específico da capital está entre os mais usados por quem registra treinos no aplicativo.</p>\n<p>Com cerca de 25,5 mil metros quadrados, a Praça Lagoa Seca tem uma pista de aproximadamente 700 metros no entorno e ruas próximas que também são usadas para treinos. É uma das poucas áreas verdes que restaram no Belvedere, bairro que passou por forte verticalização nas últimas décadas. A lagoa que deu nome ao lugar desapareceu com a urbanização.</p>\n<p>A 13ª edição do relatório analisou bilhões de atividades registradas entre setembro de 2025 e agosto de 2026, além de entrevistar mais de 12 mil pessoas em oito países. No Brasil, a corrida segue como a modalidade mais registrada, e o treino de força cresceu 74%, assumindo a segunda posição.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/151439_30.jpg",
-  "credito_foto": "Foto: Reprodução/@lagoasecabelvedere",
-  "fonte": "BHAZ",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Belvedere",
-   "Praça Lagoa Seca",
-   "Corrida",
-   "Strava"
-  ]
- },
- {
   "id": "151441_104",
   "data": "2026-12-02T15:16:45-03:00",
   "titulo": "Feira Canastra reúne cerca de 100 editoras e artistas independentes na Praça da Liberdade neste fim de semana",
@@ -7498,6 +7479,25 @@
    "PEC",
    "Política",
    "Educação"
+  ]
+ },
+ {
+  "id": "233900_israel",
+  "data": "2026-12-04T23:42:56-03:00",
+  "titulo": "Chacina de Neves: advogado diz que absolvição de Fabiano foi o grito de um inocente",
+  "linha_fina": "Túlio Moreira afirma que o cliente viveu dois anos e meio em um \"labirinto acusatório\" e não recebeu nenhum voto pela condenação no júri.",
+  "categoria": "ribeirao-das-neves",
+  "texto": "<p>O advogado Túlio Moreira, que defende Fabiano, um dos quatro réus absolvidos no julgamento da chacina em uma festa infantil em Ribeirão das Neves, na Grande BH, falou sobre a reação do cliente no momento em que ouviu a decisão do júri, nesta sexta-feira (4). Fabiano comemorou a absolvição com um grito no plenário.</p>\n<p>\"É a vibração de um inocente que há dois anos e seis meses sofre uma acusação injusta\", afirmou o advogado em entrevista à imprensa logo após a leitura da sentença. Segundo ele, o próprio Fabiano disse em plenário que, durante todo esse período, se via em um \"labirinto acusatório\".</p>\n<p>Túlio Moreira explicou o que chamou de mudanças na acusação contra o cliente ao longo da investigação. \"Primeiro ele era motorista, descobriram que não havia como ser, e aí ele virou um grande traficante, um grande homicida em um dos relatórios de investigação, e jamais teve isso, sempre foi trabalhador, foi o que nós demonstramos aqui\", disse. Por fim, segundo a defesa, restou a acusação de que Fabiano teria recebido o convite de quem organizou a festa e repassado aos executores, o que, para o advogado, nunca foi provado no processo.</p>\n<p>\"Esse grito que vocês presenciaram é o grito de um inocente que há dois anos e meio está atendendo uma acusação bárbara, sendo julgado pela sociedade, muitas vezes pela própria imprensa\", afirmou. De acordo com o advogado, depois de 12 dias de julgamento, Fabiano não recebeu nenhum voto pela condenação no Conselho de Sentença, que reconheceu, nas palavras dele, que não havia nada contra o cliente.</p>\n<p>O júri da Chacina de Neves terminou nesta sexta-feira com quatro réus condenados e quatro absolvidos. Ainda cabe recurso da decisão.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-04/233900_israel.jpg",
+  "credito_foto": "Portal ONE News",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Ribeirão das Neves",
+   "Chacina de Neves",
+   "Júri",
+   "Justiça",
+   "Segurança"
   ]
  }
 ]
