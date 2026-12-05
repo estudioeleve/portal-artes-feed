@@ -1,40 +1,45 @@
 [
  {
-  "id": 13432,
-  "protocolo": "OC-2026-13432",
+  "id": 14438,
+  "protocolo": "OC-2026-14438",
   "instagram_formato": "reels",
   "midia_tipo": "video",
-  "relato": "Moradores chamaram o fiscal do povo, a UPA SÃO BENEDITO, para intermediár ao apelo prefeito bigodinho uma solução....estão esperando a mais 5 horas .e alguns médicos pedem ,socorro ao salário atrasados, sendo que e mes do NATAL.",
-  "anonima": false,
-  "nome": "Fabricio Bom Pastor",
+  "relato": "DENÚNCIA – CONDIÇÕES PRECÁRIAS DE TRABALHO NO ECOPONTO\r\n\r\nVenho, por meio desta mensagem, denunciar as condições extremamente precárias em que um trabalhador de ecoponto está sendo obrigado a exercer suas atividades.\r\n\r\nO local de trabalho não oferece condições mínimas de dignidade e segurança para o funcionário. Não há banheiro, iluminação, energia elétrica, cadeira ou qualquer estrutura adequada para que o trabalhador possa permanecer no local durante sua jornada.\r\n\r\nAlém disso, a situação é ainda mais grave devido ao acúmulo de lixo, que chega até a porta do estabelecimento, impedindo inclusive a entrada no próprio local de trabalho.\r\n\r\nÉ inadmissível que um trabalhador tenha que cumprir sua jornada nessas condições, sem o mínimo de estrutura, conforto, higiene e respeito. Estamos falando de necessidades básicas, que deveriam ser garantidas a qualquer profissional, independentemente da função que exerce.\r\n\r\nDiante dessa situação, solicito que os responsáveis tomem providências com urgência, realizando uma fiscalização e garantindo condições dignas e adequadas de trabalho.\r\n\r\nTrabalhador merece respeito, dignidade e condições básicas para exercer sua função. O que está acontecendo não pode continuar sendo ignorado.",
+  "anonima": true,
+  "nome": "",
   "cidade": null,
   "bairro": null,
-  "moldura": "Portal Luziense",
-  "titulo": "Fiscal do povo relata espera de mais de 5 horas e salários atrasados na UPA São Benedito",
+  "moldura": "Portal ONE News",
+  "titulo": "Leitor relata falta de banheiro, luz e estrutura para trabalhador do Ecoponto do Colorado",
   "data": null,
   "extra": {
-   "editoria": "Denúncia · São Benedito",
+   "editoria": "Denúncia · Colorado",
    "tipo": "denuncia",
    "tipo_nome": "Denúncia",
    "cabecalho": "📢 DENÚNCIA DO LEITOR",
-   "assinatura": "Denúncia feita por Fabricio Bom Pastor",
-   "local": "Av senhor do bonfim. Sao Benedito",
+   "assinatura": "",
+   "local": "Ecoponto do Colorado",
    "posicionamento": "",
-   "foto_url": "",
-   "fotos_url": [],
-   "videos_url": [
-    "https://portalonenews.com.br/wp-content/uploads/2026/12/20261202_111326.mp4",
-    "https://portalonenews.com.br/wp-content/uploads/2026/12/20261202_113048.mp4"
+   "foto_url": "https://portalonenews.com.br/wp-content/uploads/2026/12/IMG_5909.jpeg",
+   "fotos_url": [
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/IMG_5909.jpeg"
    ],
-   "capa_site": "https://portalonenews.com.br/wp-content/uploads/denuncias/oc-2026-13432-1796233181-site.png",
-   "materia_url": "https://portalonenews.com.br/santa-luzia/fiscal-do-povo-relata-espera-de-mais-de-5-horas-e-salarios-atrasados-na-upa-sao-benedito/",
+   "videos_url": [
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/IMG_6141.mov",
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/IMG_5954.mov",
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/IMG_5955.mov",
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/IMG_5905.mov"
+   ],
+   "arte_feed_print": "",
+   "capa_site": "https://portalonenews.com.br/wp-content/uploads/denuncias/oc-2026-14438-1796476281-site.png",
+   "materia_url": "https://portalonenews.com.br/denuncias/leitor-relata-falta-de-banheiro-luz-e-estrutura-para-trabalhador-do-ecoponto-do-colorado/",
    "instagram": "pendente",
    "texto_jornalistico": ""
   },
-  "videos": 2,
-  "arquivo": "videos/2026-12-02/denuncia_13432.mp4",
-  "duracao": 172.0,
-  "quadro": "fotos/denuncias/13432_quadro.jpg",
+  "videos": 4,
+  "arquivo": "videos/2026-12-05/denuncia_14438.mp4",
+  "duracao": 42.5,
+  "quadro": "fotos/denuncias/14438_quadro.jpg",
   "acao": "create_video_post"
  }
 ]
