@@ -99510,5 +99510,19 @@
   "fonte": "O TEMPO Betim",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "17:27",
+  "id": "171310_6",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "SAÚDE",
+  "titulo": "Pirapora confirma caso de mpox em paciente que esteve em Belo Horizonte nos últimos 15 dias",
+  "titulo_orig": "Prefeitura de Pirapora confirma caso de Mpox  | G1",
+  "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/05/prefeitura-de-pirapora-confirma-caso-de-mpox-em-paciente-que-esteve-em-belo-horizonte.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-05/171310_6.jpg",
+  "media_id": "17914319886666794"
  }
 ]
