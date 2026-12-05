@@ -99524,5 +99524,19 @@
   "fonte": "G1",
   "arte": "artes/2026-12-05/171310_6.jpg",
   "media_id": "17914319886666794"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "17:35",
+  "id": "171350_108",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Emissão de alvarás de funcionamento em BH fica fora do ar nesta terça (8) para manutenção",
+  "titulo_orig": "Sistema de emissão alvarás de BH ficará indisponível nesta terça-feira (8) para receber melhorias",
+  "link": "https://prefeitura.pbh.gov.br/noticias/sistema-de-emissao-alvaras-de-bh-ficara-indisponivel-nesta-terca-feira-8-para-receber",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-05/171350_108.jpg",
+  "media_id": "18120452902838085"
  }
 ]
