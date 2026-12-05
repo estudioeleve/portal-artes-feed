@@ -1,24 +1,5 @@
 [
  {
-  "id": "141508_16",
-  "data": "2026-12-02T14:17:54-03:00",
-  "titulo": "BH faz passeios turísticos gratuitos por museus no sábado para celebrar 129 anos; veja como participar",
-  "linha_fina": "Ingressos para os dois roteiros da Belotur podem ser retirados a partir das 12h desta quinta (3) no Portal Belo Horizonte.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A Belotur promove dois passeios turísticos gratuitos neste sábado (5) para comemorar os 129 anos de Belo Horizonte. Os roteiros são independentes, um de manhã e outro à tarde, e passam por museus e espaços culturais da capital. Os ingressos podem ser retirados a partir das 12h desta quinta-feira (3) no Portal Belo Horizonte.</p>\n<p>O primeiro passeio vai das 9h20 às 12h30, com encontro em frente ao Museu da Moda, na Rua da Bahia, 1149, no Centro. O grupo visita o Museu Inimá de Paula, com visita monitorada às exposições, e depois o Museu Mineiro, com visita guiada ao acervo de história, arte e cultura de Minas.</p>\n<p>O segundo roteiro vai das 13h30 às 17h30, com encontro em frente ao Museu Mineiro, na Avenida João Pinheiro, 342, em Lourdes. Depois do museu, os participantes seguem para o Ponto Cultural CDL e terminam o passeio na Praça da Liberdade, onde conhecem a história dos prédios do Circuito Liberdade.</p>\n<p>As atividades têm acompanhamento de guia de turismo credenciada pelo Ministério do Turismo. A Belotur pede que quem não puder ir cancele a inscrição com antecedência, pelo telefone (31) 3277-4975 ou pelo e-mail citytour.belotur@pbh.gov.br, para liberar a vaga.</p>\n<p>A programação de aniversário continua no sábado, 12 de dezembro, data em que a cidade completa 129 anos, com novos passeios gratuitos pelo Conjunto Moderno da Pampulha e pelas igrejas históricas da capital.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/141508_16.jpg",
-  "credito_foto": "Foto: Amanda Dias/BHAZ",
-  "fonte": "BHAZ",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Belotur",
-   "Aniversário de BH",
-   "Turismo",
-   "Cultura"
-  ]
- },
- {
   "id": "141512_30",
   "data": "2026-12-02T14:17:54-03:00",
   "titulo": "Contagem começa obra de R$ 16 milhões no trevo da LMG-808 e muda trânsito no San Remo",
@@ -7495,6 +7476,26 @@
    "Tribunal do Júri",
    "TJMG",
    "Segurança"
+  ]
+ },
+ {
+  "id": "223800_israel",
+  "data": "2026-12-04T22:43:27-03:00",
+  "titulo": "Vasquinho do Palmital estreia na Copa Itatiaia neste domingo contra o Grêmio Morro Alto",
+  "linha_fina": "Representante de Santa Luzia na 65ª edição do torneio enfrenta o time de Vespasiano às 11h, no campo do adversário. Liga convida a torcida.",
+  "categoria": "santa-luzia",
+  "texto": "<p>O representante de Santa Luzia na 65ª Copa Itatiaia Gerdau entra em campo neste domingo (6). A equipe do Vasquinho FC, do bairro Palmital, faz a estreia na competição contra o Grêmio Morro Alto, de Vespasiano, às 11h, no campo do adversário, pela primeira rodada.</p>\n<p>A partida foi anunciada pela Liga Municipal de Desportos de Santa Luzia (LMDSL), que chamou a Copa Itatiaia de \"a Copa do Mundo do futebol amador\" e fez um convite aos torcedores luzienses para irem ao campo apoiar o time. Segundo a Liga, um bom resultado na estreia será fundamental para a sequência do Vasquinho na competição.</p>\n<p>O confronto coloca frente a frente dois vizinhos do Vetor Norte da Grande BH e promete casa cheia no Morro Alto. O Grêmio Morro Alto joga em casa, enquanto o Vasquinho do Palmital carrega a responsabilidade de representar Santa Luzia no torneio mais tradicional do futebol amador de Minas Gerais.</p>\n<p>A Copa Itatiaia chega à 65ª edição na temporada 2026/2027 e reúne equipes de várzea de Belo Horizonte, da região metropolitana e do interior. A final está prevista para janeiro, no Estádio Independência.</p>\n<p>Serviço: Grêmio Morro Alto x Vasquinho FC (Palmital), 1ª rodada da 65ª Copa Itatiaia. Domingo, 6 de dezembro, às 11h, no campo do Grêmio Morro Alto, em Vespasiano.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-04/223800_israel.jpg",
+  "credito_foto": "Divulgação/Liga Municipal de Desportos de Santa Luzia",
+  "fonte": "Liga Municipal de Desportos de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Palmital",
+   "Vespasiano",
+   "Copa Itatiaia",
+   "Futebol Amador",
+   "Esporte"
   ]
  }
 ]
