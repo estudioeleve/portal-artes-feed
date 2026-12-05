@@ -99762,5 +99762,19 @@
   "fonte": "Terra",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "19:15",
+  "id": "191037_20",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Cerâmica de Pablo Picasso é furtada de museu em Juiz de Fora, e a Polícia Federal investiga o caso",
+  "titulo_orig": "Obra de Pablo Picasso é furtada de museu em Juiz de Fora",
+  "link": "https://bhaz.com.br/noticias/minas-gerais/obra-de-pablo-picasso-e-furtada-de-museu-em-juiz-de-fora/",
+  "fonte": "bhaz.com.br",
+  "arte": "artes/2026-12-05/191037_20.jpg",
+  "media_id": "18136909223507592"
  }
 ]
