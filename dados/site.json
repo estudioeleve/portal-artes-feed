@@ -1,24 +1,5 @@
 [
  {
-  "id": "101320_30",
-  "data": "2026-12-03T10:18:09-03:00",
-  "titulo": "Leilão da Caixa tem 48 imóveis em Minas, com apartamento em Santa Luzia e casas e apartamentos na Grande BH",
-  "linha_fina": "Disputas são nos dias 9 e 15 de dezembro; no segundo leilão, lances mínimos chegam a 60% da avaliação em vários lotes.",
-  "categoria": "regiao-metropolitana",
-  "texto": "<p>Quem procura a casa própria ou quer investir em imóvel tem uma nova oportunidade em dezembro. A Caixa Econômica Federal, com a leiloeira oficial Deonizia Kiratch, realiza um leilão público com 592 lotes em 22 estados. Minas Gerais tem 48 desses imóveis, distribuídos por 24 cidades.</p><p>O primeiro leilão acontece no dia 9 de dezembro e o segundo, no dia 15, sempre às 10h (horário de Brasília). Os lotes fecham um a um, com 30 segundos de intervalo. Quando alguém dá lance nos minutos finais, o prazo daquele lote ganha mais três minutos.</p><p>São imóveis que ficaram com o banco porque o financiamento não foi pago. Por isso, em vários lotes o lance mínimo do segundo leilão chega a 60% do valor de avaliação, um desconto de cerca de 40%.</p><p>A Grande BH reúne 18 imóveis. Em Santa Luzia, há um apartamento de 43,69 m² no Residencial Vista do Sol, no bairro Belo Vale, com lances a partir de R$ 135.215,15 no segundo leilão. Na capital, um apartamento de dois quartos no Conjunto Paulo VI, na Região Nordeste, foi avaliado em R$ 200 mil.</p><p>Há ainda lotes em Betim, Contagem, Ribeirão das Neves, Esmeraldas, Caeté, São Joaquim de Bicas e Vespasiano. Em Betim, uma casa no Itacolomi tem a maior avaliação entre os lotes mineiros, R$ 335 mil. No interior, Uberaba e Uberlândia são as cidades com mais imóveis no leilão.</p><p>Antes de dar lance, a recomendação é ler com atenção o edital, conferir a situação de ocupação do imóvel, possíveis dívidas de condomínio e IPTU e as condições de pagamento e financiamento.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/101320_30.jpg",
-  "credito_foto": "Foto: Divulgação/Caixa",
-  "fonte": "BHAZ",
-  "resumos": "",
-  "tags": [
-   "Caixa",
-   "Leilão de imóveis",
-   "Santa Luzia",
-   "Belo Horizonte",
-   "Grande BH"
-  ]
- },
- {
   "id": "101355_73",
   "data": "2026-12-03T10:18:09-03:00",
   "titulo": "Polícia prende dois suspeitos de furtar apartamento da deputada Ana Paula Leão em Uberlândia",
@@ -7482,6 +7463,24 @@
    "Saúde",
    "Famosos",
    "Entretenimento"
+  ]
+ },
+ {
+  "id": "191539_128",
+  "data": "2026-12-05T19:15:49-03:00",
+  "titulo": "Avenida Edméia, em Betim, terá interdição parcial na terça (8) para instalação de vigas do Elevado Mediolli",
+  "linha_fina": "Pista no sentido do Hospital Regional fecha das 7h às 17h; desvio pode ter paradas de 7 a 10 minutos durante o içamento.",
+  "categoria": "betim",
+  "texto": "<p>A instalação de cinco vigas de aço no Elevado Mediolli, viaduto em construção sobre o rio Betim, vai mudar o trânsito da Avenida Edméia Mattos Lazzarotti, no bairro Ingá, em Betim, na terça-feira (8). A operação está prevista das 7h às 17h.</p>\n<p>Durante os trabalhos, a pista no sentido do Hospital Regional será interditada. Os motoristas deverão usar a pista lateral e, em seguida, a Avenida Adilson Campos da Silva, ao lado do Mart Minas, até o primeiro retorno.</p>\n<p>O trânsito no desvio também pode ser totalmente interrompido por alguns minutos durante o içamento e a instalação das peças. Segundo a previsão, cada parada deve durar de sete a dez minutos.</p>\n<p>As vigas, com 21 metros de comprimento cada, serão levadas em carretas articuladas do antigo Parque de Exposições até a obra e ficarão no vão central do viaduto. Agentes de trânsito da Ecos vão acompanhar a operação e orientar os motoristas.</p>\n<p><strong>Rotas alternativas:</strong> para quem vai à região Norte de Betim, uma opção é a ponte em frente ao Parque Natural Felisberto Neves, com acesso pela Rua Viriato Borges Júnior, no Ingá. Outra é seguir pela Rua do Rosário. A orientação é redobrar a atenção à sinalização e, se possível, evitar o trecho no horário da operação. Como terça-feira é feriado de Imaculada Conceição em BH, o movimento na região pode ser diferente do habitual.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/191539_128.jpg",
+  "credito_foto": "Reprodução/Portal Agita",
+  "fonte": "Portal Agita",
+  "resumos": "",
+  "tags": [
+   "Betim",
+   "Trânsito",
+   "Elevado Mediolli",
+   "Ecos"
   ]
  }
 ]
