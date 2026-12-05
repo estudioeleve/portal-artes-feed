@@ -1,25 +1,5 @@
 [
  {
-  "id": "181750_89",
-  "data": "2026-12-02T18:20:04-03:00",
-  "titulo": "Lula envia ao Congresso projeto que proíbe empresas ligadas a facções de fechar contratos com o poder público",
-  "linha_fina": "Proposta cria o Processo Administrativo Antifacção, conduzido pela CGU, e prevê corte de contratos, financiamentos públicos e benefícios fiscais.",
-  "categoria": "politica",
-  "texto": "<p>O presidente Luiz Inácio Lula da Silva assinou nesta quarta-feira (2) a mensagem que envia ao Congresso Nacional o projeto de lei que cria o Processo Administrativo Antifacção no Serviço Público. A proposta tem como objetivo impedir qualquer relação entre a administração pública e empresas ligadas, de alguma forma, a facções criminosas.</p>\n<p>Pelo texto, empresas financiadas por facções ou que tenham controladores, sócios ou funcionários atuando nesse tipo de organização ficam proibidas de manter relação com o poder público. Caberá à Controladoria-Geral da União (CGU) apurar, por meio de processo administrativo, o vínculo entre as empresas e o crime organizado.</p>\n<p>Se a ligação for comprovada, o projeto prevê o bloqueio do acesso da empresa a recursos públicos e a financiamentos de bancos públicos, a extinção de contratos que ela já tenha com a administração, a proibição de firmar novos contratos e a perda de benefícios fiscais, como isenções de impostos.</p>\n<p>O vice-presidente Geraldo Alckmin, escolhido para comandar o Ministério da Segurança Pública no próximo mandato, defendeu a medida. Segundo ele, as facções entram na vida pública por meio de licitações, contratos e benefícios fiscais, e a forma mais eficiente de combatê-las é cortar o fluxo de dinheiro.</p>\n<p>O projeto complementa a Lei Antifacção, sancionada em março, que define como facção criminosa o grupo de três ou mais pessoas que usa violência, grave ameaça ou coação para controlar territórios ou intimidar populações e autoridades. A lei endureceu regras para lideranças dessas organizações, como restrições à progressão de pena e cumprimento em presídios de segurança máxima.</p>\n<p>A nova proposta começa a tramitar pela Câmara dos Deputados, onde precisa ser aprovada em plenário antes de seguir para o Senado. Os presidentes de cada Casa definem por quais comissões o texto vai passar.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/181750_89.jpg",
-  "credito_foto": "Marcelo Camargo/Agência Brasil",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "Lula",
-   "Facções criminosas",
-   "CGU",
-   "Congresso",
-   "Lei Antifacção",
-   "Alckmin"
-  ]
- },
- {
   "id": "181754_191",
   "data": "2026-12-02T18:20:04-03:00",
   "titulo": "Mercado Central recebe blitz educativa contra a violência à mulher; Minas registra 469 casos por dia",
@@ -7491,6 +7471,25 @@
    "Cultura",
    "Exposição",
    "Estação das Artes Bernardo Monteiro"
+  ]
+ },
+ {
+  "id": "091045_4",
+  "data": "2026-12-05T09:14:30-03:00",
+  "titulo": "Ônibus que ia de Niterói para São João del-Rei capota na BR-040 em Juiz de Fora e deixa 4 mortos",
+  "linha_fina": "Veículo saiu da pista no km 791, desceu uma ribanceira e parou numa avenida do bairro Vale dos Lírios; 27 pessoas foram vítimas.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Quatro pessoas morreram depois que um ônibus de viagem capotou na BR-040, em Juiz de Fora, na Zona da Mata mineira, na madrugada deste sábado (5). Ao todo, 27 pessoas foram vítimas do acidente, entre passageiros e o motorista, segundo o Corpo de Bombeiros Militar de Minas Gerais (CBMMG).</p><p>De acordo com a corporação, o ônibus rodoviário fazia a viagem de Niterói, no Rio de Janeiro, para São João del-Rei, na Região Central de Minas. Na altura do km 791, o veículo saiu da pista, desceu uma ribanceira e foi parar na Avenida Vereador Raymundo Hargreaves, no bairro Vale dos Lírios.</p><p>Quando chegaram ao local, os bombeiros encontraram várias vítimas, algumas caídas perto do ônibus depois de terem sido arremessadas para fora do veículo. Duas pessoas ficaram presas no bagageiro superior interno e só foram retiradas com o uso de equipamentos de desencarceramento. Quatro vítimas morreram ainda no local.</p><p>Segundo o CBMMG, depois de garantir a segurança da cena, as equipes trabalharam em conjunto com o Samu na busca, na triagem e no atendimento aos feridos, ao mesmo tempo em que faziam a retirada das vítimas. Os feridos em estado grave foram levados ao Hospital de Pronto Socorro (HPS) de Juiz de Fora, e os de menor gravidade foram encaminhados à UPA Norte.</p><p>Depois dos atendimentos, os militares fizeram uma nova varredura no terreno em busca de outras possíveis vítimas e de riscos secundários. A operação mobilizou quatro viaturas e dez militares do Corpo de Bombeiros.</p><p>As causas do acidente ainda não foram informadas. A identificação das vítimas e o estado de saúde dos feridos devem ser divulgados ao longo do dia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/091045_4.jpg",
+  "credito_foto": "Divulgação/CBMMG",
+  "fonte": "Rádio Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Juiz de Fora",
+   "BR-040",
+   "Acidente",
+   "Corpo de Bombeiros",
+   "Samu"
   ]
  }
 ]
