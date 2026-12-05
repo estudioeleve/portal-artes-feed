@@ -1,24 +1,5 @@
 [
  {
-  "id": "221329_5",
-  "data": "2026-12-02T22:16:32-03:00",
-  "titulo": "Placar ao vivo: Galo empata com o Bahia na Fonte Nova com gol de Ruan Tressoldi",
-  "linha_fina": "Bahia saiu na frente aos 2 minutos com Sanabria; zagueiro do Atlético empatou aos 34 do primeiro tempo, após escanteio.",
-  "categoria": "atletico",
-  "texto": "<p><strong>Placar ao vivo (atualizado às 22h20): Bahia 1 x 1 Atlético, primeiro tempo.</strong></p><p>O Atlético busca o resultado na Arena Fonte Nova, em Salvador, na última rodada do Campeonato Brasileiro, nesta quarta-feira (2). O Bahia abriu o placar logo aos dois minutos, com Mateo Sanabria, que apareceu bem dentro da área para finalizar. O Galo empatou aos 34 minutos: depois de um escanteio, o zagueiro Ruan Tressoldi bateu de muito perto, com a perna direita.</p><p>Logo depois do empate, Igor Gomes quase virou num contra-ataque, mas finalizou mal. Antes, Thiago Borbas teve uma finalização bloqueada e chegou a sentir uma lesão, com o jogo parado por alguns minutos. Tomás Pérez foi pego em impedimento aos 30 minutos. Do lado baiano, Caio Alexandre levou cartão amarelo.</p><p>O Atlético, de Fred e Renan Lodi, joga pela vaga na fase prévia da Libertadores. O Galo começou a rodada em 8º lugar, com 52 pontos, e briga com Santos (53), Bragantino (50) e Vasco (50) pela sétima colocação. Se o Grêmio for rebaixado, o G-7 vira G-8 e abre mais uma vaga.</p><p>O Bahia, de Rogério Ceni, precisa vencer e torcer contra o Athletico-PR para garantir vaga direta na fase de grupos da competição.</p><p>O Portal ONE News segue acompanhando a partida e publica o resultado logo após o apito final.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-02/221329_5.jpg",
-  "credito_foto": "Fillipe Alves/Ag. F8/Folhapress (via Lance!)",
-  "fonte": "Lance! / Terra",
-  "resumos": "",
-  "tags": [
-   "Atlético",
-   "Bahia",
-   "Brasileirão",
-   "Fonte Nova",
-   "Libertadores"
-  ]
- },
- {
   "id": "221235_28",
   "data": "2026-12-02T22:16:32-03:00",
   "titulo": "PF faz operação em Frutal e Itapagipe contra fraude em registros de CACs no Triângulo Mineiro",
@@ -7488,6 +7469,25 @@
    "Incêndio",
    "Corpo de Bombeiros",
    "Defesa Civil"
+  ]
+ },
+ {
+  "id": "130500_israel",
+  "data": "2026-12-05T13:04:14-03:00",
+  "titulo": "Ford Ka pega fogo no Conjunto Cristina um dia depois de sair do mecânico, diz motorista",
+  "linha_fina": "Carro ficou destruído na Avenida Joaquim Rodrigues da Rocha, no início do canal; motorista conseguiu sair a tempo e o Corpo de Bombeiros apagou as chamas.",
+  "categoria": "santa-luzia",
+  "texto": "<p>Um carro Ford Ka pegou fogo no início da tarde deste sábado (5) na Avenida Joaquim Rodrigues da Rocha, no Conjunto Cristina, em Santa Luzia, bem no início do canal. O motorista conseguiu sair do veículo a tempo e não se feriu. O carro ficou completamente tomado pelas chamas.</p>\n<p>O fiscal do povo Fabrício Bom Pastor esteve no local e conversou com exclusividade com o motorista. Segundo ele, o carro perdeu gasolina na parte de cima da avenida, andou mais um ou dois metros e o fogo tomou conta. \"Descendo, infelizmente o carro começou a pegar fogo\", contou. Perguntado se deu tempo de sair, respondeu: \"Deu tempo para sair rápido\".</p>\n<p>De acordo com o motorista, o carro tinha saído do mecânico no dia anterior. \"Eu peguei no mecânico ontem e depois o carro pegou fogo\", disse. \"É muito triste que a gente leva no mecânico e depois, no outro dia, o carro pega fogo.\" Ainda segundo ele, o veículo não tinha seguro.</p>\n<p>Imagens gravadas por quem passava pela avenida mostram as chamas altas e uma coluna de fumaça preta que podia ser vista de longe, com o trânsito parado nos dois sentidos. O Corpo de Bombeiros foi acionado, combateu o fogo e fez o resfriamento do que restou do carro para evitar novas chamas e o risco de queimaduras para quem estava por perto.</p>\n<p>A causa do incêndio não foi informada oficialmente. Em caso de cheiro de combustível, fumaça saindo do capô ou luz de alerta no painel, a orientação é parar o carro em local seguro, desligar o motor, sair do veículo com todos os ocupantes e ligar para o 193.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/130500_israel.jpg",
+  "credito_foto": "Fabrício Bom Pastor/fiscal do povo",
+  "fonte": "Portal Luziense",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Conjunto Cristina",
+   "Incêndio",
+   "Corpo de Bombeiros",
+   "Fabrício Bom Pastor"
   ]
  }
 ]
