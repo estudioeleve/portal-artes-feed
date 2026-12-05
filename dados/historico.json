@@ -99482,5 +99482,33 @@
   "fonte": "Estadão",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "17:18",
+  "id": "171815_133",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "BRASIL",
+  "titulo": "Atlas mapeia os manguezais do Pará, que concentram 21% dos mangues do Brasil",
+  "titulo_orig": "Atlas mapeia manguezais do Pará e orienta preservação ambiental",
+  "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/atlas-mapeia-manguezais-do-para-e-orienta-preservacao-ambiental",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "17:18",
+  "id": "171819_154",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BETIM",
+  "titulo": "Agricultores familiares de Betim recebem mudas de frutíferas para diversificar a produção",
+  "titulo_orig": "Agricultores familiares de Betim recebem mudas frutíferas para diversificar produção",
+  "link": "https://www.otempobetim.com.br/cidades/2026/12/5/agricultores-familiares-de-betim-recebem-mudas-frutiferas-para-diversificar-producao",
+  "fonte": "O TEMPO Betim",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
