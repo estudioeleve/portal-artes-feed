@@ -98628,5 +98628,19 @@
   "fonte": "Rádio Metrópole",
   "arte": "",
   "media_id": "18159436165457565"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "11:14",
+  "id": "111106_4",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Viaduto Francisco Sales é liberado após quase 48 horas fechado por incêndio na região hospitalar",
+  "titulo_orig": "Incêndio na área hospitalar: 48h depois, trânsito no viaduto Francisco Sales é liberado",
+  "link": "https://www.otempo.com.br/cidades/2026/12/5/incendio-na-area-hospitalar-48h-depois-transito-no-viaduto-francisco-sales-e-liberado",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-05/111106_4.jpg",
+  "media_id": "18361611094173532"
  }
 ]
