@@ -99804,5 +99804,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-05/191154_35.jpg",
   "media_id": "17957161413302654"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "19:41",
+  "id": "191213_108",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Lojista: guardar parte do lucro do Natal ajuda a manter o caixa em janeiro, quando as vendas caem",
+  "titulo_orig": "Vendas de fim de ano exigem planejamento para garantir fôlego financeiro em 2027 - Tribuna do Norte",
+  "link": "https://tribunadonorte.com.br/economia/vendas-de-fim-de-ano-exigem-planejamento-para-garantir-folego-financeiro-em-2027/",
+  "fonte": "Tribuna do Norte",
+  "arte": "artes/2026-12-05/191213_108.jpg",
+  "media_id": "17942448384402643"
  }
 ]
