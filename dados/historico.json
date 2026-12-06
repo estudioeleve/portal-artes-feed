@@ -100070,5 +100070,19 @@
   "fonte": "Folha de Curitiba",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "21:27",
+  "id": "211034_14",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "PEC quer proibir condenados por agressão contra mulheres de assumir cargos públicos",
+  "titulo_orig": "PEC quer proibir agressores de mulheres de assumirem cargos públicos | CNN Brasil",
+  "link": "https://www.cnnbrasil.com.br/politica/pec-proibe-agressores-de-mulheres-de-assumirem-cargos-publicos/",
+  "fonte": "CNN Brasil",
+  "arte": "artes/2026-12-05/211034_14.jpg",
+  "media_id": "17955911070049619"
  }
 ]
