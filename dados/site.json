@@ -1,23 +1,5 @@
 [
  {
-  "id": "191215_9",
-  "data": "2026-12-03T19:14:27-03:00",
-  "titulo": "Paciente tenta pegar arma de guarda municipal no Hospital Odilon Behrens e é imobilizado",
-  "linha_fina": "Câmeras registraram a luta; segundo a Prefeitura, o homem é paciente de saúde mental e teve reação súbita após receber alta. Ninguém se feriu.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Um homem tentou tirar a arma de um guarda civil municipal que faz a segurança do Hospital Metropolitano Odilon Behrens, na região Noroeste de Belo Horizonte, e acabou imobilizado. O caso foi na tarde de quarta-feira (2), enquanto o paciente esperava o transporte depois de receber alta.</p><p>Imagens das câmeras de segurança mostram o homem se aproximando do guarda, que estava distraído, e tentando puxar a arma do coldre. O agente reage na hora, segura o armamento e começa uma luta para impedir que ele consiga retirá-lo.</p><p>Outros dois guardas chegam para ajudar e um terceiro sai de uma sala para participar da contenção. A equipe recupera a arma e imobiliza o homem.</p><p>Em nota, a Secretaria Municipal de Saúde informou que ele é paciente de saúde mental e teve uma reação súbita enquanto aguardava o transporte. Segundo a pasta, a ação rápida da segurança evitou feridos.</p><p>A Guarda Civil Municipal registrou a ocorrência e levou o paciente à autoridade policial. A direção do hospital disse que acompanhou a situação desde o início e que a atuação integrada com a Guarda faz parte dos protocolos de segurança da unidade.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/191215_9.jpg",
-  "credito_foto": "Foto: Reprodução/Câmeras de segurança (cedidas ao BHAZ)",
-  "fonte": "BHAZ",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Hospital Odilon Behrens",
-   "Guarda Municipal",
-   "Segurança"
-  ]
- },
- {
   "id": "191237_23",
   "data": "2026-12-03T19:14:27-03:00",
   "titulo": "ALMG pode antecipar o recesso para 10 de dezembro e corre para votar Orçamento e projetos acumulados",
@@ -7466,6 +7448,25 @@
    "Corpo de Bombeiros",
    "Trânsito",
    "Incêndio"
+  ]
+ },
+ {
+  "id": "101455_21",
+  "data": "2026-12-06T10:15:08-03:00",
+  "titulo": "Senado tem até 15 de dezembro para definir alíquota da CBS; TCU calculou 11,3% e indústria pede 10%",
+  "linha_fina": "Comissão de Assuntos Econômicos analisa o tema na terça (8). Sem votação no prazo, vale o índice do TCU.",
+  "categoria": "politica",
+  "texto": "<p>O Senado entra na reta final para definir a alíquota de referência da Contribuição sobre Bens e Serviços (CBS), o tributo federal criado pela reforma tributária para substituir o PIS e a Cofins a partir de janeiro de 2027. A Comissão de Assuntos Econômicos (CAE) deve analisar o tema na terça-feira (8), às 10h.</p>\n<p>A base da discussão é o cálculo do Tribunal de Contas da União (TCU), que chegou a uma alíquota de 11,3468%, arredondada para 11,3%. O número é maior que os 9,21% estimados antes pelo Ministério da Fazenda. O Senado tem até 15 de dezembro para aprovar uma resolução com o percentual; se não votar no prazo, passa a valer o índice calculado pelo tribunal.</p>\n<p>O relator da proposta na CAE, senador Eduardo Braga (MDB-AM), já disse discordar da metodologia do TCU, mas ainda não apresentou o relatório. A comissão aprovou um pedido dele para ter acesso aos estudos e às atas das reuniões técnicas que embasaram a conta.</p>\n<p>O ministro da Fazenda, Dario Durigan, defende os 11,3%. Segundo ele, por causa das isenções e reduções previstas na reforma, a tributação média efetiva deve ficar em torno de 8,5%. Já a Confederação Nacional da Indústria (CNI) pede alíquota de 10% e calcula que isso evitaria um aumento de cerca de R$ 50 bilhões na carga tributária. O Conselho Federal da OAB chegou a defender o adiamento da troca dos tributos e chamou o cálculo de \"caixa-preta\".</p>\n<p>O TCU sustenta a metodologia, mas ressalta que o percentual não é uma recomendação e que a decisão cabe ao Senado. O documento do tribunal também prevê um redutor de 44,16% sobre a alíquota aplicada às compras do governo.</p>\n<p>Para o comerciante e o consumidor, a definição é importante porque a CBS vai incidir sobre a venda de mercadorias e serviços em todo o país, e o percentual escolhido influencia preços e o planejamento das empresas para 2027.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/101455_21.jpg",
+  "credito_foto": "Agência Brasil",
+  "fonte": "Gazeta do Paraná e Agência Senado",
+  "resumos": "",
+  "tags": [
+   "Senado",
+   "Reforma Tributária",
+   "CBS",
+   "Eduardo Braga",
+   "Política"
   ]
  }
 ]

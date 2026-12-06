@@ -101036,5 +101036,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-06/101327_14.jpg",
   "media_id": "17872831038659138"
+ },
+ {
+  "data": "2026-12-06",
+  "hora": "10:15",
+  "id": "101455_21",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Senado tem até 15 de dezembro para definir alíquota da CBS; TCU calculou 11,3% e indústria pede 10%",
+  "titulo_orig": "Senado discute alíquota de 11,3% da CBS e enfrenta pressão por redução",
+  "link": "https://gazetadoparana.com.br/publico/senado-discute-aliquota-de-113-da-cbs-e-enfrenta-pressao-por-reducao",
+  "fonte": "Gazeta do Paraná",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
