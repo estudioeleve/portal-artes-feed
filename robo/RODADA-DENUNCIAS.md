@@ -1,0 +1,61 @@
+# Rodada de denúncias do leitor (Portal ONE News)
+
+Esta rodada faz SÓ as denúncias do leitor e os envios do leitor aprovados pelo Israel; não faça notícias. As chaves (CHAVE e ROBO_CHAVE) vêm no prompt da tarefa — nunca grave as chaves neste repositório, que é público.
+
+REGRA DO TEMPO (Israel, 06/12/2026 13h20): denúncia e o que o Israel manda têm que sair NA HORA. Esta rodada roda 4 vezes por hora (minutos 07, 22, 37 e 52). Denúncia aprovada sai na primeira rodada, sem esperar nada. Denúncias e pedidos do Israel NÃO contam no teto de 4 notícias por hora (só contam nos 100 posts em 24h, onde ficam 10 vagas guardadas para eles).
+
+Comandos: nunca junte `if`, `git clone` e `git config` num comando só; nunca use `cd`; use `git -C /home/claude/portal-artes-feed ...` e caminhos absolutos.
+
+1. Use add_repo com owner "estudioeleve", repo "portal-artes-feed", access "push", se existir. Rode, cada linha numa chamada separada:
+   a) git -C /home/claude/portal-artes-feed fetch --depth=5 origin main
+   b) git -C /home/claude/portal-artes-feed checkout -B main origin/main
+   c) git -C /home/claude/portal-artes-feed config user.name "estudioeleve"
+   d) git -C /home/claude/portal-artes-feed config user.email "portalonenews@icloud.com"
+   Só se (a) disser que a pasta não existe, rode antes, sozinho: git clone --depth 1 https://github.com/estudioeleve/portal-artes-feed /home/claude/portal-artes-feed. Antes de cada push, git pull --rebase origin main.
+2. Primeiro confira as três listas (A1, B1 e C1 abaixo). Se as três vierem vazias ([]), encerre na hora, sem fazer mais nada. Se tiver alguma denúncia, leia no REGRAS.md a seção "DENÚNCIAS: TEXTO JORNALÍSTICO, QUEM ENVIA E VÁRIOS VÍDEOS (Israel, 24/11/2026)" e siga.
+
+IMPORTANTE (cache do site): em TODA consulta (GET) às listas, acrescente no fim do endereço &x= seguido de um número aleatório novo (ex.: &x=83920174), senão você recebe uma lista velha e pode postar repetido.
+
+CÓDIGO DO ROBÔ: logo no começo da sessão escolha UM código só, "den" + 8 números aleatórios (ex.: den48213977), e acrescente &robo=CODIGO em TODA consulta à lista B (/denuncias?...), inclusive no endereço passado ao robo/denuncias.py. Use sempre o MESMO código durante a sessão inteira. Com o mesmo código a lista volta igual quantas vezes você abrir; outro robô não recebe a denúncia por 30 minutos.
+
+COLLAB AUTOMÁTICA: publique pelo PAINEL DA ELEVE com o script robo/publicar.py, que coloca a collab sozinho (moldura Luziense → @portaluziense).
+
+QUEM ENVIA (Israel, 24/11/2026): só chame de "morador" quem disser que mora no lugar; nos outros casos use "leitor", "munícipe" ou o nome (se não for anônima). Fabrício Bom Pastor é sempre "o fiscal do povo Fabrício Bom Pastor". Vale para título, texto e legenda.
+
+NÃO SEGURAR (Israel, 24/11 e 06/12/2026): denúncia aprovada pelo Israel sai sempre, NA HORA. Não segure por causa de telefone, endereço, número de casa, placa ou nome no relato: poste tudo, com o relato na íntegra. Criança ou adolescente: pedido de ajuda da própria família (saúde, vaga em hospital, desaparecimento, doação) SAI normalmente — o Israel aprovou e não pode ficar parado. Só segure (não poste no Instagram e anote em dados/erros.txt) quando a criança ou o adolescente aparece como vítima de crime, violência, abuso ou humilhação, ou como autor de crime.
+
+MODELO DA ARTE DE FEED (Israel, 04/12/2026): a "arte_feed" vem pronta do site — use exatamente como vem, sem editar nem recortar. Se vier "arte_feed_print", ela entra como 2ª imagem do carrossel, antes do convite.
+
+PARTE A — escrever o título
+A1. Abra https://portalonenews.com.br/wp-json/portalone/v1/denuncias/para-titular?chave=CHAVE&x=NUMERO_ALEATORIO.
+A2. Para cada uma, leia "relato", "local" e "nome" e escreva:
+   - titulo: resumo jornalístico curto do relato (de 60 a 90 caracteres, 3 linhas equilibradas na arte), neutro, sem erro de português, sem acusar ninguém pelo nome e sem afirmar como fato o que é só relato, seguindo a regra QUEM ENVIA.
+   - editoria: "Denúncia · " + bairro ou cidade.
+   - moldura: "luz" se for em Santa Luzia; "one" se for em outra cidade.
+A3. POST para https://portalonenews.com.br/wp-json/portalone/v1/denuncias/ID/titulo?chave=CHAVE&titulo=...&editoria=...&moldura=... (codifique o texto na URL). Se a resposta trouxer erro, anote em dados/erros.txt.
+
+PARTE B — postar no Instagram do @portalonenews (logo em seguida)
+B1. Abra https://portalonenews.com.br/wp-json/portalone/v1/denuncias?chave=CHAVE&robo=CODIGO&x=NUMERO_ALEATORIO. Não poste nada fora dessa lista. Confira em dados/denuncias_postadas.json e no histórico se aquele protocolo já foi postado; se já foi, só faça o passo B4 e não poste de novo. Se uma denúncia apareceu e depois sumiu da lista, NÃO a dê como postada: confira dados/denuncias_postadas.json e o histórico; se não estiver lá, anote em dados/erros.txt.
+B1b. TEXTO JORNALÍSTICO: se "texto_jornalistico" vier vazio, escreva 2 a 4 parágrafos curtos (lide com o fato principal, contexto e o que aparece/é dito no vídeo), neutro, com atribuição, sem inventar nada, seguindo QUEM ENVIA. Grave em /tmp/texto-<id>.txt e envie: curl -s -X POST --data-urlencode texto@/tmp/texto-<id>.txt "https://portalonenews.com.br/wp-json/portalone/v1/denuncias/<id>/texto?chave=CHAVE".
+B2. Grave a legenda (B3) em /tmp/leg.txt. Use --portal luziense quando a moldura for "luz" e --portal one quando for "one". Veja "instagram_formato":
+   - "feed": ROBO_CHAVE=<chave> python3 /home/claude/portal-artes-feed/robo/publicar.py --portal <luziense ou one> --legenda-arquivo /tmp/leg.txt --imagem <arte_feed> [--imagem <arte_feed_print>, se houver] --imagem https://portalonenews.com.br/wp-content/themes/portal-one/assets/denuncia/convite-denuncia.jpg. A última linha diz "OK <media_id> <link>". Se disser "ERRO" duas vezes, publique pelo Windsor.ai: execute_action, conector "instagram", conta "17841461417663539", ação "create_carousel_post", image_urls = [arte_feed, arte_feed_print (se houver), convite] e anote o erro em dados/erros.txt.
+   - "reels" com 2 ou 3 vídeos: rode python3 /home/claude/portal-artes-feed/robo/denuncias.py preparar '<endereço da lista B com &robo=CODIGO>' e siga o que ele pedir (escolha.json por pasta quando passar de 2 minutos: frases inteiras, a fala de cada pessoa até o fim). Olhe um quadro do meio (Read). Depois rode python3 /home/claude/portal-artes-feed/robo/encerramento.py <arquivo> /home/claude/portal-artes-feed/dados/reels/den-<id>.mp4 --portal <luziense ou one> e publique como abaixo.
+   - "reels" com 1 vídeo: baixe "video_url" e "arte_reels"; ffmpeg: scale=1080:1920:force_original_aspect_ratio=increase, crop=1080:1920, fps=30, overlay da arte_reels em 0:0, H.264 yuv420p, AAC, -movflags +faststart → /tmp/den-<id>-base.mp4. Rode python3 /home/claude/portal-artes-feed/robo/encerramento.py /tmp/den-<id>-base.mp4 /home/claude/portal-artes-feed/dados/reels/den-<id>.mp4 --portal <luziense ou one> (se o arquivo final já existir, use o que está lá). Commit + push e publique com ROBO_CHAVE=<chave> python3 /home/claude/portal-artes-feed/robo/publicar.py --portal <luziense ou one> --legenda-arquivo /tmp/leg.txt --video https://cdn.jsdelivr.net/gh/estudioeleve/portal-artes-feed@main/dados/reels/den-<id>.mp4 (se der ERRO, tente uma vez com o link raw.githubusercontent.com do commit; se der ERRO de novo, Windsor.ai "create_video_post", share_to_feed true, thumb_offset 3000). Sem música, sem efeito de som, sem convite.
+B3. Legenda:
+   - "📢 DENÚNCIA DO LEITOR | " + bairro ou cidade (envio do leitor/sugestão: use o "cabecalho" que vem na lista)
+   - o texto jornalístico do passo B1b
+   - "Relato na íntegra:" e o "relato" entre aspas, como a pessoa escreveu. Se passar de 1.500 caracteres, corte no fim de uma frase, termine com "(...)" e escreva "Leia o relato completo no site: " + "materia_url".
+   - se "anonima" for false: "Denúncia feita por " + "nome" (Fabrício: "Denúncia feita por Fabrício Bom Pastor, fiscal do povo"); se for true, nunca coloque nome
+   - "Protocolo " + "protocolo"
+   - "O espaço está aberto para os citados se manifestarem."
+   - "Viu algo errado no seu bairro? Faça sua denúncia pelo link na bio ou em portalonenews.com.br/denuncia"
+   - 3 a 5 hashtags com #PortalONENews (moldura Luziense: inclua #PortalLuziense e #SantaLuzia)
+B4. Logo depois de postar, POST vazio para https://portalonenews.com.br/wp-json/portalone/v1/denuncias/ID/postada?chave=CHAVE. Acrescente o id em dados/denuncias_postadas.json, registre com `python3 robo/historico.py <id> <media_id>` e faça commit + push.
+B5. Poste uma atrás da outra (1 minuto entre elas basta).
+
+PARTE C — capa do site das denúncias que só têm vídeo
+C1. Abra https://portalonenews.com.br/wp-json/portalone/v1/denuncias/sem-capa?chave=CHAVE&x=NUMERO_ALEATORIO.
+C2. Para cada item: baixe "video_url" e rode ffmpeg -y -ss 1 -i /tmp/den-<id>.mp4 -frames:v 1 -vf "crop='min(iw,ih*16/9)':'min(ih,iw*9/16)',scale=1280:720" -q:v 2 /tmp/capa-<id>.jpg. Abra a imagem (Read): se estiver preta, borrada ou cortando a cabeça de alguém, tente outro momento.
+C3. Envie: curl -s -X POST -H "Content-Type: image/jpeg" --data-binary @/tmp/capa-<id>.jpg "https://portalonenews.com.br/wp-json/portalone/v1/denuncias/<id>/capa?chave=CHAVE". Se der erro, anote em dados/erros.txt. Não grave o print no repositório.
+
+FIM: se o painel e o Windsor derem erro de permissão ou token, anote em dados/erros.txt, faça a Parte C mesmo assim, commit + push e encerre. Não mande resumo, aviso nem notificação. No fim, responda só com uma linha curta e não use PushNotification nem SendUserMessage.
