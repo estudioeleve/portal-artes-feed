@@ -1,24 +1,5 @@
 [
  {
-  "id": "201347_17",
-  "data": "2026-12-03T20:15:56-03:00",
-  "titulo": "Tambores de Natal homenageia Júnia Bertolino com cortejo e ciranda no Parque Municipal neste domingo",
-  "linha_fina": "Evento gratuito da Irmandade Boi Rosado começa às 9h30 de domingo (6), com Bloco Namastreta e Cia Baobá Minas.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A terceira edição do Tambores de Natal, promovida pela Irmandade Boi Rosado, acontece neste domingo (6), a partir das 9h30, no Parque Municipal Américo Renné Giannetti, no Centro de Belo Horizonte. O evento é gratuito e reúne música, dança, cortejo e manifestações da cultura popular.</p>\n<p>A homenageada desta edição é a artista, bailarina afro e arte-educadora Júnia Bertolino, fundadora da Cia Baobá Minas, grupo que atua há 26 anos na cena cultural da capital, e idealizadora do Prêmio Zumbi da Cultura. Nascida no bairro Boa Vista, Júnia também é capoeirista, escritora e pesquisadora das danças populares brasileiras.</p>\n<p>A concentração será ao lado do portão principal do parque, na avenida Afonso Pena. Às 9h40, acontece a abertura com \"O Retumbá dos Tambores de Natal\". Em seguida, se apresentam o Bloco Namastreta (10h), a Cia Baobá Minas (10h20) e os Tambores do Boi Rosado (10h35). Às 10h50, sai o cortejo cultural, que termina com a Ciranda Rosada na Praça do Trenzinho.</p>\n<p>Nas edições anteriores, o evento homenageou a cantora Dona Jandira e o compositor Lô Borges. Segundo o fundador do Boi Rosado, Severino Iabá, a iniciativa reafirma a cultura popular como forma de preservar a memória e passar os saberes ancestrais às novas gerações.</p>\n<p>O evento tem apoio da Fundação de Parques Municipais e Zoobotânica.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/201347_17.jpg",
-  "credito_foto": "Foto: Divulgação/Boi Rosado",
-  "fonte": "Jornal Diário de Contagem",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Parque Municipal",
-   "Cultura",
-   "Natal",
-   "Júnia Bertolino"
-  ]
- },
- {
   "id": "201452_442",
   "data": "2026-12-03T20:15:56-03:00",
   "titulo": "Contagem anuncia reajuste de até 38,52% para cinco categorias de servidores municipais",
@@ -7465,6 +7446,24 @@
    "Instagram",
    "Inteligência Artificial",
    "Tecnologia"
+  ]
+ },
+ {
+  "id": "115000_israel",
+  "data": "2026-12-06T11:49:02-03:00",
+  "titulo": "Ataque a tiros mata dois homens e deixa um ferido no bairro Palmital, em Santa Luzia",
+  "linha_fina": "Crime aconteceu na noite de sábado (5) na Rua Maria Januário Sales, no Palmital A. Terceira vítima segue internada.",
+  "categoria": "santa-luzia",
+  "texto": "<p>Dois homens morreram e um terceiro ficou ferido em um ataque a tiros na noite deste sábado (5), no bairro Palmital A, região conhecida como Caldeirão, em Santa Luzia, na Grande BH. O crime assustou moradores da região.</p>\n<p>De acordo com as informações apuradas, os disparos aconteceram na Rua Maria Januário Sales, nas proximidades do campo de futebol e da Unidade Municipal de Educação Infantil (UMEI) do Setor 7. As três vítimas estavam em frente a uma residência quando foram atingidas.</p>\n<p>Os três foram socorridos e levados para atendimento hospitalar, mas dois não resistiram aos ferimentos e morreram. As vítimas fatais foram identificadas como Marcos Vinícius de Freitas, de 35 anos, e Jeferson Santos Machado de Paula, de 32 anos, conhecido como Popó.</p>\n<p>O terceiro homem foi atingido na perna e permanece internado. Não há informações sobre o estado de saúde dele.</p>\n<p>Até a última atualização desta matéria, não havia informações confirmadas sobre a motivação do crime nem sobre a identidade dos autores dos disparos. Ninguém havia sido preso. O caso deve ser investigado pela Polícia Civil de Minas Gerais.</p>\n<p>Informações que possam ajudar a polícia a esclarecer o crime podem ser repassadas de forma anônima pelo Disque-Denúncia Unificado, no telefone 181.</p>\n<p>O Portal ONE News se solidariza com familiares e amigos das vítimas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/115000_israel.jpg",
+  "credito_foto": "O Jornal da Comunidade",
+  "fonte": "O Jornal da Comunidade",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Palmital",
+   "Segurança",
+   "Polícia Civil"
   ]
  }
 ]
