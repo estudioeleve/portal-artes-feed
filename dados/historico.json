@@ -101022,5 +101022,19 @@
   "fonte": "Brasil 247",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-06",
+  "hora": "10:14",
+  "id": "101327_14",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Carro pega fogo e interdita a Avenida Raja Gabaglia, perto do Hospital Luxemburgo, em BH",
+  "titulo_orig": "Vídeo: carro pega fogo e interdita Av. Raja Gabaglia neste domingo (6), em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/video-carro-pega-fogo-e-interdita-av-raja-gabaglia-neste-domingo-6-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-06/101327_14.jpg",
+  "media_id": "17872831038659138"
  }
 ]
