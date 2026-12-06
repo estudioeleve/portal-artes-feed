@@ -101974,5 +101974,33 @@
   "fonte": "Agência Gov",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-06",
+  "hora": "17:16",
+  "id": "171624_219",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Hilux furtada em BH é encontrada com placa clonada em Bauru, e empresário é preso por receptação",
+  "titulo_orig": "JCNET: Empresário de Bauru é preso com caminhonete furtada em BH",
+  "link": "https://sampi.net.br/bauru/noticias/3023543/policia/2026/12/empresario-de-bauru-e-preso-com-caminhonete-furtada-em-bh",
+  "fonte": "sampi.net.br",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-06",
+  "hora": "17:16",
+  "id": "171630_108",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BETIM",
+  "titulo": "Carreta puxa fiação, derruba postes e deixa moradores do Dom Bosco, em Betim, sem luz",
+  "titulo_orig": "Incidentes com postes deixam 230 clientes sem luz em Betim",
+  "link": "https://www.otempobetim.com.br/cidades/2026/12/6/incidentes-com-postes-deixam-230-clientes-sem-luz-em-betim",
+  "fonte": "O TEMPO Betim",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
