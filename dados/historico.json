@@ -101176,5 +101176,19 @@
   "fonte": "g1",
   "arte": "artes/2026-12-06/114000_israel.jpg",
   "media_id": "18382560820243758"
+ },
+ {
+  "data": "2026-12-06",
+  "hora": "11:49",
+  "id": "115000_israel",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Ataque a tiros mata dois homens e deixa um ferido no bairro Palmital, em Santa Luzia",
+  "titulo_orig": "",
+  "link": "",
+  "fonte": "O Jornal da Comunidade",
+  "arte": "artes/2026-12-06/115000_israel.jpg",
+  "media_id": "17953436991353922"
  }
 ]
