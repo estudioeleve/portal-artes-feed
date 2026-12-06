@@ -101754,20 +101754,6 @@
  {
   "data": "2026-12-06",
   "hora": "16:15",
-  "id": "161049_9",
-  "bloco": "rmbh",
-  "portal": "one",
-  "ed": "MATOZINHOS",
-  "titulo": "Mães atípicas de Matozinhos ganham encontro de acolhimento, escuta e troca de experiências",
-  "titulo_orig": "Quem cuida também precisa de cuidado: associação de Matozinhos realiza encontro de mães atípicas",
-  "link": "https://conexao424.com.br/quem-cuida-tambem-precisa-de-cuidado-associacao-de-matozinhos-realiza-encontro-de-maes-atipicas/",
-  "fonte": "Conexão 424",
-  "arte": "artes/2026-12-06/161049_9.jpg",
-  "media_id": "SITE"
- },
- {
-  "data": "2026-12-06",
-  "hora": "16:15",
   "id": "161044_23",
   "bloco": "politica",
   "portal": "politica",
@@ -101876,5 +101862,19 @@
   "fonte": "agenciabrasil.ebc.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-06",
+  "hora": "16:24",
+  "id": "161049_9",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "MATOZINHOS",
+  "titulo": "Mães atípicas de Matozinhos ganham encontro de acolhimento, escuta e troca de experiências",
+  "titulo_orig": "Quem cuida também precisa de cuidado: associação de Matozinhos realiza encontro de mães atípicas",
+  "link": "https://conexao424.com.br/quem-cuida-tambem-precisa-de-cuidado-associacao-de-matozinhos-realiza-encontro-de-maes-atipicas/",
+  "fonte": "Conexão 424",
+  "arte": "artes/2026-12-06/161049_9.jpg",
+  "media_id": "18191342860424148"
  }
 ]
