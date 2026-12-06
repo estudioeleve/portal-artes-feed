@@ -26,6 +26,23 @@ NÃO SEGURAR (Israel, 24/11 e 06/12/2026): denúncia aprovada pelo Israel sai se
 
 MODELO DA ARTE DE FEED (Israel, 04/12/2026): a "arte_feed" vem pronta do site — use exatamente como vem, sem editar nem recortar. Se vier "arte_feed_print", ela entra como 2ª imagem do carrossel, antes do convite.
 
+
+TRATAMENTO OBRIGATÓRIO DA FOTO E DO VÍDEO (Israel, 06/12/2026 18h22) — vale para toda denúncia e envio do leitor, ANTES de postar:
+- PALAVRÃO no áudio: sempre coberto por um bipe ("pi"). Ninguém fala palavrão no nosso vídeo.
+- PESSOAS cometendo algo (infração, briga, agressão, xingamento, crime, flagrante): preservar a imagem — rosto tapado (--rostos). Pessoa só passando ao fundo não precisa.
+- VEÍCULOS: sempre tapar a placa (o script faz sozinho em todo carro, moto, ônibus e caminhão).
+- Se o Israel pedir na denúncia para desfocar a imagem toda ou mudar a voz: --tudo e/ou --voz.
+Como fazer:
+- FOTO (instagram_formato "feed"): baixe "foto_url" em /tmp/den-<id>.jpg e rode
+  python3 /home/claude/portal-artes-feed/robo/censura.py foto /tmp/den-<id>.jpg /tmp/den-<id>-ok.jpg [--rostos]
+  Abra /tmp/den-<id>-ok.jpg (Read) e confira: nenhuma placa legível e nenhum rosto de quem comete algo. Se sobrou, rode de novo com --caixa x,y,w,h (pixels da foto original) para tapar na mão.
+  Envie a foto tratada: curl -s -X POST -H "Content-Type: image/jpeg" --data-binary @/tmp/den-<id>-ok.jpg "https://portalonenews.com.br/wp-json/portalone/v1/denuncias/<id>/foto?chave=CHAVE"
+  O site troca a foto e refaz as artes na hora. Abra de novo a lista B (com o mesmo &robo=CODIGO e &x= novo) e use a "arte_feed" NOVA que vier. Abra a arte_feed (baixe e Read) e confira antes de postar.
+- VÍDEO ("reels"): antes de montar o Reels, rode em CADA vídeo baixado
+  python3 /home/claude/portal-artes-feed/robo/censura.py video /tmp/den-<id>.mp4 /tmp/den-<id>-ok.mp4 [--rostos] [--tudo] [--voz]
+  e use o -ok.mp4 no lugar do original (no ffmpeg do Reels e na capa da Parte C). Confira 4 quadros do vídeo tratado (Read) antes de postar. Com 2 ou 3 vídeos, trate cada arquivo que o robo/denuncias.py baixar antes de ele montar; se não der, monte com os vídeos já tratados à mão.
+- Na legenda e no texto do site, quando houver tratamento, acrescente uma linha: "As imagens foram tratadas para preservar a identidade dos envolvidos." (placas e bipe não precisam ser citados).
+
 PARTE A — escrever o título
 A1. Abra https://portalonenews.com.br/wp-json/portalone/v1/denuncias/para-titular?chave=CHAVE&x=NUMERO_ALEATORIO.
 A2. Para cada uma, leia "relato", "local" e "nome" e escreva:
