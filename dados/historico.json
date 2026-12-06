@@ -100770,5 +100770,19 @@
   "fonte": "g1.globo.com",
   "arte": "artes/2026-12-06/081004_0.jpg",
   "media_id": "18184443436439283"
+ },
+ {
+  "data": "2026-12-06",
+  "hora": "08:28",
+  "id": "081201_109",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "STF já tem 64 julgamentos travados por empate com cadeira vaga há mais de 400 dias",
+  "titulo_orig": "STF acumula julgamentos empatados e processos sem relator com um ministro a menos",
+  "link": "https://noticias.r7.com/brasilia/stf-acumula-julgamentos-empatados-e-processos-sem-relator-com-um-ministro-a-menos-06122026/",
+  "fonte": "R7",
+  "arte": "artes/2026-12-06/081201_109.jpg",
+  "media_id": "18151779109568794"
  }
 ]
