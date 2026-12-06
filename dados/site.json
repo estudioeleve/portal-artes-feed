@@ -1,24 +1,5 @@
 [
  {
-  "id": "201336_118",
-  "data": "2026-12-03T20:15:56-03:00",
-  "titulo": "Curvelo passa a oferecer serviços do Ipsemg na UAI, com 16 atendimentos por dia",
-  "linha_fina": "Servidores podem atualizar dados, emitir declarações e fazer requerimentos; atendimento precisa ser agendado pelo Portal MG ou MG App.",
-  "categoria": "minas-gerais",
-  "texto": "<p>A Unidade de Atendimento Integrado (UAI) de Curvelo, na região Central de Minas, passou a oferecer nesta semana os serviços do Instituto de Previdência dos Servidores do Estado de Minas Gerais (Ipsemg). A unidade é coordenada pela Secretaria de Estado de Planejamento e Gestão (Seplag-MG).</p>\n<p>No início, serão 16 vagas por dia para atendimentos ligados ao instituto. Os serviços incorporados envolvem assistência à saúde, previdência, recursos humanos e o aplicativo do Ipsemg. Os segurados podem atualizar dados cadastrais, emitir declarações e alvarás, fazer pagamentos e abrir requerimentos, entre outros.</p>\n<p>A UAI fica na Rua Engenheiro Mata Machado, 299, no Centro de Curvelo, e funciona de segunda a sexta-feira, das 8h às 17h. O atendimento precisa ser agendado com antecedência e de graça nos canais oficiais do Governo de Minas: o Portal MG (www.mg.gov.br) e o aplicativo MG App.</p>\n<p>Segundo o Estado, vários desses serviços também estão disponíveis em formato digital nos mesmos canais, sem necessidade de ir até a unidade.</p>\n<p>A medida amplia o acesso dos servidores estaduais da região, que antes precisavam se deslocar para outras cidades para resolver pendências presenciais junto ao instituto.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/201336_118.jpg",
-  "credito_foto": "Foto: Seplag-MG/Divulgação",
-  "fonte": "Agência Minas",
-  "resumos": "",
-  "tags": [
-   "Curvelo",
-   "Ipsemg",
-   "UAI",
-   "Seplag-MG",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "201347_17",
   "data": "2026-12-03T20:15:56-03:00",
   "titulo": "Tambores de Natal homenageia Júnia Bertolino com cortejo e ciranda no Parque Municipal neste domingo",
@@ -7465,6 +7446,25 @@
    "Natal",
    "Estaçãozinha",
    "Prefeitura de Santa Luzia"
+  ]
+ },
+ {
+  "id": "114000_israel",
+  "data": "2026-12-06T11:37:48-03:00",
+  "titulo": "Cansou de ser fã? Muse, nova IA da Meta, pode dedurar quem não te segue de volta",
+  "linha_fina": "Agente de inteligência artificial chegou ao Brasil na quinta (3) e compara seguidores e perfis seguidos no Instagram.",
+  "categoria": "brasil",
+  "texto": "<p>Cansou de ser fã? O Muse, agente de inteligência artificial da Meta que executa tarefas em nome do usuário e chegou ao Brasil na última quinta-feira (3), também consegue mostrar quem não segue você de volta no Instagram.</p>\n<p>Nas redes sociais, usuários comemoraram a possibilidade de receber, em poucos instantes, uma lista dos perfis que não retribuem a conexão. Alguns disseram que foi justamente essa função que os convenceu a experimentar o novo assistente.</p>\n<p>Até agora, para descobrir quem não segue de volta, era preciso abrir o perfil de cada pessoa ou recorrer a ferramentas de terceiros, que pedem acesso às informações da conta, o que pode trazer riscos à segurança.</p>\n<p>Com o Muse, o caminho é mais simples: basta baixar o aplicativo no Android ou no iPhone e conectar a conta da Meta. Na tela inicial, é só enviar uma mensagem como \"quem não me segue de volta no Instagram\".</p>\n<p>Em teste feito pelo g1, o agente comparou a lista de seguidores com a de contas seguidas pelo perfil e apresentou os nomes de quem não estava seguindo o usuário. Em uma das tentativas, o Muse avisou que \"o Instagram bloqueou as consultas por excesso de pedidos\", mas permitiu tentar de novo depois de alguns instantes.</p>\n<p>A novidade faz parte da aposta da Meta em agentes de inteligência artificial capazes de realizar tarefas sozinhos dentro dos aplicativos da empresa, como Instagram, Facebook e WhatsApp.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/114000_israel.jpg",
+  "credito_foto": "Divulgação/Meta",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "Meta",
+   "Muse",
+   "Instagram",
+   "Inteligência Artificial",
+   "Tecnologia"
   ]
  }
 ]
