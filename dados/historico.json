@@ -102128,5 +102128,19 @@
   "fonte": "Estado de Minas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-06",
+  "hora": "18:17",
+  "id": "181205_11",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Nath Moreno volta à Corte do Carnaval de BH como Princesa após transplante de córnea",
+  "titulo_orig": "Nath Moreno volta ao Carnaval de BH após transplante",
+  "link": "https://www.otempo.com.br/cidades/2026/12/6/eleita-princesa-do-carnaval-de-bh-nath-moreno-teve-que-se-afastar-dos-palcos-por-4-anos-entenda",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-06/181205_11.jpg",
+  "media_id": "18048286307647909"
  }
 ]
