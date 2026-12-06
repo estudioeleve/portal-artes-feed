@@ -100336,5 +100336,19 @@
   "fonte": "Folha de S.Paulo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-05",
+  "hora": "23:16",
+  "id": "231003_9",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Deputado federal José Rocha, da Bahia, desaparece durante trilha com amigos e polícia faz buscas",
+  "titulo_orig": "Polícia procura deputado desaparecido em trilha na BA",
+  "link": "https://www1.folha.uol.com.br/poder/2026/12/policia-procura-deputado-desaparecido-em-trilha-na-ba.shtml",
+  "fonte": "Folha de S.Paulo",
+  "arte": "artes/2026-12-05/231003_9.jpg",
+  "media_id": "18134340745846415"
  }
 ]
