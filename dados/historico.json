@@ -101316,5 +101316,19 @@
   "fonte": "BETIM ONLINE",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-06",
+  "hora": "13:11",
+  "id": "112238_49",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Querida Jacinta, bar e restaurante conhecido na região Leste de BH, anuncia fechamento no dia 19",
+  "titulo_orig": "Querida Jacinta, restaurante conhecido em BH, anuncia fechamento\n",
+  "link": "https://www.otempo.com.br/cidades/2026/12/6/querida-jacinta-restaurante-conhecido-em-bh-anuncia-fechamento",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-06/112238_49.jpg",
+  "media_id": "18125076046738819"
  }
 ]
