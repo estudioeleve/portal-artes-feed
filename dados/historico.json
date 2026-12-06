@@ -102156,5 +102156,19 @@
   "fonte": "g1.globo.com",
   "arte": "artes/2026-12-06/181158_68.jpg",
   "media_id": "18087195347383065"
+ },
+ {
+  "id": "denuncia_14965",
+  "data": "2026-12-06",
+  "hora": "18:43",
+  "media_id": "18026854061706754",
+  "titulo": "Denúncia do leitor OC-2026-14965",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:14965",
+  "arte": "https://portalonenews.com.br/wp-content/uploads/denuncias/oc-2026-14965-1796593353-feed.jpg"
  }
 ]
