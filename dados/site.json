@@ -1,24 +1,5 @@
 [
  {
-  "id": "071010_6",
-  "data": "2026-12-04T07:13:48-03:00",
-  "titulo": "Congresso promulga emenda que coloca o Sistema Único de Segurança Pública na Constituição",
-  "linha_fina": "Emenda Constitucional 142 já está em vigor e amplia a integração entre União, estados e municípios no combate ao crime organizado",
-  "categoria": "politica",
-  "texto": "<p>O Congresso Nacional promulgou nesta quinta-feira (3) a Emenda Constitucional 142/2026, que leva para a Constituição o Sistema Único de Segurança Pública, o Susp. A mudança amplia a integração entre União, estados, Distrito Federal e municípios na área e cria medidas de enfrentamento ao crime organizado. As novas regras já estão valendo.</p>\n<p>A sessão solene foi realizada no Plenário do Senado e conduzida pelo presidente do Senado e do Congresso, Davi Alcolumbre (União-AP). Participaram o presidente Luiz Inácio Lula da Silva, o vice-presidente Geraldo Alckmin, nomeado para comandar o novo Ministério da Segurança Pública, e o presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB).</p>\n<p>Na cerimônia, Alckmin chamou a data de histórica e disse que a emenda é o maior passo para estruturar e integrar a segurança pública no país. Segundo ele, os 5.570 municípios passam a fazer parte do trabalho de proteção à população. O futuro ministro defendeu ainda que o combate às facções passa por um sistema penitenciário eficiente e, principalmente, por cortar o dinheiro das organizações criminosas. Ele citou a previsão, no programa de governo de Lula, de 138 penitenciárias de alta segurança.</p>\n<p>A chamada PEC da Segurança Pública foi aprovada pela Câmara em março e pelo Senado em 3 de novembro. O texto fortalece a coordenação entre os entes federativos, amplia os recursos destinados ao setor e prevê que o financiamento seja contínuo, além de endurecer penas.</p>\n<p>Com a promulgação, o governo federal agora precisa organizar a aplicação das novas regras junto aos estados e municípios. A expectativa é de que a regulamentação de pontos da emenda e a estruturação do novo ministério avancem a partir de janeiro, com o início do novo mandato de Lula.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-04/071010_6.jpg",
-  "credito_foto": "Foto: Ricardo Stuckert/PR",
-  "fonte": "Agência Senado e Planalto",
-  "resumos": "",
-  "tags": [
-   "Congresso Nacional",
-   "Segurança Pública",
-   "Geraldo Alckmin",
-   "Lula",
-   "Política"
-  ]
- },
- {
   "id": "071025_48",
   "data": "2026-12-04T07:13:48-03:00",
   "titulo": "Unaí ganha unidade da Casa Juntos pelo Agro, com atendimento do Sebrae para produtores rurais",
@@ -7454,6 +7435,25 @@
    "Belo Horizonte",
    "Radiante",
    "Napoli"
+  ]
+ },
+ {
+  "id": "161532_24",
+  "data": "2026-12-06T16:15:50-03:00",
+  "titulo": "Lula diz que o Brasil nunca esteve tão preparado para enfrentar o El Niño e cobra rapidez da Justiça contra incendiários",
+  "linha_fina": "Em live com André Janones, presidente citou reuniões com 24 ministérios e afirmou que mil agentes e 18 aeronaves combatem as queimadas no Norte",
+  "categoria": "politica",
+  "texto": "<p>O presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que o Brasil nunca esteve tão preparado para enfrentar o El Niño. A declaração foi feita durante uma transmissão ao vivo nas redes sociais com o deputado federal André Janones.</p>\n<p>Segundo Lula, ao longo do último ano o governo fez reuniões com 24 ministérios, com a Defesa Civil e com as Forças Armadas para preparar ações contra as consequências do fenômeno climático, que costuma provocar secas em algumas regiões e chuvas acima da média em outras.</p>\n<p>O presidente também falou sobre as queimadas na Região Norte. De acordo com ele, a situação se agravou porque o governo do Pará demorou a destinar policiais para atuar no combate ao fogo. Lula afirmou que, neste momento, mil homens e mulheres trabalham contra os incêndios, com apoio de 18 aeronaves, 96 veículos e três embarcações.</p>\n<p>Lula ainda citou pessoas indiciadas por suspeita de provocar incêndios de propósito e pediu que a Justiça atue com rapidez nesses processos.</p>\n<p>Na sexta-feira (4), o governo federal anunciou um pacote de medidas para reforçar o combate aos incêndios e ampliar a assistência às populações atingidas. Entre as ações estão o envio de mais equipamentos e profissionais de saúde, a contratação de brigadistas, a doação de alimentos e o apoio às comunidades indígenas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/161532_24.jpg",
+  "credito_foto": "Reprodução vídeo/@LulaOficial",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "Lula",
+   "El Niño",
+   "Queimadas",
+   "Pará",
+   "Governo Federal"
   ]
  }
 ]
