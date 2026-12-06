@@ -101050,5 +101050,19 @@
   "fonte": "Gazeta do Paraná",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-06",
+  "hora": "10:23",
+  "id": "101332_68",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Queniano bate recorde e vence a Volta da Pampulha; etíope ganha a prova feminina",
+  "titulo_orig": "Atletas africanos vencem provas masculina e feminina da Volta Internacional da Pampulha: 'É um dia místico'",
+  "link": "https://cbn.globo.com/google/amp/esporte/noticia/2026/12/06/queniano-vence-a-volta-da-pampulha-com-recorde-de-tempo-nos-18-km-e-um-dia-mistico-pra-mim.ghtml",
+  "fonte": "CBN",
+  "arte": "artes/2026-12-06/101332_68.jpg",
+  "media_id": "18507724486102020"
  }
 ]
