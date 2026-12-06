@@ -1,24 +1,5 @@
 [
  {
-  "id": "121334_14",
-  "data": "2026-12-03T12:18:17-03:00",
-  "titulo": "Zélia Duncan e Maria Beraldo recriam no Palácio das Artes o show histórico de Tom Jobim em BH",
-  "linha_fina": "Espetáculo será em 23 de janeiro, dois dias antes do centenário do maestro, no mesmo palco onde ele gravou o disco ao vivo em 1981.",
-  "categoria": "entretenimento",
-  "texto": "<p>O centenário de Tom Jobim vai ser celebrado em Belo Horizonte com um espetáculo especial. As cantoras Zélia Duncan e Maria Beraldo sobem ao palco do Palácio das Artes em 23 de janeiro de 2027, dois dias antes da data em que o maestro completaria 100 anos.</p><p>A escolha do local tem história: foi no Palácio das Artes que Tom Jobim se apresentou em 1981, show que deu origem ao álbum \"Antonio Carlos Jobim em Minas Ao Vivo\". O espetáculo das duas artistas foi criado a partir desse registro e recria as 18 faixas do disco original, além de \"Sem Você\" e \"Eu Te Amo\".</p><p>A ideia surgiu em 2025, quando Zélia foi convidada pelo Sesc 14 Bis, em São Paulo, para revisitar um disco de seu repertório afetivo. A sugestão do álbum mineiro partiu de Maria Beraldo. Zélia contou que impôs uma condição: o show seria tanto teatro quanto música, com as duas interpretando o próprio Tom e levando ao palco os textos que ele falou naquela noite de 1981.</p><p>A direção musical e os arranjos são de Maria Beraldo, que também toca clarinete e clarone. Dois pianos de cauda, tocados por Júlia Toledo e Chicão Montorfano, conduzem a apresentação, e a direção cênica é de Vinícius Calderoni.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-03/121334_14.jpg",
-  "credito_foto": "Foto: Cris Almeida/Divulgação",
-  "fonte": "O Globo",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Zélia Duncan",
-   "Tom Jobim",
-   "Palácio das Artes",
-   "Cultura"
-  ]
- },
- {
   "id": "121406_51",
   "data": "2026-12-03T12:18:17-03:00",
   "titulo": "Campanha criada pelo MPMG contra o feminicídio vai treinar profissionais de saúde de todo o país",
@@ -7474,6 +7455,25 @@
    "Natal",
    "Pequenas Empresas",
    "Empreendedorismo"
+  ]
+ },
+ {
+  "id": "213900_israel",
+  "data": "2026-12-05T21:39:52-03:00",
+  "titulo": "Papai Noel chega de trem e Natal Iluminado encanta famílias na Estaçãozinha de Santa Luzia",
+  "linha_fina": "Bom Velhinho desembarcou no trem natalino na noite deste sábado (5) e as luzes de Natal reuniram centenas de famílias na antiga estação.",
+  "categoria": "santa-luzia",
+  "texto": "<p>O Natal chegou de trem a Santa Luzia. Na noite deste sábado (5), o Papai Noel desembarcou na antiga Estaçãozinha da cidade a bordo do trem natalino todo iluminado e foi recebido por centenas de famílias, que lotaram o espaço para acompanhar a chegada do Bom Velhinho.</p>\n<p>Do alto do vagão decorado com flocos de neve de luz, o Papai Noel acenou para o público, enquanto crianças e adultos registravam o momento com os celulares. A recepção marcou também o acendimento das luzes do Natal Iluminado de Santa Luzia.</p>\n<p>A decoração transformou a área da estação em cenário de cartão-postal. Uma árvore gigante de luzes, borboletas e outras peças luminosas e a fachada histórica da Estaçãozinha, coberta de cortinas de luz, viraram ponto de encontro para fotos em família.</p>\n<p>O Natal Iluminado é resultado de uma parceria de várias empresas com a Prefeitura de Santa Luzia, e a chegada do Papai Noel faz parte do Trem Natalino da VLI. Segundo a Prefeitura, a programação de Natal deste ano na cidade é feita com recursos da iniciativa privada.</p>\n<p>As imagens são do Portal ONE News, que acompanhou a noite na Estaçãozinha. Em breve, o Portal publica a reportagem completa em vídeo, com mais detalhes da festa e da programação de Natal em Santa Luzia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/213900_israel.jpg",
+  "credito_foto": "Portal ONE News",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Natal",
+   "Papai Noel",
+   "Estaçãozinha",
+   "Prefeitura de Santa Luzia"
   ]
  }
 ]
