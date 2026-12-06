@@ -14,7 +14,7 @@ if sys.argv[1]=='--cota':
     try: return calendar.timegm(time.strptime(h['data']+' '+h['hora'],'%Y-%m-%d %H:%M'))+3*3600
     except Exception: return 0
   ig=[h for h in H if h['media_id'] not in ('NAO_PUBLICADO_leva_teste','SITE')]
-  d24=sum(1 for h in ig if agora-ts(h)<24*3600); d1=sum(1 for h in ig if agora-ts(h)<3600)
+  d24=sum(1 for h in ig if agora-ts(h)<24*3600); d1=sum(1 for h in ig if agora-ts(h)<3600 and not str(h.get('id','')).endswith('_israel') and not str(h.get('id','')).isdigit())  # Israel, 06/12/2026: pedidos dele e denúncias não ocupam o teto de 4 notícias por hora
   livre=max(0,100-d24); noticias=max(0,min(4-d1,livre-10)); reserva=min(10,livre)
   print(f'Ultimas 24h: {d24} posts no Instagram | ultima hora: {d1} | vagas livres: {livre}')
   print(f'PODE POSTAR NESTA RODADA: {noticias} noticia(s) (teto 4 por hora) | reserva para denuncias e pedidos do Israel: {reserva}')
