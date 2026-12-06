@@ -101064,5 +101064,19 @@
   "fonte": "CBN",
   "arte": "artes/2026-12-06/101332_68.jpg",
   "media_id": "18507724486102020"
+ },
+ {
+  "id": "denuncia_14544",
+  "data": "2026-12-06",
+  "hora": "11:18",
+  "media_id": "18291795580292225",
+  "titulo": "Denúncia do leitor OC-2026-14544",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:14544",
+  "arte": "videos/2026-12-06/denuncia_14544.mp4"
  }
 ]
