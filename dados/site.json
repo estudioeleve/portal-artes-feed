@@ -1,24 +1,5 @@
 [
  {
-  "id": "101305_69",
-  "data": "2026-12-04T10:14:39-03:00",
-  "titulo": "CGU e PF fazem operação contra suspeita de desvio de R$ 1,5 milhão do Farmácia Popular em Viçosa",
-  "linha_fina": "Farmácia credenciada usaria documentos de pessoas mortas e registros falsos de médicos; veja como conferir se seu CPF foi usado.",
-  "categoria": "minas-gerais",
-  "texto": "<p>A Controladoria-Geral da União (CGU) e a Polícia Federal (PF) fazem nesta sexta-feira (4) a Operação Red Friday, que investiga suspeitas de fraude no programa Farmácia Popular em Viçosa, na Zona da Mata mineira. São cumpridos três mandados de busca e apreensão, expedidos pela 1ª Vara Criminal Federal de Belo Horizonte.</p>\n<p>Segundo a CGU, há indícios de desvio de aproximadamente R$ 1,5 milhão em recursos públicos. Os investigados são administradores de uma farmácia credenciada pelo Ministério da Saúde na cidade.</p>\n<p>De acordo com a auditoria da CGU e as apurações da PF, a farmácia registraria vendas de medicamentos sem comprovação de estoque, com dispensações fictícias. Os suspeitos usariam documentos de pessoas que já morreram, teriam faturamento mensal acima de estabelecimentos parecidos da região e vendas no teto máximo do programa. Também foram encontrados registros de vendas para moradores de outros estados e uso irregular de registros de CRM de supostos médicos, alguns inexistentes.</p>\n<p>A operação busca mídias, documentos e registros contábeis que ajudem a comprovar os crimes.</p>\n<p>A CGU orienta a população a conferir se o próprio CPF foi usado: basta entrar no aplicativo ou site Meu SUS Digital com a conta gov.br e consultar o extrato do Farmácia Popular. Se houver retirada de remédio que a pessoa não reconhece, a recomendação é guardar prints com datas, nomes dos medicamentos e dados da farmácia e fazer a denúncia pela plataforma Fala.BR.</p>\n",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-04/101305_69.jpg",
-  "credito_foto": "CGU/Divulgação",
-  "fonte": "Controladoria-Geral da União",
-  "resumos": "",
-  "tags": [
-   "Viçosa",
-   "CGU",
-   "Polícia Federal",
-   "Farmácia Popular",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "101447_24",
   "data": "2026-12-04T10:15:38-03:00",
   "titulo": "Último dia: BH encerra nesta sexta a aplicação da primeira dose da vacina contra mpox",
@@ -7443,6 +7424,24 @@
    "Palmeiras",
    "Artur Jorge",
    "Pedro Lourenço"
+  ]
+ },
+ {
+  "id": "192221_24",
+  "data": "2026-12-06T19:22:47-03:00",
+  "titulo": "BH elege pela primeira vez uma mulher trans como Rainha do Carnaval; Rafael Eduardo chega ao sexto reinado como Rei Momo",
+  "linha_fina": "Nzambi Niara foi escolhida neste domingo no Parque Municipal; Nath Moreno é a Princesa. Rei e Rainha recebem R$ 46 mil cada.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Belo Horizonte tem, pela primeira vez, uma mulher trans como Rainha do Carnaval. Nzambi Niara foi eleita neste domingo (6), no Parque Municipal Américo Renné Giannetti, no Centro da capital, durante a escolha da nova Corte Real Momesca.</p><p>Rafael Eduardo foi escolhido Rei Momo e Nath Moreno ficou com o título de Princesa do Carnaval. Os três passam a ser os representantes oficiais da folia e vão participar de eventos e ações de divulgação do Carnaval de BH ao longo do ano. O Rei Momo e a Rainha recebem R$ 46 mil cada um, e a Princesa, R$ 43 mil.</p><p>Nzambi já tinha feito parte da Corte e agora volta como Rainha. \"Esse prêmio é muito importante para mim, porque venho representando a comunidade LGBT+. Voltar à Corte Real Momesca, agora como Rainha, tem um significado especial\", disse. Para ela, o Carnaval de Belo Horizonte, que já é um dos maiores do país, vai continuar crescendo.</p><p>Morador do bairro Santa Terezinha, na Pampulha, Rafael Eduardo vai para o sexto reinado. \"Quero levar alegria e samba no pé a cada canto de Belo Horizonte e mostrar que o Carnaval é também uma fonte de transformação social, econômica e sustentável\", afirmou. Nath Moreno, que volta ao samba depois de um período afastada, disse que o reinado dela significa superação.</p><p>Dezesseis finalistas, oito candidatos a Rei Momo e oito candidatas a Rainha e Princesa, se apresentaram ao público e a uma comissão julgadora indicada pela Belotur. Os jurados avaliaram samba no pé, espírito carnavalesco, simpatia, comunicação, desenvoltura, facilidade de expressão, elegância e graciosidade. O evento, promovido pela Prefeitura de Belo Horizonte, teve entrada gratuita.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/192221_24.jpg",
+  "credito_foto": "Foto: Reprodução/BHAZ",
+  "fonte": "BHAZ e Belotur",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Carnaval de BH",
+   "Belotur",
+   "Corte Momesca"
   ]
  }
 ]
