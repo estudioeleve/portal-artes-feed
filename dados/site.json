@@ -1,24 +1,5 @@
 [
  {
-  "id": "071025_48",
-  "data": "2026-12-04T07:13:48-03:00",
-  "titulo": "Unaí ganha unidade da Casa Juntos pelo Agro, com atendimento do Sebrae para produtores rurais",
-  "linha_fina": "Protocolo de intenções é assinado nesta sexta (4); espaço reúne Sebrae Minas, Sistema Faemg/Senar e Sindicato dos Produtores Rurais",
-  "categoria": "comercio",
-  "texto": "<p>Unaí, no Noroeste de Minas, vai ganhar uma unidade da Casa Juntos pelo Agro, espaço que reúne serviços de capacitação, gestão, assistência técnica e inovação para produtores rurais. O protocolo de intenções para a implantação será assinado nesta sexta-feira (4), às 10h, na sede do Sindicato dos Produtores Rurais do município.</p>\n<p>A unidade será a primeira da região e nasce de uma parceria entre o Sebrae Minas, o Sistema Faemg/Senar e o Sindicato dos Produtores Rurais de Unaí. O modelo já funciona em Patos de Minas, no Alto Paranaíba, e faz parte da estratégia do Sebrae Nacional de fortalecer o agronegócio com a atuação conjunta das instituições do setor.</p>\n<p>A ideia é concentrar em um só lugar os serviços voltados às diferentes cadeias produtivas do município, o que facilita o acesso do empreendedor rural. Segundo o gerente do Sebrae Minas na Regional Noroeste e Alto Paranaíba, Marcos Alves, a casa também quer estimular conexões e abrir novas oportunidades de negócio para quem trabalha no campo.</p>\n<p>O Sebrae terá no local um ponto de atendimento da Rede Aqui Tem Sebrae. Entre os serviços previstos estão certificações agrícolas e o Sebraetec FIV, programa de fertilização in vitro para acelerar o melhoramento genético dos rebanhos. A entidade também vai promover missões técnicas, palestras e consultorias especializadas.</p>\n<p>O Senar e o Sindicato dos Produtores Rurais também vão atender no espaço, com foco em qualificação profissional, assistência técnica e ferramentas de gestão. Para o pequeno produtor e para o empreendedor ligado ao agro, a proposta é encontrar orientação, cursos e consultoria sem precisar procurar cada instituição separadamente.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-04/071025_48.jpg",
-  "credito_foto": "Foto: Divulgação/Sebrae Minas",
-  "fonte": "Diário do Comércio e Sebrae Minas",
-  "resumos": "",
-  "tags": [
-   "Unaí",
-   "Sebrae Minas",
-   "Agronegócio",
-   "Empreendedorismo",
-   "Comércio"
-  ]
- },
- {
   "id": "071103_49",
   "data": "2026-12-04T07:13:48-03:00",
   "titulo": "Motoboys se aglomeram na porta do Assaí incendiado em BH porque o iFood mostrava a loja aberta",
@@ -7454,6 +7435,25 @@
    "Queimadas",
    "Pará",
    "Governo Federal"
+  ]
+ },
+ {
+  "id": "171144_cos",
+  "data": "2026-12-06T17:13:51-03:00",
+  "titulo": "Aeroporto de Confins terá 250 voos extras em dezembro e nova rota direta para Punta del Este",
+  "linha_fina": "BH Airport prevê 1,4 milhão de assentos no mês, alta de 5,2%; Curaçao e Cabo Frio também voltam à malha na alta temporada",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>O BH Airport, aeroporto internacional localizado em Confins, na Região Metropolitana de Belo Horizonte, terá 250 voos extras e uma oferta de 1,4 milhão de assentos ao longo de dezembro. O volume é 5,2% maior que o registrado no mesmo mês de 2025 e foi programado pelas companhias aéreas para atender à procura das festas de fim de ano e do início das férias escolares.</p>\n<p>A malha prevista para o mês soma 9,6 mil pousos e decolagens, alta de 2,1% na comparação com o ano passado. Entre os destinos com reforço nas operações estão Porto Seguro, Fortaleza, Cabo Frio, Salvador, Maceió, João Pessoa, Parauapebas, Foz do Iguaçu e Ribeirão Preto.</p>\n<p>A programação também traz novidades internacionais. A Azul vai operar uma rota direta entre Belo Horizonte e Punta del Este, no Uruguai, com duas frequências semanais, às segundas e sextas-feiras, até fevereiro de 2027, em aeronaves Embraer E2 com capacidade para 136 passageiros. A ligação com Curaçao, no Caribe, será retomada em 13 de dezembro, com quatro voos por semana. Já a rota para Cabo Frio, na Região dos Lagos fluminense, volta em 12 de dezembro.</p>\n<p>Para os períodos de maior movimento, a previsão é de mais de 283 mil assentos entre 4 e 9 de dezembro, intervalo que inclui o feriado de Nossa Senhora da Imaculada Conceição em Belo Horizonte. No Natal, entre 23 e 28 de dezembro, serão aproximadamente 256 mil lugares. Na virada do ano, de 30 de dezembro a 4 de janeiro de 2027, a oferta prevista é de cerca de 254 mil.</p>\n<p>Segundo o diretor de operações do aeroporto, Rodrigo Côrtes, os números mostram o potencial do mercado mineiro. O terminal informou que vai reforçar as equipes de limpeza, segurança e atendimento durante a alta temporada.</p>\n<p>A recomendação aos passageiros é chegar com pelo menos duas horas de antecedência para voos domésticos e três horas para os internacionais, fazer o check-in on-line quando possível, conferir documentos e regras de bagagem e acompanhar com a companhia aérea eventuais mudanças de horário. Em viagens ao exterior, é importante verificar antes as exigências de entrada do país de destino.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/171144_cos.jpg",
+  "credito_foto": "Divulgação/BH Airport",
+  "fonte": "Rádio Itatiaia e Diário do Comércio",
+  "resumos": "",
+  "tags": [
+   "Confins",
+   "BH Airport",
+   "Aeroporto",
+   "Turismo",
+   "Férias"
   ]
  }
 ]
