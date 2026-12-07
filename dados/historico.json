@@ -104102,5 +104102,19 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-07",
+  "hora": "13:30",
+  "id": "131254_42",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Vai entrar no Simples em janeiro? Empresa tem até 20 de dezembro para informar receitas de 2026",
+  "titulo_orig": "Simples 2027: empresa que entra em janeiro informa receitas de 2026 até 20 de dezembro",
+  "link": "https://soubrasilia.com/simples-nacional-2027-receitas-anteriores-pgdas-d-20-dezembro/",
+  "fonte": "soubrasilia.com",
+  "arte": "artes/2026-12-07/131254_42.jpg",
+  "media_id": "18125168408085995"
  }
 ]
