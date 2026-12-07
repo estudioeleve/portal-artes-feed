@@ -1,23 +1,5 @@
 [
  {
-  "id": "111505_5",
-  "data": "2026-12-05T11:16:15-03:00",
-  "titulo": "Viúva de Rick, da dupla com Renner, homenageia o cantor no dia em que ele faria 60 anos",
-  "linha_fina": "Geralda Helena contou que a família preparava uma grande festa; Rick morreu em setembro em acidente de helicóptero em Santa Catarina.",
-  "categoria": "entretenimento",
-  "texto": "<p>Geralda Helena, viúva do cantor sertanejo Rick Sollo, da dupla Rick e Renner, fez uma homenagem ao marido nas redes sociais neste sábado (5), dia em que ele completaria 60 anos. Rick morreu em 21 de setembro, aos 59 anos, em um acidente de helicóptero na serra catarinense.</p>\n<p>Na publicação, Geralda contou que a família planejava uma grande comemoração para a data. \"Estávamos preparando uma grande festa, para comemorar o seu dia, imaginamos cada detalhe, reunir nossa família e celebrar sua vida. Mas infelizmente, a vida tomou um rumo que jamais imaginamos\", escreveu.</p>\n<p>Ela descreveu o cantor como o primeiro e único amor da vida dela, companheiro e pai dos filhos do casal, e lembrou que ele era avô de quatro netos. \"Hoje, dia de celebrar você, beijar o seu rosto e comemorar ao seu lado, tenho que conviver com a saudade e com a sua ausência. 44 anos de amor e cumplicidade, de uma linda história que construímos juntos\", completou.</p>\n<p>A homenagem emocionou fãs, que deixaram mensagens de carinho para a família.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/111505_5.jpg",
-  "credito_foto": "Reprodução/Redes sociais",
-  "fonte": "Terra",
-  "resumos": "",
-  "tags": [
-   "Rick e Renner",
-   "Rick Sollo",
-   "Sertanejo",
-   "Música"
-  ]
- },
- {
   "id": "113500_israel",
   "data": "2026-12-05T11:34:18-03:00",
   "titulo": "PM prende suspeito de fabricar remédios clandestinos para emagrecer em Ribeirão das Neves",
@@ -7445,6 +7427,25 @@
    "Prefeitura de Santa Luzia",
    "Lixo",
    "Denúncia"
+  ]
+ },
+ {
+  "id": "162100_israel",
+  "data": "2026-12-07T17:02:11-03:00",
+  "titulo": "Sinmed-MG cobra a Secretaria de Saúde de Santa Luzia, que promete pagar médicos ainda em dezembro e recontratar quem quiser voltar",
+  "linha_fina": "Diretor de Campanhas do sindicato, Samuel Pires, se reuniu com o secretário municipal de Saúde nesta segunda (7) para tratar dos atrasos e da Atenção Primária",
+  "categoria": "santa-luzia",
+  "texto": "<p>O Sindicato dos Médicos de Minas Gerais (Sinmed-MG) esteve nesta segunda-feira (7) na Secretaria Municipal de Saúde de Santa Luzia para cobrar soluções para os médicos da cidade. O diretor de Campanhas do sindicato, Samuel Pires, se reuniu com o secretário municipal de Saúde.</p>\n<p>Na pauta estavam o atraso no repasse dos pagamentos aos médicos e a recontratação dos profissionais da Atenção Primária, que atendem nos postos de saúde.</p>\n<p>Segundo o Sinmed-MG, o secretário se comprometeu a regularizar ainda em dezembro os pagamentos em atraso e a recontratar os médicos que quiserem voltar a trabalhar no município.</p>\n<p>Em vídeo gravado em frente à sede da Secretaria, Samuel Pires afirmou que o sindicato vai acompanhar de perto a situação e espera que o que foi tratado na reunião seja, de fato, colocado em prática.</p>\n<p>A situação dos médicos tem sido alvo de cobranças na Câmara de Santa Luzia nas últimas semanas. Vereadores relataram unidades de saúde sem médico da família após o fim do contrato emergencial da Atenção Primária, e o prefeito Paulo Bigodinho havia prometido regularizar os pagamentos dos médicos.</p>\n<p>O Portal ONE News segue acompanhando o caso e o espaço está aberto para manifestação da Prefeitura de Santa Luzia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/162100_israel.jpg",
+  "credito_foto": "Foto: Reprodução/Sinmed-MG",
+  "fonte": "Sinmed-MG",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Sinmed-MG",
+   "Secretaria de Saúde",
+   "Médicos",
+   "Saúde"
   ]
  }
 ]
