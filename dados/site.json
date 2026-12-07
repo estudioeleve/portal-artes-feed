@@ -1,24 +1,5 @@
 [
  {
-  "id": "231228_186",
-  "data": "2026-12-04T23:15:44-03:00",
-  "titulo": "Mercado Central de BH ganha iluminação de Natal na fachada pela primeira vez e visitas do Papai Noel",
-  "linha_fina": "Luzes ficam acesas das 18h às 5h até 6 de janeiro; programação faz parte do Natal em Minas, da Cemig, e começou com cortejo e fanfarra.",
-  "categoria": "comercio",
-  "texto": "<p>O Mercado Central de Belo Horizonte entrou no clima de Natal nesta sexta-feira (4) com iluminação especial nas fachadas e a chegada do Papai Noel. A decoração faz parte do Natal em Minas 2026, programação promovida pela Cemig com o tema \"A luz que te leva para casa\", e fica até 6 de janeiro.</p>\n<p>As luzes foram instaladas nas fachadas voltadas para a Avenida Augusto de Lima e a Rua Curitiba e ficam acesas todos os dias, das 18h às 5h. A capela interna do mercado também ganhou iluminação na fachada, que fica acesa no horário de funcionamento.</p>\n<p>A abertura teve cortejo de chegada do Papai Noel, com fanfarra, apresentação do coral Madrigal Scala e da banda de música da Polícia Militar. Segundo o presidente do Mercado Central, Geraldo Henrique Figueiredo Campos, é a primeira vez que o local recebe iluminação externa na fachada. A parceria também permitiu a decoração interna e as visitas do Papai Noel.</p>\n<p>Para a diretora de Comunicação e Marketing da Cemig, Cristiana Kumaira, as luzes de Natal fazem parte da memória afetiva de Belo Horizonte e do calendário de muitas famílias. A programação inclui atrações gratuitas para toda a família.</p>\n<p>Para os lojistas do mercado, a decoração chega em boa hora: dezembro é o mês mais forte de vendas do ano, e a movimentação de moradores e turistas atraídos pelas luzes e pelo Papai Noel tende a aumentar o fluxo nas lojas de queijos, doces, cachaças, artesanato e presentes, que são tradição do Mercado Central.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-04/231228_186.jpg",
-  "credito_foto": "Beto Hektor/Agência Minas",
-  "fonte": "Agência Minas",
-  "resumos": "",
-  "tags": [
-   "Mercado Central",
-   "Belo Horizonte",
-   "Natal",
-   "Cemig",
-   "Comércio"
-  ]
- },
- {
   "id": "231242_177",
   "data": "2026-12-04T23:15:44-03:00",
   "titulo": "PT de BH discute deixar a gestão de Álvaro Damião para construir candidatura própria em 2028",
@@ -7440,6 +7421,25 @@
    "Divinópolis",
    "Governo de Minas",
    "Política"
+  ]
+ },
+ {
+  "id": "101716_160",
+  "data": "2026-12-07T10:17:27-03:00",
+  "titulo": "BH pode ter chuva forte com raios e rajadas de vento na tarde desta segunda, véspera de feriado",
+  "linha_fina": "Máxima prevista é de 28 °C; madrugada teve mínima de 16,7 °C, e Venda Nova marcou 18,8 °C às 5h, segundo a Defesa Civil.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Belo Horizonte deve ter céu parcialmente nublado e máxima de 28 °C nesta segunda-feira (7), véspera do feriado da Imaculada Conceição. Segundo a previsão, há chance de pancadas de chuva de intensidade moderada a forte ao longo da tarde, com raios e rajadas de vento.</p><p>De acordo com a Defesa Civil municipal, a menor temperatura da madrugada foi de 16,7 °C, registrada na região Oeste às 3h, com sensação térmica de 9 °C. Na Pampulha, os termômetros marcaram 18,9 °C, e em Venda Nova, 18,8 °C às 5h. A umidade relativa do ar deve ficar em torno de 60% à tarde.</p><p>Com a possibilidade de temporal, a orientação da Defesa Civil é não se abrigar debaixo de árvores, evitar áreas alagadas e não atravessar ruas e córregos com correnteza. Em caso de raios, o recomendado é ficar em locais fechados e longe de estruturas metálicas.</p><p>Quem vai pegar a estrada para o feriado prolongado também deve redobrar a atenção: pista molhada exige velocidade menor e mais distância do veículo da frente.</p><p>Em situações de risco, como queda de árvore, alagamento ou deslizamento, a Defesa Civil de Belo Horizonte atende pelo telefone 199. Os alertas também podem ser recebidos por SMS, enviando o CEP para o número 40199.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/101716_160.jpg",
+  "credito_foto": "Fred Magno/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Chuva",
+   "Defesa Civil",
+   "Venda Nova",
+   "Previsão do tempo"
   ]
  }
 ]
