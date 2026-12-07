@@ -102618,5 +102618,19 @@
   "fonte": "g1",
   "arte": "artes/2026-12-06/214034_israel.jpg",
   "media_id": "18117946445585856"
+ },
+ {
+  "data": "2026-12-06",
+  "hora": "21:44",
+  "id": "211247_13",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Assaí começa nesta segunda a avaliar se loja incendiada em BH pode ser recuperada",
+  "titulo_orig": "Supermercado atingido por incêndio em BH inicia trabalhos para avaliar danos e possibilidade de recuperar loja | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/supermercado-atingido-por-incendio-em-bh-inicia-trabalhos-para-avaliar-danos-e-possibilidade-de-recuperar-loja/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-06/211247_13.jpg",
+  "media_id": "17869943898678275"
  }
 ]
