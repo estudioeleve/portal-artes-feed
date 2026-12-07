@@ -1,24 +1,5 @@
 [
  {
-  "id": "105507_55",
-  "data": "2026-12-05T10:57:48-03:00",
-  "titulo": "PT decide manter oposição formal ao governo Cleitinho na Assembleia de Minas",
-  "linha_fina": "Diretório estadual avaliou que ficar na oposição garante espaço em comissões e na Mesa; bancada promete diálogo em temas de interesse do estado.",
-  "categoria": "politica",
-  "texto": "<p>O diretório estadual do PT decidiu, na noite de sexta-feira (4), que o partido continuará formalmente na oposição ao governo de Cleitinho Azevedo (Republicanos) na Assembleia Legislativa de Minas Gerais (ALMG) a partir do próximo ano. A avaliação interna foi de que a oposição é mais vantajosa, estratégica e institucionalmente, do que uma posição de neutralidade.</p><p>Com a decisão, o PT repete na próxima legislatura a postura adotada durante os governos de Romeu Zema (Novo) e Mateus Simões (PSD). Os deputados petistas atuarão como oposição, mas, segundo o partido, isso não impede a abertura de canais de diálogo com o futuro governador em temas de interesse de Minas.</p><p>A escolha também leva em conta as prerrogativas que o Regimento Interno da ALMG garante a quem está na oposição, como a formação de uma minoria ou de um bloco parlamentar e a presença nas comissões permanentes e na Mesa Diretora, espaços centrais na tramitação de projetos e na fiscalização do governo.</p><p>Cleitinho declarou apoio ao senador Flávio Bolsonaro (PL-RJ) no segundo turno da disputa presidencial, mas tem feito gestos de aproximação com aliados do presidente Lula (PT): reuniu-se com ele em Brasília, visitou gabinetes de deputados petistas na Assembleia e manifestou apoio público à deputada federal eleita Ana Elisa e à senadora eleita Marília Campos. Os gestos não mudaram a decisão da bancada.</p><p>O futuro governador promete manter comunicação permanente com os deputados do PT. Na próxima legislatura, o partido terá 15 deputados estaduais; com a federação PT, PCdoB e PV, o grupo somará 17 das 77 cadeiras da ALMG.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/105507_55.jpg",
-  "credito_foto": "Reprodução/BH 24 Horas",
-  "fonte": "BH 24 Horas",
-  "resumos": "",
-  "tags": [
-   "PT",
-   "Cleitinho",
-   "ALMG",
-   "Política",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "105545_85",
   "data": "2026-12-05T10:57:48-03:00",
   "titulo": "Moradores de Betim registram boletins contra corretora suspeita de não repassar aluguéis; prejuízo passa de R$ 61 mil",
@@ -7443,6 +7424,25 @@
    "Natal",
    "Horário do Comércio",
    "Comércio"
+  ]
+ },
+ {
+  "id": "151811_188",
+  "data": "2026-12-07T15:18:23-03:00",
+  "titulo": "Ônibus que saiu de Andrelândia (MG) tomba em Cruzeiro (SP) e deixa 15 feridos; polícia vai analisar velocidade",
+  "linha_fina": "Veículo da Expresso do Sul levava 29 passageiros para São Paulo e bateu em um barranco na SP-052; perícia vai examinar o tacógrafo",
+  "categoria": "brasil",
+  "texto": "<p>Um ônibus que fazia a linha entre Andrelândia, no Sul de Minas, e São Paulo tombou na madrugada desta segunda-feira (7) na Rodovia Hamilton Vieira Mendes (SP-052), em Cruzeiro, no interior paulista. Quinze pessoas ficaram feridas. A Polícia Civil investiga as causas do acidente.</p>\n<p>Segundo a empresa Expresso do Sul, responsável pela linha, o veículo levava 29 passageiros. Antes de virar, o ônibus atingiu um barranco. Os feridos foram levados para hospitais de Cruzeiro e Lorena. O ônibus foi destombado ainda pela manhã e colocado no acostamento.</p>\n<p>O delegado Marcelo Perez da Cunha Lima, responsável pelo caso, informou que testemunhas ainda estão sendo ouvidas e que a velocidade do ônibus será apurada por perícia, principalmente com a análise do tacógrafo, equipamento que registra o deslocamento do veículo. \"A velocidade do ônibus é um elemento central da investigação\", afirmou.</p>\n<p>Inicialmente, a polícia trabalha com a suspeita de lesão corporal culposa na direção de veículo automotor, ou seja, ferimentos causados sem intenção, com o agravante de o condutor ser motorista profissional.</p>\n<p>Passageiros relataram momentos de tensão. Uma das passageiras disse que o motorista não parecia estar em alta velocidade, mas perdeu o controle da direção e tentou subir no barranco para frear o ônibus. A Polícia Civil aguarda o resultado da perícia e a conclusão dos depoimentos para esclarecer o que provocou o tombamento.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/151811_188.jpg",
+  "credito_foto": "Foto: Reprodução/Rede Vanguarda via g1",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "Andrelândia",
+   "Cruzeiro",
+   "Ônibus",
+   "Polícia Civil",
+   "Trânsito"
   ]
  }
 ]
