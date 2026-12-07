@@ -1,23 +1,5 @@
 [
  {
-  "id": "111331_61",
-  "data": "2026-12-05T11:16:14-03:00",
-  "titulo": "Ed Sheeran faz shows em São Paulo neste sábado e domingo; veja o setlist esperado",
-  "linha_fina": "Turnê Loop chega ao Nubank Parque com sucessos como Shape of You e Perfect e três músicas escolhidas pelos fãs na hora.",
-  "categoria": "entretenimento",
-  "texto": "<p>O cantor britânico Ed Sheeran se apresenta neste fim de semana no Nubank Parque, na Zona Oeste de São Paulo, com a turnê Loop, que chega ao Brasil depois de passar por Argentina, Chile e Paraguai. Os shows na capital paulista estão marcados para este sábado (5) e domingo (6).</p>\n<p>O repertório deve trazer os grandes sucessos do cantor, como Castle on the Hill, Shivers, The A Team, Photograph, Perfect e Shape of You, além de faixas mais recentes, como Sapphire. A turnê também tem uma novidade: três músicas do show são escolhidas pelo público poucas horas antes de o cantor subir ao palco, por meio de um código exibido nos telões.</p>\n<p>Na Argentina, por exemplo, os fãs escolheram Tenerife Sea, Dive, All of the Stars e Supermarket Flowers. O cantor ainda não revelou quais serão as opções para as noites de São Paulo.</p>\n<p>A passagem pela América do Sul ficou marcada por mudanças nas atrações de abertura. O rapper Macklemore foi retirado dos shows após manifestações em apoio à Palestina, e outros artistas que abririam a turnê deixaram a programação em seguida.</p>\n<p>Quem vai aos shows deve conferir com antecedência as regras de acesso ao Nubank Parque, os horários de abertura dos portões e as opções de transporte, já que a região costuma ter trânsito intenso em dias de grandes eventos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/111331_61.jpg",
-  "credito_foto": "Pedro Kirilos/Estadão",
-  "fonte": "Estadão",
-  "resumos": "",
-  "tags": [
-   "Ed Sheeran",
-   "São Paulo",
-   "Shows",
-   "Música"
-  ]
- },
- {
   "id": "111505_5",
   "data": "2026-12-05T11:16:15-03:00",
   "titulo": "Viúva de Rick, da dupla com Renner, homenageia o cantor no dia em que ele faria 60 anos",
@@ -7444,6 +7426,25 @@
    "Canetas Emagrecedoras",
    "Saúde",
    "Brasil"
+  ]
+ },
+ {
+  "id": "161653_65",
+  "data": "2026-12-07T16:17:29-03:00",
+  "titulo": "Lote abandonado com lixo e mato atrai cobras e ratos no Padre Miguel, em Santa Luzia",
+  "linha_fina": "Moradores da Rua Recife dizem que já acionaram a Prefeitura várias vezes; terreno tem buraco junto à rua e põe vizinhos em risco",
+  "categoria": "santa-luzia",
+  "texto": "<p>Moradores da Rua Recife, no bairro Padre Miguel, em Santa Luzia, reclamam de um lote abandonado que acumula lixo e mato alto. Segundo eles, a sujeira tem atraído cobras, ratos e aranhas para as casas vizinhas.</p>\n<p>Imagens exibidas pelo Balanço Geral MG, da TV Record, mostram o terreno tomado pelo mato e por entulho, garrafas e sacolas. Na beirada da rua, parte do calçamento cedeu e abriu um buraco junto ao lote, o que, segundo os moradores, atrapalha a passagem de veículos e aumenta o risco para quem passa pelo local.</p>\n<p>Preocupados com a saúde e a segurança, os moradores afirmam que já acionaram a Prefeitura de Santa Luzia diversas vezes, mas ainda esperam uma solução. \"Nós estamos fazendo um apelo para que alguém venha aqui e dê uma resposta\", desabafou uma moradora.</p>\n<p>Pela legislação municipal, a limpeza de lotes particulares é responsabilidade do proprietário, e a Prefeitura pode notificar e multar o dono do terreno. Reclamações podem ser registradas nos canais de atendimento da Prefeitura.</p>\n<p>O Portal ONE News procura a Prefeitura de Santa Luzia para saber se o dono do lote já foi notificado e o que será feito no local. O espaço está aberto para manifestação.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/161653_65.jpg",
+  "credito_foto": "Foto: Reprodução/TV Record",
+  "fonte": "R7/Balanço Geral MG",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Padre Miguel",
+   "Prefeitura de Santa Luzia",
+   "Lixo",
+   "Denúncia"
   ]
  }
 ]
