@@ -104116,5 +104116,19 @@
   "fonte": "soubrasilia.com",
   "arte": "artes/2026-12-07/131254_42.jpg",
   "media_id": "18125168408085995"
+ },
+ {
+  "id": "denuncia_15237",
+  "data": "2026-12-07",
+  "hora": "13:41",
+  "media_id": "18125890657958760",
+  "titulo": "Denúncia do leitor OC-2026-15237",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:15237",
+  "arte": "https://portalonenews.com.br/wp-content/uploads/denuncias/oc-2026-15237-1796661602-feed.jpg"
  }
 ]
