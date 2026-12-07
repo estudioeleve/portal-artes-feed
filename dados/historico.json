@@ -103780,5 +103780,19 @@
   "fonte": "Diário do Transporte",
   "arte": "artes/2026-12-07/111146_204.jpg",
   "media_id": "17983278602917072"
+ },
+ {
+  "data": "2026-12-07",
+  "hora": "11:30",
+  "id": "111447_112",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Pix MEI: governo vai liberar até R$ 5 mil sem devolução para microempreendedores em 2027",
+  "titulo_orig": "Governo prepara aplicativo que permitirá MEIs solicitar até R$ 5 mil a fundo perdido",
+  "link": "https://agoranovale.com.br/noticias/economia/governo-prepara-aplicativo-que-permitira-meis-solicitar-ate-r-5-mil-a-fundo-perdido/",
+  "fonte": "Agora No Vale",
+  "arte": "artes/2026-12-07/111447_112.jpg",
+  "media_id": "18028938740927940"
  }
 ]
