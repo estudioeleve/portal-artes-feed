@@ -105011,5 +105011,33 @@
   "fonte": "bhaz.com.br",
   "arte": "artes/2026-12-07/191122_38.jpg",
   "media_id": "18149806894587051"
+ },
+ {
+  "id": "denuncia_15261",
+  "data": "2026-12-07",
+  "hora": "19:54",
+  "media_id": "18251887156315141",
+  "titulo": "Denúncia do leitor OC-2026-15261",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "ENVIADO PELO LEITOR",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:15261",
+  "arte": ""
+ },
+ {
+  "id": "denuncia_15281",
+  "data": "2026-12-07",
+  "hora": "19:54",
+  "media_id": "18132920323801345",
+  "titulo": "Denúncia do leitor OC-2026-15281",
+  "titulo_orig": "",
+  "bloco": "brasil",
+  "portal": "Portal ONE News",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:15281",
+  "arte": ""
  }
 ]
