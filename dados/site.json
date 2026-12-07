@@ -1,23 +1,5 @@
 [
  {
-  "id": "121232_74",
-  "data": "2026-12-04T12:14:35-03:00",
-  "titulo": "Feira do Vinil faz última edição do ano em BH com mais de 8 mil títulos e discos a partir de R$ 25",
-  "linha_fina": "Edição de Natal é no sábado, 12 de dezembro, das 10h às 17h, na Casa do Jornalista, com entrada gratuita.",
-  "categoria": "entretenimento",
-  "texto": "<p>A Feira do Vinil & CDs Independentes faz a última edição do ano em Belo Horizonte no sábado, 12 de dezembro, das 10h às 17h. O evento será na Casa do Jornalista, na Avenida Álvares Cabral, 400, no Centro da capital, com entrada gratuita.</p><p>A edição especial de Natal reúne 20 expositores e um acervo com mais de 8 mil títulos, entre discos raros, lançamentos e relançamentos. Os preços começam em R$ 25, e a feira é apresentada como uma opção para quem procura presentes de fim de ano para quem gosta de música.</p><p>Além das compras, o público pode ouvir vinil durante todo o horário do evento e conversar com colecionadores e expositores. O espaço também é amigável a pets.</p><p>A feira é promovida pela Discoteca Pública em parceria com a Casa do Jornalista e acontece todo segundo sábado do mês, há 19 anos, o que faz dela um dos encontros mais tradicionais de colecionadores de discos da cidade.</p><p>Serviço: Feira do Vinil & CDs Independentes - Edição de Natal. Data: sábado, 12 de dezembro de 2026. Horário: das 10h às 17h. Local: Casa do Jornalista, Avenida Álvares Cabral, 400, Centro, Belo Horizonte. Entrada gratuita.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-04/121232_74.jpg",
-  "credito_foto": "Foto: Reprodução/SouBH",
-  "fonte": "SouBH",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Feira do Vinil",
-   "Música",
-   "Natal"
-  ]
- },
- {
   "id": "121514_59",
   "data": "2026-12-04T12:15:38-03:00",
   "titulo": "Aprovados em concurso da Saúde de Minas cobram nomeações na ALMG; só 200 de 3.294 foram chamados",
@@ -7440,6 +7422,24 @@
    "Solidariedade",
    "Música",
    "Região Metropolitana"
+  ]
+ },
+ {
+  "id": "211806_18",
+  "data": "2026-12-06T21:18:19-03:00",
+  "titulo": "Trabuco monta equipe de transição na Fazenda com Felipe Salto e quer manter procuradora-geral da PGFN",
+  "linha_fina": "Economista ex-IFI deve coordenar o time do futuro ministro; Anelize Almeida, que chefia a PGFN desde 2023, é desejada na nova gestão.",
+  "categoria": "politica",
+  "texto": "<p>O futuro ministro da Fazenda, Luiz Carlos Trabuco, já prepara a equipe que vai auxiliá-lo no período de transição e que, a partir de janeiro de 2027, deve integrar o ministério no quarto mandato do presidente Lula. Segundo a Folha de S.Paulo, o economista Felipe Salto, ex-diretor-executivo da Instituição Fiscal Independente (IFI) do Senado, deverá formar o grupo.</p>\n<p>De acordo com aliados de Trabuco, ele também quer manter na equipe a atual procuradora-geral da Fazenda Nacional, Anelize Lenzi Ruas de Almeida, que integra a equipe da Fazenda desde 2023. O futuro ministro teria dito que fará de tudo para que ela continue à frente da PGFN.</p>\n<p>Salto tem trajetória ligada às contas públicas: foi assessor do então senador José Serra, dirigiu a IFI e foi secretário da Fazenda e Planejamento de São Paulo. Atualmente é economista-chefe da Warren Investimentos e apoiou o chamado \"plano Moretti\", projeto aprovado pelo Congresso com as primeiras medidas fiscais após as eleições.</p>\n<p>Outros nomes aparecem nas conversas. O economista-chefe do Bradesco, Fernando Honorato Barbosa, é cotado para a nova equipe econômica. Já o CEO da Bradesco Asset, Bruno Funchal, tem conversado com Trabuco, mas não deve integrar o time por causa do trabalho no grupo.</p>\n<p>Os cargos do próximo governo ainda estão em definição. Lula afirmou neste domingo (6) que começa a anunciar novos ministros nesta semana.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/211806_18.jpg",
+  "credito_foto": "Foto: Marlene Bergamo/Folhapress",
+  "fonte": "Folha de S.Paulo",
+  "resumos": "",
+  "tags": [
+   "Luiz Carlos Trabuco",
+   "Ministério da Fazenda",
+   "Felipe Salto",
+   "Política"
   ]
  }
 ]
