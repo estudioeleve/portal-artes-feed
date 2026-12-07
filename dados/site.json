@@ -1,23 +1,5 @@
 [
  {
-  "id": "061129_69",
-  "data": "2026-12-05T06:14:50-03:00",
-  "titulo": "Governo Cleitinho: veja quem já foi confirmado e quais secretarias ainda estão sem nome",
-  "linha_fina": "A um mês da posse, Meio Ambiente e Casa Civil devem ter nomes anunciados; Governo, Educação e Saúde seguem em aberto.",
-  "categoria": "politica",
-  "texto": "<p>A um mês do início oficial da gestão de Cleitinho Azevedo (Republicanos) no Governo de Minas Gerais, a equipe do governador eleito ainda precisa definir nomes para cargos importantes do primeiro escalão, como as secretarias de Governo, Educação e Saúde. Ao mesmo tempo, uma série de nomes já está confirmada, segundo levantamento do Metrópoles.</p><p>Entre os confirmados estão Thiago Toscano, economista e ex-presidente da mineradora Itaminas, no Desenvolvimento Econômico; Sergio Rodrigues (PRD), ex-presidente do Cruzeiro e ex-deputado federal, nos Esportes; Pedro Meneguetti, atual secretário de Fazenda de Belo Horizonte, na Fazenda; o coronel reformado da PM Emerson de Azevedo na Justiça e Segurança Pública; e o deputado estadual eleito e empresário Vittorio Medioli no Planejamento e Gestão.</p><p>Também já têm nomes o BDMG (Thiago Lobato), a Cemig (Otto Levy), a Codemge (Leonardo Bortoletto), o Detran (Marco Antônio Monteiro de Castro) e a Prodemge (Bruno Alencar). No comando-geral da Polícia Militar fica Ralfe Veiga de Oliveira, com Israel Calixto Júnior no Estado-Maior. O Gabinete Militar será chefiado por Leandro Coura Mafra.</p><p>Segundo fontes ligadas à transição ouvidas pelo Metrópoles, a Secretaria de Meio Ambiente e a Casa Civil devem ter nomes anunciados em breve. O advogado Fernando Henrique Costa de Oliveira é o mais cotado para o Meio Ambiente. O deputado estadual Cássio Soares (PSD) afirmou a pessoas próximas que foi sondado para a Casa Civil, mas também pode ir para a Secretaria de Governo.</p><p>Cleitinho toma posse em 1º de janeiro de 2027. Os nomes que ainda faltam devem ser divulgados nas próximas semanas pela equipe de transição.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/061129_69.jpg",
-  "credito_foto": "Foto: Arte/Metrópoles",
-  "fonte": "Metrópoles",
-  "resumos": "",
-  "tags": [
-   "Cleitinho",
-   "Governo de Minas",
-   "Política",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "061132_113",
   "data": "2026-12-05T06:14:50-03:00",
   "titulo": "Incêndio em caminhão dentro de túnel deixa 26 mortos na província de Fujian, na China",
@@ -7440,6 +7422,25 @@
    "Educação",
    "Educação Inclusiva",
    "Processo Seletivo"
+  ]
+ },
+ {
+  "id": "115500_israel",
+  "data": "2026-12-07T11:54:56-03:00",
+  "titulo": "Prefeitura diz que asfaltamento da Rua Ibirapuera, no São Cosme, já está em andamento",
+  "linha_fina": "Resposta da Secretaria de Obras veio após denúncia do fiscal do povo Fabrício Bom Pastor; moradores esperam a obra há mais de 40 anos",
+  "categoria": "santa-luzia",
+  "texto": "<p>A Prefeitura de Santa Luzia informou que o asfaltamento da Rua Ibirapuera, no bairro São Cosme, já está em andamento. A resposta foi enviada ao Portal ONE News nesta segunda-feira (7/12) pela Secretaria Municipal de Obras, após pedido de posicionamento sobre a denúncia do fiscal do povo Fabrício Bom Pastor.</p><p>Na denúncia, publicada pelo Portal no dia 4 de dezembro, Fabrício mostrou a situação da via e relatou que os moradores esperam uma solução há mais de 40 anos. Segundo ele, vários prefeitos passaram sem resolver o problema.</p><p>De acordo com a Secretaria Municipal de Obras, os serviços de asfaltamento estão em execução e vão contemplar toda a extensão da rua.</p><h3>Íntegra da nota</h3><blockquote><p>“A Prefeitura de Santa Luzia, por meio da Secretaria Municipal de Obras, informa que os serviços de asfaltamento da Rua Ibirapuera, localizada no bairro São Cosme, encontram-se em execução. A intervenção está em andamento e contemplará toda a extensão da via. Agradecemos o contato e a oportunidade de prestar os devidos esclarecimentos.”</p><p>Secretaria Municipal de Obras – Prefeitura de Santa Luzia</p></blockquote><p>O Portal ONE News vai acompanhar o andamento da obra.</p><p>Leia também: <a href=\"https://portalonenews.com.br/santa-luzia/fiscal-do-povo-mostra-rua-ibirapuera-no-sao-cosme-a-espera-de-solucao-ha-mais-de-40-anos/\">Fiscal do povo mostra Rua Ibirapuera, no São Cosme, à espera de solução há mais de 40 anos</a></p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/ibirapuera_resposta.jpg",
+  "credito_foto": "Foto: Fabrício Bom Pastor/Fiscal do povo",
+  "fonte": "Prefeitura de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "São Cosme",
+   "Rua Ibirapuera",
+   "Obras",
+   "Fabrício Bom Pastor"
   ]
  }
 ]
