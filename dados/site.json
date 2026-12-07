@@ -1,24 +1,5 @@
 [
  {
-  "id": "145500_israel",
-  "data": "2026-12-04T14:56:18-03:00",
-  "titulo": "Santa Luzia dá 15 ingressos grátis por dia para o espetáculo Viva a Arte Latina nesta sexta e sábado",
-  "linha_fina": "Apresentações de dança, ginástica, circo, canto e teatro no Ginásio Poliesportivo, dias 5 e 6/12, às 19h30; inscrição pelo app Conecta Santa Luzia.",
-  "categoria": "santa-luzia",
-  "texto": "<p>A Prefeitura de Santa Luzia, por meio da Secretaria Municipal de Esporte e Lazer, vai oferecer 15 ingressos gratuitos por dia para o espetáculo \"Viva a Arte Latina\", da Bella, que será apresentado nesta sexta-feira (5) e no sábado (6), às 19h30, no Ginásio Poliesportivo de Santa Luzia.</p><p>No palco, o público vai assistir a apresentações de balé, jazz, danças urbanas, dança contemporânea, dança do ventre, ginástica, circo, canto e teatro.</p><p>Para garantir o ingresso, é preciso baixar o aplicativo oficial da Prefeitura, o Conecta Santa Luzia, disponível no Google Play e na App Store, e preencher os dados na inscrição do espetáculo. São apenas 15 ingressos por dia, distribuídos até acabarem.</p><p>O Ginásio Poliesportivo fica na Rua Baldim, 345, no bairro Morada do Rio.</p><p>Segundo a Secretaria de Esporte e Lazer, a ideia é convidar a população a prestigiar a arte e a cultura da cidade.</p><p><strong>Serviço</strong><br>Espetáculo \"Viva a Arte Latina\"<br>Quando: sexta (5/12) e sábado (6/12), às 19h30<br>Onde: Ginásio Poliesportivo de Santa Luzia – Rua Baldim, 345, Morada do Rio<br>Ingressos: gratuitos, 15 por dia, pelo app Conecta Santa Luzia</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-04/145500_israel.jpg",
-  "credito_foto": "Imagem: Divulgação/Prefeitura de Santa Luzia",
-  "fonte": "Secretaria Municipal de Esporte e Lazer de Santa Luzia",
-  "resumos": "",
-  "tags": [
-   "Santa Luzia",
-   "Morada do Rio",
-   "Cultura",
-   "Esporte",
-   "Conecta Santa Luzia"
-  ]
- },
- {
   "id": "145800_israel",
   "data": "2026-12-04T14:56:18-03:00",
   "titulo": "Sede da Prefeitura de Santa Luzia será dedetizada neste sábado por preocupação com a sarna",
@@ -7438,6 +7419,24 @@
    "Minascentro",
    "Música",
    "Entretenimento"
+  ]
+ },
+ {
+  "id": "061138_136",
+  "data": "2026-12-07T06:16:15-03:00",
+  "titulo": "Cliente é chamada de “macaca” enquanto fazia compras em loja de Lagoa Santa; suspeita fugiu",
+  "linha_fina": "Vítima diz que outra cliente a confundiu com funcionária, a ofendeu e deixou o local ao perceber que estava sendo filmada; caso é investigado.",
+  "categoria": "lagoa-santa",
+  "texto": "<p>Uma mulher registrou ocorrência por injúria racial depois de ser chamada de “macaca” por outra cliente enquanto fazia compras em uma loja de Lagoa Santa, na Região Metropolitana de Belo Horizonte. O caso aconteceu na última sexta-feira (4), segundo relato da vítima à Rádio Itatiaia.</p>\n<p>De acordo com a mulher, que não teve o nome divulgado, tudo começou quando a outra cliente a confundiu com uma funcionária e perguntou o preço de uma peça. Como não trabalhava no estabelecimento, ela não respondeu. A suspeita teria insistido, tocado no ombro dela e perguntado se ela era “surda”. A vítima explicou que não era funcionária da loja.</p>\n<p>Pouco depois, já perto do caixa, a mesma mulher teria voltado a se aproximar e dito a frase ofensiva: “você é uma macaca, é isso que você é”. Segundo a vítima, ela chamou a polícia, mas a suspeita deixou o local quando percebeu que estava sendo filmada.</p>\n<p>Ainda conforme o relato, os policiais descobriram que a suspeita trabalha em um ponto comercial próximo e conseguiram identificá-la, mas ela não foi localizada no momento da ocorrência.</p>\n<p>A vítima contou que ainda se emociona ao falar do assunto. Ela disse que tem filhos e sobrinhos e que não quer que eles passem pela mesma situação. “Ela falou isso para me ofender”, afirmou.</p>\n<p>A Polícia Civil foi procurada para informar o andamento da investigação, mas não havia se manifestado até a última atualização da reportagem de origem. Desde 2023, a injúria racial é equiparada ao crime de racismo no Brasil: é inafiançável, imprescritível e tem pena de dois a cinco anos de reclusão.</p>\n<p>Quem for vítima ou testemunha de casos de racismo pode denunciar pelo 190, em uma delegacia ou pelo Disque 100.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/061138_136.jpg",
+  "credito_foto": "Foto: Reprodução/Itatiaia",
+  "fonte": "Rádio Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Lagoa Santa",
+   "Injúria Racial",
+   "Polícia Civil",
+   "Segurança"
   ]
  }
 ]
