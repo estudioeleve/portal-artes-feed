@@ -103626,5 +103626,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-07",
+  "hora": "10:29",
+  "id": "101327_27",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Cleitinho anuncia secretaria anticorrupção em Minas e convida o irmão gêmeo para comandá-la",
+  "titulo_orig": "Cleitinho defende criação de secretaria 'anticorrupção' em Minas e convida irmão gêmeo para assumir a pasta | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/politica/cleitinho-defende-criacao-de-secretaria-anticorrupcao-em-minas-e-convida-irmao-gemeo-para-assumir-a-pasta/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-07/101327_27.jpg",
+  "media_id": "18292150030292529"
  }
 ]
