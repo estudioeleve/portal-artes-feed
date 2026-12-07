@@ -1,24 +1,5 @@
 [
  {
-  "id": "061118_9",
-  "data": "2026-12-05T06:14:50-03:00",
-  "titulo": "Pequenas marcas de moda autoral de BH aumentam faturamento em mais de 12% após programa do Sebrae",
-  "linha_fina": "Doze negócios tiveram cerca de 70 horas de atendimento cada, com mentorias, workshops e consultorias, no Minas Moda Autoral.",
-  "categoria": "comercio",
-  "texto": "<p>Os 12 pequenos negócios de Belo Horizonte que participaram da quinta edição do Minas Moda Autoral, programa do Sebrae Minas, registraram crescimento médio superior a 12% no faturamento. O indicador é o usado pelo Sebrae para medir os resultados da iniciativa.</p><p>Durante quatro meses, empreendedores de vestuário, moda íntima, acessórios, calçados, bijuterias e joias receberam cerca de 70 horas de atendimento por empresa. As capacitações trataram de gestão, posicionamento de marca e competitividade. Os participantes foram escolhidos entre mais de 110 inscritos e concluíram a jornada em 25 de novembro.</p><p>O programa foi feito em parceria técnica com o Senai Cetiqt e combinou mentorias coletivas, workshops e consultorias individuais, nos formatos on-line e presencial. O objetivo é impulsionar novos talentos e fortalecer marcas mineiras no mercado nacional e internacional.</p><p>Segundo a analista do Sebrae Minas Kenia Cardoso, a medição começa junto com o projeto, com uma pesquisa inicial que serve de referência. Ao longo do programa são feitas outras três medições, até a avaliação final.</p><p>Ela explica que o resultado vem de uma soma de fatores, e não só das aulas: melhor posicionamento das marcas, gestão do negócio, vendas pela internet e acesso a novas oportunidades de mercado, como feiras do setor. Os empreendedores já vendiam pelo Instagram antes de entrar no programa.</p><p>Para o pequeno lojista e para quem produz moda na Grande BH, a experiência mostra que organizar a gestão e trabalhar a marca pode fazer diferença nas vendas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/061118_9.jpg",
-  "credito_foto": "Foto: Divulgação/Sebrae Minas",
-  "fonte": "Diário do Comércio",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Sebrae Minas",
-   "Moda",
-   "Comércio",
-   "Empreendedorismo"
-  ]
- },
- {
   "id": "061129_69",
   "data": "2026-12-05T06:14:50-03:00",
   "titulo": "Governo Cleitinho: veja quem já foi confirmado e quais secretarias ainda estão sem nome",
@@ -7439,6 +7420,26 @@
    "Belo Horizonte",
    "Artesanato",
    "Patos de Minas"
+  ]
+ },
+ {
+  "id": "114100_israel",
+  "data": "2026-12-07T11:40:24-03:00",
+  "titulo": "Profissionais de apoio e mães atípicas protestam em frente à Prefeitura de Santa Luzia contra edital do processo seletivo",
+  "linha_fina": "Categoria critica mudanças na remuneração e na carga horária previstas no edital publicado na sexta; Portal aguarda resposta da Prefeitura.",
+  "categoria": "santa-luzia",
+  "texto": "<p>Profissionais de apoio, representantes da categoria e mães atípicas fizeram um protesto na manhã desta segunda-feira (7) em frente à Prefeitura de Santa Luzia. Com cartazes, o grupo cobrou mudanças no edital do Processo Seletivo Simplificado que vai contratar os profissionais que acompanham alunos com deficiência na rede municipal.</p>\n<p>Segundo representantes da categoria, o protesto foi motivado pelo edital publicado na última sexta-feira (4). Os principais pontos de preocupação são as mudanças na remuneração e na carga horária dos profissionais de apoio.</p>\n<p>Os profissionais também questionam exigências que, segundo eles, não estavam previstas no plano de governo apresentado pelo prefeito Paulo Bigodinho durante a campanha eleitoral.</p>\n<p>Mães atípicas, que têm filhos com deficiência ou com transtornos do neurodesenvolvimento, como o autismo, participaram do ato ao lado dos profissionais. Nos cartazes, o grupo pedia respeito e valorização para quem acompanha essas crianças no dia a dia da escola. Um dos cartazes dizia: \"Quem apoia nossos filhos merece nosso respeito e valorização\".</p>\n<p>A reportagem do Portal ONE News esteve no local e enviou um e-mail à Prefeitura de Santa Luzia para pedir informações sobre a reunião prevista para esta segunda-feira, em que o assunto será discutido. Até a publicação desta matéria, aguardamos resposta. O espaço segue aberto para a manifestação da Prefeitura.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/114100_israel.jpg",
+  "credito_foto": "Portal ONE News",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Prefeitura de Santa Luzia",
+   "Paulo Bigodinho",
+   "Educação",
+   "Educação Inclusiva",
+   "Processo Seletivo"
   ]
  }
 ]
