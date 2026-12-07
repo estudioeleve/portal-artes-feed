@@ -1,23 +1,5 @@
 [
  {
-  "id": "105502_6",
-  "data": "2026-12-05T10:57:48-03:00",
-  "titulo": "Lei cria o Dia Nacional da Música Instrumental Hermeto Pascoal, celebrado em 22 de junho",
-  "linha_fina": "Lei nº 15.564 foi publicada no Diário Oficial da União e homenageia o multi-instrumentista alagoano no dia do aniversário dele.",
-  "categoria": "entretenimento",
-  "texto": "<p>O governo federal sancionou a Lei nº 15.564, que cria o Dia Nacional da Música Instrumental Hermeto Pascoal. A data será comemorada todos os anos em 22 de junho, dia do nascimento do multi-instrumentista alagoano. A lei foi publicada no Diário Oficial da União de sexta-feira (4).</p><p>A proposta é da deputada federal Laura Carneiro (PSD-RJ) e busca valorizar a música instrumental brasileira como expressão das raízes culturais do país e parte da identidade e da memória nacional. O texto foi aprovado pela Comissão de Educação e Cultura do Senado, com parecer favorável do senador Flávio Arns (PSB-PR).</p><p>Ao defender o projeto, o senador lembrou que a música instrumental costuma ter pouco espaço nos grandes meios de comunicação e no mercado fonográfico, apesar da importância que tem para a cultura brasileira.</p><p>Hermeto Pascoal nasceu em 22 de junho de 1936, no povoado de Olho d'Água da Canoa, que hoje pertence ao município de Lagoa da Canoa, no Agreste de Alagoas. Compositor, arranjador, multi-instrumentista e improvisador, ele é considerado um dos nomes mais inovadores e reverenciados da música brasileira.</p><p>Com carreira iniciada aos 14 anos, Hermeto passou pelo jazz, pelo forró, pelo samba e pelo frevo, e ficou conhecido por tirar música de objetos do dia a dia. Agora, a data do aniversário dele passa a ser o dia oficial da música instrumental no Brasil.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/105502_6.jpg",
-  "credito_foto": "Gabriel Quintão/Divulgação",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Hermeto Pascoal",
-   "Música",
-   "Cultura",
-   "Brasil"
-  ]
- },
- {
   "id": "105507_55",
   "data": "2026-12-05T10:57:48-03:00",
   "titulo": "PT decide manter oposição formal ao governo Cleitinho na Assembleia de Minas",
@@ -7442,6 +7424,25 @@
    "Saúde da Família",
    "Ministério da Saúde",
    "Política"
+  ]
+ },
+ {
+  "id": "151720_oas",
+  "data": "2026-12-07T15:17:55-03:00",
+  "titulo": "Comércio de Sete Lagoas abre em horário especial de Natal a partir de quarta, com lojas até 21h",
+  "linha_fina": "Calendário sugerido pelo Sindcomércio vai de 9 a 24 de dezembro, com expediente até 20h nos dias úteis, sábado até 18h e abertura no domingo (20)",
+  "categoria": "comercio",
+  "texto": "<p>O Sindicato do Comércio de Sete Lagoas (Sindcomércio) divulgou o horário sugerido de funcionamento das lojas da cidade para o período de Natal de 2026. O calendário especial começa nesta quarta-feira (9) e vai até a véspera de Natal, quinta-feira (24), com expediente estendido durante a semana, funcionamento até as 18h aos sábados e abertura também no domingo (20).</p>\n<p>Na reta final das compras, entre segunda-feira (21) e quarta-feira (23), a orientação é que as lojas fiquem abertas até as 21h. Confira os horários sugeridos:</p>\n<p>9 a 11 de dezembro (quarta a sexta-feira): das 8h às 20h<br>14 a 18 de dezembro (segunda a sexta-feira): das 8h às 20h<br>19 de dezembro (sábado): das 8h às 18h<br>20 de dezembro (domingo): das 9h às 15h<br>21 a 23 de dezembro (segunda a quarta-feira): das 8h às 21h<br>24 de dezembro (quinta-feira, véspera de Natal): das 8h às 18h</p>\n<p>O documento divulgado pela entidade trata apenas do período de Natal. Até agora, não há definição de horários específicos para o Ano Novo.</p>\n<p>Para o lojista, o calendário ajuda a planejar a equipe e o estoque para as semanas de maior movimento do ano, principalmente nos três dias anteriores ao Natal, quando o expediente vai até as 21h.</p>\n<p>Mais informações podem ser obtidas na sede do Sindcomércio Sete Lagoas, na Rua Senhor dos Passos, 278, 2º andar (salas 201 e 202), no Centro, pelo telefone (31) 3774-4186 ou pelo e-mail sindsetelagoas@sindcomerciosl.com.br.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/151720_oas.jpg",
+  "credito_foto": "Foto: Jéssica Alves/Sete Dias",
+  "fonte": "Jornal Sete Dias",
+  "resumos": "",
+  "tags": [
+   "Sete Lagoas",
+   "Sindcomércio",
+   "Natal",
+   "Horário do Comércio",
+   "Comércio"
   ]
  }
 ]
