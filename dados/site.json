@@ -1,23 +1,5 @@
 [
  {
-  "id": "141426_80",
-  "data": "2026-12-05T14:16:54-03:00",
-  "titulo": "Comboio de María Corina Machado é atacado com pedras e garrafas no oeste da Venezuela",
-  "linha_fina": "Ninguém ficou ferido; é a primeira ameaça pública à segurança da oposição desde que a líder voltou ao país, em outubro",
-  "categoria": "mundo",
-  "texto": "<p>Pedras, garrafas e outros objetos foram arremessados neste sábado (5) contra o comboio da líder da oposição venezuelana María Corina Machado, enquanto a comitiva percorria o oeste da Venezuela. A informação é da agência Reuters.</p>\n<p>Segundo uma testemunha, aparentemente ninguém ficou ferido, e o comboio seguiu viagem em direção a um santuário religioso no estado vizinho de Portuguesa. Pessoas com cartazes contra a opositora se aglomeraram perto da comitiva durante a visita.</p>\n<p>\"A Venezuela sabe muito bem quem são os violentos. Em paz e oração, seguimos rumo a Portuguesa. Isso é irreversível, e eles também sabem disso\", escreveu nas redes sociais Claudia Macero, chefe de imprensa de Machado.</p>\n<p>O Ministério das Comunicações da Venezuela, responsável pelo atendimento à imprensa do governo, não respondeu se tinha conhecimento do ataque nem se estava tomando medidas para garantir a segurança da opositora.</p>\n<p>O episódio é a primeira ameaça pública à segurança de integrantes da oposição desde que María Corina voltou ao país, em outubro. Ataques contra opositores e apoiadores, inclusive por grupos de motociclistas ligados ao partido governista, foram frequentes na última década e se repetiram depois das eleições contestadas de 2024, quando a oposição e diversos países afirmaram que o pleito foi vencido pelos opositores, enquanto as instituições venezuelanas declararam a vitória de Nicolás Maduro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/141426_80.jpg",
-  "credito_foto": "Leonardo Fernandez Viloria/Reuters",
-  "fonte": "g1/Reuters",
-  "resumos": "",
-  "tags": [
-   "Venezuela",
-   "María Corina Machado",
-   "Oposição",
-   "Mundo"
-  ]
- },
- {
   "id": "141346_31",
   "data": "2026-12-05T14:16:54-03:00",
   "titulo": "Cantor e trovador gaúcho João Maciel, de 78 anos, morre em acidente na BR-285, nas Missões",
@@ -7450,6 +7432,26 @@
    "Cleitinho",
    "Indústria",
    "Carros elétricos"
+  ]
+ },
+ {
+  "id": "191122_38",
+  "data": "2026-12-07T19:13:04-03:00",
+  "titulo": "Taxista de 57 anos com deficiência é agredido por quatro jovens após briga de trânsito na Pampulha",
+  "linha_fina": "Vítima foi atendida pelo Samu com lesões no rosto; carro teve vidros, faróis e lataria danificados. Suspeitos fugiram e PM investiga.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Um taxista de 57 anos, que tem deficiência física, foi agredido por quatro jovens depois de uma discussão de trânsito no bairro Ouro Preto, na região da Pampulha, em Belo Horizonte. O caso aconteceu na noite deste domingo (6) e foi registrado pela Polícia Militar de Minas Gerais (PMMG).</p><p>De acordo com o boletim de ocorrência, a confusão começou quando o taxista fez uma conversão e teria fechado o carro em que estavam os quatro jovens, que seria uma BMW preta. Em seguida, o motorista da BMW passou a seguir o veículo da vítima e fechou o caminho do taxista.</p><p>Os ocupantes do carro desceram e começaram a dar chutes e socos no automóvel e no próprio motorista. O homem sofreu lesões no rosto e precisou ser atendido pelo Serviço de Atendimento Móvel de Urgência (Samu). Imagens de câmeras de segurança da rua registraram parte da ação e passaram a circular nas redes sociais.</p><p>O carro do taxista também ficou bastante danificado. Segundo o registro policial, foram atingidos os retrovisores externos, o farol esquerdo, a porta traseira esquerda, o vidro do porta-malas, o para-lama, o capô e o para-choque. Fotos do veículo mostram o vidro traseiro estilhaçado.</p><p>Depois das agressões, os quatro jovens fugiram em direção à Avenida Fleming, também na região da Pampulha. Até a última atualização desta matéria, ninguém havia sido preso. A Polícia Militar informou que segue com as buscas para identificar os suspeitos.</p><p>Casos de violência no trânsito têm se repetido na capital. A orientação das autoridades é que, em situações de conflito, o motorista evite reagir, procure um local seguro e acione a PM pelo telefone 190. Quem tiver informações que ajudem a identificar os envolvidos pode fazer uma denúncia anônima pelo Disque-Denúncia Unificado, no 181.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/191122_38.jpg",
+  "credito_foto": "Reprodução/BHAZ",
+  "fonte": "BHAZ",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Pampulha",
+   "Ouro Preto",
+   "Trânsito",
+   "PMMG",
+   "Segurança"
   ]
  }
 ]
