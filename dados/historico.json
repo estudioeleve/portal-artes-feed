@@ -105165,5 +105165,19 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_15401",
+  "data": "2026-12-07",
+  "hora": "20:47",
+  "media_id": "17934787017423333",
+  "titulo": "Denúncia do leitor OC-2026-15401",
+  "titulo_orig": "",
+  "bloco": "denuncia",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:15401",
+  "arte": ""
  }
 ]
