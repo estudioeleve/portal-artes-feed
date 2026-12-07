@@ -1,24 +1,5 @@
 [
  {
-  "id": "151504_22",
-  "data": "2026-12-05T15:17:43-03:00",
-  "titulo": "Matias Cardoso será a capital simbólica de Minas nesta terça (8), no Dia dos Gerais",
-  "linha_fina": "Governador Mateus Simões transfere a sede do governo por um dia para o município mais antigo do Norte de Minas e entrega a Medalha dos Gerais",
-  "categoria": "minas-gerais",
-  "texto": "<p>O município de Matias Cardoso, no Norte de Minas, será a sede simbólica do governo estadual nesta terça-feira (8), durante as comemorações do Dia dos Gerais. A transferência temporária da capital foi determinada pelo governador Mateus Simões (PSD) e publicada no Diário Oficial do Estado.</p>\n<p>A mudança não altera a sede administrativa do Estado nem é permanente. Trata-se de uma homenagem feita todos os anos em 8 de dezembro para destacar o papel histórico de Matias Cardoso e do Norte de Minas na formação de Minas Gerais. Durante a data, as atividades oficiais da celebração ficam concentradas na cidade.</p>\n<p>Matias Cardoso é considerado o povoamento mais antigo do Norte de Minas e é apontado como o marco inicial da colonização dos sertões do São Francisco no estado. Por isso, a transferência simbólica funciona como reconhecimento da participação do município na ocupação e no desenvolvimento da região.</p>\n<p>A programação será na praça Cônego Marinho. O ponto alto é a entrega da Medalha dos Gerais, dividida em três categorias. O Grande Colar, reservado a chefes de Poderes, vai para o presidente do Tribunal de Justiça de Minas Gerais, desembargador Vicente de Oliveira Silva.</p>\n<p>A Medalha Matias Cardoso homenageia homens que se destacam em diversas áreas, como prefeitos, juristas e intelectuais. Já a Medalha Maria da Cruz é dedicada a mulheres; entre as homenageadas estão a deputada Maria Clara Marra e a comandante-geral da Polícia Militar, coronel Cleide Barcelos dos Reis Rodrigues, além de professoras, juristas e servidoras públicas.</p>\n<p>A cerimônia deve ser conduzida pelo governador Mateus Simões, que comanda o Estado até a posse do novo governo, em janeiro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/151504_22.jpg",
-  "credito_foto": "Foto: Reprodução/BH 24 Horas",
-  "fonte": "Diário Oficial de Minas Gerais e BH 24 Horas",
-  "resumos": "",
-  "tags": [
-   "Matias Cardoso",
-   "Norte de Minas",
-   "Dia dos Gerais",
-   "Mateus Simões",
-   "Governo de Minas"
-  ]
- },
- {
   "id": "151508_28",
   "data": "2026-12-05T15:17:43-03:00",
   "titulo": "Peixe arranca parte do dedo do pé de banhista na Praia Municipal de Lagoa da Prata",
@@ -7456,6 +7437,25 @@
    "Santos",
    "Música",
    "Viralizou"
+  ]
+ },
+ {
+  "id": "201153_308",
+  "data": "2026-12-07T20:13:52-03:00",
+  "titulo": "Ônibus de BH terão catraca livre o dia todo nesta terça, feriado; metrô e metropolitanos cobram",
+  "linha_fina": "Gratuidade vale das 0h às 23h59 em linhas convencionais, suplementares e do MOVE; metrô e ônibus metropolitanos continuam cobrando.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Os passageiros do transporte coletivo de Belo Horizonte vão poder andar de ônibus sem pagar nesta terça-feira (8), feriado de Nossa Senhora da Imaculada Conceição. A gratuidade é garantida pelo programa Catraca Livre e vale das 0h às 23h59.</p><p>O benefício contempla as linhas municipais convencionais, suplementares e do MOVE, além das linhas alimentadoras, circulares e de atendimento a vilas e favelas que estiverem em operação. Não é preciso cadastro nem comprovar residência em BH: moradores de outras cidades também podem usar, e não há limite de embarques ao longo do dia.</p><p>Quem tem o cartão BHBUS deve passá-lo normalmente na catraca, sem que nenhum crédito seja descontado. Quem não tem o cartão pode pedir a liberação manual ao motorista ou aos funcionários das estações.</p><p>A gratuidade, porém, não vale para todo o transporte da região. Os ônibus metropolitanos, que ligam a capital a cidades como Contagem, Betim, Nova Lima e Ribeirão das Neves, continuam cobrando passagem, inclusive nos trechos percorridos dentro de BH. O metrô também fica de fora: a tarifa segue em R$ 6, com funcionamento de feriado das 5h15 às 23h e intervalos de cerca de 15 minutos.</p><p>Na terça, os ônibus municipais seguem o quadro de horários de feriado, com intervalos que podem ser maiores entre as partidas. Nesta segunda-feira (7), dia de ponto facultativo para parte dos trabalhadores, a cobrança foi normal e os ônibus rodaram com quadro de dia útil atípico.</p><p>Considerando a tarifa de referência de R$ 6,25 por embarque, uma pessoa economiza R$ 12,50 em uma viagem de ida e volta. Para uma família de quatro pessoas, a economia chega a R$ 50.</p><p>O feriado também marca a estreia da linha 513 (Estação Pampulha/Dandara) em dia de feriado, depois da ampliação da operação iniciada no último sábado (5), que passou a atender moradores do Dandara, Trevo e Garças também nos fins de semana.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/201153_308.jpg",
+  "credito_foto": "Divulgação/CMBH",
+  "fonte": "Moon BH",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Catraca Livre",
+   "Transporte",
+   "MOVE",
+   "Feriado"
   ]
  }
 ]
