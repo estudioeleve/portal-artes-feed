@@ -103374,5 +103374,19 @@
   "fonte": "Estado de Minas",
   "arte": "artes/2026-12-07/081157_173.jpg",
   "media_id": "18166250113436107"
+ },
+ {
+  "data": "2026-12-07",
+  "hora": "09:01",
+  "id": "081318_32",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Piloto que jogou panfletos sobre Havana desaparece após queda de avião na Flórida",
+  "titulo_orig": "Piloto que sobrevoou Cuba com panfletos desaparece após acidente, diz imprensa dos EUA | G1",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/07/piloto-que-sobrevoou-cuba-panfletos-desaparece-acidente.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-07/081318_32.jpg",
+  "media_id": "18071119403622556"
  }
 ]
