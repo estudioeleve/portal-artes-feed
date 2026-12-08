@@ -1,24 +1,5 @@
 [
  {
-  "id": "101327_14",
-  "data": "2026-12-06T10:14:16-03:00",
-  "titulo": "Carro pega fogo e interdita a Avenida Raja Gabaglia, perto do Hospital Luxemburgo, em BH",
-  "linha_fina": "Veículo ficou destruído no sentido Centro da avenida, na região Centro-Sul. Segundo os Bombeiros, ninguém se feriu.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Um carro pegou fogo na manhã deste domingo (6) e interditou a Avenida Raja Gabaglia, no sentido Centro, na altura do Hospital Luxemburgo, região Centro-Sul de Belo Horizonte.</p>\n<p>Imagens obtidas pela Rádio Itatiaia mostram o veículo tomado pela fumaça e com a lataria destruída pelas chamas, enquanto militares do Corpo de Bombeiros de Minas Gerais trabalhavam no local com uma viatura e mangueiras estendidas sobre a pista.</p>\n<p>De acordo com o Corpo de Bombeiros, ninguém ficou ferido. Até a última atualização, não havia informação sobre a causa do incêndio nem sobre quem dirigia o carro.</p>\n<p>Por causa do atendimento, o trânsito no sentido Centro da avenida, uma das principais ligações entre a região Centro-Sul e os bairros da região Oeste, ficou interditado. A orientação para quem passa pela região é buscar rotas alternativas e respeitar a sinalização até a liberação total da pista.</p>\n<p>Os Bombeiros recomendam que, ao perceber fumaça ou cheiro de queimado no carro, o motorista pare em local seguro, desligue o motor, saia do veículo com todos os ocupantes e acione o 193, sem tentar abrir o capô se houver chamas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/101327_14.jpg",
-  "credito_foto": "Imagens cedidas/Itatiaia",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Avenida Raja Gabaglia",
-   "Corpo de Bombeiros",
-   "Trânsito",
-   "Incêndio"
-  ]
- },
- {
   "id": "101455_21",
   "data": "2026-12-06T10:15:08-03:00",
   "titulo": "Senado tem até 15 de dezembro para definir alíquota da CBS; TCU calculou 11,3% e indústria pede 10%",
@@ -7465,6 +7446,25 @@
    "Energia",
    "Gás Natural",
    "Comércio"
+  ]
+ },
+ {
+  "id": "144100_israel",
+  "data": "2026-12-08T14:42:54-03:00",
+  "titulo": "Defesa Civil alerta para chuva forte com ventos e granizo em Santa Luzia até as 18h desta terça",
+  "linha_fina": "Alerta amarelo do Inmet prevê de 20 a 30 mm por hora, até 50 mm no dia, ventos de 40 a 60 km/h e possibilidade de granizo; emergência: (31) 99187-6157.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A Prefeitura de Santa Luzia, por meio da Defesa Civil, alerta a população para a previsão de chuva forte nesta terça-feira (8), principalmente entre 14h e 18h. O aviso tem como base o alerta amarelo de tempestade emitido pelo Instituto Nacional de Meteorologia (Inmet).</p>\n<p>Segundo a Defesa Civil, podem ocorrer chuvas de 20 a 30 milímetros por hora, com acumulado que pode chegar a 50 milímetros ao longo do dia. Também há previsão de ventos de 40 a 60 km/h e possibilidade de queda de granizo.</p>\n<p>Com esse volume de chuva, aumenta o risco de alagamentos em vias e pontos mais baixos da cidade, além de queda de galhos, transtornos no trânsito e possíveis interrupções no fornecimento de energia elétrica. A orientação é redobrar a atenção durante o período.</p>\n<p>A Defesa Civil de Santa Luzia orienta a população a:</p>\n<ul><li>procurar um local seguro e protegido;</li><li>evitar se deslocar sem necessidade durante a chuva forte;</li><li>não trafegar por vias alagadas ou com risco de alagamento;</li><li>afastar-se de árvores, postes e áreas abertas;</li><li>não se abrigar embaixo de árvores.</li></ul>\n<p>Quem perceber alguma situação de risco, como alagamento, queda de árvore, rachaduras, deslizamento de terra ou qualquer outra ocorrência causada pela chuva, deve entrar em contato imediatamente com a Defesa Civil de Santa Luzia pelo telefone (31) 99187-6157. Em emergências, também podem ser acionados a Defesa Civil pelo 199 e o Corpo de Bombeiros pelo 193.</p>\n<p>Moradores também podem receber alertas gratuitos da Defesa Civil no celular enviando o CEP por SMS para o número 40199. A Prefeitura pede que a população compartilhe o alerta com familiares, amigos e vizinhos e acompanhe as informações pelos canais oficiais.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/144100_israel.jpg",
+  "credito_foto": "Divulgação/Prefeitura de Santa Luzia",
+  "fonte": "Prefeitura de Santa Luzia e Defesa Civil",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Defesa Civil",
+   "Chuva",
+   "Inmet",
+   "Prefeitura de Santa Luzia"
   ]
  }
 ]
