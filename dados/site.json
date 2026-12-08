@@ -1,23 +1,5 @@
 [
  {
-  "id": "091150_12",
-  "data": "2026-12-06T09:14:20-03:00",
-  "titulo": "Supermercados, bares e restaurantes vendem mais em outubro, e setores ligam alta ao fim das bets",
-  "linha_fina": "Consumo nos supermercados cresceu 5,7%, o maior para outubro desde 2023, e bares faturaram 8,4% a mais; MP das bets ainda não foi votada.",
-  "categoria": "comercio",
-  "texto": "<p>Os primeiros números depois da proibição das apostas online mostram mais dinheiro circulando no comércio de alimentos. Supermercados, bares e restaurantes registraram alta nas vendas em outubro, e representantes desses setores associam o resultado à queda dos gastos das famílias com as bets.</p>\n<p>Segundo a Associação Brasileira de Supermercados (Abras), o consumo nos supermercados cresceu 5,7% em outubro, em termos reais, na comparação com o mesmo mês de 2025. Foi o maior avanço para outubro desde 2023. O presidente da entidade, João Galassi, afirma que parte do dinheiro que ia para as apostas voltou para a compra de alimentos e produtos do dia a dia.</p>\n<p>No setor de alimentação fora de casa, o índice Abrasel-Stone mostrou faturamento 8,4% maior em bares e restaurantes, com alta mais forte no Nordeste (13,6%) e no Norte (10,8%). Para o presidente da Abrasel, Paulo Solmucci, o resultado pode ter vindo da proibição das apostas somada ao reajuste de 15% do Bolsa Família a partir de outubro.</p>\n<p>Ainda não há estudos conclusivos que mostrem quanto do aumento vem diretamente da proibição. A medida provisória que proibiu as bets, editada em 25 de setembro, ainda depende de votação na Câmara e no Senado, e a demora na instalação da comissão mista aumenta o risco de a MP perder a validade.</p>\n<p>Para o pequeno comerciante, o momento é de atenção: com o 13º salário e as compras de fim de ano, dezembro tende a reforçar esse movimento. Vale caprichar no estoque de itens básicos e de festas, divulgar promoções e oferecer formas de pagamento como Pix e parcelamento para atrair o consumidor que está com o orçamento mais folgado.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/091150_12.jpg",
-  "credito_foto": "Reprodução/Ceará Agora",
-  "fonte": "Abras e Abrasel",
-  "resumos": "",
-  "tags": [
-   "Comércio",
-   "Bets",
-   "Supermercados",
-   "Bares e Restaurantes"
-  ]
- },
- {
   "id": "091208_100",
   "data": "2026-12-06T09:14:21-03:00",
   "titulo": "Tarcísio terá dez ex-integrantes do governo Bolsonaro no secretariado do segundo mandato em SP",
@@ -7468,6 +7450,24 @@
    "Jardim América",
    "Natal",
    "Viralizou"
+  ]
+ },
+ {
+  "id": "131559_99",
+  "data": "2026-12-08T13:16:15-03:00",
+  "titulo": "Feriado de 8 de dezembro: por que BH e Sabará param e Betim e Contagem têm expediente normal",
+  "linha_fina": "Dia de Nossa Senhora da Conceição é feriado municipal na capital por herança do antigo Curral del-Rei; veja horários de missas e procissões.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Esta terça-feira (8), dia de Nossa Senhora da Conceição, é feriado em Belo Horizonte e em Sabará, na Região Metropolitana. A data, porém, não é feriado nacional, e em outras cidades da Grande BH, como Betim e Contagem, o comércio, os serviços e as repartições funcionam normalmente.</p>\n<p>A padroeira oficial de Belo Horizonte é Nossa Senhora da Boa Viagem, celebrada em 15 de agosto. A ligação da capital com Nossa Senhora da Conceição vem da história: segundo a Arquidiocese de Belo Horizonte, a devoção remonta aos primeiros moradores do antigo arraial do Curral del-Rei, que era distrito de Sabará, cidade que tem a santa como padroeira. Com a criação de BH, a tradição foi mantida e o dia virou feriado municipal.</p>\n<p>Além da capital mineira, o 8 de dezembro é feriado em capitais como Aracaju, Boa Vista, Cuiabá, João Pessoa, Maceió, Manaus, Recife, Salvador, São Luís e Teresina. Em Belém, é ponto facultativo.</p>\n<p>Onde a data é feriado, o trabalhador tem direito à folga. Quem for chamado para trabalhar pode receber em dobro ou ganhar uma folga compensatória, conforme a convenção da categoria.</p>\n<p>A celebração é dedicada à Imaculada Conceição de Maria, dogma católico proclamado pelo papa Pio IX em 1854, segundo o qual a mãe de Jesus foi preservada do pecado original.</p>\n<p><strong>Programação</strong><br>Em Belo Horizonte, o Santuário Arquidiocesano Nossa Senhora da Conceição dos Pobres tem missas às 0h, 4h, 6h, 8h, 10h, 12h, 14h e 16h. Às 18h sai a procissão luminosa pelas ruas do bairro, e a Missa da Luz encerra a festa às 19h30.<br>Em Sabará, a Paróquia Matriz Nossa Senhora da Conceição celebra missas às 7h, 10h, 15h e 18h30, com procissão luminosa às 17h.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/131559_99.jpg",
+  "credito_foto": "Foto: Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Sabará",
+   "Feriado",
+   "Nossa Senhora da Conceição"
   ]
  }
 ]
