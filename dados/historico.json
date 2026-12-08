@@ -107629,5 +107629,19 @@
   "fonte": "bhaz.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-08",
+  "hora": "19:28",
+  "id": "191033_52",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Temporal derruba árvores e postes e deixa 10 mil imóveis sem luz em Montes Claros",
+  "titulo_orig": "Chuva com ventos acima de 50 km/h derruba árvores e postes e deixa moradores sem energia em Montes Claros | G1",
+  "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/08/chuva-com-ventos-acima-de-50-kmh-derruba-arvores-e-postes-e-deixa-moradores-sem-energia-em-montes-claros.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-08/191033_52.jpg",
+  "media_id": "18144167128626584"
  }
 ]
