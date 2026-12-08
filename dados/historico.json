@@ -106607,5 +106607,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-08/121016_49.jpg",
   "media_id": "17895132525454553"
+ },
+ {
+  "data": "2026-12-08",
+  "hora": "13:13",
+  "id": "131027_9",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Natal em BH: 55% dos moradores vão às compras, mas preço alto pode limitar gastos, diz Fecomércio",
+  "titulo_orig": "Compras de Natal em BH: maioria dos belorizontinos querem presentear, mas vão pesquisar preços",
+  "link": "https://www.otempo.com.br/economia/2026/12/8/compras-de-natal-em-bh-maioria-dos-belorizontinos-quer-presentear-mas-vai-pesquisar-precos",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-08/131027_9.jpg",
+  "media_id": "18111957412953835"
  }
 ]
