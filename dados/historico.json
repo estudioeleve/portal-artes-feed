@@ -107335,5 +107335,61 @@
   "fonte": "Prefeitura de Ribeirão das Neves",
   "arte": "artes/2026-12-08/171313_14.jpg",
   "media_id": "18138929410734959"
+ },
+ {
+  "data": "2026-12-08",
+  "hora": "17:29",
+  "id": "172704_html",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "BRASIL",
+  "titulo": "Vinicius Drumond, herdeiro do bicheiro Luizinho Drumond, é morto a tiros em shopping no Rio",
+  "titulo_orig": "Vinicius Drumond, herdeiro de Luizinho Drumond, é executado no Rio | G1",
+  "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/08/vinicius-drumond-herdeiro-do-bicheiro-luizinho-drumond-e-assassinado-no-rio.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-08/172704_html.jpg",
+  "media_id": "17962484334324320"
+ },
+ {
+  "data": "2026-12-08",
+  "hora": "17:31",
+  "id": "172711_html",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Flávio Bolsonaro liga para Nikolas Ferreira e reprova ataques de Eduardo ao deputado mineiro",
+  "titulo_orig": "Flávio Bolsonaro tem conversa telefônica com Nikolas e reprova ataques de Eduardo ao deputado",
+  "link": "https://oglobo.globo.com/blogs/bela-megale/post/2026/12/flavio-bolsonaro-tem-conversa-telefonica-com-nikolas-e-reprova-ataques-de-eduardo-ao-deputado.ghtml",
+  "fonte": "oglobo.globo.com",
+  "arte": "artes/2026-12-08/172711_html.jpg",
+  "media_id": "18106280303638360"
+ },
+ {
+  "data": "2026-12-08",
+  "hora": "17:32",
+  "id": "172714_html",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "BRASIL",
+  "titulo": "\"Pablo Escobar de Goiás\" é expulso da Bolívia e volta ao Brasil após invasão armada a hospital",
+  "titulo_orig": "Pablo Escobar de Goiás volta ao Brasil após tentativa de resgate | G1",
+  "link": "https://g1.globo.com/go/goias/noticia/2026/12/08/pablo-escobar-de-goias-embarca-de-volta-ao-brasil-apos-invasao-armada-a-hospital-na-bolivia.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-08/172714_html.jpg",
+  "media_id": "17914970241598677"
+ },
+ {
+  "data": "2026-12-08",
+  "hora": "17:33",
+  "id": "172717_ias",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "BRASIL",
+  "titulo": "Médico, esposa e enteada são assassinados em fazenda de Goiás; suspeitos buscavam R$ 180 mil",
+  "titulo_orig": "Médico é encontrado morto após esposa e enteada serem assassinadas em fazenda de Goiás | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/centro-oeste/go/medico-e-encontrado-morto-apos-esposa-e-enteada-serem-assassinadas-em-fazenda-de-goias/",
+  "fonte": "www.itatiaia.com.br",
+  "arte": "artes/2026-12-08/172717_ias.jpg",
+  "media_id": "18116423129179456"
  }
 ]
