@@ -105305,5 +105305,19 @@
   "fonte": "R7/Balanço Geral MG",
   "arte": "artes/2026-12-07/161653_65.jpg",
   "media_id": "17919063147514725"
+ },
+ {
+  "data": "2026-12-07",
+  "hora": "21:27",
+  "id": "210952_15",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "CDL-BH espera vender R$ 2,6 bilhões no Natal e espalha luzes e Casa do Papai Noel pela capital",
+  "titulo_orig": "Natal BH Iluminada leva decoração a diferentes pontos da capital e CDL-BH espera crescimento de até 2% nas vendas",
+  "link": "https://rede98.com.br/noticias/bh-regiao/natal-bh-iluminada-leva-decoracao-a-diferentes-pontos-da-capital-e-cdl-bh-espera-crescimento-de-ate-2-nas-vendas/",
+  "fonte": "Rede 98",
+  "arte": "artes/2026-12-07/210952_15.jpg",
+  "media_id": "17920500720545711"
  }
 ]
