@@ -106901,5 +106901,19 @@
   "fonte": "Prefeitura de Santa Luzia",
   "arte": "artes/2026-12-08/144100_israel.jpg",
   "media_id": "18180058804459119"
+ },
+ {
+  "data": "2026-12-08",
+  "hora": "15:14",
+  "id": "151020_18",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "POLÍCIA",
+  "titulo": "Suspeito de balear a ex em ponto de ônibus de BH é preso no interior de Minas",
+  "titulo_orig": "Foragido por tentar matar ex-companheira em ponto de ônibus de BH é preso no interior de Minas",
+  "link": "https://www.otempo.com.br/cidades/2026/12/8/foragido-por-tentar-matar-ex-companheira-em-ponto-de-onibus-de-bh-e-preso-no-interior-de-minas",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-08/151020_18.jpg",
+  "media_id": "18086244317531157"
  }
 ]
