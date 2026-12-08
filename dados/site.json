@@ -1,24 +1,5 @@
 [
  {
-  "id": "131246_20",
-  "data": "2026-12-06T13:15:33-03:00",
-  "titulo": "Gabigol diz que tem de se reapresentar ao Cruzeiro em 2 de janeiro, enquanto clubes negociam",
-  "linha_fina": "Emprestado ao Santos até o fim de dezembro, atacante tem contrato com o Cruzeiro até 2028 e disse no Podpah que aguarda a conversa entre as diretorias.",
-  "categoria": "cruzeiro",
-  "texto": "<p>O atacante Gabriel Barbosa, o Gabigol, afirmou que, pelo que foi informado a ele até agora, terá de se reapresentar ao Cruzeiro no dia 2 de janeiro, à tarde. O jogador está emprestado ao Santos até o fim de dezembro e tem contrato com o clube mineiro, dono de seus direitos econômicos, até dezembro de 2028.</p><p>A declaração foi dada em participação no podcast Podpah. \"O que eu sei, o que me falaram até agora, estava conversando agora com o empresário, é que tenho que estar no Cruzeiro no dia 2, à tarde. A gente sabe que os clubes estão conversando, é claro que estou muito feliz no Santos, mas o status de hoje é que tenho que estar no Cruzeiro dia 2 à tarde\", disse.</p><p>Santos e Cruzeiro conversam sobre o futuro do atacante. Segundo a revista Placar, a diretoria celeste não demonstra interesse em renovar o empréstimo nos mesmos moldes, já que o Cruzeiro paga parte do salário do jogador mesmo com ele atuando por outro clube.</p><p>Pelo Santos, Gabigol encerrou a temporada de 2026 com 53 jogos, 26 gols e 12 assistências, e ajudou o time a conquistar vaga na fase preliminar da Libertadores de 2027.</p><p>Enquanto não há acordo, a situação contratual prevê o retorno do atacante a Belo Horizonte no início da pré-temporada celeste. O desfecho depende das negociações entre as duas diretorias nas próximas semanas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/131246_20.jpg",
-  "credito_foto": "Gustavo Aleixo/Cruzeiro",
-  "fonte": "Placar",
-  "resumos": "",
-  "tags": [
-   "Cruzeiro",
-   "Gabigol",
-   "Santos",
-   "Mercado da Bola",
-   "Esporte"
-  ]
- },
- {
   "id": "131127_5",
   "data": "2026-12-06T13:15:33-03:00",
   "titulo": "Escultura de Picasso em forma de peixe é roubada de museu da UFJF em Juiz de Fora; PF investiga",
@@ -7465,6 +7446,25 @@
    "BR-365",
    "Tráfico de drogas",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "170500_israel",
+  "data": "2026-12-08T17:05:42-03:00",
+  "titulo": "Médicos começam a voltar aos postos de saúde de Santa Luzia, anuncia o prefeito Paulo Bigodinho",
+  "linha_fina": "Segundo o prefeito, o retorno é gradual a partir desta terça (8) e o atendimento deve estar totalmente normalizado até sexta-feira.",
+  "categoria": "santa-luzia",
+  "texto": "<p>Os médicos dos postos de saúde de Santa Luzia começaram a voltar ao trabalho de forma gradual nesta terça-feira (8). O anúncio foi feito pelo prefeito Paulo Bigodinho em vídeo publicado nas redes sociais, na tarde desta terça.</p>\n<p>Segundo o prefeito, a interrupção aconteceu depois de um problema da Prefeitura com a empresa que prestava o serviço dos médicos, relacionado ao repasse. De acordo com ele, os profissionais já começaram a retomar as atividades nesta terça.</p>\n<p>Ainda segundo Paulo Bigodinho, o atendimento médico nos postos de saúde deve estar totalmente restabelecido até a próxima sexta-feira (11).</p>\n<p>A falta de médicos na Atenção Primária vinha sendo cobrada há semanas por moradores e por vereadores na Câmara de Santa Luzia, que relataram unidades sem médico da família por vários dias. Na segunda-feira (7), o Sindicato dos Médicos de Minas Gerais (Sinmed-MG) se reuniu com o secretário de Saúde, que prometeu regularizar em dezembro os pagamentos atrasados e recontratar os médicos que quisessem voltar.</p>\n<p>O Portal ONE News vai acompanhar o retorno dos atendimentos nas unidades. Você foi a algum posto de saúde hoje e já encontrou médico? Conte para a gente pelas nossas redes sociais.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/170500_israel.jpg",
+  "credito_foto": "Reprodução/redes sociais do prefeito Paulo Bigodinho",
+  "fonte": "Prefeito Paulo Bigodinho (redes sociais)",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Paulo Bigodinho",
+   "Saúde",
+   "Atenção Primária",
+   "Postos de Saúde"
   ]
  }
 ]
