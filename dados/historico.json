@@ -107782,5 +107782,19 @@
   "fonte": "CNN Brasil",
   "arte": "artes/2026-12-08/201159_68.jpg",
   "media_id": "18110100425002972"
+ },
+ {
+  "id": "denuncia_15421",
+  "data": "2026-12-08",
+  "hora": "20:56",
+  "media_id": "18136623106684076",
+  "titulo": "Denúncia do leitor OC-2026-15421",
+  "titulo_orig": "",
+  "bloco": "denuncia",
+  "portal": "Portal ONE News",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:15421",
+  "arte": ""
  }
 ]
