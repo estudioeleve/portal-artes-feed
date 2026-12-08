@@ -1,22 +1,5 @@
 [
  {
-  "id": "231413_15",
-  "data": "2026-12-05T23:15:20-03:00",
-  "titulo": "Senado faz sessão especial em homenagem a Paulo Paim, que deixa o Congresso após quatro décadas",
-  "linha_fina": "Homenagem foi proposta por Alessandro Vieira e será na terça-feira (8), às 9h.",
-  "categoria": "politica",
-  "texto": "<p>O Senado fará uma sessão especial em homenagem ao senador Paulo Paim (PT-RS), que encerra o mandato e deixa o Congresso no início de 2027. A sessão, proposta pelo senador Alessandro Vieira (MDB-SE), está marcada para a próxima terça-feira (8), às 9h, segundo a GZH.</p><p>Paim soma quatro décadas de vida parlamentar. Nesse período, cumpriu quatro mandatos como deputado federal e três como senador pelo Rio Grande do Sul.</p><p>Ao justificar a homenagem, Vieira destacou a trajetória do colega, da origem operária ao protagonismo nacional em pautas de direitos sociais e trabalhistas. Também lembrou a atuação de Paim na Assembleia Nacional Constituinte e na defesa da população negra, dos aposentados e dos direitos humanos.</p><p>Paim é autor de leis conhecidas, como o Estatuto do Idoso e o Estatuto da Igualdade Racial, e foi uma das vozes mais ativas do Congresso nas discussões sobre aposentadoria e salário mínimo.</p><p>Na sexta-feira (4), o senador se despediu do irmão, Anaro Paim, de 80 anos, que foi cremado neste sábado (5) em Caxias do Sul.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/231413_15.jpg",
-  "credito_foto": "Foto: Ton Molina/Agência Senado",
-  "fonte": "GZH",
-  "resumos": "",
-  "tags": [
-   "Senado",
-   "Paulo Paim",
-   "Política"
-  ]
- },
- {
   "id": "061011_11",
   "data": "2026-12-06T06:12:34-03:00",
   "titulo": "Pedágio sem cabine começa a ser cobrado em 14 de dezembro nas BRs 116 e 251, em Minas",
@@ -7475,6 +7458,23 @@
    "FCDL-MG",
    "Minas Gerais",
    "Vendas de fim de ano"
+  ]
+ },
+ {
+  "id": "101029_7",
+  "data": "2026-12-08T10:14:10-03:00",
+  "titulo": "Cachorro Floquinho desaparece em Matozinhos e família oferece recompensa para encontrá-lo",
+  "linha_fina": "Cão está desaparecido desde quinta-feira (3); ele está tosado, é medroso e sofre com crises de ansiedade longe da família",
+  "categoria": "matozinhos",
+  "texto": "<p>Uma família de Matozinhos, no Vetor Norte da Grande BH, pede ajuda da população para encontrar o cachorro Floquinho, que está desaparecido desde a última quinta-feira (3 de dezembro). Os tutores oferecem uma recompensa para quem ajudar a localizar o animal.</p>\n<p>De acordo com a família, Floquinho está tosado, como aparece na foto divulgada, e é um cão muito medroso. Ele também sofre com crises de ansiedade quando fica longe dos donos, o que aumenta a preocupação com o tempo que já passou fora de casa.</p>\n<p>Os tutores contam que outros dois cachorrinhos da casa também sentem a falta do companheiro. Desde o desaparecimento, a família tem espalhado a foto do animal pelas redes sociais e por grupos de moradores da cidade.</p>\n<p>Quem tiver qualquer informação sobre o paradeiro de Floquinho pode entrar em contato pelo telefone (31) 99526-5273. A família pede que as pessoas compartilhem a imagem do cachorro, já que muitas vezes um animal perdido é visto por alguém que não sabe que ele está sendo procurado.</p>\n<p>Especialistas em comportamento animal recomendam que, ao avistar um cão assustado na rua, a pessoa evite correr atrás dele, para não fazê-lo fugir, e avise os tutores o quanto antes, informando o local exato e o horário em que o animal foi visto.</p>\n<p>Se você viu o Floquinho em Matozinhos ou em cidades vizinhas, entre em contato com a família.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/101029_7.jpg",
+  "credito_foto": "Divulgação/Família",
+  "fonte": "Por Dentro de Tudo",
+  "resumos": "",
+  "tags": [
+   "Matozinhos",
+   "Animais",
+   "Cachorro desaparecido"
   ]
  }
 ]
