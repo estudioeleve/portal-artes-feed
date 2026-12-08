@@ -1,23 +1,5 @@
 [
  {
-  "id": "071037_44",
-  "data": "2026-12-06T07:12:14-03:00",
-  "titulo": "Atriz Camila Jeronymo diz que lutador preso por tortura exigiu Pix com \"contagem regressiva\" de agressões",
-  "linha_fina": "Advogado e lutador de jiu-jítsu Vander Gaeta está preso preventivamente; defesa diz que é precipitado tirar conclusões.",
-  "categoria": "brasil",
-  "texto": "<p>A atriz Camila Jeronymo, de 36 anos, contou em entrevista à TV Globo exibida no sábado (5) que o então namorado, o advogado e lutador de jiu-jítsu Vander Gaeta, de 47, exigiu dinheiro sob ameaça de agredi-la e chegou a fazer uma \"contagem regressiva\" dentro do apartamento dela, na Zona Sul de São Paulo. Ele está preso suspeito de tortura.</p><p>Segundo a atriz, Vander fazia apostas online sob efeito de cocaína. Ela disse que fez algumas transferências a pedido dele, mas que as ameaças continuaram. \"Eu preciso de R$ 2 mil agora. E você, se você não me der esses R$ 2 mil, eu vou começar a te agredir e você tem uma contagem regressiva\", relatou, reproduzindo a fala do então namorado.</p><p>O caso aconteceu em 18 de novembro. Camila afirma ter sido mantida em cárcere privado por pelo menos sete horas e ter levado socos, chutes e golpes de mata-leão que a fizeram desmaiar quatro vezes. Durante as agressões, foi obrigada a pedir dinheiro a amigos e inventou que tinha sido atropelada por uma moto e precisava de um Pix de R$ 1,7 mil.</p><p>Um casal de amigos estranhou o pedido e a insistência e chamou a polícia. Vander foi preso em flagrante e, no dia seguinte, a Justiça converteu a prisão em preventiva na audiência de custódia.</p><p>Para o advogado da atriz, Bruno Borragine, o suspeito cometeu pelo menos quatro crimes: extorsão, tortura, cárcere privado e lesão corporal gravíssima. A defesa de Vander Gaeta disse à TV Globo que respeita as instituições, a vítima e o trabalho das autoridades, que seria precipitado chegar a qualquer conclusão e que a discussão neste momento é exclusivamente jurídica.</p><p>Vítimas de violência doméstica podem pedir ajuda pelo Ligue 180, que funciona 24 horas, ou pelo 190, em caso de emergência.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/071037_44.jpg",
-  "credito_foto": "Foto: Reprodução/TV Globo",
-  "fonte": "g1 e TV Globo",
-  "resumos": "",
-  "tags": [
-   "São Paulo",
-   "Camila Jeronymo",
-   "Vander Gaeta",
-   "Violência contra a mulher"
-  ]
- },
- {
   "id": "071040_11",
   "data": "2026-12-06T07:12:14-03:00",
   "titulo": "Israel diz ter matado Nafez Sbeih, chefe do braço armado do Hamas, em bombardeio na Cidade de Gaza",
@@ -7465,6 +7447,25 @@
    "Revista Time",
    "Música",
    "Super Bowl"
+  ]
+ },
+ {
+  "id": "111539_27",
+  "data": "2026-12-08T11:16:20-03:00",
+  "titulo": "Vendas do comércio ficam paradas pelo 3º mês seguido e lojas que vendem a prazo têm queda",
+  "linha_fina": "Varejo subiu só 0,1% em outubro, puxado pelos supermercados; economistas veem alívio no Natal, mas setor ainda perdendo força.",
+  "categoria": "comercio",
+  "texto": "<p>As vendas do comércio varejista ficaram praticamente estáveis pelo terceiro mês seguido. Em outubro, a alta foi de apenas 0,1%, a mesma variação de setembro, segundo a Pesquisa Mensal de Comércio do IBGE. Em agosto, o indicador havia subido 0,2%.</p><p>O resultado só ficou no campo positivo por causa dos supermercados, hipermercados e lojas de alimentos, bebidas e fumo, que cresceram 1,1% na comparação com setembro. As demais atividades recuaram. Já o varejo ampliado, que inclui veículos e materiais de construção, caiu 0,8%.</p><p>Os segmentos que dependem de crédito são os que mais sofrem. As vendas de móveis e eletrodomésticos recuaram 1,4% no mês e acumulam queda de 13,6% em relação a outubro de 2025. Veículos, motos, partes e peças tiveram retração de 9,3% na comparação anual, a maior contribuição negativa para o varejo ampliado.</p><p>Ouvido pelo jornal O Globo, o economista Luís Otávio Leal, da G5 Partners, afirmou que o varejo caminha para mais um trimestre desafiador. O pesquisador Rodolpho Tobler, do FGV Ibre, disse que a Black Friday e o Natal devem dar algum fôlego no fim do ano, mas que, tirando esses efeitos, o setor segue perdendo força. Segundo ele, a alta dos supermercados está ligada ao reajuste do Bolsa Família e à proibição das bets, efeitos que tendem a se diluir.</p><p>Para o lojista, o cenário pede atenção ao estoque e ao crédito: com juros altos, as vendas parceladas de produtos mais caros perdem ritmo. Promoções de fim de ano, condições de pagamento claras e foco nos itens de maior giro podem ajudar a aproveitar o movimento de dezembro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/111539_27.jpg",
+  "credito_foto": "Foto: Magnific via O Globo",
+  "fonte": "O Globo, com dados do IBGE",
+  "resumos": "",
+  "tags": [
+   "Comércio",
+   "Varejo",
+   "IBGE",
+   "Natal",
+   "Juros"
   ]
  }
 ]
