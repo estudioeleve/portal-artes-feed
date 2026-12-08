@@ -1,23 +1,5 @@
 [
  {
-  "id": "171429_65",
-  "data": "2026-12-05T17:18:08-03:00",
-  "titulo": "'Bife de tartaruga' é vendido em mercados de Cuba, e falta de combustível trava a fiscalização",
-  "linha_fina": "Carne de tartaruga marinha, espécie ameaçada, aparece em freezer de mercearia de Havana; barcos de patrulha estão parados sem combustível",
-  "categoria": "mundo",
-  "texto": "<p>A captura e a venda ilegal de tartarugas marinhas, espécie ameaçada de extinção, viraram cena comum em Cuba. Em Havana, uma mercearia conhecida chegou a vender em seu freezer pacotes com a etiqueta \"Bistec de caguama\", nome dado na ilha ao bife de tartaruga marinha. O quilo custava 4.800 pesos cubanos, cerca de R$ 27.</p>\n<p>Segundo reportagem da agência Reuters, ossos de tartarugas podem ser vistos no fundo raso do mar perto da maior marina de Havana e ao longo de praias e enseadas por quilômetros. Numa enseada a oeste da capital, repórteres mergulharam e encontraram 20 cascos ainda com restos de carne. Em terra, identificaram mais de 20 pontos de venda.</p>\n<p>Na praia de Playa Morrillo, dois homens foram vistos desembarcando de um barco a remo com um saco de arroz ensanguentado. Um deles disse ter pescado \"caguama\". A carne costuma ser cortada ainda em alto-mar para ser vendida.</p>\n<p>\"Agora você vê isso à venda, como se fosse só mais um produto. Isso é novo\", afirmou a bióloga Julia Azanza, diretora do Centro de Investigações Marinhas da Universidade de Havana. Pelo Código Penal cubano, matar animais silvestres protegidos pode render até cinco anos de prisão.</p>\n<p>O combate ao crime, porém, esbarra na crise que atinge a ilha. O inspetor Guillermo Quintana, que ajuda a liderar os esforços do governo contra a caça das tartarugas, diz que os barcos de patrulha estão parados por falta de combustível, problema que também afeta transporte, energia e abastecimento em todo o país.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-05/171429_65.jpg",
-  "credito_foto": "Foto: Ricardo Arduengo/Reuters",
-  "fonte": "g1, com informações da Reuters",
-  "resumos": "",
-  "tags": [
-   "Cuba",
-   "Havana",
-   "Meio Ambiente",
-   "Mundo"
-  ]
- },
- {
   "id": "171458_64",
   "data": "2026-12-05T17:18:09-03:00",
   "titulo": "Lideranças Yanomami pedem que governo mantenha a Casa de Governo contra o garimpo em Roraima",
@@ -7457,6 +7439,25 @@
    "Fecomércio MG",
    "Moda",
    "Terceira idade"
+  ]
+ },
+ {
+  "id": "221041_39",
+  "data": "2026-12-07T22:12:31-03:00",
+  "titulo": "Pix bate recorde com 330 milhões de transações em um dia; comércio deve se preparar para o Natal",
+  "linha_fina": "Na sexta (4), o Pix movimentou R$ 188,2 bilhões em 24 horas, segundo o Banco Central; recorde anterior era de novembro",
+  "categoria": "comercio",
+  "texto": "<p>O Pix bateu um novo recorde na última sexta-feira (4): pela primeira vez, o sistema de pagamentos instantâneos do Banco Central passou de 330 milhões de transações em um único dia. Foram 330,5 milhões de transferências entre usuários finais, que movimentaram R$ 188,2 bilhões em 24 horas.</p>\n<p>A marca supera o recorde anterior, registrado em 6 de novembro, quando foram feitas 319,7 milhões de operações, somando R$ 180,5 bilhões. Para o Banco Central, o resultado mostra a importância do Pix como infraestrutura digital pública para o funcionamento da economia do país.</p>\n<p>Criado em novembro de 2020, o Pix chegou ao fim de novembro deste ano com 188,4 milhões de usuários. Desse total, 169,3 milhões são pessoas físicas e 19,05 milhões são empresas. Em outubro, último mês com dados consolidados, o sistema movimentou R$ 3,88 trilhões.</p>\n<p>O recorde chega na largada das vendas de fim de ano, época em que o comércio costuma registrar novos picos de pagamentos. Para o lojista e o pequeno empreendedor, o recado é se preparar: manter a chave Pix visível no caixa, usar QR Code fixo ou dinâmico, conferir no aplicativo do banco se o dinheiro realmente entrou antes de liberar a mercadoria e desconfiar de comprovantes enviados por mensagem.</p>\n<p>Também vale verificar com o banco os limites de transferência da conta da empresa e as tarifas cobradas de pessoa jurídica, para evitar surpresas nos dias de maior movimento, como os sábados que antecedem o Natal e a véspera da data.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/221041_39.jpg",
+  "credito_foto": "Bruno Peres/Agência Brasil",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "Pix",
+   "Banco Central",
+   "Comércio",
+   "Natal",
+   "Economia"
   ]
  }
 ]
