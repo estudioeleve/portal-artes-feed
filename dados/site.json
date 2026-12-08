@@ -1,23 +1,5 @@
 [
  {
-  "id": "081246_65",
-  "data": "2026-12-06T08:14:41-03:00",
-  "titulo": "Dustin Hoffman conta que levou 27 tapas na cara nas filmagens de \"A Primeira Noite de um Homem\"",
-  "linha_fina": "Em ensaio para a revista The New Yorker, ator relembra tensão com o diretor Mike Nichols no clássico de 1967 que o lançou em Hollywood.",
-  "categoria": "entretenimento",
-  "texto": "<p>O ator Dustin Hoffman revelou que as filmagens de \"A Primeira Noite de um Homem\" (1967), o filme que o lançou em Hollywood, foram também as mais traumáticas da carreira dele. Em um ensaio para a revista americana The New Yorker, ele relembrou sentimentos de inadequação e a relação difícil com o diretor Mike Nichols, que, segundo Hoffman, parecia irritado com ele o tempo todo.</p>\n<p>Um dos episódios mais marcantes foi a gravação de uma cena em que a personagem de Katharine Ross dá um tapa no rosto de Ben Braddock, papel de Hoffman. De acordo com o ator, o diretor fez a dupla repetir a cena 27 vezes. Apesar do cuidado da colega de elenco para não machucá-lo, ele terminou o dia tonto. E a cena, gravada tantas vezes, nem entrou na versão final do filme.</p>\n<p>\"A Primeira Noite de um Homem\" acompanha Ben Braddock, um jovem recém-saído da faculdade que volta para a casa dos pais. Ele se envolve com uma mulher mais velha, a Sra. Robinson, vivida por Anne Bancroft, e depois se apaixona pela filha dela, Elaine, interpretada por Katharine Ross.</p>\n<p>O longa se tornou um clássico e é lembrado como um retrato da juventude norte-americana dos anos 1960, explorando temas como sexualidade e apatia.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/081246_65.jpg",
-  "credito_foto": "Divulgação",
-  "fonte": "Monet",
-  "resumos": "",
-  "tags": [
-   "Dustin Hoffman",
-   "Cinema",
-   "Hollywood",
-   "Entretenimento"
-  ]
- },
- {
   "id": "081004_0",
   "data": "2026-12-06T08:14:45-03:00",
   "titulo": "Cadela Zara, levada por ladrões durante assalto a casa em BH, é devolvida à família",
@@ -7469,6 +7451,25 @@
    "Sertanejo",
    "Direitos Autorais",
    "Entretenimento"
+  ]
+ },
+ {
+  "id": "131027_9",
+  "data": "2026-12-08T13:12:58-03:00",
+  "titulo": "Natal em BH: 55% dos moradores vão às compras, mas preço alto pode limitar gastos, diz Fecomércio",
+  "linha_fina": "Pesquisa da Fecomércio MG mostra consumidor otimista, mas atento ao bolso: roupas lideram a lista e lojas de bairro disputam com o shopping.",
+  "categoria": "comercio",
+  "texto": "<p>O consumidor de Belo Horizonte chega ao Natal de 2026 animado, mas com a calculadora na mão. Pesquisa de Intenção de Consumo da Federação do Comércio de Bens, Serviços e Turismo de Minas Gerais (Fecomércio MG) mostra que 79% dos entrevistados estão otimistas com a data e 55,2% pretendem comprar presentes, em média três produtos cada.</p>\n<p>O preço, porém, é o principal freio: 56,3% dizem que valores elevados podem limitar as compras. O orçamento divide os moradores. Entre os que vão presentear, 40,2% esperam gastar mais que no Natal passado, 37,6% querem reduzir as despesas e 21,4% pretendem manter o mesmo patamar de 2025. A maioria (42,4%) planeja levar poucos produtos de menor valor.</p>\n<p>Roupas lideram a lista de intenções de compra, citadas por 52,4% dos entrevistados, seguidas por calçados (30,6%) e brinquedos (20,1%). Os familiares são os mais lembrados (59%), à frente de namorados (28,8%) e cônjuges (23,6%).</p>\n<p>Para o pequeno lojista, um dado chama a atenção: as lojas de bairro aparecem quase empatadas com o shopping como destino das compras. O shopping foi citado por 27,9% dos consumidores, o comércio de bairro por 26,2% e a internet por 20,5%. Além disso, 57,6% dizem pesquisar preços e planejar as compras, e 48% pretendem ir às lojas já na primeira quinzena de dezembro.</p>\n<p>O 13º salário também entra na conta, mas não só para presentes. Entre quem recebe o benefício, 43,4% pretendem usar o dinheiro nas compras de Natal, percentual praticamente igual ao dos que vão destinar o recurso à quitação de dívidas (43,8%).</p>\n<p>Segundo a economista da Fecomércio MG Gabriela Martins, o interesse em celebrar a data continua, mas a decisão de compra depende cada vez mais da situação financeira das famílias. \"A intenção de compra existe, mas a decisão sobre o que levar para casa passa cada vez mais pela avaliação do custo-benefício e pela capacidade de pagamento\", afirmou.</p>\n<p>Para o comerciante, o recado é claro: preço competitivo, condições de pagamento e boa exposição de produtos de menor valor podem fazer a diferença nesta reta final, especialmente na primeira metade do mês, quando boa parte dos consumidores pretende ir às compras.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/131027_9.jpg",
+  "credito_foto": "Foto: Reprodução/O Tempo",
+  "fonte": "O Tempo / Fecomércio MG",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Natal",
+   "Fecomércio MG",
+   "Comércio",
+   "13º Salário"
   ]
  }
 ]
