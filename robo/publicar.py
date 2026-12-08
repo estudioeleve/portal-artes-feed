@@ -125,6 +125,8 @@ def main():
     p.add_argument('--collab', action='append', default=[], help='@ extra (opcional)')
     a = p.parse_args()
     legenda = open(a.legenda_arquivo, encoding='utf-8').read().strip()
+    if len(legenda) > 2200:
+        raise SystemExit('ERRO legenda com %d caracteres; o Instagram corta acima de 2200. Encurte antes de postar.' % len(legenda))
     collab = collabs_do_portal(a.portal, a.collab)
     # 1º caminho: API oficial da Meta (Israel, 25/11/2026)
     try:
