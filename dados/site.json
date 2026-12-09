@@ -1,24 +1,5 @@
 [
  {
-  "id": "161653_65",
-  "data": "2026-12-07T16:17:29-03:00",
-  "titulo": "Lote abandonado com lixo e mato atrai cobras e ratos no Padre Miguel, em Santa Luzia",
-  "linha_fina": "Moradores da Rua Recife dizem que já acionaram a Prefeitura várias vezes; terreno tem buraco junto à rua e põe vizinhos em risco",
-  "categoria": "santa-luzia",
-  "texto": "<p>Moradores da Rua Recife, no bairro Padre Miguel, em Santa Luzia, reclamam de um lote abandonado que acumula lixo e mato alto. Segundo eles, a sujeira tem atraído cobras, ratos e aranhas para as casas vizinhas.</p>\n<p>Imagens exibidas pelo Balanço Geral MG, da TV Record, mostram o terreno tomado pelo mato e por entulho, garrafas e sacolas. Na beirada da rua, parte do calçamento cedeu e abriu um buraco junto ao lote, o que, segundo os moradores, atrapalha a passagem de veículos e aumenta o risco para quem passa pelo local.</p>\n<p>Preocupados com a saúde e a segurança, os moradores afirmam que já acionaram a Prefeitura de Santa Luzia diversas vezes, mas ainda esperam uma solução. \"Nós estamos fazendo um apelo para que alguém venha aqui e dê uma resposta\", desabafou uma moradora.</p>\n<p>Pela legislação municipal, a limpeza de lotes particulares é responsabilidade do proprietário, e a Prefeitura pode notificar e multar o dono do terreno. Reclamações podem ser registradas nos canais de atendimento da Prefeitura.</p>\n<p>O Portal ONE News procura a Prefeitura de Santa Luzia para saber se o dono do lote já foi notificado e o que será feito no local. O espaço está aberto para manifestação.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/161653_65.jpg",
-  "credito_foto": "Foto: Reprodução/TV Record",
-  "fonte": "R7/Balanço Geral MG",
-  "resumos": "",
-  "tags": [
-   "Santa Luzia",
-   "Padre Miguel",
-   "Prefeitura de Santa Luzia",
-   "Lixo",
-   "Denúncia"
-  ]
- },
- {
   "id": "162100_israel",
   "data": "2026-12-07T17:02:11-03:00",
   "titulo": "Sinmed-MG cobra a Secretaria de Saúde de Santa Luzia, que promete pagar médicos ainda em dezembro e recontratar quem quiser voltar",
@@ -7461,6 +7442,26 @@
    "Câmara de Pedro Leopoldo",
    "Fred Piau",
    "Rafael Faria",
+   "Política"
+  ]
+ },
+ {
+  "id": "193354_71",
+  "data": "2026-12-09T19:34:09-03:00",
+  "titulo": "Eleição da Câmara de BH no sábado define quem vai comandar votações sobre ônibus e Plano Diretor",
+  "linha_fina": "Diego Sanches e Wanderley Porto disputam a presidência no dia 12; próxima Mesa pega nova concessão dos ônibus e revisão do Plano Diretor.",
+  "categoria": "politica",
+  "texto": "<p>A eleição para a presidência da Câmara Municipal de Belo Horizonte, marcada para este sábado (12), dia em que a capital completa 129 anos, vai definir quem conduz o Legislativo em um período de decisões bilionárias para a cidade. Disputam o cargo os vereadores Diego Sanches (Solidariedade) e Wanderley Porto (PRD). O vencedor comanda a Casa no biênio 2027-2028.</p>\n<p>Nesse intervalo vencem os atuais contratos de concessão dos ônibus, em novembro de 2028, e a Prefeitura começa a revisar o Plano Diretor, lei que define as regras de ocupação do solo e de construção na capital. O presidente da Câmara não decide sozinho essas regras, mas organiza a pauta de votações, conduz as sessões e articula o diálogo entre vereadores, empresários, movimentos sociais e o governo do prefeito Álvaro Damião.</p>\n<p>O orçamento de 2027, aprovado pelos vereadores em 2 de dezembro, reserva R$ 1,015 bilhão para a remuneração complementar das empresas de ônibus, contra R$ 861,6 milhões previstos para 2026, um aumento de cerca de 17,8%. O valor equivale a R$ 84,6 milhões por mês, perto de 3,8% de toda a despesa do município, estimada em R$ 26,8 bilhões.</p>\n<p>Ao mesmo tempo, a cidade prepara a substituição do modelo de concessão assinado em 2008, que dividiu o serviço convencional entre os consórcios BH Leste, Dez, Dom Pedro II e Pampulha por 20 anos. Contratado pela Prefeitura em maio, o BNDES começou em novembro os estudos para a nova licitação, com a consultoria Logit Engenharia. O banco avalia concessão comum ou parceria público-privada (PPP), reorganização das linhas, integração metropolitana, renovação da frota e redução dos subsídios.</p>\n<p>No mercado imobiliário, levantamento do Data Secovi aponta 12.099 transações em BH no primeiro semestre de 2026, com movimentação estimada em R$ 12,3 bilhões. Apesar da queda de 6,7% no número de imóveis vendidos, o preço médio do metro quadrado privativo subiu de R$ 14.356 para R$ 14.574. É nesse cenário que a revisão do Plano Diretor vai passar pelo Legislativo.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/193354_71.jpg",
+  "credito_foto": "CMBH (reprodução Moon BH)",
+  "fonte": "Moon BH",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Câmara de BH",
+   "Diego Sanches",
+   "Wanderley Porto",
+   "Transporte",
    "Política"
   ]
  }
