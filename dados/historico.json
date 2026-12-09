@@ -108496,5 +108496,19 @@
   "fonte": "g1.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-09",
+  "hora": "08:18",
+  "id": "081038_29",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Natal: 58,7% das empresas que pegaram crédito esperam vender mais que no ano passado",
+  "titulo_orig": "Natal: 58,7% de quem buscou crédito espera vender mais",
+  "link": "https://www.letsmoney.com.br/credito/serasa-natal-credito-expectativa-vendas/",
+  "fonte": "Let's Money",
+  "arte": "artes/2026-12-09/081038_29.jpg",
+  "media_id": "18081687836767511"
  }
 ]
