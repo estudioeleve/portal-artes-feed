@@ -108202,5 +108202,19 @@
   "fonte": "NaTelinha",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-08",
+  "hora": "23:27",
+  "id": "231415_122",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Supermercado destruído por incêndio em BH tem novo foco de fogo cinco dias depois",
+  "titulo_orig": "Bombeiros controlam novo foco de incêndio em supermercado atingido por desabamento em BH - BH 24 Horas",
+  "link": "https://bh24horas.com.br/minas-gerais/bombeiros-controlam-novo-foco-de-incendio-em-supermercado-atingido-por-desabamento-em-bh/",
+  "fonte": "BH 24 Horas",
+  "arte": "artes/2026-12-08/231415_122.jpg",
+  "media_id": "18092504972288253"
  }
 ]
