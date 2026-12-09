@@ -1,24 +1,5 @@
 [
  {
-  "id": "151811_188",
-  "data": "2026-12-07T15:18:23-03:00",
-  "titulo": "Ônibus que saiu de Andrelândia (MG) tomba em Cruzeiro (SP) e deixa 15 feridos; polícia vai analisar velocidade",
-  "linha_fina": "Veículo da Expresso do Sul levava 29 passageiros para São Paulo e bateu em um barranco na SP-052; perícia vai examinar o tacógrafo",
-  "categoria": "brasil",
-  "texto": "<p>Um ônibus que fazia a linha entre Andrelândia, no Sul de Minas, e São Paulo tombou na madrugada desta segunda-feira (7) na Rodovia Hamilton Vieira Mendes (SP-052), em Cruzeiro, no interior paulista. Quinze pessoas ficaram feridas. A Polícia Civil investiga as causas do acidente.</p>\n<p>Segundo a empresa Expresso do Sul, responsável pela linha, o veículo levava 29 passageiros. Antes de virar, o ônibus atingiu um barranco. Os feridos foram levados para hospitais de Cruzeiro e Lorena. O ônibus foi destombado ainda pela manhã e colocado no acostamento.</p>\n<p>O delegado Marcelo Perez da Cunha Lima, responsável pelo caso, informou que testemunhas ainda estão sendo ouvidas e que a velocidade do ônibus será apurada por perícia, principalmente com a análise do tacógrafo, equipamento que registra o deslocamento do veículo. \"A velocidade do ônibus é um elemento central da investigação\", afirmou.</p>\n<p>Inicialmente, a polícia trabalha com a suspeita de lesão corporal culposa na direção de veículo automotor, ou seja, ferimentos causados sem intenção, com o agravante de o condutor ser motorista profissional.</p>\n<p>Passageiros relataram momentos de tensão. Uma das passageiras disse que o motorista não parecia estar em alta velocidade, mas perdeu o controle da direção e tentou subir no barranco para frear o ônibus. A Polícia Civil aguarda o resultado da perícia e a conclusão dos depoimentos para esclarecer o que provocou o tombamento.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/151811_188.jpg",
-  "credito_foto": "Foto: Reprodução/Rede Vanguarda via g1",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Andrelândia",
-   "Cruzeiro",
-   "Ônibus",
-   "Polícia Civil",
-   "Trânsito"
-  ]
- },
- {
   "id": "161329_43",
   "data": "2026-12-07T16:15:49-03:00",
   "titulo": "Vendedor de 46 anos está desaparecido há uma semana em Venda Nova; família pede ajuda",
@@ -7465,6 +7446,24 @@
    "Itamaraty",
    "Javier Milei",
    "Política"
+  ]
+ },
+ {
+  "id": "181811_240",
+  "data": "2026-12-09T18:18:24-03:00",
+  "titulo": "Divinópolis instala semáforos com contagem regressiva para pedestres em nove cruzamentos do Centro",
+  "linha_fina": "Locais foram escolhidos em consulta pública com 199 participações; instalação começou nesta quarta-feira (9).",
+  "categoria": "minas-gerais",
+  "texto": "<p>A Prefeitura de Divinópolis, no Centro-Oeste de Minas, começou nesta quarta-feira (9) a instalar semáforos com contagem regressiva para pedestres em nove cruzamentos da cidade. Os equipamentos mostram quanto tempo resta para atravessar a rua e fazem parte do projeto Travessia Segura, do programa Divinópolis Mais Segura.</p>\n<p>Os locais foram definidos por consulta pública no site oficial da Prefeitura. Segundo a Secretaria Municipal de Trânsito, Segurança Pública e Mobilidade Urbana (Settrans), foram 199 participações e 1.387 indicações, com 55 cruzamentos disputando a escolha. O projeto previa oito pontos, mas foi ampliado para nove diante da participação da população. Os resultados foram apresentados em reunião da Associação Comunitária para Assuntos de Segurança Pública (Acasp).</p>\n<p>Vão receber os equipamentos os cruzamentos da Avenida Primeiro de Junho com as ruas Goiás, Minas Gerais, Rio de Janeiro, São Paulo e Pernambuco, e da Rua Goiás com as avenidas Getúlio Vargas, Antônio Olímpio de Morais, Sete de Setembro e Paraná. O cruzamento da Rua Goiás com a Avenida 21 de Abril, sétimo mais votado, ficou de fora porque já tem semáforo de pedestres com contagem.</p>\n<p>De acordo com a Settrans, a medida busca dar mais segurança na travessia, principalmente para crianças, idosos e pessoas com deficiência ou mobilidade reduzida. Em uma etapa seguinte, a Prefeitura pretende instalar câmeras para fiscalizar o avanço do sinal vermelho. Na mesma reunião, foi reforçado o convite para a audiência pública sobre a criação da Guarda Municipal, marcada para segunda-feira (14).</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/181811_240.jpg",
+  "credito_foto": "Reprodução/Portal Gerais",
+  "fonte": "Prefeitura de Divinópolis",
+  "resumos": "",
+  "tags": [
+   "Divinópolis",
+   "Trânsito",
+   "Semáforos",
+   "Minas Gerais"
   ]
  }
 ]
