@@ -110120,5 +110120,19 @@
   "fonte": "Portal Gerais",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-09",
+  "hora": "18:29",
+  "id": "181413_22",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Presidente da Colômbia diz que helicóptero foi alvo de atentado com drone; uma mulher morreu",
+  "titulo_orig": "Presidente da Colômbia diz que seu helicóptero foi alvo de atentado | G1",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/09/helicoptero-de-presidente-da-colombia-e-alvo-de-atentado-uma-pessoa-morreu.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-09/181413_22.jpg",
+  "media_id": "18138041959862022"
  }
 ]
