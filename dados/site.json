@@ -1,24 +1,5 @@
 [
  {
-  "id": "131334_359",
-  "data": "2026-12-07T13:15:45-03:00",
-  "titulo": "Saritur pede ao Estado para paralisar por 360 dias a linha de ônibus entre Montes Claros e Capelinha",
-  "linha_fina": "Pedido ainda não foi aprovado; passageiros, prefeituras e interessados têm dez dias para contestar na Seinfra",
-  "categoria": "minas-gerais",
-  "texto": "<p>A empresa Saritur pediu ao Governo de Minas autorização para paralisar por 360 dias a linha intermunicipal 4162, que liga Montes Claros, no Norte de Minas, a Capelinha, no Vale do Jequitinhonha. O pedido foi publicado pela Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias (Seinfra) no sábado (5).</p>\n<p>Por enquanto, trata-se apenas de uma solicitação: a paralisação não foi aprovada, e a linha continua em operação. As propostas publicadas pela Seinfra ainda serão analisadas e podem ser contestadas por passageiros, empresas, prefeituras e outros interessados.</p>\n<p>O prazo para apresentar contestação fundamentada é de dez dias corridos, contados a partir do primeiro dia útil após a publicação. As manifestações podem ser protocoladas pelo Sistema Eletrônico de Informações (SEI/MG), presencialmente na Cidade Administrativa, no Edifício Gerais, no bairro Serra Verde, em BH, ou no posto UAI da Praça Sete, no Centro da capital.</p>\n<p>O pedido da Saritur faz parte de um pacote de 17 avisos de oito transportadoras, que envolvem paralisações, cancelamento de horários e também a criação de novas partidas em várias regiões do estado.</p>\n<p>Para quem depende da linha, a retirada de uma ligação direta pode significar mais conexões, viagens mais longas e horários menos adequados para trabalho, estudo e consultas médicas. Por isso, moradores das cidades atendidas são incentivados a se manifestar dentro do prazo.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/131334_359.jpg",
-  "credito_foto": "Foto: Reprodução/CSA Studio Web Rádio",
-  "fonte": "Seinfra e CSA Studio Web Rádio",
-  "resumos": "",
-  "tags": [
-   "Saritur",
-   "Montes Claros",
-   "Capelinha",
-   "Seinfra",
-   "Transporte"
-  ]
- },
- {
   "id": "131348_67",
   "data": "2026-12-07T13:15:45-03:00",
   "titulo": "Contrato de manutenção da iluminação pública de Matozinhos vence nesta sexta, enquanto Prefeitura prepara PPP de 22 anos",
@@ -7471,6 +7452,25 @@
    "Covid-19",
    "Saúde",
    "Vacinação"
+  ]
+ },
+ {
+  "id": "163500_israel",
+  "data": "2026-12-09T16:31:45-03:00",
+  "titulo": "Educação de Santa Luzia reajusta salários do processo seletivo; inscrições vão até domingo (13)",
+  "linha_fina": "Retificações do Edital 03/2026 atualizam vencimentos de seis cargos, de R$ 2.743,32 a R$ 8.207,47; inscrições gratuitas e online.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A Secretaria Municipal de Educação de Santa Luzia atualizou o edital do Processo Seletivo Simplificado (PSS) para 2027, Edital nº 03/2026. A 1ª e a 2ª retificações trouxeram reajuste nos vencimentos, mudança de jornada para um dos cargos e nova regra para as certidões de tempo de serviço. As inscrições são gratuitas, 100% online e vão até domingo, 13 de dezembro, às 23h59.</p>\n<p>Com as retificações, os salários ficaram assim: Especialista da Educação Básica (Supervisor Pedagógico, 40 horas), R$ 8.207,47; Professor PEB II e PEB III (24 horas), R$ 4.578,84; Bibliotecário (40 horas), R$ 3.851,52; Monitor de Creche (40 horas), R$ 3.672,71; Intérprete de Libras (24 horas), R$ 2.812,02; e Profissional de Apoio, que passa a ter jornada de 24 horas semanais, R$ 2.743,32.</p>\n<p>Outra mudança trata da comprovação de experiência profissional. Segundo a Secretaria, as declarações e certidões funcionais de tempo de serviço serão aceitas desde que emitidas a partir de 30 de setembro de 2026, e continuam válidas durante toda a vigência do processo seletivo, respeitada a data de corte de 31 de outubro de 2026.</p>\n<p>As inscrições começaram em 4 de dezembro e são feitas pelo site da Prefeitura, www.santaluzia.mg.gov.br, ou pelo link bit.ly/processoseletivosimplificado-smed2027. De acordo com a Secretaria, não é necessário anexar documentos no momento da inscrição: a comprovação será exigida apenas na convocação.</p>\n<p>A orientação da Prefeitura é que os candidatos leiam o edital completo e as duas retificações na íntegra antes de preencher a inscrição, para conferir requisitos, critérios de classificação e o cronograma do processo.</p>\n<p><strong>Serviço</strong> – Processo Seletivo Simplificado da Educação de Santa Luzia 2027 (Edital nº 03/2026). Inscrições gratuitas e online até 13/12/2026, às 23h59, em www.santaluzia.mg.gov.br.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/163500_israel.jpg",
+  "credito_foto": "Divulgação/Secretaria Municipal de Educação de Santa Luzia",
+  "fonte": "Prefeitura de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Secretaria Municipal de Educação",
+   "Processo Seletivo",
+   "Educação",
+   "Prefeitura de Santa Luzia"
   ]
  }
 ]
