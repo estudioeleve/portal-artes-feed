@@ -1,24 +1,5 @@
 [
  {
-  "id": "151215_44",
-  "data": "2026-12-07T15:14:44-03:00",
-  "titulo": "Ônibus bate em poste no Alto Vera Cruz, em BH, e passageiros só saem após Cemig desligar a rede",
-  "linha_fina": "Coletivo da linha 9407 ficou preso à fiação na Região Leste; ninguém se feriu e cerca de 400 clientes ficaram sem energia",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Um ônibus do transporte coletivo de Belo Horizonte bateu em um poste e ficou preso à fiação elétrica no bairro Alto Vera Cruz, na Região Leste da capital, na tarde desta segunda-feira (7). Ninguém se feriu, mas os passageiros precisaram esperar dentro do veículo até que a rede fosse desligada para descer com segurança.</p>\n<p>O acidente aconteceu perto da esquina das ruas Desembargador Saraiva e Leopoldo Gomes. O coletivo, da linha 9407, atingiu o poste, que caiu e ficou pendurado pelos cabos. Parte dos fios ficou sobre o ônibus, o que aumentou o risco de choque elétrico para quem estava dentro.</p>\n<p>De acordo com o Corpo de Bombeiros Militar de Minas Gerais, os militares isolaram a área e aguardaram o trabalho da Cemig para desenergizar a rede. Somente depois do desligamento os 20 passageiros deixaram o veículo. A Polícia Militar também foi acionada e acompanhou a ocorrência.</p>\n<p>A Cemig informou que cerca de 400 clientes ficaram sem energia na região por causa do acidente. Segundo a companhia, o fornecimento deveria ser restabelecido na noite desta segunda-feira.</p>\n<p>As causas da batida não foram informadas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/151215_44.jpg",
-  "credito_foto": "Foto: CBMMG/Divulgação",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Alto Vera Cruz",
-   "Cemig",
-   "Corpo de Bombeiros",
-   "Trânsito"
-  ]
- },
- {
   "id": "151252_16",
   "data": "2026-12-07T15:16:57-03:00",
   "titulo": "Pais e homem de 41 anos são levados à delegacia em Nova União por suspeita de exploração sexual de adolescente",
@@ -7471,6 +7452,25 @@
    "Futebol",
    "Governo Federal",
    "Política"
+  ]
+ },
+ {
+  "id": "173400_israel",
+  "data": "2026-12-09T17:35:18-03:00",
+  "titulo": "Colégio Fábia, em Santa Luzia, antecipa fim das aulas após caso confirmado de escabiose",
+  "linha_fina": "Escola particular encerra as aulas regulares nas duas unidades, faz higienização e mantém matrículas e berçário na próxima semana.",
+  "categoria": "santa-luzia",
+  "texto": "<p>O Colégio Fábia, escola particular de Santa Luzia, antecipou o encerramento das aulas regulares de suas duas unidades depois da confirmação de um caso de escabiose, a sarna humana, e da existência de outros casos suspeitos entre a comunidade escolar. A decisão foi comunicada em nota oficial publicada pela direção nas redes sociais nesta quarta-feira (9).</p><p>Segundo o colégio, a medida é preventiva e levou em conta a proximidade do fim do ano letivo, a conclusão das atividades avaliativas e o fato de alguns funcionários circularem entre as duas unidades. A escola afirma ainda que a decisão reflete a atenção especial ao atendimento de bebês e crianças da primeira infância, que exigem cuidados mais rigorosos com a saúde.</p><p>Até o fim desta semana, as duas unidades passam por um processo de higienização e sanitização dos ambientes. Na próxima semana, de acordo com a nota, as escolas abrem normalmente para atendimento às famílias, visitas de novos alunos e matrículas. As atividades do berçário seguem o calendário previsto, com atenção redobrada às medidas preventivas e aos protocolos de higiene.</p><p>\"Reforçamos que todas as medidas adotadas refletem nossa postura de responsabilidade, prudência, zelo e compromisso com a segurança de nossa comunidade escolar\", diz o texto, assinado pela direção.</p><p>Santa Luzia registrou casos de escabiose nas últimas semanas. Em novembro, a rede municipal dispensou alunos para a higienização das escolas, em parceria entre Prefeitura e Câmara.</p><p>A escabiose é causada por um ácaro e transmitida principalmente pelo contato direto e prolongado com a pele de uma pessoa infectada, e também por roupas, toalhas e roupas de cama. O principal sintoma é a coceira intensa, que costuma piorar à noite. Diante de sintomas, a orientação é procurar uma unidade de saúde para diagnóstico e tratamento, que deve incluir as pessoas que convivem na mesma casa.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/173400_israel.jpg",
+  "credito_foto": "Divulgação/Colégio Fábia",
+  "fonte": "Colégio Fábia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Colégio Fábia",
+   "Escabiose",
+   "Educação",
+   "Saúde"
   ]
  }
 ]
