@@ -1,23 +1,5 @@
 [
  {
-  "id": "211319_199",
-  "data": "2026-12-06T21:16:17-03:00",
-  "titulo": "Segunda-feira deve ter chuva à tarde em BH, com risco de pancada forte a partir das 16h",
-  "linha_fina": "Máxima fica entre 26°C e 27°C; acumulado da semana na região metropolitana pode chegar a 60 mm.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Belo Horizonte deve ter uma segunda-feira (7) de céu nublado o dia inteiro, com a chuva aumentando a partir do fim da tarde e possibilidade de pancada forte em algum momento. A mínima prevista é de 18°C a 19°C, e a máxima deve ficar entre 26°C e 27°C.</p>\n<p>O volume esperado para o dia fica entre 2,5 e 6,4 milímetros, concentrado principalmente a partir das 16h, tanto na região metropolitana quanto na faixa central de Minas. Para a semana, o acumulado pode ficar entre 30 e 60 milímetros.</p>\n<p>A umidade sobe ao longo do dia e chega perto da saturação à noite. O vento sopra fraco a moderado, de norte a noroeste. O Inmet vinha renovando avisos de risco de tempestade para o Sul e o Sudeste de Minas, com possível continuidade nesta segunda.</p>\n<p>Com risco de chuva forte à tarde e à noite, a orientação é ter cuidado com alagamentos e com áreas de encosta, além de evitar locais abertos em caso de raios. Quem for se deslocar no fim do dia deve levar guarda-chuva e evitar vias com histórico de alagamento.</p>\n<p>Em caso de emergência, a Defesa Civil atende pelo telefone 199 e os bombeiros, pelo 193. Também é importante eliminar a água parada depois das chuvas, para evitar a proliferação do mosquito da dengue.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/211319_199.jpg",
-  "credito_foto": "Imagem: Reprodução/Portal do Holanda",
-  "fonte": "Portal do Holanda",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Chuva",
-   "Previsão do Tempo",
-   "Inmet"
-  ]
- },
- {
   "id": "211229_153",
   "data": "2026-12-06T21:16:40-03:00",
   "titulo": "Chris Martin, do Coldplay, dança carimbó com moradores em quilombo da Grande Belém",
@@ -7463,6 +7445,25 @@
    "Bolsa Família",
    "Violência Doméstica",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "071008_8",
+  "data": "2026-12-09T07:12:02-03:00",
+  "titulo": "Comércio de Minas espera o pico das vendas de Natal a partir de 15 de dezembro, aponta Fecomércio",
+  "linha_fina": "Pesquisa da Fecomércio MG mostra que 60% dos empresários esperam o maior movimento na segunda quinzena; 43,4% contam vender mais que em 2025",
+  "categoria": "comercio",
+  "texto": "<p>O comércio varejista de Minas Gerais aposta na segunda quinzena de dezembro para salvar as vendas de fim de ano. De acordo com a pesquisa de Expectativa de Vendas para o Natal, feita pela Fecomércio MG, 60% dos empresários ouvidos acreditam que o período a partir de 15 de dezembro vai concentrar a maior movimentação de consumidores nas lojas.</p>\n<p>O levantamento mostra um clima de otimismo moderado. Entre os comerciantes consultados, 43,4% esperam vender mais neste Natal do que em 2025. Outros 22,7% projetam um resultado parecido com o do ano passado, enquanto 24,4% acreditam que as vendas vão cair. Para 90,5% dos empresários, a data tem impacto direto nos negócios.</p>\n<p>Quem está confiante cita principalmente as boas perspectivas para o período (49,4%) e o valor afetivo da data (25,9%). Já os comerciantes que esperam vender menos apontam o endividamento dos consumidores (29,3%), os preços elevados e a inflação (26,3%) e o enfraquecimento das vendas ao longo do ano (23,2%).</p>\n<p>A preparação já está em andamento: metade dos lojistas (50,1%) fez os pedidos de mercadorias e aguarda a entrega, e 31,7% afirmam já ter recebido todas as encomendas. Entre as estratégias para conquistar o cliente, o atendimento diferenciado aparece em primeiro lugar, acompanhado das promoções e liquidações.</p>\n<p>Segundo Gabriela Martins, da Fecomércio MG, o resultado vai depender da capacidade de cada loja de entender o que o consumidor está priorizando. Na avaliação dela, o cliente está disposto a comprar, mas faz escolhas mais conscientes, e por isso preço competitivo, boas condições de pagamento, variedade de produtos e qualidade no atendimento pesam na decisão. Mais do que dar desconto, a orientação é oferecer uma boa experiência e mostrar o valor do produto.</p>\n<p>Para o pequeno comerciante, a reta final do ano é a hora de reforçar o estoque dos itens mais procurados, organizar a escala da equipe para os dias de maior movimento e divulgar formas de pagamento e promoções com antecedência. A pesquisa foi feita pelo Núcleo de Estudos Econômicos e de Inteligência &amp; Pesquisa da Fecomércio MG com empresários de diferentes regiões do estado.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/071008_8.jpg",
+  "credito_foto": "Foto: Reprodução/O Tempo",
+  "fonte": "O Tempo e Fecomércio MG",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "Fecomércio MG",
+   "Natal",
+   "Comércio",
+   "Vendas"
   ]
  }
 ]
