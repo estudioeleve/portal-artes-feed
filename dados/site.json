@@ -1,24 +1,5 @@
 [
  {
-  "id": "181216_40",
-  "data": "2026-12-06T18:16:08-03:00",
-  "titulo": "Batida de frente entre carreta e carro mata duas pessoas e deixa duas feridas graves na MG-050",
-  "linha_fina": "Acidente foi na manhã deste domingo (6), no km 165, em Pedra do Indaiá; segundo o motorista da carreta, o carro invadiu a contramão.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Duas pessoas morreram e outras três ficaram feridas em uma batida de frente entre uma carreta e um Ford Verona na manhã deste domingo (6), na MG-050, na altura do km 165, em Pedra do Indaiá, no Centro-Oeste de Minas Gerais.</p>\n<p>De acordo com a Polícia Militar Rodoviária (PMRv), o acidente foi registrado por volta das 10h. O motorista da carreta, de 49 anos, contou que seguia no sentido Pedra do Indaiá–Formiga quando o carro, que vinha no sentido contrário, teria invadido a contramão. O motivo da invasão de pista não foi esclarecido.</p>\n<p>Com a força do impacto, o motorista do Ford Verona, de 50 anos, e uma passageira de 22 anos morreram no local. Outras duas passageiras do carro, de 42 e 20 anos, sofreram ferimentos graves. O motorista da carreta teve ferimentos leves.</p>\n<p>Equipes do Corpo de Bombeiros, do Samu e da concessionária da rodovia prestaram socorro às vítimas. A perícia da Polícia Civil também esteve no local e, depois dos trabalhos, os corpos foram liberados para a funerária.</p>\n<p>A carreta foi liberada ao motorista. Já o Ford Verona foi levado para o pátio de um guincho credenciado, porque não havia ninguém para assumir a guarda do veículo. As causas do acidente devem ser apuradas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/181216_40.jpg",
-  "credito_foto": "Divulgação/PMRv",
-  "fonte": "Polícia Militar Rodoviária",
-  "resumos": "",
-  "tags": [
-   "MG-050",
-   "Pedra do Indaiá",
-   "Acidente",
-   "PMRv",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "181221_25",
   "data": "2026-12-06T18:16:08-03:00",
   "titulo": "Protetores de animais de Pedro Leopoldo pedem doação de tortas doces e salgadas para manter cuidados com cães e gatos",
@@ -7457,6 +7438,25 @@
    "Energia",
    "Ministério de Minas e Energia",
    "Rio de Janeiro"
+  ]
+ },
+ {
+  "id": "211200_231",
+  "data": "2026-12-08T21:15:21-03:00",
+  "titulo": "CNPJ para autônomos em 2027: cadastro não transforma diarista, manicure ou pedreiro em empresa",
+  "linha_fina": "Checagem desmente posts de que todo profissional por conta própria terá de abrir CNPJ; exigência depende do enquadramento tributário.",
+  "categoria": "comercio",
+  "texto": "<p>O novo cadastro da Receita Federal conhecido como \"CNPJ técnico\" não transforma trabalhadores autônomos em empresas e não é obrigatório para todos os profissionais por conta própria. É o que mostra uma checagem publicada nesta segunda-feira (7) sobre posts que circulam nas redes sociais.</p><p>A partir de 1º de janeiro de 2027, determinadas pessoas físicas que se enquadrem nas novas regras da tributação sobre o consumo, criadas pela reforma tributária, deverão ter inscrição no CNPJ. Publicações nas redes, porém, passaram a afirmar que todo autônomo teria de fazer o cadastro, o que a checagem classificou como enganoso.</p><p>Não se trata de abrir empresa nem de virar MEI. O CPF continua valendo e o profissional segue sendo pessoa física. O que define a obrigatoriedade é o enquadramento tributário da atividade, e não a profissão em si. Ou seja: ser diarista, manicure, músico ou pedreiro, por si só, não obriga ninguém a ter o novo cadastro.</p><p>Segundo o guia da Receita Federal, os chamados nanoempreendedores estão dispensados da inscrição até 31 de dezembro de 2028, a não ser que escolham entrar no regime regular dos novos tributos sobre o consumo.</p><p>Para o pequeno empreendedor, a orientação é não cair em boatos e não pagar por serviços que prometem \"regularizar\" o CNPJ às pressas. Quem tiver dúvida sobre a própria situação deve consultar os canais oficiais da Receita Federal ou um contador de confiança antes de tomar qualquer decisão.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/211200_231.jpg",
+  "credito_foto": "Imagem ilustrativa",
+  "fonte": "UOL Confere e Receita Federal",
+  "resumos": "",
+  "tags": [
+   "CNPJ",
+   "Receita Federal",
+   "Reforma Tributária",
+   "Autônomos",
+   "Comércio"
   ]
  }
 ]
