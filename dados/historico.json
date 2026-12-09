@@ -107936,5 +107936,47 @@
   "fonte": "bhaz.com.br",
   "arte": "artes/2026-12-08/211206_289.jpg",
   "media_id": "18157971202466527"
+ },
+ {
+  "data": "2026-12-08",
+  "hora": "22:16",
+  "id": "221257_136",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Bar INCC, no Santa Efigênia, anuncia últimos dias de funcionamento em BH e espaço terá novos donos em 2027",
+  "titulo_orig": "Bar INCC anuncia programação dos últimos dias antes de encerrar atividades no Santa Efigênia, em BH",
+  "link": "https://www.hojeemdia.com.br/entretenimento/bar-incc-anuncia-programac-o-dos-ultimos-dias-antes-de-encerrar-atividades-no-santa-efigenia-em-bh-1.1143894",
+  "fonte": "Hoje em Dia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-08",
+  "hora": "22:16",
+  "id": "221556_35",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Bancada do agro promete \"todo barulho necessário\" contra taxação de LCA e de produtores no ajuste fiscal",
+  "titulo_orig": "Ajuste fiscal: 'Não aceitaremos taxação, faremos todo barulho necessário', diz líder da bancada agro",
+  "link": "https://www.estadao.com.br/economia/agronegocios/nao-aceitaremos-taxacao-faremos-todo-o-barulho-necessario-diz-lider-da-bancada-do-agro/",
+  "fonte": "Estadão",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-08",
+  "hora": "22:16",
+  "id": "221602_43",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Memorial no antigo prédio do Dops tem programação gratuita na Semana dos Direitos Humanos em BH",
+  "titulo_orig": "Programação gratuita marca Semana dos Direitos Humanos em BH",
+  "link": "https://conexao424.com.br/memorial-dos-direitos-humanos-tera-programacao-gratuita-com-cinema-musica-e-debates-em-bh/",
+  "fonte": "Conexão 424",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
