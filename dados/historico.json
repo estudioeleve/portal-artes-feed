@@ -110134,5 +110134,19 @@
   "fonte": "g1.globo.com",
   "arte": "artes/2026-12-09/181413_22.jpg",
   "media_id": "18138041959862022"
+ },
+ {
+  "id": "denuncia_16121",
+  "data": "2026-12-09",
+  "hora": "19:26",
+  "media_id": "18138899299784999",
+  "titulo": "Denúncia do leitor OC-2026-16121",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:16121",
+  "arte": "artes/denuncias/2026-12-09/denuncia_16121_2.jpg"
  }
 ]
