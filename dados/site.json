@@ -1,24 +1,5 @@
 [
  {
-  "id": "131329_40",
-  "data": "2026-12-07T13:15:36-03:00",
-  "titulo": "MPF em Minas acusa governo federal de \"estrangular\" orçamento da Agência Nacional de Mineração",
-  "linha_fina": "Ação pede desbloqueio imediato de R$ 50 milhões, repasse de 7% da Cfem e vistoria em 90 dias nas 82 barragens em alerta ou emergência",
-  "categoria": "minas-gerais",
-  "texto": "<p>O Ministério Público Federal em Minas Gerais (MPF-MG) entrou na Justiça Federal com uma ação que acusa o governo federal de \"estrangular\" o orçamento da Agência Nacional de Mineração (ANM). A ação, apresentada em 30 de novembro, pede o desbloqueio imediato de R$ 50 milhões da autarquia e a proibição de novos contingenciamentos de verba para a agência.</p>\n<p>O MPF também quer que o governo faça o repasse obrigatório de 7% do valor arrecadado com a Contribuição Financeira pela Exploração de Recursos Minerais (Cfem), dinheiro que, por lei, deve custear a fiscalização da mineração. Para os procuradores, a União estaria retendo esses recursos para melhorar o resultado das contas públicas.</p>\n<p>Segundo a ação, o corte de recursos cria \"risco concreto de danos ao ambiente e à dignidade humana de milhares de pessoas\" que podem ser atingidas por desastres ligados à falta de fiscalização de barragens. O MPF pede ainda que a ANM faça, em até 90 dias, vistorias emergenciais nas 82 barragens que a própria agência classifica em nível de alerta ou emergência no país.</p>\n<p>A ação foi proposta depois que o governo não atendeu a uma recomendação feita pelo MPF em junho, que pedia mais recursos para a agência diante de alertas da própria ANM e do Tribunal de Contas da União sobre a situação orçamentária desde 2021.</p>\n<p>O tema é especialmente sensível em Minas Gerais, estado que concentra grande parte das barragens de mineração do país e onde ocorreram as tragédias de Mariana, em 2015, e Brumadinho, em 2019.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-07/131329_40.jpg",
-  "credito_foto": "Foto: Reprodução/Valor Econômico",
-  "fonte": "Valor Econômico",
-  "resumos": "",
-  "tags": [
-   "MPF",
-   "ANM",
-   "Mineração",
-   "Barragens",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "131334_359",
   "data": "2026-12-07T13:15:45-03:00",
   "titulo": "Saritur pede ao Estado para paralisar por 360 dias a linha de ônibus entre Montes Claros e Capelinha",
@@ -7472,6 +7453,24 @@
    "Hospital Odilon Behrens",
    "Saúde",
    "Cirurgias"
+  ]
+ },
+ {
+  "id": "161740_141",
+  "data": "2026-12-09T16:17:50-03:00",
+  "titulo": "Betim chega a oito mortes por Covid-19 em 2026, todas de pacientes com comorbidades",
+  "linha_fina": "Boletim da Secretaria de Saúde aponta 294 casos confirmados no ano, 45 deles de síndrome respiratória aguda grave.",
+  "categoria": "betim",
+  "texto": "<p>Betim, na Região Metropolitana de Belo Horizonte, chegou a oito mortes por Covid-19 em 2026. Segundo o boletim epidemiológico da Secretaria Municipal de Saúde, atualizado nesta quarta-feira (9), todas as vítimas tinham comorbidades. Não houve registro de mortes pela doença entre pessoas sem outros problemas de saúde.</p><p>O município soma 294 casos confirmados no ano: 249 classificados como síndrome gripal e 45 como síndrome respiratória aguda grave (SRAG).</p><p>Os números oscilaram nas últimas semanas. Foram cinco casos na 43ª semana epidemiológica e três na seguinte. Depois, as confirmações voltaram a subir: 27 na 45ª semana, 55 na 46ª e 87 na 47ª, o maior número do período. Na 48ª semana foram 63 casos e, na 49ª, até a atualização do boletim, três novas confirmações.</p><p>A Prefeitura informou que mantém o monitoramento da doença e que promoveu, em 28 de novembro, o Dia D Betim Protegida, com vacinas contra a Covid-19 em dez Unidades Básicas de Saúde e atendimento do Vacimóvel na Praça do Encontro, no Centro.</p><p>A Secretaria de Saúde orienta os moradores a manter a vacinação em dia, lavar as mãos com frequência, deixar os ambientes ventilados e cobrir a boca e o nariz ao tossir ou espirrar. Quem tiver sintomas respiratórios deve procurar uma unidade de saúde para avaliação.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/161740_141.jpg",
+  "credito_foto": "Reprodução/O Tempo Betim",
+  "fonte": "O Tempo Betim",
+  "resumos": "",
+  "tags": [
+   "Betim",
+   "Covid-19",
+   "Saúde",
+   "Vacinação"
   ]
  }
 ]
