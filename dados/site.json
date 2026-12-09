@@ -1,24 +1,5 @@
 [
  {
-  "id": "191642_9",
-  "data": "2026-12-06T19:21:27-03:00",
-  "titulo": "Globo mostra o primeiro trailer de Avenida Brasil 2, com Carminha e Nina frente a frente de novo",
-  "linha_fina": "Prévia apresentada na CCXP traz Adriana Esteves e Débora Falabella e já rende comparações com A Favorita nas redes sociais.",
-  "categoria": "entretenimento",
-  "texto": "<p>A TV Globo divulgou neste domingo (6), durante painel na CCXP, em São Paulo, o primeiro trailer de Avenida Brasil 2, continuação da novela de João Emanuel Carneiro que parou o país em 2012.</p><p>A prévia coloca de novo frente a frente Carminha, vivida por Adriana Esteves, e Nina, interpretada por Débora Falabella. \"Ela sabe quando eu minto\", diz Carminha. \"Ela sabe que eu descubro\", responde Nina. A vilã completa: \"Ela conhece mais que ninguém a minha pior versão. Ela só não sabe que eu voltei diferente\".</p><p>Nas redes sociais, o trailer logo rendeu comparações com A Favorita, outra novela do mesmo autor, de 2008, em que o público passou boa parte da trama sem saber quem era a mocinha e quem era a vilã. Muitos internautas apostam que a nova história vai brincar com essa dúvida.</p><p>Na trama, Carminha ganhou prestígio pelo trabalho social com famílias em situação de vulnerabilidade depois da desativação do lixão e tenta se reaproximar de quem prejudicou, principalmente da família de Tufão. Nina, por sua vez, vive no Catar com Jorginho (Cauã Reymond), que trabalha como técnico de futebol, e volta ao Divino após a morte do único filho do casal, ao descobrir que Carminha voltou a rondar a família.</p><p>Durante a CCXP, Débora Falabella disse que a relação entre as duas continuará tensa e que, quando estão juntas no mesmo ambiente, \"alguma coisa vai acontecer\". Karol Lannes, que volta como Ágatha, adiantou que a personagem ficará próxima da mãe.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/191642_9.jpg",
-  "credito_foto": "Foto: Reprodução/TV Globo",
-  "fonte": "Notícias da TV",
-  "resumos": "",
-  "tags": [
-   "Avenida Brasil 2",
-   "TV Globo",
-   "Novela",
-   "Adriana Esteves",
-   "Débora Falabella"
-  ]
- },
- {
   "id": "191830_15",
   "data": "2026-12-06T19:21:27-03:00",
   "titulo": "Roberto Carlos chega de calhambeque azul ao Porto de Santos e embarca em cruzeiro com três noites de shows",
@@ -7459,6 +7440,24 @@
    "Direitos Humanos",
    "Cultura",
    "Funcionários"
+  ]
+ },
+ {
+  "id": "221802_87",
+  "data": "2026-12-08T22:18:18-03:00",
+  "titulo": "Homem é indiciado por matar com golpe de machadinha cão cego horas depois de adotá-lo em Juiz de Fora",
+  "linha_fina": "Cachorro de 8 anos vivia havia seis anos no Canil Municipal; investigado disse que o animal caiu da janela, mas perícia descartou a versão",
+  "categoria": "minas-gerais",
+  "texto": "<p>Um homem de 58 anos foi indiciado pela Polícia Civil de Minas Gerais por maus-tratos a animais, após a morte de um cão de oito anos em Juiz de Fora, na Zona da Mata. O inquérito foi concluído e encaminhado à Justiça.</p><p>Segundo a polícia, o crime aconteceu em 12 de agosto, poucas horas depois de o investigado adotar o animal, um cachorro sem raça definida e cego, no Canil Municipal. O cão vivia no abrigo havia cerca de seis anos, e a adoção chegou a ser comemorada pelos funcionários. O homem disse que morava sozinho e queria companhia.</p><p>No mesmo dia, o cachorro foi encontrado gravemente ferido em um beco perto da casa do suspeito, no bairro Mariano Procópio. Ele foi levado a uma clínica veterinária, mas não resistiu. O investigado acompanhou o socorro, pagou o atendimento e afirmou que o animal tinha caído da janela do segundo andar.</p><p>A responsável pela clínica desconfiou da versão e, ao reconhecer o cão pelas redes sociais do canil, avisou o abrigo. A Prefeitura acionou a Polícia Civil. A necropsia, feita pela Faculdade de Medicina Veterinária da UFJF, apontou que o ferimento no tórax foi causado por um instrumento perfurocortante, possivelmente uma machadinha, e não por uma queda.</p><p>Na casa do suspeito, os policiais constataram que a cama ficava longe da janela e que um varal dificultaria o acesso do animal ao local. Segundo o delegado Marcos Vignolo, a pena para maus-tratos que resultam na morte de cães e gatos pode chegar a cinco anos de reclusão, além de multa e proibição da guarda de animais.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/221802_87.jpg",
+  "credito_foto": "Foto: PCMG",
+  "fonte": "Estado de Minas e Polícia Civil",
+  "resumos": "",
+  "tags": [
+   "Juiz de Fora",
+   "Polícia Civil",
+   "Maus-tratos",
+   "Animais"
   ]
  }
 ]
