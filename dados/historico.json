@@ -108972,5 +108972,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-09/101127_169.jpg",
   "media_id": "18134541052794973"
+ },
+ {
+  "id": "denuncia_15841",
+  "data": "2026-12-09",
+  "hora": "11:23",
+  "media_id": "17917454676488499",
+  "titulo": "Denúncia do leitor OC-2026-15841",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:15841",
+  "arte": "dados/reels/den-15841.mp4"
  }
 ]
