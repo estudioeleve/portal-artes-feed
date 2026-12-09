@@ -1,24 +1,5 @@
 [
  {
-  "id": "231507_87",
-  "data": "2026-12-06T23:16:06-03:00",
-  "titulo": "Itambé Minas recebe o líder Vôlei Renata nesta segunda, na Arena PUC Minas, pela Superliga",
-  "linha_fina": "Time de Campinas chega com cinco vitórias seguidas e 22 pontos; o Minas caiu para a quarta posição. Jogo às 21h, com transmissão do SporTV 2.",
-  "categoria": "esporte",
-  "texto": "<p>O Itambé Minas recebe o líder Vôlei Renata nesta segunda-feira (7), às 21h, na Arena PUC Minas, em Belo Horizonte, pela oitava rodada do primeiro turno da Superliga Masculina 2026/2027. A partida terá transmissão do SporTV 2.</p>\n<p>O time de Campinas chega embalado por cinco vitórias seguidas. Na última rodada, venceu o Suzano por 3 a 1, no Ginásio do Taquaral, chegou aos 22 pontos em nove jogos e ultrapassou o Sada Cruzeiro na liderança da competição.</p>\n<p>O Minas, por sua vez, caiu para a quarta colocação neste domingo (6), depois da vitória do Sesi Bauru sobre o Saneago Goiás. Em casa, o time mineiro tenta encurtar a distância para os primeiros colocados.</p>\n<p>Depois de uma maratona de jogos em novembro, com quatro partidas em 11 dias, o Renata teve uma semana inteira livre para treinar e recuperar as energias. O técnico argentino Horacio Dileo prega cautela. \"A gente não pensa tanto na liderança. Claro que a gente está orgulhoso dela, mas sabemos que ainda temos muito a construir\", afirmou.</p>\n<p>Para o treinador, o confronto em BH será complicado. \"O jogo do Minas é, como todos os jogos da Superliga, difícil, mais uma final para nós\", disse. O Minas acabou de anunciar a contratação do líbero Felipinho, que chega do Joinville para o lugar de Maique, que rompeu o tendão.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-06/231507_87.jpg",
-  "credito_foto": "Foto: Jogada10/Terra",
-  "fonte": "Terra",
-  "resumos": "",
-  "tags": [
-   "Itambé Minas",
-   "Vôlei Renata",
-   "Superliga",
-   "Belo Horizonte",
-   "Esporte"
-  ]
- },
- {
   "id": "231513_50",
   "data": "2026-12-06T23:16:06-03:00",
   "titulo": "Mel Maia diz que convites para desfilar no carnaval não faltam, mas espera o momento certo",
@@ -7474,6 +7455,25 @@
    "Arábia Saudita",
    "Energia Nuclear",
    "Senado dos EUA"
+  ]
+ },
+ {
+  "id": "082044_24",
+  "data": "2026-12-09T08:21:10-03:00",
+  "titulo": "Lula reserva a semana para fechar ministérios com o Centrão; Kassab deve assumir Cidades",
+  "linha_fina": "Indicação dos partidos para a nova Esplanada depende da garantia de votos no Congresso; União Brasil fica com Integração e Turismo, e MDB volta aos Transportes.",
+  "categoria": "politica",
+  "texto": "<p>O presidente Luiz Inácio Lula da Silva reservou esta semana para concluir as conversas com presidentes de partidos e lideranças sobre a composição da nova Esplanada dos Ministérios. Segundo o jornal Valor Econômico, a confirmação dos nomes indicados pelas legendas depende da garantia de que os partidos vão entregar votos ao governo no Congresso.</p>\n<p>A situação do União Brasil é considerada fechada. Lula aceitou a indicação do líder da sigla na Câmara, Pedro Lucas (MA), para o Ministério da Integração e Desenvolvimento Regional, no lugar de Waldez Góes. O partido também deve comandar o Turismo, com o deputado Moses Rodrigues (CE), aliado do líder do PT no Senado, Camilo Santana, cotado para a Casa Civil.</p>\n<p>O presidente nacional do PSD, Gilberto Kassab, chegou a Brasília na noite de terça-feira (8) para selar o espaço da legenda no novo governo. Nos bastidores, a expectativa é de que o próprio Kassab assuma o Ministério das Cidades, cargo que já ocupou no governo Dilma Rousseff, e que o deputado Domingos Neto (PSD-CE), presidente da Comissão Mista de Orçamento, fique com a Agricultura.</p>\n<p>No MDB, a bancada de senadores indicou por unanimidade Renan Filho (AL) para voltar aos Transportes, enquanto o líder na Câmara, Isnaldo Bulhões (AL), é cotado para a Secretaria de Relações Institucionais. A perda das Cidades para o PSD gerou insatisfação no partido, que tentou, sem sucesso, ficar com a Agricultura.</p>\n<p>Já o PP deve comandar o Ministério do Desenvolvimento, Indústria e Comércio e retomar o Esporte. As cúpulas do MDB e do PP aguardam audiência com Lula até sexta-feira (11).</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/082044_24.jpg",
+  "credito_foto": "Foto: Eraldo Peres/AP",
+  "fonte": "Valor Econômico",
+  "resumos": "",
+  "tags": [
+   "Governo Lula",
+   "Gilberto Kassab",
+   "Centrão",
+   "Ministérios",
+   "Política"
   ]
  }
 ]
