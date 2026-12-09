@@ -109504,5 +109504,19 @@
   "fonte": "g1.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-09",
+  "hora": "14:18",
+  "id": "141311_38",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Queda de torre de transmissão de energia mata ao menos seis trabalhadores no Norte de Minas",
+  "titulo_orig": "Queda de torre de energia deixa mortos e feridos no Norte de MG | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/queda-de-torre-de-energia-deixa-mortos-e-feridos-no-norte-de-mg/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-09/141311_38.jpg",
+  "media_id": "18206950498377920"
  }
 ]
