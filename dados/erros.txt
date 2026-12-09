@@ -1014,3 +1014,4 @@
 07/12/2026 20:15 - 201153_308 (catraca livre BH): painel deu 'too many actions' 2x (API Meta sem chave); publicado pelo Windsor create_image_post (moldura one, sem collab necessária).
 08/12/2026 07:14 rodada 07h: cota do Instagram = 0 (4 posts na última hora); 071217_cao (282º Jubileu de Santa Luzia) foi só para o site e aguarda o Instagram (moldura luziense) na próxima rodada com cota.
 09/12/2026 13:15 rodada 13h: painel ERRO HTTP 503 (2 links) e API Meta sem chave; 131026_46 (moldura one) publicado pelo Windsor (sem collab, moldura one)
+09/12/2026 13:29 rodada 13h: painel ERRO HTTP 503 de novo; 131045_97 publicado pelo Windsor COM collaborators=@portallcomercio
