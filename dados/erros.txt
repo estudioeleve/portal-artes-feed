@@ -1021,3 +1021,4 @@
 09/12/2026 15:34 - Pedido do Israel: Abin/FBSP cita o Palmital (153300_israel), site + Instagram Luziense pelo Windsor COM collaborators=@portaluziense (painel 503). Fonte: relatório Cenários do Crime Organizado no Brasil, p. 151. Operação Caniço NÃO entrou (não confirmada em fonte lida).
 09/12/2026 16:17 painel ERRO HTTP 503 (2x) em 161432_91; publicado pelo Windsor (moldura one, sem collab)
 09/12/2026 16:32 painel ERRO HTTP 503 (2x) em 161428_105 (Windsor, one) e 163500_israel (Windsor COM collaborators=@portaluziense)
+09/12/2026 17:16 rodada 17h: painel ERRO HTTP 503 (2x) em 171421_45; publicado pelo Windsor COM collaborators=@portallcomercio
