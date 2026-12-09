@@ -110274,5 +110274,19 @@
   "fonte": "Moon BH",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-09",
+  "hora": "19:46",
+  "id": "193134_18",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Morre Bruno Quick, diretor do Sebrae e referência na defesa dos pequenos negócios no Brasil",
+  "titulo_orig": "Morre Bruno Quick, diretor técnico do Sebrae | G1",
+  "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/09/morre-bruno-quick-sebrae.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-09/193134_18.jpg",
+  "media_id": "18043870430890963"
  }
 ]
