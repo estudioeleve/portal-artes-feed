@@ -22,6 +22,8 @@
 <div class="txt"><div class="ed" id="ed">SANTA LUZIA</div><div class="ti" id="ti">Título</div></div>
 <div class="rod">acesse o nosso site <b>www.portalonenews.com.br</b></div></section>
 <script>const q=new URLSearchParams(location.search);
+/* Israel, 10/12/2026: em VÍDEO o degradê preto só fica atrás do texto (embaixo); nunca cobrir metade do vídeo */
+if(q.get('video')!=='0'){document.querySelector('.gr').style.background='linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,0) 58%,rgba(0,0,0,.35) 63%,rgba(0,0,0,.7) 69%,rgba(0,0,0,.88) 78%,rgba(0,0,0,.95) 100%)'}
 /* portal=one: moldura Canva "REELS ONE NEWS" (canva.link/4k8klc77od955qf), mesma faixa azul com "Portal one news" */
 /* portal=comercio: moldura Canva "REELS COMERCIO" (canva.link/a1l5w0h25oqqb66), faixa laranja com "Portal comércio" */
 if(q.get('portal')==='comercio'){tab.classList.add('comercio');lg.innerHTML='<img src="portal.png"><span>comércio</span>'}
