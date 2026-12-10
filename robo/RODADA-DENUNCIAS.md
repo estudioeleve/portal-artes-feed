@@ -30,6 +30,14 @@ MODELO DA ARTE (Israel, 10/12/2026 — SUBSTITUI o de 04/12): volta o PRIMEIRO P
   <selo> = "Denúncia anônima" (sugestão: "Sugestão de leitor"; matéria: "Enviada por leitor"); se "anonima" for false, use a "assinatura" da lista. Olhe a arte (Read) antes de postar: assunto visível, título inteiro. Se vier "arte_feed_print", ela entra como 2ª imagem do carrossel, antes do convite.
 
 
+DADOS DE PESSOAS — PROTEGER SEMPRE (Israel, 10/12/2026, "para eu ter mais tranquilidade para fazer as liberações"):
+- Foto ou print de DOCUMENTO com dados de pessoas (escala de serviço/quadro de horários de funcionários, lista de nomes, planilha, ofício, contracheque, prontuário, boletim, conversa de WhatsApp, CPF, telefone, endereço, matrícula, placa): EMBAÇAR o documento inteiro (nomes, horários, postos, assinaturas). Pode deixar legível só um título genérico que não identifique ninguém. Use: python3 /home/claude/portal-artes-feed/robo/censura.py foto ENTRADA SAIDA --tudo (ou --caixa x,y,w,h em cada área) e confira com Read que nada ficou legível.
+- Nunca escrever no título, na arte, na legenda ou no texto do site o nome de funcionário, servidor, guarda, paciente, vizinho ou de quem enviou (só autoridade pública citada pelo cargo, ex.: "o comando da Guarda", "a Prefeitura"). Tirar também do relato publicado nomes de terceiros, telefones, CPF e matrícula.
+- Escalas de segurança (Guarda, polícia, vigilância): nunca mostrar quem está em qual posto e em qual horário.
+- Título pode ser forte e chamativo (sensacionalista, como o Israel pediu), mas com atribuição ("denuncia leitor", "relata servidor") e sem afirmar como fato o que é só relato.
+
+REELS NO MÁXIMO 2:59 (Israel, 10/12/2026): o vídeo POSTADO, já com a nossa moldura e o encerramento (4,6 s), tem no máximo 2:59 (179 s). Se o vídeo da denúncia tiver mais de 172 s, resuma com o robo/video_longo.py (ver VÍDEO LONGO no REGRAS.md) ANTES de montar — inclusive no caminho de 1 vídeo. Confira a duração final com ffprobe; o robo/publicar.py recusa acima de 179 s.
+
 TRATAMENTO OBRIGATÓRIO DA FOTO E DO VÍDEO (Israel, 06/12/2026 18h22) — vale para toda denúncia e envio do leitor, ANTES de postar:
 - PALAVRÃO no áudio: sempre coberto por um bipe ("pi"). Ninguém fala palavrão no nosso vídeo.
 - PESSOAS cometendo algo (infração, briga, agressão, xingamento, crime, flagrante): preservar a imagem — rosto tapado (--rostos). Pessoa só passando ao fundo não precisa.

@@ -17,7 +17,7 @@ Duas etapas (no meio, o robô LÊ a transcrição e escolhe os trechos):
 import sys, os, json, subprocess, math
 import numpy as np
 
-LIMITE = 178.0          # segundos (margem abaixo de 3:00)
+LIMITE = 172.0          # segundos: + 4,6 s do encerramento = 176,6 s, abaixo de 2:59 (Israel, 10/12/2026: o Reels final nunca passa de 2:59)
 ACEL_MAX = 1.15
 
 

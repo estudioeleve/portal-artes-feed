@@ -11,6 +11,7 @@ Uso:
 Imprime na última linha: OK <media_id> <link>   (ou ERRO <mensagem> e sai com código 1)
 A chave fica só no prompt da tarefa agendada, nunca neste repositório.
 """
+import subprocess
 import argparse, json, os, sys, time, urllib.request, urllib.error
 
 API = 'https://eleve-automacao.netlify.app/api/publicar'
@@ -127,6 +128,14 @@ def main():
     legenda = open(a.legenda_arquivo, encoding='utf-8').read().strip()
     if len(legenda) > 2200:
         raise SystemExit('ERRO legenda com %d caracteres; o Instagram corta acima de 2200. Encurte antes de postar.' % len(legenda))
+    # Reels no máximo 2:59, já com a nossa edição e o encerramento (Israel, 10/12/2026).
+    if a.video:
+        try:
+            dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', a.video], text=True, timeout=120).strip())
+        except Exception:
+            dur = 0
+        if dur > 179.0:
+            raise SystemExit('ERRO vídeo com %.1f s; o Reels tem que ter no máximo 2:59 (179 s), já com o encerramento. Resuma com robo/video_longo.py antes de postar.' % dur)
     collab = collabs_do_portal(a.portal, a.collab)
     # 1º caminho: API oficial da Meta (Israel, 25/11/2026)
     try:

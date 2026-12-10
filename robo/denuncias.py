@@ -174,7 +174,7 @@ def preparar(url):
           v=baixar(vids[0],f'{tmp}/{i}_video')
         # VÍDEO LONGO (Israel, 18/11/2026): acima de 3 min o Instagram não entrega. O robô lê a transcrição,
         # escolhe as frases principais (dados/longos/<id>/escolha.json) e o video_longo.py enquadra e monta até 3 min.
-        if _dur(v)>180:
+        if _dur(v)>172:  # 172 s + 4,6 s do encerramento = até 2:59 no Reels final (Israel, 10/12/2026)
           pasta=f'{R}/dados/longos/{i}'
           if not os.path.exists(f'{pasta}/escolha.json'):
             subprocess.run([sys.executable,f'{R}/robo/video_longo.py','analisar',v,pasta],check=True)
