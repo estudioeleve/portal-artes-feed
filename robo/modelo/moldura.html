@@ -20,16 +20,20 @@
 .ti{font:700 60px/1.11 RB;letter-spacing:-.05em}
 .rod{position:absolute;right:66px;bottom:72px;color:#fff;font:400 21px PP}
 .rod b{font-weight:700}
+.prot{position:absolute;left:108px;bottom:72px;color:#fff;font:400 21px PP}.prot b{font-weight:700}
 </style></head><body><section class="s" id="arte">
 <div class="foto" id="foto"></div><div class="gr"></div>
 <div class="tab" id="tab"><div class="lg" id="lg"><img src="portal.png" style="height:29px"><img src="one.png" style="height:17px"><img src="news.png" style="height:17px"></div></div>
 <div class="txt"><div class="ed" id="ed">BRASIL</div><div class="ti" id="ti">Título</div></div>
 <div class="rod">acesse o nosso site <b>www.portalonenews.com.br</b></div>
+<div class="prot" id="prot" hidden></div>
 </section>
 <script>
 const q=new URLSearchParams(location.search);
 if(q.get('ed'))document.getElementById('ed').textContent=q.get('ed');
 if(q.get('ti'))document.getElementById('ti').textContent=q.get('ti');
+// denúncia: protocolo no rodapé, à esquerda (Israel, 10/12/2026)
+if(q.get('prot')){const pr=document.getElementById('prot');pr.innerHTML='Protocolo <b></b>';pr.querySelector('b').textContent=q.get('prot');pr.hidden=false}
 if(q.get('foto'))document.getElementById('foto').style.backgroundImage='url("'+q.get('foto')+'")';
 // enquadramento: foco = posição do assunto (ex.: "70% 60%"), zoom = 100 a 250 (%, sempre cobre a moldura toda)
 if(q.get('foco'))document.getElementById('foto').style.backgroundPosition=q.get('foco');
