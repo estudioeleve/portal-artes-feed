@@ -112514,5 +112514,19 @@
   "fonte": "www.agenciaminas.mg.gov.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_16302",
+  "data": "2026-12-10",
+  "hora": "19:02",
+  "media_id": "17943047784407098",
+  "titulo": "Denúncia do leitor 16302",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:16302",
+  "arte": ""
  }
 ]

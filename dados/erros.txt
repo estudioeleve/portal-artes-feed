@@ -1056,3 +1056,4 @@
 2026-12-10 18:14 181000_israel (Prosperar, pedido do Israel): painel HTTP 503 nos 2 links; publicado pelo Windsor COM collaborators=@portaluziense (carrossel de 2)
 2026-12-10 18:30 182829_14: painel HTTP 503 nos 2 links; Windsor COM collaborators=@portaluziense
 10/12/2026 18:58 rodada denúncias: 16467, 16448 e 16297 sumiram da lista B (trava de 30 min venceu durante o tratamento dos vídeos, censura.py muito lenta em vídeo longo); NÃO postadas por esta rodada - saem na próxima. Escolha do vídeo longo da 16467 já gravada em dados/longos/16467/escolha.json. Capa da 16229 enviada.
+10/12/2026 19:02 denúncia 16302: painel HTTP 503 (raw e jsDelivr) e API Meta sem chave; carrossel pelo Windsor COM collaborators=@portaluziense (media 17943047784407098)
