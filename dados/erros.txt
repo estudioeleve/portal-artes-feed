@@ -1055,3 +1055,4 @@
 10/12/2026 17:37 rodada 17h: 171240_200 moldura ONE publicado direto pelo Windsor (painel HTTP 503), media 18105843806401207
 2026-12-10 18:14 181000_israel (Prosperar, pedido do Israel): painel HTTP 503 nos 2 links; publicado pelo Windsor COM collaborators=@portaluziense (carrossel de 2)
 2026-12-10 18:30 182829_14: painel HTTP 503 nos 2 links; Windsor COM collaborators=@portaluziense
+10/12/2026 18:58 rodada denúncias: 16467, 16448 e 16297 sumiram da lista B (trava de 30 min venceu durante o tratamento dos vídeos, censura.py muito lenta em vídeo longo); NÃO postadas por esta rodada - saem na próxima. Escolha do vídeo longo da 16467 já gravada em dados/longos/16467/escolha.json. Capa da 16229 enviada.
