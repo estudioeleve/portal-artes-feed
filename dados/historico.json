@@ -112640,5 +112640,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-10/191220_2.jpg",
   "media_id": "17959251528339650"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "19:16",
+  "id": "191614_5",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "BR-040 volta a ter trânsito liberado nos dois sentidos em Santos Dumont depois de transbordo de carga inflamável",
+  "titulo_orig": "Tráfego é totalmente liberado na BR-040 após transbordo de carga inflamável em Santos Dumont - BH 24 Horas",
+  "link": "https://bh24horas.com.br/minas-gerais/trafego-e-totalmente-liberado-na-br-040-apos-transbordo-de-carga-inflamavel-em-santos-dumont/",
+  "fonte": "BH 24 Horas",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

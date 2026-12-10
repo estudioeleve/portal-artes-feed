@@ -1,23 +1,5 @@
 [
  {
-  "id": "151242_42",
-  "data": "2026-12-08T15:15:22-03:00",
-  "titulo": "Escola particular em BH: mensalidade do 1º ano do fundamental vai de R$ 1.410 a R$ 4.434 em 2027; veja as mais caras",
-  "linha_fina": "Pesquisa do Mercado Mineiro aponta média de R$ 2.236,84 e reajuste médio de 9,1% para a série, o maior entre as etapas.",
-  "categoria": "educacao",
-  "texto": "<p>Pais que vão matricular os filhos no 1º ano do ensino fundamental em escola particular de Belo Horizonte em 2027 podem pagar entre R$ 1.410 e R$ 4.434 por mês. É o que mostra pesquisa do site Mercado Mineiro divulgada nesta terça-feira (8).</p>\n<p>A mensalidade média para a série ficou em R$ 2.236,84, e a diferença entre o menor e o maior preço chega a 214,5%. Segundo o levantamento, o 1º ano terá o maior reajuste médio entre as etapas em 2027: 9,1%.</p>\n<p>A mensalidade mais alta encontrada foi a do Colégio Bernoulli – unidade Vale do Sereno (R$ 4.434). Em seguida aparecem a Escola Balão Vermelho (R$ 3.562,17), o Bernoulli – Cidade Jardim (R$ 3.547), o Colégio Magnum (R$ 3.353,23) e o Colégio Loyola (R$ 3.047). Completam a lista das mais caras o Santo Agostinho e a unidade Regina Pacis (R$ 2.927 cada), o Marista Dom Silvério (R$ 2.831), o Santo Antônio (R$ 2.818,20) e o Santa Marcelina (R$ 2.744).</p>\n<p>Entre as opções mais baratas da pesquisa estão o Colégio Salesiano (R$ 1.410), a Rede Decisão – unidade Santa Branca (R$ 1.495), o Claretiano Colégio (R$ 1.516,67) e o Colégio São José (R$ 1.604). As unidades do Colégio Santa Maria custam R$ 1.690.</p>\n<p>Antes de fechar a matrícula, especialistas recomendam pedir a planilha de custos, conferir o valor do material escolar e perguntar sobre descontos para pagamento antecipado ou para irmãos. Pela lei, a escola deve divulgar o valor da anuidade com pelo menos 45 dias de antecedência do fim do prazo de matrícula.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/151242_42.jpg",
-  "credito_foto": "Reprodução/O Tempo",
-  "fonte": "O Tempo e Mercado Mineiro",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Educação",
-   "Escolas particulares",
-   "Mensalidade"
-  ]
- },
- {
   "id": "151245_54",
   "data": "2026-12-08T15:15:22-03:00",
   "titulo": "Capital de Minas vai para Matias Cardoso no Dia dos Gerais e 21 personalidades recebem a Medalha dos Gerais",
@@ -7471,6 +7453,25 @@
    "Mineirinho",
    "Samba",
    "Divinópolis"
+  ]
+ },
+ {
+  "id": "191614_5",
+  "data": "2026-12-10T19:16:24-03:00",
+  "titulo": "BR-040 volta a ter trânsito liberado nos dois sentidos em Santos Dumont depois de transbordo de carga inflamável",
+  "linha_fina": "PRF e Bombeiros autorizaram a liberação total às 15h desta quinta (10), após a retirada do produto químico de uma das carretas do acidente.",
+  "categoria": "minas-gerais",
+  "texto": "<p>A BR-040 foi totalmente liberada nos dois sentidos às 15h desta quinta-feira (10), no km 744,2, em Santos Dumont, na Zona da Mata mineira. A autorização foi dada pela Polícia Rodoviária Federal (PRF) e pelo Corpo de Bombeiros depois da conclusão do transbordo de um produto químico inflamável que estava em uma das carretas envolvidas no acidente de quarta-feira (9).</p>\n<p>Com o fim do procedimento, todas as faixas do trecho voltaram a ficar disponíveis. O trânsito havia sido interrompido nos dois sentidos por causa do risco da carga e da necessidade de retirar com segurança a carreta acidentada.</p>\n<p>O transbordo consiste em passar o produto para outro veículo ou recipiente adequado. A operação exigiu cuidados específicos das equipes, já que a carga poderia oferecer risco durante a remoção do veículo. Só depois do término do trabalho foi possível restabelecer a passagem em toda a extensão do trecho.</p>\n<p>Durante o atendimento, a concessionária responsável pela rodovia adotou diferentes esquemas de controle do tráfego, como a liberação parcial de faixas, para manter algum nível de circulação na BR-040 enquanto a área do acidente era preservada.</p>\n<p>A BR-040 é a principal ligação entre Belo Horizonte, Juiz de Fora e o Rio de Janeiro. Motoristas devem redobrar a atenção no trecho, que pode ter lentidão residual nas próximas horas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/191614_5.jpg",
+  "credito_foto": "Reprodução/BH 24 Horas",
+  "fonte": "BH 24 Horas",
+  "resumos": "",
+  "tags": [
+   "BR-040",
+   "Santos Dumont",
+   "PRF",
+   "Corpo de Bombeiros",
+   "Trânsito"
   ]
  }
 ]
