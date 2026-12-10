@@ -1,23 +1,5 @@
 [
  {
-  "id": "161102_109",
-  "data": "2026-12-08T16:13:48-03:00",
-  "titulo": "Calhambeque de Roberto Carlos derrapa e perde o para-choque perto do navio do cruzeiro do Rei",
-  "linha_fina": "Episódio foi no domingo (6), no Porto de Santos; o cantor brincou com a letra de \"As Curvas da Estrada de Santos\" ao explicar o susto.",
-  "categoria": "entretenimento",
-  "texto": "<p>O calhambeque azul dirigido por Roberto Carlos derrapou a poucos metros do navio MSC Divina, no Porto de Santos, no litoral de São Paulo, antes de o cantor embarcar para mais uma edição do seu cruzeiro temático. Com o tranco, o para-choque traseiro se soltou e uma peça caiu pelo caminho.</p>\n<p>O caso aconteceu na tarde de domingo (6) e foi registrado por fãs que esperavam a chegada do Rei. Vídeos que circulam nas redes sociais mostram a derrapagem de diferentes ângulos e o para-choque pendurado, ainda com a placa do carro.</p>\n<p>Já a bordo, Roberto Carlos explicou o susto em entrevista coletiva. \"O trilho estava molhado. Quando passei ali, um pouco mais rápido, e acelerei, ele rodou\", disse. Bem-humorado, completou citando a própria música \"As Curvas da Estrada de Santos\": \"Piso mais fundo, corrijo num segundo. Não posso parar\".</p>\n<p>Ninguém se feriu. Uma das imagens mostra o cantor saindo do carro e acenando para os fãs que já estavam no navio, com o para-choque ainda solto.</p>\n<p>Batizado de \"Navio Roberto Carlos\", o cruzeiro tem três noites de shows no teatro da embarcação, com paradas no Rio de Janeiro e em Angra dos Reis, e retorno a Santos previsto para quarta-feira (9). O cantor faz cruzeiros temáticos desde 2005.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/161102_109.jpg",
-  "credito_foto": "Reprodução/Mariela Maia e Barbara Farias, via g1",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Roberto Carlos",
-   "Santos",
-   "Cruzeiro",
-   "Entretenimento"
-  ]
- },
- {
   "id": "161111_49",
   "data": "2026-12-08T16:13:49-03:00",
   "titulo": "Governo do DF pede aval da Câmara Legislativa para privatizar ou federalizar o BRB",
@@ -7474,6 +7456,25 @@
    "LCA",
    "Investimentos",
    "Congresso Nacional"
+  ]
+ },
+ {
+  "id": "201707_4",
+  "data": "2026-12-10T20:17:35-03:00",
+  "titulo": "Na diplomação no TSE, Lula critica militares que levantaram suspeitas sobre as urnas eletrônicas",
+  "linha_fina": "Presidente disse que generais e coronéis prestaram \"um desserviço à democracia\" e lembrou que perdeu três eleições sem contestar.",
+  "categoria": "politica",
+  "texto": "<p>O presidente Luiz Inácio Lula da Silva (PT) usou o discurso na cerimônia de diplomação no Tribunal Superior Eleitoral (TSE), nesta quinta-feira (10), em Brasília, para criticar militares que levantaram suspeitas sobre as urnas eletrônicas.</p>\n<p>\"Quero dizer para vocês: ninguém, nesse país, ouse falar da minha frente que é possível roubar na urna eletrônica. Ninguém\", declarou, segundo o Poder360.</p>\n<p>Sem citar o nome de Jair Bolsonaro (PL), Lula questionou como um ex-presidente conseguiu convencer generais e coronéis a levantar dúvidas sobre o sistema de votação. Para ele, os militares que participaram desse movimento prestaram \"um desserviço à democracia\".</p>\n<p>O presidente também lembrou o próprio histórico para defender a confiabilidade das urnas. Disse que perdeu três eleições presidenciais e que nunca contestou o resultado. Lula ainda criticou o ex-candidato Aécio Neves (PSDB), que questionou a vitória de Dilma Rousseff (PT) em 2014, e afirmou que a atitude também foi um desserviço ao país.</p>\n<p>A cerimônia de diplomação formalizou a vitória de Lula e do vice Geraldo Alckmin nas eleições de 2026 e é a última etapa antes da posse.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/201707_4.jpg",
+  "credito_foto": "Reprodução/Poder360",
+  "fonte": "Poder360",
+  "resumos": "",
+  "tags": [
+   "Lula",
+   "TSE",
+   "Urnas eletrônicas",
+   "Eleições 2026",
+   "Política"
   ]
  }
 ]
