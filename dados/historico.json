@@ -112794,5 +112794,19 @@
   "fonte": "Poder360",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "20:29",
+  "id": "201308_56",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Morre Don McLean, cantor e compositor de \"American Pie\", aos 81 anos, nos Estados Unidos",
+  "titulo_orig": "Morre Don McLean, cantor de \"American Pie\", aos 81 anos - Times Brasil | CNBC",
+  "link": "https://timesbrasil.com.br/entretenimento/morre-don-mclean-cantor-de-american-pie-aos-81-anos/",
+  "fonte": "Times Brasil | CNBC",
+  "arte": "artes/2026-12-10/201308_56.jpg",
+  "media_id": "17960245374323697"
  }
 ]
