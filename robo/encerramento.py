@@ -39,7 +39,7 @@ def main():
         mapa = ['-map', '[v]']
     tmp = a.saida + '.tmp.mp4'
     cmd = ['ffmpeg', '-y', '-v', 'error', '-i', a.entrada, '-i', fim, '-filter_complex', filtro, *mapa,
-           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', tmp]
+           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-maxrate', '4500k', '-bufsize', '9M', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', tmp]
     r = subprocess.run(cmd)
     if r.returncode != 0:
         print('ERRO ao emendar o encerramento; o vídeo segue sem ele'); 
