@@ -111100,5 +111100,33 @@
   "fonte": "g1.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "07:22",
+  "id": "072133_onde",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Gasolina é mais barata no interior do que em BH em 35 de 47 cidades mineiras; Neves e Betim aparecem na lista",
+  "titulo_orig": "Gasolina é mais barata no interior de Minas do que em BH em 35 de 47 cidades; veja onde",
+  "link": "https://www.otempo.com.br/autotempo/2026/12/9/gasolina-e-mais-barata-no-interior-de-minas-do-que-em-bh-em-35-de-47-cidades-veja-onde",
+  "fonte": "www.otempo.com.br",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "07:22",
+  "id": "071936_8",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Austrália suspeita que China testou no Pacífico míssil capaz de levar \"arma de destruição em massa\"",
+  "titulo_orig": "Austrália suspeita que China testou míssil para 'destruição em massa' | G1",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/10/australia-suspeita-china-testou-missil-arma-destruicao-em-massa.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
