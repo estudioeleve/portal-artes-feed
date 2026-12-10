@@ -112486,5 +112486,33 @@
   "fonte": "Rede 98",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "18:31",
+  "id": "183102_56",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Empresas mineiras discutem caminhos para fazer negócios em Portugal em encontro na Cidade Administrativa",
+  "titulo_orig": "Governo de Minas e Câmara Portuguesa aproximam empresas e debatem oportunidades de negócios com Portugal",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-e-camara-portuguesa-aproximam-empresas-e-debatem-oportunidades-de-negocios-com-portugal",
+  "fonte": "www.agenciaminas.mg.gov.br",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "18:31",
+  "id": "183109_29",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Chamada da Gasmig para biometano recebe 26 propostas de 11 empresas, incluindo Shell e BP",
+  "titulo_orig": "Chamada Pública de Biometano da Gasmig atrai 26 propostas e potencial de mais de 800 mil m³/dia",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/chamada-publica-de-biometano-da-gasmig-atrai-26-propostas-e-potencial-de-mais-de-800-mil-mdia",
+  "fonte": "www.agenciaminas.mg.gov.br",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
