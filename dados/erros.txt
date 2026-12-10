@@ -1032,3 +1032,4 @@
 09/12/2026 21:19 rodada 21h: painel HTTP 503 (2x) em 211413_32; publicado pelo Windsor (moldura one, sem collab)
 09/12/2026 21:32 rodada 21h: painel HTTP 503 em 211430_155; publicado pelo Windsor (moldura one, sem collab)
 09/12/2026 21:45 rodada 21h: painel HTTP 503 em 211527_161; publicado pelo Windsor (moldura one, sem collab)
+2026-12-09 22:17 221411_106: painel deu ERRO HTTP 503 (2 tentativas; API Meta sem chave); publicado pelo Windsor (moldura one, sem collab)
