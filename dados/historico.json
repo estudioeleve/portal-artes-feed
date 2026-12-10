@@ -112654,5 +112654,19 @@
   "fonte": "BH 24 Horas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "19:28",
+  "id": "191224_36",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "CONTAGEM",
+  "titulo": "Feirão de Empregos de Contagem tem quase 900 vagas neste sábado, com salário de até R$ 3,4 mil",
+  "titulo_orig": "Prefeitura de Contagem realiza Feirão de Empregos com quase 900 vagas neste sábado (12) | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/emprego-e-concursos/prefeitura-de-contagem-realiza-feirao-de-empregos-com-quase-900-vagas-neste-sabado-12/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-10/191224_36.jpg",
+  "media_id": "17995713312079216"
  }
 ]
