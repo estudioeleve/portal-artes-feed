@@ -17,12 +17,10 @@ from PIL import Image, ImageOps, ImageDraw, ImageFilter
 B = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(B)
 H = {'User-Agent': 'Mozilla/5.0 (robo Portal ONE News)'}
 W, HH = 1080, 1350
-ABA = (72, 0, 138, 420)  # aba azul do logo na moldura normal do feed (robo/modelo/moldura.html; ONE e Luziense)
+ABA = (76, 0, 136, 412)  # aba azul do logo na arte_feed (ONE e Luziense)
 
 
 def abrir(u):
-    if os.path.exists(u):  # arquivo local (a arte agora é feita aqui, na moldura normal do Portal)
-        return ImageOps.exif_transpose(Image.open(u)).convert('RGB')
     r = requests.get(u, headers=H, timeout=120); r.raise_for_status()
     return ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB')
 
