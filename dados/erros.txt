@@ -1040,3 +1040,4 @@
 2026-12-10 06:59 painel HTTP 503 (2 links) no 061849_2026; publicado pelo Windsor COM collaborators=@portallcomercio
 2026-12-10 07:26 072128_mbro: painel ERRO HTTP 503 (2 links); publicado pelo Windsor (moldura one, sem collab)
 2026-12-10 08:25 rodada 08h: painel ERRO HTTP 503 (2 links) em 081951_agem (moldura one); publicado pelo Windsor. API Meta sem chave no ambiente.
+10/12/2026 09:27 - Rodada 09h: painel deu ERRO HTTP 503 (jsDelivr e raw) no 091716_0; publicado pelo Windsor (moldura ONE, sem collab), media 18036804533912913.
