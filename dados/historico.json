@@ -111352,5 +111352,47 @@
   "fonte": "agenciabrasil.ebc.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "09:31",
+  "id": "092738_e-bh",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Metrô com Linha 2 até 2028 e 850 ônibus novos: Estado faz balanço da mobilidade na Grande BH",
+  "titulo_orig": "Balanço 2023-2026: Com metrô e novos ônibus, Governo de Minas avança na mobilidade da Região Metropolitana de BH",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/balanco-2023-2026-com-metro-e-novos-onibus-governo-de-minas-avanca-na-mobilidade-da-regiao-metropolitana-de-bh",
+  "fonte": "www.agenciaminas.mg.gov.br",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "09:31",
+  "id": "093037_dos",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "SAÚDE",
+  "titulo": "Gripe H1N1 já matou 198 pessoas na Califórnia desde setembro e autoridades reforçam apelo por vacina antes das festas",
+  "titulo_orig": "Gripe provoca 198 mortes e mais de 9,4 mil internações no estado da Califórnia, nos Estados Unidos | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/saude/gripe-provoca-198-mortes-e-mais-de-94-mil-internacoes-no-estado-da-california-nos-estados-unidos/",
+  "fonte": "www.itatiaia.com.br",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "09:31",
+  "id": "093040_cao",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "ENTRETENIMENTO",
+  "titulo": "Prêmio Multishow 2026: Anitta é artista do ano e NandaTsunami leva revelação; veja os vencedores",
+  "titulo_orig": "Prêmio Multishow 2026: veja todos os vencedores da edição | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/entretenimento/premio-multishow-2026-veja-todos-os-vencedores-da-edicao/",
+  "fonte": "www.itatiaia.com.br",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
