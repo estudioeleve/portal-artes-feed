@@ -1061,3 +1061,4 @@
 10/12/2026 19:26 denúncia 16467: painel 503; Reels pelo Windsor (sem collab), media 18080174594728897
 10/12/2026 19:30 rodada denúncias (den73029184): 16229 (título + texto enviados, capa da 16467 enviada) sumiu da lista B durante o tratamento do vídeo (censura.py levou mais de 2h no vídeo de 153s/120fps); NÃO postada por esta rodada para não duplicar - outra rodada está com a trava.
 10/12/2026 19:35 denúncia 16229: painel 503; Reels pelo Windsor (sem collab), media 18108327386357091
+10/12/2026 19:39 denúncia 16297: painel 503; Reels pelo Windsor (sem collab), media 18152169391567970
