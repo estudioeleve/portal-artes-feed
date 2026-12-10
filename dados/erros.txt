@@ -1052,3 +1052,4 @@
 10/12/2026 15:42 151346_40: painel HTTP 503 (2 links) e API Meta sem chave; publicado pelo Windsor COM collaborators=@portallcomercio (media 17983343750918378)
 10/12/2026 17:17 rodada 17h: 171212_5 painel HTTP 503 (2 links) e API Meta sem chave; publicado pelo Windsor (moldura ONE, sem collab), media 18459266263193182
 10/12/2026 17:27 rodada 17h: 171252_83 moldura ONE publicado direto pelo Windsor (painel em HTTP 503 a tarde toda), media 18103695374099843
+10/12/2026 17:37 rodada 17h: 171240_200 moldura ONE publicado direto pelo Windsor (painel HTTP 503), media 18105843806401207
