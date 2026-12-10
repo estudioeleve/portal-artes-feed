@@ -1046,3 +1046,4 @@
 2026-12-10 10:41 102446_20: painel ERRO HTTP 503 (2 links); publicado pelo Windsor (moldura one, sem collab)
 2026-12-10 11:36 112853_0: painel ERRO HTTP 503 (2 links); publicado pelo Windsor COM collaborators=@portallpolitica
 10/12/2026 11:49 denúncia 16336: painel deu ERRO HTTP 503 duas vezes (jsDelivr e raw); publicada pelo Windsor (18124060858955334). Tratamento de placas feito com cópia acelerada do censura.py (OCR só nos veículos), o original levaria >1h num vídeo de 3 min.
+10/12/2026 12:33 rodada 12h: 122522_27 painel HTTP 503 (2 links) e API Meta sem chave; publicado pelo Windsor COM collaborators=@portallcomercio (media 18156878839537035)
