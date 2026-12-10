@@ -111926,5 +111926,19 @@
   "fonte": "BH 24 Horas",
   "arte": "artes/2026-12-10/132113_140.jpg",
   "media_id": "18129736372898653"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "13:48",
+  "id": "132117_3",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Netanyahu discursa no Parlamento de Israel antes de votação que pode tirá-lo do cargo de premiê",
+  "titulo_orig": "Israel: Netanyahu discursa antes de votação que pode tirá-lo do poder | G1",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/10/netanyahu-discursa-no-parlamento-de-israel-antes-de-votacao-que-pode-tira-lo-do-poder.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-10/132117_3.jpg",
+  "media_id": "18134973955790608"
  }
 ]
