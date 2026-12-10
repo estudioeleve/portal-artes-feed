@@ -1,24 +1,5 @@
 [
  {
-  "id": "161111_49",
-  "data": "2026-12-08T16:13:49-03:00",
-  "titulo": "Governo do DF pede aval da Câmara Legislativa para privatizar ou federalizar o BRB",
-  "linha_fina": "Projeto deve chegar nesta terça (8) e pode ser votado ainda nesta semana; negócio também dependeria do Banco Central.",
-  "categoria": "politica",
-  "texto": "<p>O governo do Distrito Federal deve enviar à Câmara Legislativa, nesta terça-feira (8), um pedido de autorização para privatizar ou federalizar a participação do governo no Banco de Brasília (BRB). A intenção foi confirmada pelo governo do DF ao g1.</p>\n<p>Se aprovado, o texto autoriza a venda da fatia do governo no banco a investidores privados, o que seria uma privatização, ou a instituições do governo federal, como a Caixa ou o Banco do Brasil, a chamada federalização. O projeto pode ser votado ainda nesta semana, mas o conteúdo exato não tinha sido divulgado até a publicação.</p>\n<p>Mesmo com o aval dos deputados distritais, uma operação desse tamanho dependeria de outras aprovações, como a do Banco Central. No fim de novembro, Caixa e BRB assinaram um acordo de confidencialidade para discutir um possível investimento ou parceria, sem compromisso de compra.</p>\n<p>O governo do DF é o acionista controlador do BRB, com cerca de 53% do capital, segundo os últimos balanços. O banco não atualiza seus dados financeiros há mais de um ano, desde a primeira fase da Operação Compliance Zero, que prendeu o ex-presidente da instituição Paulo Henrique Costa e o ex-banqueiro Daniel Vorcaro.</p>\n<p>A operação apontou que transações ligadas à tentativa de compra do Banco Master pelo BRB, entre 2024 e 2025, envolveram carteiras fraudadas e créditos irregulares. O tamanho do rombo ainda não foi divulgado. A governadora Celina Leão (PP) havia prometido anunciar uma \"saída definitiva\" para o banco.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/161111_49.jpg",
-  "credito_foto": "Reprodução/TV Globo",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "BRB",
-   "Distrito Federal",
-   "Celina Leão",
-   "Banco Master",
-   "Política"
-  ]
- },
- {
   "id": "161002_22",
   "data": "2026-12-08T16:13:49-03:00",
   "titulo": "Chuva derruba muro de casa em Vespasiano e moradora espera vistoria da Defesa Civil",
@@ -7475,6 +7456,24 @@
    "Urnas eletrônicas",
    "Eleições 2026",
    "Política"
+  ]
+ },
+ {
+  "id": "201703_53",
+  "data": "2026-12-10T20:17:41-03:00",
+  "titulo": "Carro usado por casal de idosos para ir ao médico é furtado em segundos no Gutierrez, em BH",
+  "linha_fina": "Ford Ka preto, sem seguro, foi levado na madrugada de quarta (9) na Rua Oscar Trompowski; família pede ajuda para recuperar o veículo.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Um Ford Ka preto, de placa PXD-5H70, foi furtado em poucos segundos na madrugada de quarta-feira (9) na Rua Oscar Trompowski, no bairro Gutierrez, região Oeste de Belo Horizonte. O carro pertence a um casal de idosos que depende dele para ir a consultas médicas, e a família pede ajuda para recuperá-lo.</p>\n<p>Segundo a filha do proprietário, de 72 anos, o veículo é usado principalmente para levar a mãe, de 71 anos, que tem mobilidade reduzida, ao médico. O casal mora numa região afastada do Centro de Ponte Nova, na Zona da Mata, e estava em BH para acompanhar a cirurgia da neta quando o furto aconteceu. O carro não tem seguro.</p>\n<p>Imagens de câmera de segurança mostram um Ford Ka sedã branco chegando e parando atrás do carro da família. Um homem desce, entra no veículo preto, liga o motor e vai embora. Toda a ação dura poucos segundos. De acordo com as informações divulgadas, pelo menos dois suspeitos participaram do furto.</p>\n<p>Quem tiver qualquer informação sobre o paradeiro do carro pode ligar para o Disque-Denúncia, no 181, ou acionar a Polícia Militar pelo 190.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/201703_53.jpg",
+  "credito_foto": "Reprodução/Itatiaia Região",
+  "fonte": "Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Gutierrez",
+   "Furto de veículo",
+   "Segurança"
   ]
  }
 ]
