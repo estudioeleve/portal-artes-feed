@@ -2,3 +2,6 @@ fotos/
 dados/radar.json
 dados/lote.json
 __pycache__/
+dados/longos/*/mudo.mp4
+dados/longos/*/audio.wav
+videos/
