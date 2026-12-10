@@ -132,12 +132,12 @@ def video(a):
     H, W = fr.shape[:2]
     vw = cv2.VideoWriter(f'{tmp}/v.mp4', cv2.VideoWriter_fourcc(*'mp4v'), fps, (W, H))
     man = manuais(a.caixa); vivas = []; n = 0; total = 0
-    passo = 5
+    passo = max(1, int(round(fps / 2)))  # ~2 detecções por segundo (antes a cada 5 quadros: lento demais, trava de 30 min vencia)
     while ok:
         if n % passo == 0:
-            novas = detectar(fr, a.rostos, imgsz=960)
+            novas = detectar(fr, a.rostos, imgsz=640)
             total += len(novas)
-            vivas = [(c, n) for c in novas] + [(c, t) for c, t in vivas if n - t <= 10]
+            vivas = [(c, n) for c in novas] + [(c, t) for c, t in vivas if n - t <= 2 * passo]
         cx = [c for c, _ in vivas] + man
         fr = tapar(fr, cx)
         if a.tudo: fr = borrar_tudo(fr)
