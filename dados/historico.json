@@ -111660,5 +111660,19 @@
   "fonte": "g1.globo.com",
   "arte": "artes/2026-12-10/112856_1.jpg",
   "media_id": "18114417350304470"
+ },
+ {
+  "id": "denuncia_16336",
+  "data": "2026-12-10",
+  "hora": "11:49",
+  "media_id": "18124060858955334",
+  "titulo": "Denúncia do leitor OC-2026-16336",
+  "titulo_orig": "",
+  "bloco": "denuncia",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:16336",
+  "arte": "dados/reels/den-16336.mp4"
  }
 ]
