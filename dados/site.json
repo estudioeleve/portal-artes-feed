@@ -1,43 +1,5 @@
 [
  {
-  "id": "091103_99",
-  "data": "2026-12-08T09:13:50-03:00",
-  "titulo": "Depois de críticas nas redes, luzes de Natal da Praça da Liberdade passam a ficar acesas até as 5h",
-  "linha_fina": "Iluminação antes era desligada às 23h; ambulantes comemoram aumento nas vendas durante a madrugada",
-  "categoria": "belo-horizonte",
-  "texto": "<p>As luzes de Natal da Praça da Liberdade, na Região Centro-Sul de Belo Horizonte, passaram a ficar acesas até as 5h. A Cemig, responsável pela decoração, estendeu o horário depois que vídeos com críticas ao desligamento às 23h viralizaram nas redes sociais. O funcionamento além das 23h foi confirmado na noite de segunda-feira (7).</p>\n<p>Pela programação divulgada inicialmente pela Secretaria de Estado de Cultura e Turismo, a iluminação poderia ser visitada de segunda a sábado, das 18h45 às 23h, e aos domingos a partir das 18h. O horário foi considerado curto por muitos moradores e turistas, que reclamavam de chegar do trabalho ou de passeios e encontrar tudo apagado.</p>\n<p>Quem trabalha no entorno aprovou a mudança. Ambulantes relataram que o movimento continua durante a madrugada e que as vendas aumentaram com a ampliação do horário. Visitantes também defenderam que a decoração fique disponível por mais tempo, para quem volta de outros compromissos à noite.</p>\n<p>Inaugurada em 21 de novembro, a decoração deste ano tem como tema \"Minas: a Casa do Brasil\" e reúne mais de 1,5 milhão de pontos de luz, com homenagens à cultura mineira. A praça é um dos principais pontos turísticos de BH no fim do ano e costuma receber famílias, grupos de amigos e turistas de outras cidades.</p>\n<p>A visitação é gratuita. Quem for de carro deve ficar atento ao trânsito nas ruas do entorno, que fica mais carregado no início da noite, principalmente nos fins de semana e feriados, como esta terça-feira (8), dia de Nossa Senhora da Conceição, feriado em Belo Horizonte.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/091103_99.jpg",
-  "credito_foto": "Rodrigo Barraza/TV Globo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Praça da Liberdade",
-   "Natal",
-   "Cemig",
-   "Comércio"
-  ]
- },
- {
-  "id": "091137_97",
-  "data": "2026-12-08T09:13:51-03:00",
-  "titulo": "Perdão de dívidas do MEI não apaga tudo: ICMS e ISS continuam sendo cobrados; veja os cuidados",
-  "linha_fina": "Lei Complementar 238/2026 extingue só a contribuição ao INSS vencida até 13 de outubro; quem continuar MEI precisa pagar os seis meses seguintes em dia",
-  "categoria": "comercio",
-  "texto": "<p>O perdão de dívidas para Microempreendedores Individuais (MEIs), previsto na Lei Complementar nº 238/2026, vai aliviar as contas de milhões de pequenos empreendedores, mas não resolve todas as pendências. A remissão vale apenas para os débitos federais da contribuição previdenciária do MEI (INSS) vencidos até 13 de outubro de 2026. Impostos estaduais e municipais, como ICMS e ISS, continuam sendo cobrados normalmente.</p>\n<p>O benefício inclui o valor principal das contribuições, juros, multas e encargos, mesmo quando a dívida já está inscrita em dívida ativa, em cobrança judicial ou administrativa ou em parcelamento. A baixa automática pela Receita Federal e pela Procuradoria-Geral da Fazenda Nacional está prevista para 1º de janeiro de 2027.</p>\n<p>Na prática, um cabeleireiro com 30 meses de INSS em atraso pode ter essa parte perdoada, mas continua devendo o ISS à prefeitura. Especialistas alertam que o maior risco é o empreendedor achar que ficou totalmente regular e parar de acompanhar as outras obrigações.</p>\n<p>Há também uma contrapartida: o MEI que continuar na categoria precisa manter em dia as contribuições dos seis meses seguintes à entrada em vigor da medida. Se não pagar, o perdão pode ser cancelado e a dívida antiga volta a ser cobrada, descontado o que já tiver sido pago.</p>\n<p>Quem tem parcelamento deve conferir a composição. Acordos formados só por débitos previdenciários cobertos pela remissão serão encerrados; os que incluem outros valores continuam valendo para a parte não perdoada.</p>\n<p>A orientação para o comerciante e o prestador de serviço é consultar o extrato de débitos no Portal do Empreendedor ou no Simples Nacional, checar pendências com a prefeitura e o estado e manter os boletos (DAS) em dia a partir de janeiro. Em caso de dúvida, o Sebrae e escritórios de contabilidade oferecem orientação.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/091137_97.jpg",
-  "credito_foto": "Divulgação",
-  "fonte": "Atualiza Bahia",
-  "resumos": "",
-  "tags": [
-   "MEI",
-   "Comércio",
-   "Receita Federal",
-   "INSS",
-   "Empreendedorismo"
-  ]
- },
- {
   "id": "091152_20",
   "data": "2026-12-08T09:13:51-03:00",
   "titulo": "Extrema direita elege governador na Alemanha pela primeira vez desde o nazismo; saiba quem é Ulrich Siegmund",
@@ -7461,6 +7423,44 @@
    "Rita Lee",
    "Elis Regina",
    "Música"
+  ]
+ },
+ {
+  "id": "123632_157",
+  "data": "2026-12-10T12:37:27-03:00",
+  "titulo": "Portal BH ISS tem instabilidade e Prefeitura ensina outro caminho para emitir a guia do ISSQN",
+  "linha_fina": "Contribuinte pode usar o endereço direto da nova guia ou emitir a guia de Movimento Econômico sem identificação.",
+  "categoria": "comercio",
+  "texto": "<p>Empresas, prestadores de serviço e profissionais autônomos de Belo Horizonte que precisam emitir a guia do ISSQN (Imposto Sobre Serviços) enfrentaram instabilidade no portal BH ISS. A Prefeitura de Belo Horizonte divulgou uma orientação para quem não conseguir acessar o sistema pelo caminho normal.</p>\n<p>Segundo a Secretaria Municipal de Fazenda, a equipe técnica trabalhava para resolver o problema e restabelecer o funcionamento normal do portal.</p>\n<p>Enquanto isso, a primeira alternativa é entrar direto no endereço bhissdigital.pbh.gov.br/nova-guia. Por esse link, a guia pode ser emitida normalmente, desde que o contribuinte consiga fazer o login pelo botão de autenticação.</p>\n<p>Se mesmo assim não for possível se autenticar, a Prefeitura orienta emitir a guia de Movimento Econômico sem identificação. O ícone dessa opção fica no lado direito da tela inicial do sistema. Nesse caso, o contribuinte precisa preencher à mão as informações e os valores do imposto devido.</p>\n<p>A orientação interessa principalmente ao pequeno empresário e ao prestador de serviço, que não pode deixar a guia para depois e correr o risco de pagar multa e juros por atraso. Antes de preencher manualmente, vale conferir com o contador os valores do período para evitar erro no recolhimento.</p>\n<p>A orientação foi divulgada nos canais oficiais da Prefeitura de Belo Horizonte.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/123632_157.jpg",
+  "credito_foto": "Imagem ilustrativa/Por Dentro de Tudo",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "ISS",
+   "Prefeitura de Belo Horizonte",
+   "Comércio",
+   "Impostos"
+  ]
+ },
+ {
+  "id": "123423_22",
+  "data": "2026-12-10T12:37:27-03:00",
+  "titulo": "MP pede arquivamento de inquérito sobre uso de verba da Prefeitura de Contagem em sítio de ex-deputado",
+  "linha_fina": "Promotor diz que não há prova de que recursos públicos pagaram serviços no sítio do ex-deputado Professor Irineu, em Betim; Conselho Superior ainda vai analisar.",
+  "categoria": "politica",
+  "texto": "<p>O Ministério Público de Minas Gerais (MPMG) pediu o arquivamento do inquérito que apurava se dinheiro da Prefeitura de Contagem, na Grande BH, pagou pelo trabalho de uma funcionária no sítio do ex-deputado estadual Professor Irineu (PL), em Betim. O pedido ainda será analisado pelo Conselho Superior do Ministério Público.</p>\n<p>Em despacho de 13 de novembro, o promotor Fábio Reis de Nazareth, da 24ª Promotoria de Justiça de Contagem, afirmou que a investigação não comprovou o uso de recursos públicos para pagar serviços particulares. Segundo ele, não há no material apresentado prova independente capaz de contrariar os esclarecimentos dados pela própria trabalhadora.</p>\n<p>A apuração começou com uma denúncia à Ouvidoria do MPMG, acompanhada de uma ação trabalhista. Na Justiça do Trabalho, a funcionária disse ter sido contratada pela Associação dos Moradores do Bairro Novo Progresso II (Amonp II) como auxiliar administrativa, mas que acabou fazendo limpeza, conservação e organização do sítio. O processo terminou em agosto de 2025 com um acordo, no qual a associação se comprometeu a pagar R$ 3.114 por danos morais.</p>\n<p>Ouvida pela promotoria em 22 de outubro, a trabalhadora deu outra versão. Ela disse que trabalhou cerca de dez meses na associação, em tempo integral, de segunda a sexta-feira, e que os serviços no sítio aconteceram em eventos nos fins de semana, fora do expediente, pagos pelo próprio Irineu.</p>\n<p>Com base nisso, o promotor concluiu que a existência da reclamação trabalhista, encerrada por acordo, não demonstra por si só desvio de finalidade ou uso ilegal de verba pública. Se o Conselho Superior concordar, o inquérito será arquivado.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/123423_22.jpg",
+  "credito_foto": "Henrique Chendes/ALMG",
+  "fonte": "O Fator",
+  "resumos": "",
+  "tags": [
+   "Contagem",
+   "MPMG",
+   "Professor Irineu",
+   "Betim",
+   "Política"
   ]
  }
 ]

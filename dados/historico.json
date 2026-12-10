@@ -111772,5 +111772,33 @@
   "fonte": "bhaz.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "12:37",
+  "id": "123632_157",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Portal BH ISS tem instabilidade e Prefeitura ensina outro caminho para emitir a guia do ISSQN",
+  "titulo_orig": "Portal do ISS de BH tem instabilidade e prefeitura indica outro caminho para emitir a guia",
+  "link": "https://pordentrodetudo.com.br/portal-do-iss-de-bh-tem-instabilidade-e-prefeitura-indica-outro-caminho-para-emitir-a-guia/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "12:37",
+  "id": "123423_22",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "MP pede arquivamento de inquérito sobre uso de verba da Prefeitura de Contagem em sítio de ex-deputado",
+  "titulo_orig": "MP pede arquivamento de inquérito sobre uso de verba da Prefeitura de Contagem em sítio de ex-deputado",
+  "link": "https://ofator.com.br/informacao/mp-pede-arquivamento-de-inquerito-sobre-uso-de-verba-da-prefeitura-de-contagem-em-sitio-de-ex-deputado/",
+  "fonte": "O Fator",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
