@@ -112066,5 +112066,19 @@
   "fonte": "R7",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "15:29",
+  "id": "151156_121",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Motoristas de ônibus anunciam greve geral em todas as linhas de BH a partir de segunda (14)",
+  "titulo_orig": "Motoristas de ônibus de BH anunciam greve geral para segunda-feira",
+  "link": "https://bhaz.com.br/noticias/bh/motoristas-de-onibus-de-bh-anunciam-greve-geral-para-segunda-feira/",
+  "fonte": "bhaz.com.br",
+  "arte": "artes/2026-12-10/151156_121.jpg",
+  "media_id": "18140841814628762"
  }
 ]
