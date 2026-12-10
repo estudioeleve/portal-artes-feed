@@ -110820,5 +110820,19 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-09",
+  "hora": "23:34",
+  "id": "231815_71",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Inmet emite alerta vermelho de onda de calor para o Norte de Minas e outros quatro estados",
+  "titulo_orig": "Inmet emite alerta vermelho para cinco estados por onda de calor",
+  "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2026-12-09/231815_71.jpg",
+  "media_id": "18107887355533119"
  }
 ]
