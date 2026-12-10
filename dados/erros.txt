@@ -1038,3 +1038,4 @@
 2026-12-10 06:23 painel da Eleve ERRO HTTP 503 (2 links) e API da Meta sem chave; 061846_fira publicado pelo Windsor (moldura ONE, sem collab)
 2026-12-10 06:36 painel HTTP 503 de novo; 061848_html publicado pelo Windsor (moldura ONE, sem collab)
 2026-12-10 06:59 painel HTTP 503 (2 links) no 061849_2026; publicado pelo Windsor COM collaborators=@portallcomercio
+2026-12-10 07:26 072128_mbro: painel ERRO HTTP 503 (2 links); publicado pelo Windsor (moldura one, sem collab)

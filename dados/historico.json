@@ -111128,5 +111128,19 @@
   "fonte": "g1.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "07:26",
+  "id": "072128_mbro",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Chuva chega a 60 mm em 12 horas em BH; Norte e Venda Nova passam de 50 mm durante a noite",
+  "titulo_orig": "Chuva em BH: Oeste registra 60 mm em 12 horas; Barreiro já acumula quase metade da média de dezembro",
+  "link": "https://www.otempo.com.br/cidades/2026/12/10/chuva-em-bh-oeste-registra-60-mm-em-12-horas-barreiro-ja-acumula-quase-metade-da-media-de-dezembro",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-10/072128_mbro.jpg",
+  "media_id": "18139070287676157"
  }
 ]
