@@ -1,23 +1,5 @@
 [
  {
-  "id": "131217_113",
-  "data": "2026-12-08T13:14:55-03:00",
-  "titulo": "Faltam 60 dias para o \"Então, Brilha!\" abrir o Carnaval 2027 de BH no sábado, 6 de fevereiro",
-  "linha_fina": "Um dos blocos mais tradicionais da capital desfila ao nascer do sol, com quase 200 músicos na bateria, pelo hipercentro.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A contagem regressiva para o Carnaval de Belo Horizonte já começou. Faltam 60 dias para o desfile do bloco \"Então, Brilha!\", que tradicionalmente abre a folia de rua da capital no primeiro raio de sol do sábado de Carnaval. Em 2027, o cortejo está marcado para 6 de fevereiro.</p>\n<p>O bloco é um dos mais conhecidos de BH e nasceu junto com o renascimento do Carnaval de rua da cidade, há pouco mais de uma década. A marca registrada é o colorido em rosa e dourado, que toma conta do hipercentro logo cedo.</p>\n<p>A bateria reúne quase 200 músicos e arrasta uma multidão de foliões pelas ruas do Centro. Além da música, o Brilha leva ao espaço público apresentações visuais e performances que, segundo o próprio bloco, convidam à reflexão sobre a realidade social.</p>\n<p>Para quem pretende acompanhar o desfile, a dica é se programar com antecedência: o cortejo começa ainda de madrugada, e o transporte público costuma ter esquema especial durante o Carnaval. Água, protetor solar e roupas leves também são indispensáveis, já que a festa segue pela manhã.</p>\n<p>O Carnaval de Belo Horizonte se consolidou como um dos maiores do país, com centenas de blocos e milhões de foliões ao longo dos dias de festa. A programação oficial de 2027 ainda deve ser divulgada pela Prefeitura nas próximas semanas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/131217_113.jpg",
-  "credito_foto": "Foto: Leo Salvo/Divulgação",
-  "fonte": "Hoje em Dia",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Carnaval 2027",
-   "Então Brilha",
-   "Cultura"
-  ]
- },
- {
   "id": "131021_0",
   "data": "2026-12-08T13:15:42-03:00",
   "titulo": "\"Não tem base não, sô!\": casa coberta de papais noéis no Jardim América vira atração em BH",
@@ -7464,6 +7446,25 @@
    "É o Tchan",
    "Bahia",
    "Luto"
+  ]
+ },
+ {
+  "id": "181000_israel",
+  "data": "2026-12-10T18:13:44-03:00",
+  "titulo": "Prosperar anuncia nova parcela e diz que salário de novembro sai até sexta de manhã",
+  "linha_fina": "Em comunicado, o Instituto Social Prosperar afirma que avançou nas negociações com o Município e que todos os colaboradores recebem até a manhã de 11/12.",
+  "categoria": "santa-luzia",
+  "texto": "<p>O Instituto Social Prosperar divulgou nesta quinta-feira (10) um comunicado informando que o pagamento dos salários referentes ao mês de novembro será feito até a manhã desta sexta-feira (11). Segundo a entidade, todos os colaboradores receberão os salários dentro desse prazo.</p>\n<p>No comunicado, intitulado \"Boas notícias, Santa Luzia!\", a Prosperar afirma que segue empenhada junto ao Município e que avançou nas negociações para a liberação de mais uma parcela dos repasses. De acordo com o instituto, esse recurso será destinado ao pagamento dos salários de novembro.</p>\n<p>A Prosperar presta serviços terceirizados à Prefeitura de Santa Luzia e, nas últimas semanas, os atrasos nos pagamentos dos colaboradores foram alvo de reclamações de trabalhadores e de cobranças na Câmara Municipal. Em nota divulgada no último dia 7, a entidade já havia condicionado o pagamento dos salários à chegada do repasse da Prefeitura.</p>\n<p>Com o novo comunicado, a expectativa dos colaboradores é de que o dinheiro caia na conta até a manhã de sexta. O Portal ONE News segue acompanhando o caso e o espaço está aberto para manifestações da Prefeitura de Santa Luzia e dos trabalhadores.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/181000_israel.jpg",
+  "credito_foto": "Reprodução/Instituto Social Prosperar",
+  "fonte": "Instituto Social Prosperar",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Prosperar",
+   "Prefeitura de Santa Luzia",
+   "Salários atrasados",
+   "Terceirizados"
   ]
  }
 ]
