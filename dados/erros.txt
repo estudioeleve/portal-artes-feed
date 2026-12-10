@@ -1036,3 +1036,4 @@
 09/12/2026 23:24 rodada 23h: painel ERRO HTTP 503 (2x) em 232046_81; publicado pelo Windsor (moldura one, sem collab)
 09/12/2026 23:45 rodada 23h: painel ERRO HTTP 503 (2x) em 232055_110; Windsor COM collaborators=@portallcomercio
 2026-12-10 06:23 painel da Eleve ERRO HTTP 503 (2 links) e API da Meta sem chave; 061846_fira publicado pelo Windsor (moldura ONE, sem collab)
+2026-12-10 06:36 painel HTTP 503 de novo; 061848_html publicado pelo Windsor (moldura ONE, sem collab)

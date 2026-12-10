@@ -110974,5 +110974,19 @@
   "fonte": "g1.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "06:36",
+  "id": "061848_html",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "SAÚDE",
+  "titulo": "Casos de Covid sobem 150% em uma semana em BH, e Minas segue em alerta",
+  "titulo_orig": "Disparada da COVID-19 mantém Minas e BH em alerta de risco",
+  "link": "https://www.em.com.br/gerais/2026/12/7552007-disparada-da-covid-19-mantem-minas-e-bh-em-alerta-de-risco.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-10/061848_html.jpg",
+  "media_id": "17974909901961185"
  }
 ]
