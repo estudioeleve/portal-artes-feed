@@ -6,8 +6,8 @@ no prompt da tarefa agendada e entra aqui por argumento.
 
 uso:
   python3 robo/denuncias.py preparar '<ENDEREÇO-DA-LISTA-COM-CHAVE>'
-      baixa a lista, prepara a mídia de cada denúncia (instagram_formato feed: arte na moldura normal do Portal + protocolo;
-      reels: video_url 1080x1920 com recorte centralizado + moldura de Reels normal (com protocolo) por cima, áudio
+      baixa a lista, prepara a mídia de cada denúncia (instagram_formato feed: arte no primeiro padrão do site, com selo e protocolo;
+      reels: video_url 1080x1920 com recorte centralizado + moldura de Reels do primeiro padrão (selo e protocolo) por cima, áudio
       original, sem música) e grava dados/denuncias_fila.json (sem a chave).
   python3 robo/denuncias.py postada <id> '<ENDEREÇO-DA-LISTA-COM-CHAVE>' <media_id>
       avisa o site (POST vazio em /denuncias/<id>/postada?chave=...) e registra no histórico.
@@ -119,16 +119,18 @@ def montar_varios(i,arqs,saida):
   return concatenar(partes,saida)
 
 def arte_padrao(fmt,d,saida,foto=None):
-  """Arte da denúncia na moldura NORMAL do Portal (feed: moldura.html; Reels: reels.html), com o protocolo no rodapé.
-  Israel, 10/12/2026: voltar ao padrão do portal, igual ao feed e ao Reels normais, com o protocolo."""
-  portal='one' if 'ONE' in str(d.get('moldura') or '').upper() else 'luziense'
-  ed=str(d.get('editoria') or 'Denúncia').upper()
+  """Arte da denúncia no PRIMEIRO PADRÃO (o original do site, de 01/12/2026): foto cheia, aba do portal,
+  editoria, título, selo branco ("Denúncia anônima" ou "Denúncia feita por ...") e Protocolo, rodapé do site.
+  Israel, 10/12/2026: "volta o primeiro padrão". Roda o mesmo código do tema: robo/denuncia_arte/gerar.php."""
+  portal='one' if 'ONE' in str(d.get('moldura') or '').upper() else 'luz'
+  cat=str(d.get('editoria') or 'Denúncia')
   ti=str(d.get('titulo') or '').strip()
+  anon={'denuncia':'Denúncia anônima','pauta':'Sugestão de leitor','materia':'Enviada por leitor'}.get(str(d.get('tipo') or 'denuncia'),'Denúncia anônima')
+  selo=anon if d.get('anonima',True) or not d.get('assinatura') else str(d.get('assinatura'))
   prot=str(d.get('protocolo') or '')
-  cmd=['node',f'{B}/arte_denuncia.js',fmt,portal,ed,ti,prot]+([foto,saida] if fmt=='feed' else [saida])
-  env=dict(os.environ);env.setdefault('NODE_PATH',subprocess.run(['npm','root','-g'],capture_output=True,text=True).stdout.strip())
-  r=subprocess.run(cmd,capture_output=True,text=True,env=env);print(d.get('id'),fmt,r.stdout.strip() or r.stderr.strip()[-300:])
-  if r.returncode!=0 or not os.path.exists(saida): raise RuntimeError('arte_denuncia.js falhou: '+r.stderr[-300:])
+  cmd=['php',f'{B}/denuncia_arte/gerar.php',fmt,portal,cat,ti,selo,prot,(foto or '') if fmt=='feed' else '',saida]
+  r=subprocess.run(cmd,capture_output=True,text=True);print(d.get('id'),fmt,r.stdout.strip() or r.stderr.strip()[-300:])
+  if r.returncode!=0 or not os.path.exists(saida): raise RuntimeError('gerar.php falhou: '+r.stderr[-300:])
   return saida
 
 def preparar(url):
@@ -148,8 +150,7 @@ def preparar(url):
     try:
       if tipo=='foto':
         os.makedirs(f'{R}/artes/denuncias/{hoje}',exist_ok=True)
-        # Arte no PADRÃO NORMAL do Portal (moldura do feed) com o protocolo no rodapé (Israel, 10/12/2026).
-        # Não usa mais a "arte_feed" do site (cartão branco "DENÚNCIA DO LEITOR").
+        # Arte no PRIMEIRO PADRÃO do site (Israel, 10/12/2026). Não usa mais a "arte_feed" do site (cartão branco).
         foto=d.get('foto_url') or d.get('midia_url')
         src=f'{tmp}/{i}_foto';baixar(foto,src)
         out=f'artes/denuncias/{hoje}/denuncia_{i}.jpg'
@@ -161,7 +162,7 @@ def preparar(url):
       elif tipo in ('video','vídeo'):
         os.makedirs(f'{R}/videos/{hoje}',exist_ok=True)
         vids=[u for u in (d.get('videos_url') or []) if u] or [d.get('video_url') or d['midia_url']]
-        a=f'{tmp}/{i}_arte.png';arte_padrao('reels',d,a)  # moldura de Reels normal do Portal + protocolo (Israel, 10/12/2026)
+        a=f'{tmp}/{i}_arte.png';arte_padrao('reels',d,a)  # moldura do primeiro padrão, com selo e protocolo (Israel, 10/12/2026)
         if len(vids)>1:
           # Vários vídeos (Israel, 24/11/2026): o robô OUVE cada vídeo e monta um Reels só com as FALAS PRINCIPAIS
           # de cada um (frases inteiras, nunca cortando fala no meio), enquadrando quem fala. Ver "VÁRIOS VÍDEOS" no REGRAS.md.
