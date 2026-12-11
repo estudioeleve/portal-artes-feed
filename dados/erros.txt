@@ -1089,3 +1089,4 @@
 11/12/2026 14:42 141356_97 (Fiemg/Cleitinho Ásia, Comércio): painel ERRO HTTP 403 (2x; API Meta sem chave) -> publicado pelo Windsor COM collaborators=@portallcomercio
 11/12/2026 15:18 151337_64: painel ERRO HTTP 403 nos 2 links (API Meta sem chave); publicado pelo Windsor COM collaborators=@portaluziense
 11/12/2026 16:08 161000_israel (pedido do Israel, jalecos): painel ERRO HTTP 403; carrossel pelo Windsor COM collaborators=@portaluziense
+11/12/2026 16:35 163242_nor (concurso Santa Luzia): painel ERRO HTTP 403 nos 2 links (API Meta sem chave) -> publicado pelo Windsor COM collaborators=@portaluziense
