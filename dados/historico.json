@@ -113060,5 +113060,19 @@
   "fonte": "agenciabrasil.ebc.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "22:18",
+  "id": "221507_24",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Aprovação de Lula sobe para 51% e supera a desaprovação pela primeira vez em dois anos",
+  "titulo_orig": "Ipsos-Ipec: Aprovação de Lula cresce para 51% e supera desaprovação pela primeira vez desde 2024",
+  "link": "https://www.estadao.com.br/politica/ipsos-ipec-aprovacao-de-lula-cresce-para-51-e-supera-desaprovacao-pela-primeira-vez-desde-2024/",
+  "fonte": "Estadão",
+  "arte": "artes/2026-12-10/221507_24.jpg",
+  "media_id": "18133927505312585"
  }
 ]
