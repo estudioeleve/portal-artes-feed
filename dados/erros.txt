@@ -1095,3 +1095,4 @@
 11/12/2026 17:01 ATENÇÃO: denúncia 16805 (lixo e seringas, Nova Conquista) saiu DUPLICADA no Instagram — a rodada de notícias postou o Reels (media 18099548945172166, Windsor) enquanto a rodada de denúncias também postava (a trava de 30 min venceu durante o tratamento do vídeo). Israel: apagar um dos dois. A 16785 não foi repostada por esta rodada.
 11/12/2026 17:00 121117_papai_noel_pao_nosso_israel: painel ERRO HTTP 403 -> publicado pelo Windsor (sem collab)
 11/12/2026 17:07 asfalto Castanheiras: painel 'too many actions' do Instagram -> publicado pelo Windsor (sem collab)
+11/12/2026 18:19 181434_3 (greve, moldura ONE): painel 'too many actions' nos 2 links (API Meta sem chave) -> publicado pelo Windsor (moldura one, sem collab necessária)
