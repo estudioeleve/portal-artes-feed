@@ -115566,5 +115566,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-11/201809_315.jpg",
   "media_id": "18124732639982257"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "20:46",
+  "id": "201751_57",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Metrô para entre Lagoinha e Santa Tereza no fim de semana; linha gratuita MT01 é ampliada",
+  "titulo_orig": "Esquema especial e nova linha de ônibus vão garantir a mobilidade durante intervenções no Metrô BH neste final de semana",
+  "link": "https://prefeitura.pbh.gov.br/noticias/esquema-especial-e-nova-linha-de-onibus-vao-garantir-mobilidade-durante-intervencoes-no",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-11/201751_57.jpg",
+  "media_id": "18128733991927405"
  }
 ]
