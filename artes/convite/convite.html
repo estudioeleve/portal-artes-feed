@@ -1,0 +1,108 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:J;font-weight:500;src:url(plus-jakarta-sans-latin-500-normal.woff2)}
+@font-face{font-family:J;font-weight:700;src:url(plus-jakarta-sans-latin-700-normal.woff2)}
+@font-face{font-family:J;font-weight:800;src:url(plus-jakarta-sans-latin-800-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1350px;font-family:J;overflow:hidden}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;
+ background:radial-gradient(900px 700px at 15% 10%,#ffffff 0%,#eef3ff 45%,#dfe8fb 100%)}
+/* faixas azuis diagonais */
+.band{position:absolute;right:-420px;top:-120px;width:900px;height:1700px;transform:rotate(18deg);
+ background:linear-gradient(180deg,#2c5fe0 0%,#1a3fae 45%,#0f2a7a 100%);border-radius:80px;
+ box-shadow:-40px 0 120px rgba(26,63,174,.35)}
+.band2{position:absolute;right:-560px;top:-60px;width:700px;height:1700px;transform:rotate(18deg);
+ background:linear-gradient(180deg,rgba(120,170,255,.55),rgba(40,90,220,.25));border-radius:80px}
+.orb{position:absolute;border-radius:50%;filter:blur(60px)}
+.grid{position:absolute;inset:0;background-image:radial-gradient(rgba(26,63,174,.12) 1.6px,transparent 1.6px);background-size:34px 34px;
+ -webkit-mask-image:linear-gradient(120deg,#000 0%,transparent 55%)}
+.logo{position:absolute;left:76px;top:62px;width:210px}
+.chip{position:absolute;left:72px;top:190px;display:flex;align-items:center;gap:14px;padding:14px 26px 14px 20px;border-radius:999px;
+ background:rgba(255,255,255,.7);border:1.5px solid rgba(255,255,255,.95);backdrop-filter:blur(10px);
+ box-shadow:0 10px 30px rgba(15,42,122,.12),inset 0 1px 0 #fff;font:700 23px J;letter-spacing:.14em;color:#1a3fae}
+.dot{width:14px;height:14px;border-radius:50%;background:#ff3b30;box-shadow:0 0 0 6px rgba(255,59,48,.18),0 0 14px #ff3b30}
+h1{position:absolute;left:70px;top:272px;font:800 62px/1.05 J;letter-spacing:-.045em;color:#0c1e4a;width:540px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#2c5fe0,#4f8bff);-webkit-background-clip:text;color:transparent}
+.sub{position:absolute;left:74px;top:496px;font:500 23px/1.4 J;color:#3b4b72;width:480px}
+.sub b{color:#0c1e4a;font-weight:700}
+/* botões 3D */
+.btn{position:absolute;left:66px;width:520px;height:124px;border-radius:30px;display:flex;align-items:center;gap:22px;padding:0 26px}
+.b1{top:640px;background:linear-gradient(180deg,#3d72f0 0%,#1f4fd0 55%,#1a3fae 100%);
+ box-shadow:0 10px 0 #0f2a7a,0 26px 50px rgba(15,42,122,.45),inset 0 2px 0 rgba(255,255,255,.45),inset 0 -6px 18px rgba(0,0,0,.18);color:#fff}
+.b1::after{content:'';position:absolute;left:14px;right:14px;top:6px;height:48%;border-radius:24px 24px 60px 60px;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,0))}
+.b2{top:800px;background:rgba(255,255,255,.72);backdrop-filter:blur(14px);border:2px solid rgba(255,255,255,.95);
+ box-shadow:0 10px 0 #c9d6f3,0 26px 50px rgba(15,42,122,.22),inset 0 2px 0 #fff;color:#0c1e4a}
+.ic{flex:none;width:74px;height:74px;border-radius:22px;display:grid;place-items:center}
+.b1 .ic{background:linear-gradient(160deg,rgba(255,255,255,.35),rgba(255,255,255,.08));border:1.5px solid rgba(255,255,255,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 8px 18px rgba(0,0,0,.18)}
+.b2 .ic{background:linear-gradient(160deg,#eaf0ff,#cfdcff);border:1.5px solid #fff;box-shadow:0 8px 18px rgba(26,63,174,.18),inset 0 1px 0 #fff}
+.bt{white-space:nowrap;font:800 35px/1 J;letter-spacing:-.03em}
+.bs{white-space:nowrap;font:500 21px/1 J;margin-top:10px;opacity:.85}
+.arrow{margin-left:auto;width:50px;height:50px;border-radius:50%;display:grid;place-items:center}
+.b1 .arrow{background:rgba(255,255,255,.2);border:1.5px solid rgba(255,255,255,.45)}
+.b2 .arrow{background:#1a3fae}
+/* celular 3D */
+.phone-wrap{position:absolute;left:630px;top:130px;width:380px;height:790px;perspective:1600px}
+.phone{position:absolute;inset:0;border-radius:64px;transform:rotateY(-20deg) rotateX(6deg) rotateZ(4deg);transform-style:preserve-3d;
+ background:linear-gradient(135deg,#3a3f4a,#0c0f16 40%,#1d222c);padding:14px;
+ box-shadow:-30px 50px 90px rgba(8,20,60,.55),inset 0 0 0 2px #4b5262,inset 0 0 0 5px #0a0c10}
+.scr{width:100%;height:100%;border-radius:52px;overflow:hidden;position:relative;background:#fff;padding-top:54px}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;background:#0b0f19;color:#fff;font:700 17px J;display:flex;align-items:center;justify-content:space-between;padding:6px 34px 0}
+.scr img{width:100%;display:block}
+.scr::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.35) 0%,rgba(255,255,255,0) 32%,rgba(255,255,255,0) 70%,rgba(255,255,255,.12) 100%)}
+.island{position:absolute;top:12px;left:50%;transform:translateX(-50%);width:110px;height:32px;border-radius:20px;background:#000;z-index:3}
+.side{position:absolute;left:-6px;top:180px;width:6px;height:70px;border-radius:3px;background:#2a2f39}
+/* pílulas de vidro flutuantes */
+.pill{position:absolute;display:flex;align-items:center;gap:14px;padding:16px 26px 16px 18px;border-radius:26px;
+ background:linear-gradient(160deg,rgba(255,255,255,.82),rgba(255,255,255,.5));backdrop-filter:blur(16px) saturate(1.4);
+ border:1.5px solid rgba(255,255,255,.95);box-shadow:0 22px 44px rgba(10,30,90,.28),inset 0 1px 0 #fff,inset 0 -3px 8px rgba(26,63,174,.08);
+ font:800 26px J;color:#0c1e4a;letter-spacing:-.02em;white-space:nowrap}
+.pill .pi{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(160deg,#4f8bff,#1a3fae);box-shadow:0 8px 16px rgba(26,63,174,.4),inset 0 1.5px 0 rgba(255,255,255,.5)}
+.pill small{display:block;font:500 17px J;color:#4a5a80;letter-spacing:0;margin-top:3px}
+.p1{left:590px;top:430px;transform:rotate(-4deg)}
+.p2{left:860px;top:600px;transform:rotate(3deg)}
+.p3{left:612px;top:775px;transform:rotate(-2deg)}
+.p4{left:690px;top:900px;transform:rotate(2deg)}
+.p5{left:745px;top:250px;transform:rotate(4deg)}
+.glow{position:absolute;width:420px;height:60px;left:620px;top:940px;border-radius:50%;background:rgba(8,20,60,.35);filter:blur(30px)}
+/* rodapé */
+.wa{position:absolute;left:62px;right:62px;top:1030px;height:126px;border-radius:30px;
+ background:linear-gradient(160deg,rgba(17,36,92,.88),rgba(12,30,74,.94));backdrop-filter:blur(14px);border:1.5px solid rgba(255,255,255,.18);
+ box-shadow:0 24px 50px rgba(8,20,60,.35),inset 0 1px 0 rgba(255,255,255,.2);display:flex;align-items:center;padding:0 34px;gap:24px;color:#fff}
+.wai{flex:none;width:72px;height:72px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(160deg,#4be07a,#1fae4e);box-shadow:0 10px 22px rgba(31,174,78,.45),inset 0 1.5px 0 rgba(255,255,255,.5)}
+.wat{font:500 23px J;color:#b9c8ef}.wat b{display:block;font:800 40px J;color:#fff;letter-spacing:-.02em;margin-top:4px}
+.tags{margin-left:auto;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.tag{font:700 19px J;color:#dfe8ff;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2)}
+.link{position:absolute;left:62px;right:62px;top:1184px;height:104px;border-radius:999px;display:flex;align-items:center;gap:26px;padding:0 12px;
+ background:linear-gradient(90deg,#0f2a7a,#2c5fe0);box-shadow:0 10px 0 #0a1d57,0 24px 46px rgba(15,42,122,.45),inset 0 2px 0 rgba(255,255,255,.3)}
+.lb{height:80px;padding:0 30px;border-radius:999px;background:#fff;display:flex;align-items:center;gap:12px;font:800 30px J;color:#0c1e4a;box-shadow:0 6px 14px rgba(0,0,0,.2)}
+.lu{font:800 38px J;color:#fff;letter-spacing:-.02em}
+</style></head><body><div class="s">
+<div class="orb" style="width:420px;height:420px;left:-120px;top:780px;background:rgba(79,139,255,.25)"></div>
+<div class="grid"></div>
+<div class="band2"></div><div class="band"></div>
+<div class="orb" style="width:360px;height:360px;left:700px;top:520px;background:rgba(140,190,255,.45)"></div>
+<img class="logo" src="logo_navy.png">
+<div class="chip"><span class="dot"></span>CANAL DO LEITOR</div>
+<h1>Viu algo errado? Tem uma <em>pauta</em>? Mande pra gente.</h1>
+<div class="sub">Sua voz vira notícia no <b>Portal ONE News</b>.<br>Você recebe um <b>protocolo</b> e acompanha.</div>
+
+<div class="btn b1"><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></div>
+ <div><div class="bt">Faça sua denúncia</div><div class="bs">Buraco, abandono, descaso</div></div>
+ <div class="arrow"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
+<div class="btn b2"><div class="ic"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#1a3fae" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div>
+ <div><div class="bt">Sugestão de pauta</div><div class="bs" style="color:#3b4b72">Assunto que vira notícia</div></div>
+ <div class="arrow"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
+
+<div class="glow"></div>
+<div class="phone-wrap"><div class="phone"><div class="side"></div><div class="scr"><div class="sb"><span>17:47</span><span>5G ▮</span></div><div class="island"></div><img src="site.png"></div></div></div>
+
+<div class="pill p5"><div class="pi"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><div>Protocolo<small>acompanhe seu caso</small></div></div>
+<div class="pill p1"><div class="pi"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>Foto</div>
+<div class="pill p2"><div class="pi"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>Vídeo</div>
+<div class="pill p3"><div class="pi"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4M8 22h8"/></svg></div>Áudio</div>
+<div class="pill p4"><div class="pi"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><div>Pode ser anônima<small>sem se identificar</small></div></div>
+
+<div class="wa"><div class="wai"><svg width="40" height="40" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.1z"/></svg></div>
+ <div class="wat">Prefere o WhatsApp?<b>(31) 99237-1702</b></div>
+ <div class="tags"><span class="tag">Texto · foto · vídeo · áudio</span><span class="tag">Sem precisar se identificar</span></div></div>
+<div class="link"><div class="lb"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0c1e4a" stroke-width="2.4" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>Link na bio</div><div class="lu">portalonenews.com.br/denuncia</div></div>
+</div></body></html>
