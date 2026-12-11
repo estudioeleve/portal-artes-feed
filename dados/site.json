@@ -1,24 +1,5 @@
 [
  {
-  "id": "151745_5",
-  "data": "2026-12-09T15:20:11-03:00",
-  "titulo": "Torre que caiu e matou trabalhadores no Norte de Minas fazia parte de linha com 607 estruturas entre 10 cidades",
-  "linha_fina": "Estrutura ligava as subestações Janaúba 6 e Presidente Juscelino; cabos estavam desenergizados no momento do acidente e Cemig diz que a torre não é dela.",
-  "categoria": "minas-gerais",
-  "texto": "<p>A torre de transmissão de energia que desabou nesta quarta-feira (9) no distrito de São Norberto, em Engenheiro Navarro, no Norte de Minas, fazia parte de um projeto que liga dez cidades por meio de 607 torres. A informação foi apurada pela Rádio Itatiaia.</p><p>Segundo a apuração, a linha interliga as subestações Janaúba 6 e Presidente Juscelino. No momento do acidente, os cabos de alta tensão estavam desenergizados. Em nota, a Companhia Energética de Minas Gerais (Cemig) informou que a torre não pertence à empresa.</p><p>De acordo com o Serviço de Atendimento Móvel de Urgência (Samu), ao menos seis pessoas morreram. O Corpo de Bombeiros informou que pelo menos oito vítimas ficaram presas sob a estrutura. Todas trabalhavam no local quando a torre caiu.</p><p>O acidente aconteceu na Fazenda Canabrava, na zona rural. Equipes dos Bombeiros, do Samu e da Polícia Militar foram deslocadas para o resgate e o atendimento das vítimas, com apoio do helicóptero Arcanjo, do Corpo de Bombeiros, e da aeronave do Samu. A perícia da Polícia Civil também foi acionada.</p><p>As causas da queda ainda não foram divulgadas. A ocorrência seguia em andamento até a última atualização, e o número de vítimas pode mudar. A identificação dos trabalhadores e da empresa responsável pela obra ainda não havia sido confirmada oficialmente.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/151745_5.jpg",
-  "credito_foto": "Foto: Imagens cedidas à Itatiaia",
-  "fonte": "Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Engenheiro Navarro",
-   "Norte de Minas",
-   "Corpo de Bombeiros",
-   "Cemig",
-   "Acidente de Trabalho"
-  ]
- },
- {
   "id": "151749_100",
   "data": "2026-12-09T15:20:12-03:00",
   "titulo": "Justiça Federal manda Governo de Minas consultar comunidades tradicionais antes de licenças do Rodoanel",
@@ -7495,6 +7476,25 @@
    "Álvaro Damião",
    "Aniversário de BH",
    "Política"
+  ]
+ },
+ {
+  "id": "193600_israel",
+  "data": "2026-12-11T19:37:14-03:00",
+  "titulo": "Quadra coberta da Escola Estadual Lafaiete Gonçalves, no Palmital, tem projeto e verba aprovados",
+  "linha_fina": "Projeto e planilha da obra foram aprovados; próximo passo é a liberação dos recursos para a licitação, segundo o deputado Delegado Cristiano Xavier.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A construção de uma nova quadra coberta na Escola Estadual Lafaiete Gonçalves, no bairro Palmital, em Santa Luzia, avançou mais uma etapa. Segundo o deputado estadual Delegado Cristiano Xavier, o projeto e a planilha da obra já foram aprovados.</p>\n<p>A informação foi divulgada pelo parlamentar depois de receber em seu gabinete, na Assembleia Legislativa de Minas Gerais (ALMG), o secretário de Estado de Educação, Daniel Guimarães Medrado.</p>\n<p>De acordo com o deputado, a suplementação orçamentária necessária para a obra também foi aprovada pela Assembleia. O próximo passo é a liberação dos recursos para a licitação, etapa em que será escolhida a empresa responsável pela construção. Ainda não há data divulgada para o início das obras.</p>\n<p>O deputado afirmou que a quadra é uma demanda de muitos anos, acompanhada por ele junto com o diretor da escola, Ronei, e a equipe da unidade. Para ele, a cobertura é \"uma necessidade muito grande\" do Palmital, um dos bairros mais populosos de Santa Luzia.</p>\n<p>Em vídeos publicados nas redes sociais, o parlamentar mostra o espaço atual da escola e conversa com representantes da comunidade sobre a obra. Ele também agradeceu ao secretário e ao governador Mateus Simões pelo empenho da equipe do Estado.</p>\n<p>O Portal ONE News vai acompanhar as próximas etapas, como a abertura da licitação e o início da construção.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-11/193600_israel.jpg",
+  "credito_foto": "Foto: Reprodução/Redes sociais do deputado Delegado Cristiano Xavier",
+  "fonte": "Deputado estadual Delegado Cristiano Xavier",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Palmital",
+   "Escola Estadual Lafaiete Gonçalves",
+   "Delegado Cristiano Xavier",
+   "Educação"
   ]
  }
 ]
