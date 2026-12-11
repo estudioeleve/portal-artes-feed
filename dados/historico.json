@@ -115286,5 +115286,19 @@
   "fonte": "Conexão 424",
   "arte": "artes/2026-12-11/181455_54.jpg",
   "media_id": "18380412679300541"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "18:57",
+  "id": "181510_7",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Congresso promulga a PEC do ajuste fiscal, que prevê corte de até R$ 70 bilhões nas despesas",
+  "titulo_orig": "Desidratada em relação ao texto original, PEC do ajuste fiscal é promulgada pelo Congresso | G1",
+  "link": "https://g1.globo.com/politica/noticia/2026/12/11/desidratada-em-relacao-ao-texto-original-pec-do-ajuste-fiscal-e-promulgada-pelo-congresso.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-11/181510_7.jpg",
+  "media_id": "18657309415020263"
  }
 ]
