@@ -1,24 +1,5 @@
 [
  {
-  "id": "180937_25",
-  "data": "2026-12-08T18:11:55-03:00",
-  "titulo": "Gestante de seis meses é socorrida por policiais após acidente em Vespasiano; moradores relatam demora do Samu",
-  "linha_fina": "Batida entre um Onix e um Gol foi no bairro Célvia; segundo testemunhas, a ambulância não chegou mesmo após 1h20.",
-  "categoria": "vespasiano",
-  "texto": "<p>Uma mulher grávida de seis meses precisou ser socorrida por policiais militares depois de um acidente de trânsito no fim da tarde desta terça-feira (8), no cruzamento da Rua Ceará, no bairro Célvia, em Vespasiano, na Grande BH. Moradores afirmam que o Samu foi chamado, mas a ambulância não chegou.</p>\n<p>A batida envolveu um Chevrolet Onix Plus escuro e um Volkswagen Gol branco. Segundo testemunhas, a gestante dirigia o Onix. Os dois carros ficaram bastante danificados.</p>\n<p>De acordo com os relatos de quem estava no local, o Serviço de Atendimento Móvel de Urgência (Samu) foi acionado logo após o acidente, mas, mesmo depois de cerca de uma hora e 20 minutos, nenhuma ambulância havia aparecido.</p>\n<p>Diante da demora, os policiais militares que atendiam a ocorrência fizeram o socorro e levaram a gestante ao Hospital Sofia Feldman, em Belo Horizonte, referência em atendimento a gestantes. O estado de saúde dela não foi informado.</p>\n<p>A assessoria do Samu foi procurada para explicar a demora no atendimento, mas ainda não havia se manifestado até a última atualização. O espaço segue aberto.</p>\n<p>As causas do acidente ainda serão apuradas. Não há informação sobre ferimentos no motorista do Gol.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/180937_25.jpg",
-  "credito_foto": "Foto: Cedida ao SJL na Escuta",
-  "fonte": "SJL na Escuta",
-  "resumos": "",
-  "tags": [
-   "Vespasiano",
-   "Célvia",
-   "Samu",
-   "PMMG",
-   "Trânsito"
-  ]
- },
- {
   "id": "180950_487",
   "data": "2026-12-08T18:11:55-03:00",
   "titulo": "Jovem é espancado por três homens após descer de ônibus perto da Praça Sete, no Centro de BH",
@@ -7478,6 +7459,25 @@
    "MG-424",
    "São Miguel",
    "Trânsito"
+  ]
+ },
+ {
+  "id": "221837_59",
+  "data": "2026-12-10T22:18:49-03:00",
+  "titulo": "Enade 2025: 81% dos formandos de cursos a distância e tecnológicos são os primeiros da família na faculdade",
+  "linha_fina": "No ensino presencial, índice é de 57%; 72% dos alunos de EAD e tecnológicos trabalham 40 horas ou mais por semana",
+  "categoria": "educacao",
+  "texto": "<p>Oito em cada dez estudantes que concluíram cursos tecnológicos ou de ensino a distância (EAD) em 2025 são os primeiros da família a chegar ao ensino superior. O dado, de 81%, faz parte do questionário socioeconômico do Exame Nacional de Desempenho dos Estudantes (Enade) 2025, divulgado nesta quinta-feira (10) pelo Inep.</p>\n<p>No ensino presencial, o índice cai para 57%, o que significa que 43% desses formandos têm pelo menos um dos pais com diploma universitário. Nas instituições públicas federais, 27,4% são os primeiros da família na faculdade. Entre os beneficiários do ProUni ou do Fies, o percentual é de 39,1%.</p>\n<p>O levantamento também mostra o peso do trabalho na rotina de quem estuda. Nos cursos tecnológicos e a distância, 72% dos concluintes cumprem jornada de 40 horas ou mais por semana enquanto terminam a graduação. No presencial, são 45%.</p>\n<p>Mais da metade dos estudantes (51%) vem de famílias de renda mais baixa. Nas federais, o percentual se repete: 51% têm renda familiar abaixo de três salários mínimos.</p>\n<p>As mulheres são maioria entre os formandos avaliados, com 63%, contra 37% de homens. A maior parte tem até 24 anos (44%), seguida pela faixa de 25 a 30 anos (35%) e por quem tem mais de 30 (21%). Segundo o diretor de Avaliação da Educação Superior do Inep, Ulysses Tavares Teixeira, as mulheres estão terminando a graduação mais jovens.</p>\n<p>O Enade 2025 teve 498.792 inscritos e a participação efetiva de 324.992 concluintes de 8.711 cursos. A prova é obrigatória e serve para medir o desempenho dos estudantes e avaliar a qualidade das instituições de ensino superior. Os resultados completos e o Conceito Enade 2025 foram divulgados no mesmo dia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/221837_59.jpg",
+  "credito_foto": "Fabio Rodrigues-Pozzebom/Agência Brasil",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "Educação",
+   "Enade",
+   "Inep",
+   "Ensino superior",
+   "EAD"
   ]
  }
 ]
