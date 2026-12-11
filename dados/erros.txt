@@ -1065,3 +1065,4 @@
 10/12/2026 19:46 denúncia 16448: painel 503; Reels pelo Windsor (sem collab), media 18075651212495449
 10/12/2026 20:14 denúncia 16545: painel 503; Reels pelo Windsor (sem collab), media 18075245072785701
 2026-12-10 20:16 201400_123: painel HTTP 503 (2x); publicado pelo Windsor COM collaborators=@portallpolitica
+10/12/2026 21:18 211339_29: painel HTTP 503 (2x); publicado pelo Windsor COM collaborators=@portallcomercio
