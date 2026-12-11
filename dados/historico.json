@@ -114152,5 +114152,19 @@
   "fonte": "BH 24 Horas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "11:32",
+  "id": "111419_37",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "VESPASIANO",
+  "titulo": "Sem ônibus, passageiro dorme em banco da Estação Morro Alto, em Vespasiano",
+  "titulo_orig": "Estação sem ônibus e passageiro dormindo: o retrato da greve de ônibus na Grande BH em duas fotos  | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/estacao-sem-onibus-e-passageiro-dormindo-o-retrato-da-greve-de-onibus-em-bh-em-duas-fotos/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-11/111419_37.jpg",
+  "media_id": "18156116713556611"
  }
 ]
