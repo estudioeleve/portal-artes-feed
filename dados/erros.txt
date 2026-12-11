@@ -1090,3 +1090,4 @@
 11/12/2026 15:18 151337_64: painel ERRO HTTP 403 nos 2 links (API Meta sem chave); publicado pelo Windsor COM collaborators=@portaluziense
 11/12/2026 16:08 161000_israel (pedido do Israel, jalecos): painel ERRO HTTP 403; carrossel pelo Windsor COM collaborators=@portaluziense
 11/12/2026 16:35 163242_nor (concurso Santa Luzia): painel ERRO HTTP 403 nos 2 links (API Meta sem chave) -> publicado pelo Windsor COM collaborators=@portaluziense
+11/12/2026 17:40 denúncias 16805 e 16785: painel ERRO HTTP 403 (2x; API Meta sem chave) -> Reels publicados pelo Windsor (create_video_post não aceita collaborators, saíram sem collab @portaluziense). faster_whisper faltava no ambiente: instalado com pip.

@@ -114908,5 +114908,33 @@
   "fonte": "agenciabrasil.ebc.com.br",
   "arte": "artes/2026-12-11/162817_79.jpg",
   "media_id": "18657711493058123"
+ },
+ {
+  "id": "denuncia_16805",
+  "data": "2026-12-11",
+  "hora": "16:52",
+  "media_id": "18149984041590623",
+  "titulo": "Denúncia do leitor OC-2026-16805",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:16805",
+  "arte": "videos/2026-12-11/denuncia_16805.mp4"
+ },
+ {
+  "id": "denuncia_16785",
+  "data": "2026-12-11",
+  "hora": "16:54",
+  "media_id": "18095470355289243",
+  "titulo": "Denúncia do leitor OC-2026-16785",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:16785",
+  "arte": "videos/2026-12-11/denuncia_16785.mp4"
  }
 ]
