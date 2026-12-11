@@ -1,23 +1,5 @@
 [
  {
-  "id": "200951_58",
-  "data": "2026-12-08T20:11:45-03:00",
-  "titulo": "Jornal Extra deixa de circular após 28 anos; última edição impressa sai no domingo",
-  "linha_fina": "Editora Globo vai concentrar esforços em O Globo; sindicato critica demissão de cerca de 30 profissionais às vésperas do Natal.",
-  "categoria": "brasil",
-  "texto": "<p>O jornal carioca Extra vai deixar de circular depois de 28 anos. A Editora Globo anunciou o fim da publicação nesta terça-feira (8) e informou que a última edição impressa chega às bancas no próximo domingo (13). O encerramento veio acompanhado de demissões na redação.</p>\n<p>Lançado em 5 de abril de 1998, o Extra nasceu com a proposta de ser um jornal popular, de linguagem simples e voltado aos problemas do dia a dia dos leitores do Rio de Janeiro. Segundo o sindicato da categoria, o título chegou a liderar a circulação no país, com cerca de 300 mil exemplares por dia.</p>\n<p>De acordo com a editora, o principal conteúdo do Extra será incorporado às versões digital e impressa de O Globo, que passará a ter mais informações sobre futebol, economia popular, servidores públicos, aposentados, celebridades e serviços. Os cadernos de bairros de O Globo também deixarão de circular.</p>\n<p>O Sindicato dos Jornalistas do Município do Rio de Janeiro classificou o corte como \"demissão em massa\" de cerca de 30 profissionais, a maioria das equipes de jornalismo. A entidade afirmou que a decisão foi tomada sem aviso prévio aos trabalhadores e ao sindicato, às vésperas do Natal, e criticou a \"falta de humanidade\" da medida.</p>\n<p>Procurada pela Agência Brasil, a Editora Globo não comentou a nota do sindicato e manteve o posicionamento oficial. No comunicado, a empresa disse que a indústria de mídia passa por mudanças que exigem união de forças e que vai concentrar os esforços em O Globo, publicação centenária.</p>\n<p>Os cortes no setor não se limitam ao grupo. Ao longo de 2026, outras empresas de comunicação, como Estadão, CNN Brasil e Record, também reduziram suas redações.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/200951_58.jpg",
-  "credito_foto": "Foto: Marcelo Camargo/Agência Brasil",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "Jornal Extra",
-   "Editora Globo",
-   "Imprensa",
-   "Rio de Janeiro"
-  ]
- },
- {
   "id": "200957_94",
   "data": "2026-12-08T20:11:45-03:00",
   "titulo": "Comissão da Câmara aprova redução da maioridade penal para 16 anos em todos os crimes",
@@ -7473,6 +7455,24 @@
    "Minas Gerais",
    "UFMG",
    "Educação"
+  ]
+ },
+ {
+  "id": "061831_96",
+  "data": "2026-12-11T06:18:42-03:00",
+  "titulo": "Homem de 58 anos tem dedos dos pés amputados após choque elétrico em caminhão em Conselheiro Lafaiete",
+  "linha_fina": "Estrutura do veículo encostou na rede de alta tensão no Centro da cidade; vítima foi levada consciente pelo Samu",
+  "categoria": "minas-gerais",
+  "texto": "<p>Um homem de 58 anos teve os dedos mínimos dos pés amputados depois de levar um choque elétrico enquanto operava um caminhão, na tarde desta quinta-feira (10), no Centro de Conselheiro Lafaiete, na Região Central de Minas.</p><p>Segundo um colega de trabalho que estava com a vítima, o joystick do caminhão apresentou falha. Ao tentar mexer na alavanca do equipamento, o operador acionou a estrutura elevada do veículo, que encostou na rede elétrica de alta tensão. O colega não se feriu, porque não teve contato com a rede.</p><p>O homem recebeu os primeiros socorros no local e foi levado pelo Samu ao Hospital e Maternidade São José. De acordo com a equipe de atendimento, ele estava consciente e orientado durante o transporte.</p><p>O Corpo de Bombeiros acionou a Cemig para desligar a rede, o que permitiu aos militares apagar um princípio de incêndio no caminhão. Mesmo com a rede desligada, o veículo continuava energizado, e uma equipe dos bombeiros permaneceu no local até a desenergização completa. Até as 18h50, os militares ainda monitoravam a área.</p><p>Os bombeiros alertam que, em acidentes com veículos que tocam a rede elétrica, ninguém deve encostar no veículo. A orientação é isolar a área e chamar imediatamente o Corpo de Bombeiros pelo telefone 193. Quem estiver dentro do veículo deve permanecer nele, se não houver fogo, até a chegada do socorro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-11/061831_96.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Conselheiro Lafaiete",
+   "Corpo de Bombeiros",
+   "Cemig",
+   "Samu"
   ]
  }
 ]
