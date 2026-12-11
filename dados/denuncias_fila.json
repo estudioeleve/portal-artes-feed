@@ -1,45 +1,85 @@
 [
  {
-  "id": 14544,
-  "protocolo": "OC-2026-14544",
+  "id": 16805,
+  "protocolo": "OC-2026-16805",
   "instagram_formato": "reels",
   "midia_tipo": "video",
-  "relato": "Rapaz aqui , abriu uma oficina e o mesmo, está colocando vários carros , que não funciona , sem pneus , sem motor , escorado em toco. Alguns viro  motel pra vagabundo nas madrugadas. Motorista de ônibus quando entra na Venâncio , tem que da ré mesmo ele não tendo visão , o mesmo acontece com quem tenta vira a direita ou esquerda. Pra melhora agora tem banner na equina também…",
+  "relato": "Moradora helenita desabafa com o fiscal do povo, Fabrício Bom Pastor. Muito lixo e entulho neste local que é em frente ao posto de saúde Nova Conquista. A prefeitura limpa e os moradores vão lá e sujam. E o posto de saúde não está dando exemplo. Está descartando lixos hospitalares, como seringas, luvas, tudo no local. E pedimos uma intervenção urgente da prefeitura de Santa Luzia. Alô, prefeito, alô, prefeitura, tomem posição quanto a isso.",
+  "anonima": false,
+  "nome": "Fabricio Bom Pastor",
+  "cidade": null,
+  "bairro": null,
+  "moldura": "Portal Luziense",
+  "titulo": "Lixo e seringas em frente a posto de saúde no Nova Conquista, denuncia fiscal do povo",
+  "data": null,
+  "extra": {
+   "editoria": "Denúncia · Nova Conquista",
+   "tipo": "denuncia",
+   "tipo_nome": "Denúncia",
+   "cabecalho": "📢 DENÚNCIA DO LEITOR",
+   "assinatura": "Denúncia feita por Fabricio Bom Pastor",
+   "local": "Rua Geraldo texeira. B.NOVA CONQUISTA",
+   "posicionamento": "",
+   "foto_url": "",
+   "fotos_url": [],
+   "videos_url": [
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/20261211_083755.mp4",
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/20261211_083123.mp4",
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/20261211_084447.mp4"
+   ],
+   "arte_feed_print": "",
+   "capa_site": "https://portalonenews.com.br/wp-content/uploads/denuncias/oc-2026-16805-1797013468-site.png",
+   "materia_url": "https://portalonenews.com.br/santa-luzia/lixo-e-seringas-em-frente-a-posto-de-saude-no-nova-conquista-denuncia-fiscal-do-povo/",
+   "instagram": "pendente",
+   "texto_jornalistico": ""
+  },
+  "videos": 3,
+  "arquivo": "videos/2026-12-11/denuncia_16805.mp4",
+  "duracao": 21.6,
+  "quadro": "fotos/denuncias/16805_quadro.jpg",
+  "acao": "create_video_post"
+ },
+ {
+  "id": 16785,
+  "protocolo": "OC-2026-16785",
+  "instagram_formato": "reels",
+  "midia_tipo": "video",
+  "relato": "MAIS UM ACIDENTE, 3 SÓ ESTA SEMANA.AV ANTÔNIO PINHO TAVATES COM .A RUA VENÂNCIO B CRISTINA. MORADORES RECLAMA NAO TEM VISAO DA ESQUINA, POR MOTIVO VARIOS CARROS ABANDONADOS",
   "anonima": true,
   "nome": "",
   "cidade": null,
   "bairro": null,
   "moldura": "Portal Luziense",
-  "titulo": "Leitor relata carros sem motor e sem pneus estacionados em avenida do Cristina B",
+  "titulo": "Leitor relata 3 acidentes na semana em esquina com carros abandonados no Cristina",
   "data": null,
   "extra": {
-   "editoria": "Denúncia · Cristina B",
+   "editoria": "Denúncia · Conjunto Cristina",
    "tipo": "denuncia",
    "tipo_nome": "Denúncia",
    "cabecalho": "📢 DENÚNCIA DO LEITOR",
    "assinatura": "",
-   "local": "Avenida Antônio pinto Tavares 751 Cristina B",
+   "local": "Av ANTÔNIO PINHO TAVARES",
    "posicionamento": "",
-   "foto_url": "https://portalonenews.com.br/wp-content/uploads/2026/12/IMG_9784.jpg",
+   "foto_url": "https://portalonenews.com.br/wp-content/uploads/2026/12/20261211_082107.jpg",
    "fotos_url": [
-    "https://portalonenews.com.br/wp-content/uploads/2026/12/IMG_9784.jpg",
-    "https://portalonenews.com.br/wp-content/uploads/2026/12/IMG_9755.jpg",
-    "https://portalonenews.com.br/wp-content/uploads/2026/12/IMG_9680.jpg"
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/20261211_082107.jpg",
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/20261211_082122.jpg",
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/20261211_081820.jpg"
    ],
    "videos_url": [
-    "https://portalonenews.com.br/wp-content/uploads/2026/12/IMG_9782.mov",
-    "https://portalonenews.com.br/wp-content/uploads/2026/12/TC_03130.mov"
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/20261211_081847.mp4",
+    "https://portalonenews.com.br/wp-content/uploads/2026/12/20261211_082016.mp4"
    ],
    "arte_feed_print": "",
-   "capa_site": "https://portalonenews.com.br/wp-content/uploads/denuncias/oc-2026-14544-1796566119-site.png",
-   "materia_url": "https://portalonenews.com.br/santa-luzia/leitor-relata-carros-sem-motor-e-sem-pneus-estacionados-em-avenida-do-cristina-b/",
+   "capa_site": "https://portalonenews.com.br/wp-content/uploads/denuncias/oc-2026-16785-1797014442-site.png",
+   "materia_url": "https://portalonenews.com.br/santa-luzia/leitor-relata-3-acidentes-na-semana-em-esquina-com-carros-abandonados-no-cristina/",
    "instagram": "pendente",
    "texto_jornalistico": ""
   },
   "videos": 2,
-  "arquivo": "videos/2026-12-06/denuncia_14544.mp4",
-  "duracao": 26.1,
-  "quadro": "fotos/denuncias/14544_quadro.jpg",
+  "arquivo": "videos/2026-12-11/denuncia_16785.mp4",
+  "duracao": 28.0,
+  "quadro": "fotos/denuncias/16785_quadro.jpg",
   "acao": "create_video_post"
  }
 ]
