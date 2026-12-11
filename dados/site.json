@@ -1,23 +1,5 @@
 [
  {
-  "id": "112318_56",
-  "data": "2026-12-09T11:25:36-03:00",
-  "titulo": "Poupança tem a maior retirada para um mês de novembro desde 1995, aponta Banco Central",
-  "linha_fina": "Saques superaram depósitos em R$ 14,74 bilhões; no ano, retirada líquida já passa de R$ 90 bilhões.",
-  "categoria": "brasil",
-  "texto": "<p>A caderneta de poupança teve retirada líquida de R$ 14,74 bilhões em novembro, o pior resultado para o mês desde o início da série histórica, em 1995. Os números foram divulgados nesta quarta-feira (9) pelo Banco Central.</p><p>No mês, os brasileiros depositaram R$ 344,43 bilhões na poupança e sacaram R$ 359,17 bilhões. Os rendimentos creditados somaram R$ 6,14 bilhões, e o saldo total da aplicação ficou em R$ 1 trilhão.</p><p>A saída de recursos foi maior que a de outubro, de R$ 8,88 bilhões, e cerca de cinco vezes a registrada em novembro de 2025, de R$ 2,86 bilhões.</p><p>De janeiro a novembro, a poupança acumula retirada líquida de R$ 90,05 bilhões, um pouco abaixo dos R$ 90,98 bilhões do mesmo período do ano passado. O valor, porém, já supera os R$ 85,57 bilhões retirados em todo o ano de 2025.</p><p>Dezembro costuma ser um mês melhor para a aplicação, em parte por causa do pagamento do 13º salário, que aumenta o dinheiro disponível nas famílias.</p><p>Os juros altos reduzem a atratividade da poupança frente a outros investimentos, como títulos públicos e aplicações atreladas ao CDI. A Selic está em 13,75% ao ano, e o mercado espera a manutenção da taxa na reunião do Copom desta quarta-feira, com anúncio previsto para o fim da tarde.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/112318_56.jpg",
-  "credito_foto": "Foto: Marcello Casal Jr./Agência Brasil",
-  "fonte": "Agência Brasil, com dados do Banco Central",
-  "resumos": "",
-  "tags": [
-   "Poupança",
-   "Banco Central",
-   "Economia",
-   "Selic"
-  ]
- },
- {
   "id": "112320_101",
   "data": "2026-12-09T11:25:36-03:00",
   "titulo": "Mutirão Cidadão oferece cerca de 40 serviços gratuitos nesta quinta no Parque Municipal de BH",
@@ -7500,6 +7482,25 @@
    "MPMG",
    "Pampulha",
    "Defesa Civil"
+  ]
+ },
+ {
+  "id": "161000_israel",
+  "data": "2026-12-11T16:07:51-03:00",
+  "titulo": "Prefeitura de Santa Luzia entrega 280 jalecos a profissionais de enfermagem das UBSs",
+  "linha_fina": "Cada enfermeiro, técnico e auxiliar recebeu duas peças; encontro também tratou de condições de trabalho, Atenção Primária e saúde do trabalhador.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A Prefeitura de Santa Luzia, por meio da Secretaria Municipal de Saúde, entregou nesta sexta-feira (11) 280 jalecos aos profissionais de enfermagem da rede municipal. Enfermeiros, técnicos e auxiliares de enfermagem foram contemplados, e cada profissional recebeu duas peças.</p><p>Para não desfalcar as Unidades Básicas de Saúde (UBSs) e manter o atendimento à população, a entrega foi dividida em dois momentos: um pela manhã e outro às 15h. Assim, os servidores puderam participar sem comprometer o funcionamento das unidades.</p><p>Além da entrega dos uniformes, o encontro teve uma conversa sobre a importância da Atenção Primária à Saúde, responsável pela prevenção, pela promoção da saúde e pelo acompanhamento de pacientes com doenças crônicas, o que ajuda a evitar o agravamento dos quadros e a procura por atendimentos de maior complexidade. \"A gente faz nas UBSs a saúde mais importante para a população\", afirmou o secretário municipal de Saúde, Dr. André Borges Quadros.</p><p>Durante a reunião, também foram discutidas as condições de trabalho nas unidades, principalmente a sobrecarga das equipes e o desafio de conciliar um atendimento humanizado com a demanda por agilidade. Segundo a Secretaria, nos próximos meses serão feitas ações de conscientização para aproximar a população dessa realidade e explicar melhor como funciona a rede municipal.</p><p>Outro tema foi a saúde do trabalhador. A partir do próximo ano, a Secretaria pretende ampliar as iniciativas de cuidado com os próprios profissionais, com a construção de fluxos de trabalho, organização de agendas e espaços permanentes de escuta das equipes.</p><p>Para o prefeito Paulo Bigodinho, valorizar quem está na linha de frente é investir na qualidade do atendimento. \"Não existe uma saúde pública de qualidade sem profissionais valorizados e com condições adequadas para exercer seu trabalho. Quem está diariamente nas unidades, acolhendo e cuidando das pessoas, precisa ser ouvido e respeitado\", disse.</p><p>De acordo com a Prefeitura, a entrega dos jalecos é o início de uma série de ações da Secretaria Municipal de Saúde voltadas à valorização dos trabalhadores e ao diálogo com as equipes que atendem diretamente a população.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-11/161000_israel.jpg",
+  "credito_foto": "Foto: Divulgação/Prefeitura de Santa Luzia",
+  "fonte": "Prefeitura de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Saúde",
+   "UBS",
+   "Enfermagem",
+   "Paulo Bigodinho"
   ]
  }
 ]
