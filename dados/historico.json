@@ -113662,5 +113662,47 @@
   "fonte": "Portal Gerais",
   "arte": "artes/2026-12-11/081416_6.jpg",
   "media_id": "18159372424540514"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "09:22",
+  "id": "091731_ais",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Paralisação de ônibus chega a dez estações da Grande BH; greve geral segue marcada para segunda",
+  "titulo_orig": "Greve de ônibus na Grande BH: mais estações aderem à paralisação nesta sexta-feira (11); veja quais | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/greve-de-onibus-na-grande-bh-mais-estacoes-aderem-a-paralisacao-nesta-sexta-feira-11-veja-quais/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-11/091731_ais.jpg",
+  "media_id": "18187234297426310"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "09:23",
+  "id": "091732_-11",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Sindicato diz que paralisação é pontual e cobra proposta: \"categoria está com salário defasado\"",
+  "titulo_orig": "Greve de ônibus na Grande BH: sindicato explica paralisação surpresa nesta sexta-feira (11) | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/greve-de-onibus-na-grande-bh-sindicato-explica-paralisacao-surpresa-nesta-sexta-feira-11/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-11/091732_-11.jpg",
+  "media_id": "18162441202507222"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "09:23",
+  "id": "091340_41",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "VIRALIZOU",
+  "titulo": "Passageira revoltada com a paralisação dá bolsada em motorista na Estação São Gabriel",
+  "titulo_orig": "Greve de ônibus: passageira se revolta com paralisação e dá bolsada em motorista | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/greve-de-onibus-passageira-se-revolta-com-paralisacao-e-da-bolsada-em-motorista/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-11/091340_41.jpg",
+  "media_id": "17960025003339833"
  }
 ]
