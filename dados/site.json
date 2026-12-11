@@ -1,23 +1,5 @@
 [
  {
-  "id": "200957_94",
-  "data": "2026-12-08T20:11:45-03:00",
-  "titulo": "Comissão da Câmara aprova redução da maioridade penal para 16 anos em todos os crimes",
-  "linha_fina": "Texto do relator Mendonça Filho teve 22 votos a 7 e segue para o Plenário, onde precisa passar por dois turnos antes de ir ao Senado.",
-  "categoria": "politica",
-  "texto": "<p>Uma comissão especial da Câmara dos Deputados aprovou nesta terça-feira (8), por 22 votos a 7, o relatório do deputado Mendonça Filho (PL-PE) que reduz a maioridade penal de 18 para 16 anos para todos os crimes, e não apenas para os hediondos. A proposta de emenda à Constituição segue para o Plenário, onde precisa ser aprovada em dois turnos. Depois, vai ao Senado.</p>\n<p>Pelo texto, jovens de 16 e 17 anos condenados à prisão terão de cumprir pena em locais separados dos adultos. A pena poderá ser menor que a aplicada a maiores de 18 anos, mas as regras de reincidência e prescrição serão as mesmas. União, estados e o Distrito Federal terão de adaptar a estrutura para criar unidades específicas.</p>\n<p>Para bancar as mudanças, o relator reforçou o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional, com previsão de mais R$ 9,6 bilhões até 2029. Um ajuste de última hora proibiu o uso desse dinheiro para pagar pessoal e garantiu que os repasses das loterias para o esporte sejam preservados. O Congresso terá seis meses após a promulgação para aprovar uma lei com os detalhes.</p>\n<p>\"É justiça, não vingança\", disse Mendonça Filho, que espera votar a proposta no Plenário nesta quarta-feira. Um destaque do PSOL aprovado retirou a palavra \"penal\" do nome do estabelecimento onde os jovens ficarão.</p>\n<p>PT e PSOL lideraram a obstrução e apresentaram votos em separado. Os críticos questionam a constitucionalidade da mudança e apontam falta de estudos sobre os impactos sociais, raciais e no orçamento. A deputada Talíria Petrone (PSOL-RJ) lembrou que adolescentes poderão ser presos até por crimes sem violência, como furto, e defendeu o controle de armas e o combate ao dinheiro do crime organizado como alternativas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/200957_94.jpg",
-  "credito_foto": "Foto: Bruno Spada/Câmara dos Deputados",
-  "fonte": "Agência Câmara",
-  "resumos": "",
-  "tags": [
-   "Câmara dos Deputados",
-   "Maioridade penal",
-   "Mendonça Filho",
-   "Política"
-  ]
- },
- {
   "id": "201002_42",
   "data": "2026-12-08T20:11:45-03:00",
   "titulo": "Congonhas tem audiência nesta quarta sobre água barrenta da Copasa que afetou 12 mil consumidores",
@@ -7473,6 +7455,26 @@
    "Corpo de Bombeiros",
    "Cemig",
    "Samu"
+  ]
+ },
+ {
+  "id": "071255_24",
+  "data": "2026-12-11T07:13:54-03:00",
+  "titulo": "Paralisação de motoristas se espalha e fecha estações em BH, Vespasiano, Neves e Contagem",
+  "linha_fina": "Protesto atinge Barreiro, São Gabriel, Diamante, Venda Nova, Morro Alto, Justinópolis e Eldorado; greve geral segue marcada para segunda (14)",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>A paralisação surpresa de motoristas de ônibus que começou na Estação São Gabriel se espalhou pela Grande BH na manhã desta sexta-feira (11). Segundo o Sindicato dos Trabalhadores em Transportes Rodoviários de BH e Região (STTRBH), estão fechadas as estações Barreiro, São Gabriel, Diamante e Venda Nova, em Belo Horizonte; Morro Alto, em Vespasiano; Justinópolis, em Ribeirão das Neves; e uma estação em Sarzedo.</p>\n<p>Também há relatos de ônibus parados na Estação Eldorado, em Contagem. Passageiros registraram filas de coletivos estacionados nos pátios e plataformas lotadas de gente esperando uma viagem que não saía. Quem depende do transporte para chegar ao trabalho precisou buscar alternativas, como metrô, carros de aplicativo e caronas.</p>\n<p>De acordo com o sindicato dos trabalhadores, o protesto desta sexta é uma resposta a reuniões de negociação desmarcadas de última hora. O presidente do STTRBH, Paulo César Silva, disse à imprensa que a categoria está insatisfeita com salários e condições de trabalho e que o movimento é um recado ao sindicato das empresas.</p>\n<p>A greve geral anunciada pelos rodoviários continua marcada para a próxima segunda-feira (14), com previsão de 72 horas de duração. Ou seja: o problema desta sexta pode se repetir, em escala maior, no início da semana que vem.</p>\n<p>Em nota, o Sindicato das Empresas de Transporte de Passageiros de Belo Horizonte (SetraBH) afirmou que não há impasse nas negociações. Segundo a entidade, o acordo ainda não foi fechado por causa das mudanças recentes na legislação trabalhista, principalmente nas escalas de trabalho, que exigem cautela na definição das condições econômicas.</p>\n<p>A orientação para quem precisa se deslocar é sair mais cedo, acompanhar os canais oficiais da BHTrans e do sistema metropolitano e, se possível, combinar com o empregador o horário de chegada enquanto a situação não se normaliza.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-11/071255_24.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Vespasiano",
+   "Ribeirão das Neves",
+   "Contagem",
+   "Greve de ônibus",
+   "Transporte"
   ]
  }
 ]
