@@ -115258,5 +115258,19 @@
   "fonte": "Israel",
   "arte": "dados/reels/cratera-rua-do-serro-israel.mp4",
   "media_id": "18381298135214186"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "18:33",
+  "id": "181438_208",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "CDL/BH pede solução urgente para a greve de ônibus e diz que lojistas podem perder vendas de Natal",
+  "titulo_orig": "CDL/BH quer solução urgente para greve dos ônibus",
+  "link": "https://gazetadasemana.com.br/noticia/312819/cdl-bh-quer-solucao-urgente-para-greve-dos-onibus",
+  "fonte": "Gazeta da Semana",
+  "arte": "artes/2026-12-11/181438_208.jpg",
+  "media_id": "18119996777026402"
  }
 ]
