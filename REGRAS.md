@@ -537,6 +537,14 @@ Tudo o que o Israel vê é em português.
 - Não repetir pauta já publicada (o radar já filtra pelo `dados/historico.json`, mas confira).
 - Política: tom neutro, só fatos com fonte.
 
+## TRAVA CONTRA POST DUPLICADO — OBRIGATÓRIA (Israel, 11/12/2026: "notícias e denúncias sendo publicadas 2 vezes ... resolva isso urgente")
+Vários robôs rodam ao mesmo tempo. Antes de QUALQUER publicação no Instagram (notícia, denúncia, direito de resposta, pedido do Israel):
+1. Rode `python3 robo/trava.py pegar <nome>` — `noticia-<id do lote>`, `denuncia-<id>`, `resposta-<protocolo>` ou `pedido-<id>`.
+2. Só publique se ele disser **PEGUEI** (sai 0). Se disser **OCUPADO**, **JA POSTADO** ou **ERRO** (sai 1): NÃO publique esse item, nem pelo Windsor; siga para o próximo.
+3. Se a publicação der erro e o post NÃO saiu (nem pelo Windsor), rode `python3 robo/trava.py soltar <nome>`.
+4. Rodada de notícias: no começo da rodada rode `python3 robo/trava.py pegar rodada-noticias --minutos 55`. Se der OCUPADO, a rodada anterior ainda está rodando: NÃO faça notícias para o Instagram nesta rodada (só as do site) e encerre.
+5. Denúncias são SÓ do robô de denúncias (minutos 22, 37 e 52). O robô de notícias NÃO faz mais denúncias (era ele que repetia a denúncia junto com o robô de denúncias).
+
 ## Passo a passo da rodada
 1. `pip install --break-system-packages -q feedparser trafilatura googlenewsdecoder ftfy`
 2. `python3 robo/historico.py --resumo` (quantos já saíram hoje e quanto de RMBH).
@@ -549,7 +557,7 @@ Tudo o que o Israel vê é em português.
    cortando rosto de forma estranha, nem ter marca d'água de outro veículo grande no meio.
 7. `python3 robo/site.py <ids>` (ver seção Site) e depois `git add -A && git commit && git push`
    (as imagens precisam estar no GitHub antes de publicar).
-8. Para cada item, um de cada vez: rode `python3 robo/links.py <id>` (depois do push; se sair REPETIDO, não publique) e publique (só a arte, **sem convite**: o convite agora vai só nas denúncias em imagem) **pelo painel da Eleve, que coloca a collab sozinho** (Israel, 16/11/2026).
+8. Para cada item, um de cada vez: rode `python3 robo/trava.py pegar noticia-<id>` (se não disser PEGUEI, pule o item) e `python3 robo/links.py <id>` (depois do push; se sair REPETIDO, não publique) e publique (só a arte, **sem convite**: o convite agora vai só nas denúncias em imagem) **pelo painel da Eleve, que coloca a collab sozinho** (Israel, 16/11/2026).
    **Painel só para quem tem collab (Israel, 17/11/2026: "foco agora nas colab")**: moldura `luziense`, `comercio` ou `politica` → painel; moldura `one` (sem collab) → direto pelo Windsor (`create_image_post`), para poupar o painel e o Instagram não bloquear de novo por "too many actions". Se o painel der "too many actions", anote o id em `dados/erros.txt` com a palavra **SEM COLLAB** e o @ que faltou, para o Israel colocar à mão:
    grave a `legenda` em /tmp/leg.txt e rode `ROBO_CHAVE=<chave do prompt> python3 robo/publicar.py --portal <portal do item> --legenda-arquivo /tmp/leg.txt --imagem <primeiro link do links.py>`.
    A última linha diz `OK <media_id> <link>`. Se disser `ERRO`, tente uma vez com o **segundo link**; se der ERRO de novo, publique pelo Windsor como antes
