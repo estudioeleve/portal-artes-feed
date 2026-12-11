@@ -113368,5 +113368,19 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "06:31",
+  "id": "061310_4",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Paralisação surpresa de motoristas fecha a Estação São Gabriel e trava a Cristiano Machado, em BH",
+  "titulo_orig": "Greve 'surpresa' de ônibus fecha estação São Gabriel e provoca caos na região Nordeste de BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/11/greve-surpresa-de-onibus-fecha-estacao-sao-gabriel-e-provoca-caos-na-regiao-nordeste-de-bh",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-11/061310_4.jpg",
+  "media_id": "18136780210749710"
  }
 ]
