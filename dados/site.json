@@ -1,24 +1,5 @@
 [
  {
-  "id": "061050_104",
-  "data": "2026-12-09T06:14:32-03:00",
-  "titulo": "MEI com dívida pode parcelar em até 133 vezes com desconto de até 100% em juros e multas até 29 de janeiro",
-  "linha_fina": "Edital da PGFN vale para débitos na Dívida Ativa; DAS-MEI de 2026 vai de R$ 82,05 a R$ 87,05 para o MEI comum.",
-  "categoria": "comercio",
-  "texto": "<p>O microempreendedor individual (MEI) que está com débitos inscritos na Dívida Ativa da União tem até 29 de janeiro de 2027 para aproveitar as condições do Edital nº 6/2026 da Procuradoria-Geral da Fazenda Nacional (PGFN). O parcelamento pode ser feito em até 133 prestações, com parcela mínima de R$ 25 e desconto de até 100% em juros, multas e encargos.</p>\n<p>O primeiro passo é descobrir onde está a pendência. Se o atraso ainda estiver na Receita Federal, o empreendedor emite as guias atualizadas ou pede o parcelamento comum no sistema PGMEI, no Portal do Simples Nacional. Se a dívida já foi para a Dívida Ativa, a negociação é feita no portal Regularize, da PGFN, que fica aberto até as 19h de 29 de janeiro.</p>\n<p>Abrir ou regularizar o MEI é gratuito e feito pelo Portal do Empreendedor, no Gov.br, sem necessidade de intermediários. Para manter o CNPJ ativo, é preciso pagar todo mês o DAS-MEI.</p>\n<p>Em 2026, com o salário mínimo de R$ 1.621, a guia do MEI comum é de R$ 82,05 para comércio e indústria, R$ 86,05 para prestação de serviços e R$ 87,05 para quem atua em comércio e serviços. O valor corresponde a 5% do salário mínimo para o INSS, mais R$ 1 de ICMS e/ou R$ 5 de ISS. Para o MEI caminhoneiro, a guia varia de R$ 195,52 a R$ 200,52.</p>\n<p>Para o lojista e o pequeno empreendedor, ficar em dia evita a perda de benefícios do INSS, como aposentadoria e auxílio-doença, e o risco de ter o CNPJ cancelado. Quem tem dúvidas pode buscar orientação gratuita no Sebrae ou em associações comerciais da sua cidade.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/061050_104.jpg",
-  "credito_foto": "Foto: Reprodução/Imprensa 24h",
-  "fonte": "Imprensa 24h, com informações da Receita Federal e da PGFN",
-  "resumos": "",
-  "tags": [
-   "MEI",
-   "Simples Nacional",
-   "PGFN",
-   "Comércio",
-   "Empreendedorismo"
-  ]
- },
- {
   "id": "061103_65",
   "data": "2026-12-09T06:14:33-03:00",
   "titulo": "Quatro são presos depois de trabalhador ser espancado e ter celular levado na Praça Sete, em BH",
@@ -7491,6 +7472,25 @@
    "Greve de ônibus",
    "Trânsito",
    "Transporte"
+  ]
+ },
+ {
+  "id": "104000_israel",
+  "data": "2026-12-11T10:46:20-03:00",
+  "titulo": "Greve: ônibus parados na Cristiano Machado travam o trânsito perto da Estação São Gabriel",
+  "linha_fina": "Imagens exclusivas mostram dezenas de coletivos parados na avenida durante a paralisação surpresa; empresas foram à Justiça, mas ainda não há decisão",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Imagens exclusivas do Portal ONE News mostram uma fila de ônibus parados na Avenida Cristiano Machado, perto da Estação São Gabriel, na Região Nordeste de Belo Horizonte, durante a paralisação repentina dos motoristas nesta sexta-feira (11). Dezenas de coletivos ficaram estacionados ao longo das pistas e no entorno da estação, o que deixou o trânsito lento na região.</p>\n<p>A paralisação pegou os passageiros de surpresa logo no início da manhã. A greve geral da categoria estava anunciada para a próxima segunda-feira (14), mas os motoristas cruzaram os braços já nesta sexta, e estações de BH e da Região Metropolitana ficaram sem atendimento.</p>\n<p>Nas fotos, é possível ver os ônibus enfileirados nas faixas da Cristiano Machado, alguns ocupando a pista ao lado das calçadas, enquanto carros e motos tentam passar entre eles. No canteiro e nas calçadas, pessoas observam o movimento e equipes de imprensa acompanham a situação.</p>\n<p><strong>Briga na Justiça</strong></p>\n<p>O Sindicato das Empresas de Transporte de Passageiros de Belo Horizonte (SetraBH) entrou na Justiça para tentar encerrar a paralisação e garantir a volta dos coletivos às ruas. Até a publicação desta matéria, não havia decisão sobre o pedido.</p>\n<p>Do lado dos trabalhadores, o sindicato dos rodoviários afirma que o motivo da paralisação é, além do salário defasado, a cobrança por outros benefícios. A categoria pede reajuste salarial e aumento do vale-alimentação, e também discute as mudanças nas escalas de trabalho.</p>\n<p><strong>Reflexos pela cidade</strong></p>\n<p>Como a paralisação também atinge estações da Grande BH, os reflexos no trânsito aparecem em várias regiões da capital e de cidades vizinhas. A orientação para quem precisa circular é evitar o entorno das estações paradas, buscar alternativas como o metrô e acompanhar as atualizações do Portal ONE News ao longo do dia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-11/104000_israel.jpg",
+  "credito_foto": "Portal ONE News (exclusivo)",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Estação São Gabriel",
+   "Avenida Cristiano Machado",
+   "Greve de ônibus",
+   "Trânsito"
   ]
  }
 ]
