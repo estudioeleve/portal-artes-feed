@@ -30,6 +30,13 @@ MODELO DA ARTE (Israel, 10/12/2026 — SUBSTITUI o de 04/12): volta o PRIMEIRO P
   <selo> = "Denúncia anônima" (sugestão: "Sugestão de leitor"; matéria: "Enviada por leitor"); se "anonima" for false, use a "assinatura" da lista. Olhe a arte (Read) antes de postar: assunto visível, título inteiro. Se vier "arte_feed_print", ela entra como 2ª imagem do carrossel, antes do convite.
 
 
+SANGUE, FERIDOS E CORPOS — EMBAÇAR SEMPRE (Israel, 11/12/2026):
+- Antes de montar a arte ou o Reels, OLHE a foto e vários quadros do vídeo (ffmpeg -ss em 5 a 10 pontos). Se aparecer sangue, ferimento, pessoa machucada, corpo ou animal morto/ferido:
+  - Foto: censura.py foto ... --tudo (desfoque médio em tudo); se só uma parte tiver sangue, use --caixa x,y,w,h nessa parte e deixe o resto nítido.
+  - Vídeo: censura.py video ... --tudo nos trechos com sangue (ou o vídeo todo, se aparecer o tempo inteiro); use --caixa quando for só uma parte do quadro.
+  - Confira de novo depois de tratar: nada de sangue visível em nenhum quadro.
+- A capa do site (print 16:9) também não pode mostrar sangue: escolha um quadro sem sangue ou use o tratado.
+
 DADOS DE PESSOAS — PROTEGER SEMPRE (Israel, 10/12/2026, "para eu ter mais tranquilidade para fazer as liberações"):
 - Foto ou print de DOCUMENTO com dados de pessoas (escala de serviço/quadro de horários de funcionários, lista de nomes, planilha, ofício, contracheque, prontuário, boletim, conversa de WhatsApp, CPF, telefone, endereço, matrícula, placa): EMBAÇAR o documento inteiro (nomes, horários, postos, assinaturas). Pode deixar legível só um título genérico que não identifique ninguém. Use: python3 /home/claude/portal-artes-feed/robo/censura.py foto ENTRADA SAIDA --tudo (ou --caixa x,y,w,h em cada área) e confira com Read que nada ficou legível.
 - Nunca escrever no título, na arte, na legenda ou no texto do site o nome de funcionário, servidor, guarda, paciente, vizinho ou de quem enviou (só autoridade pública citada pelo cargo, ex.: "o comando da Guarda", "a Prefeitura"). Tirar também do relato publicado nomes de terceiros, telefones, CPF e matrícula.
