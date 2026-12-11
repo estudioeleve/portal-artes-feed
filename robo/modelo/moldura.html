@@ -30,6 +30,8 @@
 const q=new URLSearchParams(location.search);
 if(q.get('ed'))document.getElementById('ed').textContent=q.get('ed');
 if(q.get('ti'))document.getElementById('ti').textContent=q.get('ti');
+// carrossel (Israel, 11/12/2026): da 2ª imagem em diante, semtitulo=1 tira só o título; o resto da moldura fica igual
+if(q.get('semtitulo')==='1')document.getElementById('ti').style.display='none';
 if(q.get('foto'))document.getElementById('foto').style.backgroundImage='url("'+q.get('foto')+'")';
 // enquadramento: foco = posição do assunto (ex.: "70% 60%"), zoom = 100 a 250 (%, sempre cobre a moldura toda)
 if(q.get('foco'))document.getElementById('foto').style.backgroundPosition=q.get('foco');

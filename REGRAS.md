@@ -12,6 +12,10 @@
 - Rodada sem demora: pautas, artes e primeiro post nos primeiros minutos da rodada.
 
 ## 🧩 CONVITE "FAÇA SUA DENÚNCIA" SÓ NO POST DE DENÚNCIA EM IMAGEM (Israel, 15/11/2026 21h13 — substitui a regra de 16h45)
+- **CARROSSEL — TÍTULO SÓ NA 1ª IMAGEM (Israel, 11/12/2026, vale para todo carrossel: notícias, pedidos dele e denúncias)**: a 1ª imagem leva a moldura completa com o título da matéria. Da 2ª em diante, **nunca repetir o mesmo título**. Faça um destes dois:
+  1. **moldura completa SEM título** (logo, aba, editoria, degradê, tudo igual; só some o título): `robo/modelo/moldura.html?...&semtitulo=1`; ou
+  2. **título NOVO, falando do que aparece naquela imagem** (ex.: 1ª "Árvore cai sobre carro no Centro"; 2ª "Bombeiros cortam os galhos para liberar a rua").
+  Na dúvida, use a opção 1.
 - **Notícias NÃO levam mais o convite.** Post de notícia em imagem no feed volta a ser **uma imagem só**, com `create_image_post` (só a arte da notícia). Carrossel de várias artes pedido pelo Israel: só as artes dele, sem convite.
 - **O convite vai SOMENTE na denúncia do leitor que sai como post estático de imagem no feed** (`instagram_formato` = "feed"): `create_carousel_post` com `image_urls` = [arte_feed, convite].
 - **Convite, sempre a mesma imagem, sem nenhuma alteração**: `https://portalonenews.com.br/wp-content/themes/portal-one/assets/denuncia/convite-denuncia.jpg` (cópia em JPEG também em `artes/convite/convite-denuncia.jpg`).
