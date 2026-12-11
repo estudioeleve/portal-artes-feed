@@ -1087,3 +1087,4 @@
 11/12/2026 12:58 121507_1 (Papai Noel dos Correios): painel ERRO HTTP 403 (API Meta sem chave) -> publicado pelo Windsor (moldura one, sem collab)
 11/12/2026 14:30 141402_67 (conta de luz, Política): painel ERRO HTTP 403 (2x; API Meta sem chave) -> publicado pelo Windsor COM collaborators=@portallpolitica
 11/12/2026 14:42 141356_97 (Fiemg/Cleitinho Ásia, Comércio): painel ERRO HTTP 403 (2x; API Meta sem chave) -> publicado pelo Windsor COM collaborators=@portallcomercio
+11/12/2026 15:18 151337_64: painel ERRO HTTP 403 nos 2 links (API Meta sem chave); publicado pelo Windsor COM collaborators=@portaluziense
