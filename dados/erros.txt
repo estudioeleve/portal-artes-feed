@@ -1070,3 +1070,5 @@
 10/12/2026 22:32 221426_93: painel ERRO HTTP 503 e API Meta sem chave; publicado pelo Windsor (moldura one, sem collab)
 2026-12-10 23:18 231602_2 Jubileu de Santa Luzia (trânsito Centro Histórico) saiu SÓ NO SITE: a única foto da fonte é imagem ilustrativa (gerada) e a arte oficial do Jubileu já foi usada no feed em 08/12 (trava de foto repetida). Sem foto boa para o Instagram.
 2026-12-10 23:19 231610_86 painel ERRO HTTP 503 (2x, jsDelivr e raw; API Meta sem chave) -> publicado pelo Windsor COM collaborators=@portallpolitica
+11/12/2026 06:18 061425_pal: painel ERRO HTTP 503 (2x, jsDelivr e raw; API Meta sem chave) -> publicado pelo Windsor COM collaborators=@portaluziense
+11/12/2026 06:18 231602_2 (Jubileu) segue SÓ NO SITE (arte oficial do Jubileu já usada no feed em 08/12); arte gerada por engano nesta rodada não foi publicada.
