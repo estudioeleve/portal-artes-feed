@@ -1099,3 +1099,4 @@
 11/12/2026 18:32 182900_israel (pedido do Israel, cratera Rua do Serro, Reels Luziense): painel bloqueado nesta sessão (too many actions) -> Windsor create_video_post SEM COLLAB (falta @portaluziense)
 11/12/2026 18:33 181438_208 (CDL/BH): painel bloqueado nesta sessão -> Windsor COM collaborators=@portallcomercio
 11/12/2026 18:57 181510_7 (PEC): painel bloqueado nesta sessão -> Windsor COM collaborators=@portallpolitica
+2026-12-11 19:38 193600_israel (quadra E.E. Lafaiete Gonçalves): painel 'too many actions'; publicado pelo Windsor COM collaborators=@portaluziense (carrossel 3).
