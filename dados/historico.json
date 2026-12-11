@@ -114600,5 +114600,19 @@
   "fonte": "Estado de Minas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "14:30",
+  "id": "141402_67",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Senado retoma projeto que pode pesar até R$ 1,5 trilhão na conta de luz, segundo consumidores",
+  "titulo_orig": "Senado retoma projeto que pode adicionar R$ 1,5 tri na conta de luz",
+  "link": "https://www.poder360.com.br/poder-congresso/senado-retoma-projeto-que-pode-adicionar-r-15-tri-na-conta-de-luz/",
+  "fonte": "Poder360",
+  "arte": "artes/2026-12-11/141402_67.jpg",
+  "media_id": "17988092492901730"
  }
 ]
