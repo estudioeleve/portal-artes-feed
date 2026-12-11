@@ -113228,5 +113228,19 @@
   "fonte": "GZH",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "23:31",
+  "id": "231631_176",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Passagem de ônibus em Juiz de Fora sobe 60% e vai de R$ 3,75 para R$ 6 a partir de segunda (14)",
+  "titulo_orig": "Passagem de ônibus passa de R$ 3,75 para R$ 6 em Juiz de Fora",
+  "link": "https://www.otempo.com.br/cidades/2026/12/10/preco-da-passagem-de-onibus-em-juiz-de-fora-vai-subir-60-veja-novo-valor",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-10/231631_176.jpg",
+  "media_id": "18135336686511023"
  }
 ]
