@@ -35,7 +35,7 @@ def chamar(corpo, chave):
 
 def _chamar(API, corpo, chave):
     req = urllib.request.Request(API, data=json.dumps(corpo).encode(), method='POST',
-                                 headers={'content-type': 'application/json', 'x-chave-robo': chave})
+                                 headers={'content-type': 'application/json', 'x-chave-robo': chave, 'User-Agent': 'Mozilla/5.0 (robo Portal ONE News)'})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read().decode() or '{}')
