@@ -115090,5 +115090,19 @@
   "fonte": "Estado de Minas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "18:00",
+  "id": "121800_convite_denuncia_israel",
+  "bloco": "rmbh",
+  "portal": "luz",
+  "ed": "CANAL DO LEITOR",
+  "titulo": "Convite: faça sua denúncia ou sugira uma pauta",
+  "titulo_orig": "",
+  "link": "https://portalonenews.com.br/denuncia",
+  "fonte": "Israel",
+  "arte": "artes/convite/convite-denuncia-2026-12-11.jpg",
+  "media_id": "18429202954152662"
  }
 ]
