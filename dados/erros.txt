@@ -1082,3 +1082,4 @@
 11/12/2026 11:45 091321_24 (pendente Comércio, greve): painel ERRO HTTP 403 (2x; API Meta sem chave) -> publicado pelo Windsor COM collaborators=@portallcomercio; tirado de pendentes.json
 11/12/2026 11:58 111410_129 (Pix MEI, Comércio): painel ERRO HTTP 403 (2x; API Meta sem chave) -> publicado pelo Windsor COM collaborators=@portallcomercio
 11/12/2026 12:19 121457_87 (Batman na estação): painel ERRO HTTP 403 (2x; API Meta sem chave) -> publicado pelo Windsor (moldura one, sem collab)
+11/12/2026 12:33 121500_2 (aniversário de BH): painel ERRO HTTP 403 (2x; API Meta sem chave) -> publicado pelo Windsor (moldura one, sem collab)
