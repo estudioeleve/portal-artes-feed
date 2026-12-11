@@ -14,13 +14,26 @@ A chave fica só no prompt da tarefa agendada, nunca neste repositório.
 import subprocess
 import argparse, json, os, sys, time, urllib.request, urllib.error
 
-API = 'https://eleve-automacao.netlify.app/api/publicar'
+# Painel na Cloudflare desde 11/12/2026 (o Netlify grátis estourou o limite e pausou). O Netlify fica de reserva.
+APIS = ['https://eleve-automacao.mapadovotoapp.workers.dev/api/publicar', 'https://eleve-automacao.netlify.app/api/publicar']
 META = 'https://graph.facebook.com/v25.0/'
 IG_ONE = '17841461417663539'  # @portalonenews (não é segredo)
 AQUI = os.path.dirname(os.path.abspath(__file__))
 
 
 def chamar(corpo, chave):
+    erro = None
+    for api in APIS:
+        try:
+            return _chamar(api, corpo, chave)
+        except RuntimeError as e:
+            erro = e
+            if not str(e).startswith('HTTP 5'):
+                raise
+    raise erro
+
+
+def _chamar(API, corpo, chave):
     req = urllib.request.Request(API, data=json.dumps(corpo).encode(), method='POST',
                                  headers={'content-type': 'application/json', 'x-chave-robo': chave})
     try:
