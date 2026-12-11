@@ -1080,3 +1080,4 @@
 11/12/2026 11:19 111356_22 (presépio Pedro Leopoldo): painel ERRO HTTP 503 (2x, jsDelivr e raw; API Meta sem chave) -> publicado pelo Windsor (moldura one, sem collab)
 11/12/2026 11:32 111419_37 (Vespasiano/Morro Alto): painel ERRO HTTP 503 (2x; API Meta sem chave) -> publicado pelo Windsor (moldura one, sem collab)
 11/12/2026 11:45 091321_24 (pendente Comércio, greve): painel ERRO HTTP 403 (2x; API Meta sem chave) -> publicado pelo Windsor COM collaborators=@portallcomercio; tirado de pendentes.json
+11/12/2026 11:58 111410_129 (Pix MEI, Comércio): painel ERRO HTTP 403 (2x; API Meta sem chave) -> publicado pelo Windsor COM collaborators=@portallcomercio
