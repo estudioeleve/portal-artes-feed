@@ -1067,3 +1067,4 @@
 2026-12-10 20:16 201400_123: painel HTTP 503 (2x); publicado pelo Windsor COM collaborators=@portallpolitica
 10/12/2026 21:18 211339_29: painel HTTP 503 (2x); publicado pelo Windsor COM collaborators=@portallcomercio
 10/12/2026 22:18 221507_24: painel ERRO HTTP 503 (2x) e API Meta sem chave; publicado pelo Windsor COM collaborators=@portallpolitica
+10/12/2026 22:32 221426_93: painel ERRO HTTP 503 e API Meta sem chave; publicado pelo Windsor (moldura one, sem collab)
