@@ -19,7 +19,7 @@
   Na dúvida, use a opção 1.
 - **Notícias NÃO levam mais o convite.** Post de notícia em imagem no feed volta a ser **uma imagem só**, com `create_image_post` (só a arte da notícia). Carrossel de várias artes pedido pelo Israel: só as artes dele, sem convite.
 - **O convite vai SOMENTE na denúncia do leitor que sai como post estático de imagem no feed** (`instagram_formato` = "feed"): `create_carousel_post` com `image_urls` = [arte_feed, convite].
-- **Convite, sempre a mesma imagem, sem nenhuma alteração**: `https://portalonenews.com.br/wp-content/themes/portal-one/assets/denuncia/convite-denuncia.jpg` (cópia em JPEG também em `artes/convite/convite-denuncia.jpg`).
+- **Convite, sempre a mesma imagem, sem nenhuma alteração**: `https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/f262e8640b24c0e23b3e6f37860ee530d0dccc32/artes/convite/convite-denuncia-2026-12-11.jpg` (convite NOVO aprovado pelo Israel em 11/12/2026: print novo do site, botões 3D e vidro; cópia em `artes/convite/convite-denuncia.jpg`). Não use mais o convite antigo do tema.
 - **Reels nunca levam o convite** (nem de notícia, nem de denúncia): `create_video_post` normal.
 - Fecho da legenda das denúncias: "Viu algo errado no seu bairro? Faça sua denúncia pelo link na bio ou em portalonenews.com.br/denuncia".
 
