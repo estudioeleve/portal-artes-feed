@@ -1,23 +1,5 @@
 [
  {
-  "id": "191043_47",
-  "data": "2026-12-08T19:14:30-03:00",
-  "titulo": "Homem tem as pernas esmagadas por máquina agrícola em Baldim e é levado de helicóptero",
-  "linha_fina": "Acidente foi na zona rural; aeronave dos Bombeiros levou o paciente até a Pampulha, de onde seguiu de ambulância para um hospital.",
-  "categoria": "regiao-metropolitana",
-  "texto": "<p>Um homem de 62 anos ficou gravemente ferido depois de sofrer um acidente com uma máquina agrícola na zona rural de Baldim, na Grande BH, nesta terça-feira (8). Por causa da gravidade dos ferimentos, ele precisou ser transferido de helicóptero pelo Corpo de Bombeiros Militar de Minas Gerais (CBMMG) para Belo Horizonte.</p>\n<p>Segundo os bombeiros, o homem teve as pernas esmagadas abaixo dos joelhos pelo eixo cardan de um equipamento agrícola. O eixo cardan é a peça que transmite a força do trator para implementos como roçadeiras e plantadeiras e, quando está sem proteção, pode prender roupas e partes do corpo.</p>\n<p>O primeiro atendimento foi feito por uma ambulância do município, que levou a vítima até a Unidade de Pronto Atendimento (UPA) de Baldim. Lá, ele recebeu os primeiros cuidados médicos.</p>\n<p>Diante do quadro, uma aeronave dos bombeiros foi acionada para fazer a transferência. O paciente foi levado até o hangar da corporação, no Aeroporto da Pampulha, de onde seguiria de ambulância para uma unidade hospitalar da capital.</p>\n<p>Até a última atualização, não haviam sido divulgados o hospital de destino nem informações atualizadas sobre o estado de saúde do homem.</p>\n<p>Acidentes com máquinas agrícolas são comuns no meio rural. A recomendação de especialistas é manter as proteções do eixo cardan sempre instaladas, desligar o equipamento antes de qualquer ajuste e evitar roupas largas perto das partes em movimento.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-08/191043_47.jpg",
-  "credito_foto": "Foto: Reprodução/TecleMídia",
-  "fonte": "TecleMídia",
-  "resumos": "",
-  "tags": [
-   "Baldim",
-   "Corpo de Bombeiros",
-   "Acidente",
-   "Zona rural"
-  ]
- },
- {
   "id": "191024_193",
   "data": "2026-12-08T19:14:30-03:00",
   "titulo": "Ônibus que capotou na BR-040 em Juiz de Fora e deixou quatro mortos estava irregular desde julho",
@@ -7475,6 +7457,25 @@
    "Sete Lagoas",
    "Saúde",
    "Hospital Regional"
+  ]
+ },
+ {
+  "id": "231958_17",
+  "data": "2026-12-10T23:20:08-03:00",
+  "titulo": "Sada Cruzeiro vence o Goiás em Contagem, garante vaga na Copa Brasil e embarca para o Mundial de Clubes",
+  "linha_fina": "Time mineiro fez 3 a 0 na Superliga e viaja nesta sexta (11) para a Polônia; estreia no Mundial é contra o Perugia",
+  "categoria": "cruzeiro",
+  "texto": "<p>O Sada Cruzeiro venceu o Goiás Vôlei por 3 sets a 0 nesta quinta-feira (10), no ginásio do Riacho, em Contagem, na Grande BH, e chegou à oitava vitória em 11 jogos na Superliga masculina de vôlei. As parciais foram de 25/16, 25/21 e 25/21.</p>\n<p>O oposto Oppenkoski foi o destaque da partida, com 17 pontos. Do lado goiano, André Saliba marcou 11. O Goiás tem apenas uma vitória em nove rodadas da competição.</p>\n<p>Com o resultado, o time comandado por Filipe Ferraz encerrou antecipadamente sua participação no primeiro turno da Superliga, por causa da viagem para o Mundial, e garantiu uma das oito vagas para a Copa Brasil de 2027. A equipe é a vice-líder da competição.</p>\n<p>O Sada Cruzeiro embarca na tarde desta sexta-feira (11) para a Polônia, sede do Campeonato Mundial de Clubes masculino, que começa no dia 15. O time mineiro é um dos representantes do Brasil no torneio.</p>\n<p>A estreia será contra o Umbria Volley Perugia, da Itália, atual bicampeão europeu. O Grupo B tem ainda o Jakarta Bhayangkara Presisi, da Indonésia, e o Al-Ahly, do Egito.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/231958_17.jpg",
+  "credito_foto": "Agência i7/Sada Cruzeiro/Divulgação",
+  "fonte": "GZH",
+  "resumos": "",
+  "tags": [
+   "Cruzeiro",
+   "Sada Cruzeiro",
+   "Vôlei",
+   "Superliga",
+   "Contagem"
   ]
  }
 ]
