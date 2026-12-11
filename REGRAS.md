@@ -12,6 +12,7 @@
 - Rodada sem demora: pautas, artes e primeiro post nos primeiros minutos da rodada.
 
 ## 🧩 CONVITE "FAÇA SUA DENÚNCIA" SÓ NO POST DE DENÚNCIA EM IMAGEM (Israel, 15/11/2026 21h13 — substitui a regra de 16h45)
+- **VÍDEO "JÁ EDITADO" = SÓ APLICAR O PADRÃO JORNALÍSTICO (Israel, 11/12/2026)**: quando o Israel mandar um vídeo (aqui ou no robô de notícias) dizendo que já está editado, NÃO cortar, NÃO juntar, NÃO mexer na edição dele. Mas SEMPRE pôr o padrão jornalístico do Portal: moldura de Reels (robo/modelo/reels.html: faixa/logo do portal, editoria, título equilibrado, site; degradê só embaixo) + vinheta/encerramento do portal no fim (se ele deixou espaço com música, a vinheta entra por cima da música). "Edita e posta" ou "posta" = postar SEMPRE no padrão jornalístico. Nunca postar vídeo cru sem moldura.
 - **CARROSSEL — TÍTULO SÓ NA 1ª IMAGEM (Israel, 11/12/2026, vale para todo carrossel: notícias, pedidos dele e denúncias)**: a 1ª imagem leva a moldura completa com o título da matéria. Da 2ª em diante, **nunca repetir o mesmo título**. Faça um destes dois:
   1. **moldura completa SEM título** (logo, aba, editoria, degradê, tudo igual; só some o título): `robo/modelo/moldura.html?...&semtitulo=1`; ou
   2. **título NOVO, falando do que aparece naquela imagem** (ex.: 1ª "Árvore cai sobre carro no Centro"; 2ª "Bombeiros cortam os galhos para liberar a rua").
