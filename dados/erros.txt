@@ -1122,3 +1122,4 @@
 2026-12-12 12:28 121436_12: painel 'too many actions' (API Meta sem chave); publicado pelo Windsor COM collaborators=@portallpolitica
 2026-12-12 12:40 121449_11: painel bloqueado nesta sessão (too many actions); publicado pelo Windsor COM collaborators=@portallpolitica
 12/12/2026 13:22 131659_30: painel 'too many actions' (2 links); publicado pelo Windsor COM collaborators=@portallcomercio
+12/12/2026 14:17 rodada-noticias: 141212_32 painel 'too many actions' (Meta sem chave); publicado pelo Windsor COM collaborators=@portallcomercio

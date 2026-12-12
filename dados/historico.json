@@ -117206,5 +117206,19 @@
   "fonte": "Correio do Povo Penedo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "14:17",
+  "id": "141212_32",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Lula critica pedido do comércio e da indústria para adiar a escala 5x2, que começa na quarta (16)",
+  "titulo_orig": "Lula contesta pedidos de adiamento da escala 5x2",
+  "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2026-12-12/141212_32.jpg",
+  "media_id": "18081135779725463"
  }
 ]
