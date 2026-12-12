@@ -33,7 +33,7 @@ def achar_foto(o,limite=38):
   if not fn: return None
   A=hashes(fn)
   for h in posts():
-    if h.get('id')==o.get('id'): continue
+    if not h.get('id') or h.get('id')==o.get('id'): continue
     g=f"{R}/site/{h['data']}/{h['id']}.jpg"
     if not os.path.exists(g): continue
     if dist(A,hashes(g))<=limite: return h

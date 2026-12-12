@@ -1116,3 +1116,4 @@
 2026-12-12 08:15 rodada 08h: 081203_34 (moldura one) painel 'too many actions' (API Meta sem chave); publicado pelo Windsor
 2026-12-12 08:28 081208_13 (moldura one) publicado pelo Windsor (painel bloqueado: too many actions)
 2026-12-12 09:16 rodada-noticias: painel 'too many actions' em 091157_10 (moldura one) -> publicado pelo Windsor
+2026-12-12 10:16 101144_0: painel 'too many actions' e API Meta sem chave; publicado pelo Windsor (moldura one, sem collab)

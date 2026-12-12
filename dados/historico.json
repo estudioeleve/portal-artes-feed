@@ -116693,5 +116693,19 @@
   "fonte": "BH 24 Horas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "10:16",
+  "id": "101144_0",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Homem é atingido por raio ao se abrigar da chuva debaixo de árvore no Barreiro, em BH",
+  "titulo_orig": "Homem é atingido por raio ao se abrigar debaixo de árvore em BH | G1",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/homem-e-atingido-por-raio-ao-se-abrigar-da-chuva-debaixo-de-arvore-em-bh-video.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-12/101144_0.jpg",
+  "media_id": "18134114401844199"
  }
 ]
