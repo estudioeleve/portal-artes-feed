@@ -116252,5 +116252,47 @@
   "fonte": "O TEMPO Betim",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "07:18",
+  "id": "071800_92",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "ESPORTE",
+  "titulo": "Minas vence o Ferro de virada nos segundos finais, em Buenos Aires, e conquista a primeira vitória na Champions das Américas",
+  "titulo_orig": "Minas vence Ferro de virada na Champions League das Américas | Ge",
+  "link": "https://ge.globo.com/basquete/noticia/2026/12/12/minas-vence-ferro-de-virada-nos-segundos-finais-e-conquista-primeira-vitoria-na-champions-das-americas.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "07:18",
+  "id": "071804_72",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "ESPORTE",
+  "titulo": "Celtics vencem os Spurs de Wembanyama e conquistam a Copa da NBA pela primeira vez",
+  "titulo_orig": "Celtics vencem Spurs e conquistam a Copa da NBA pela primeira vez | Ge",
+  "link": "https://ge.globo.com/basquete/nba/noticia/2026/12/12/celtics-vencem-spurs-e-conquistam-a-copa-da-nba-pela-primeira-vez.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "07:18",
+  "id": "071815_75",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "VIRALIZOU",
+  "titulo": "Lutador entra vestido de Papai Noel no BKFC, nocauteia o rival em 44 segundos e joga presentes para a plateia",
+  "titulo_orig": "BKFC 97: Papai Noel nocauteia adversário em 44 segundos | Ge",
+  "link": "https://ge.globo.com/combate/noticia/2026/12/12/bkfc-97-papai-noel-nocauteia-adversario-em-44-segundos.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
