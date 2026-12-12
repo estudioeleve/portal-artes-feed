@@ -1114,3 +1114,4 @@
 2026-12-12 06:51 061211_7 (moldura one) publicado pelo Windsor (painel bloqueado: too many actions)
 2026-12-12 07:19 rodada noticias: 071458_7 painel 'too many actions' (API Meta sem chave); publicado pelo Windsor COM collaborators=@portallpolitica
 2026-12-12 08:15 rodada 08h: 081203_34 (moldura one) painel 'too many actions' (API Meta sem chave); publicado pelo Windsor
+2026-12-12 08:28 081208_13 (moldura one) publicado pelo Windsor (painel bloqueado: too many actions)
