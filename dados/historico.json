@@ -115706,5 +115706,19 @@
   "fonte": "Terra",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "21:25",
+  "id": "212000_israel",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "URGENTE",
+  "titulo": "Homem é baleado várias vezes na Praça do Duquesa 2, em Santa Luzia, e bate o carro na mureta",
+  "titulo_orig": "",
+  "link": "https://www.portalonenews.com.br",
+  "fonte": "Portal ONE News",
+  "arte": "videos/2026-12-11/2120_baleado_duquesa2.mp4",
+  "media_id": "18403068034163659"
  }
 ]
