@@ -1,24 +1,5 @@
 [
  {
-  "id": "082253_ores",
-  "data": "2026-12-10T08:24:18-03:00",
-  "titulo": "Lotofácil 3850: apostas de 17 cidades de Minas fazem 14 acertos; BH e Ribeirão das Neves estão na lista",
-  "linha_fina": "Cada aposta simples com 14 números levou R$ 2.170,98; bolão de Betim chegou a R$ 8.683,84. Prêmio principal ficou em Guarulhos (SP).",
-  "categoria": "minas-gerais",
-  "texto": "<p>O concurso 3850 da Lotofácil, sorteado na quarta-feira (9), premiou apostas de 17 cidades de Minas Gerais na faixa de 14 acertos. Belo Horizonte lidera a lista, com cinco apostas premiadas, seguida por Betim e Uberlândia, com três cada. Na Grande BH, também aparecem Nova Lima e Ribeirão das Neves.</p>\n<p>Cada aposta simples com 14 acertos recebeu R$ 2.170,98. Nos bolões, os valores variaram conforme o número de cotas e chegaram a R$ 8.683,84 em Betim. No país, 314 apostas fizeram 14 pontos, e uma aposta de Guarulhos (SP) acertou as 15 dezenas e levou R$ 6.340.210,23.</p>\n<p>As cidades mineiras premiadas foram: Araxá, Barbacena, Belo Horizonte (5), Betim (3), Governador Valadares, Jequeri, Juiz de Fora, Ladainha, Montes Claros, Morada Nova de Minas, Nova Lima, Ribeirão das Neves, São Gotardo, São Sebastião do Paraíso, Três Marias, Uberaba e Uberlândia (3).</p>\n<p>As dezenas sorteadas foram 01, 04, 05, 07, 08, 09, 12, 13, 14, 15, 16, 17, 19, 20 e 24.</p>\n<p>O próximo concurso, o 3851, será sorteado nesta quinta-feira (10), a partir das 21h, com prêmio estimado em R$ 2 milhões. A aposta simples, com 15 números, custa R$ 3,50. As loterias da Caixa são destinadas a maiores de 18 anos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/082253_ores.jpg",
-  "credito_foto": "Foto: Reprodução (via O Tempo)",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Lotofácil",
-   "Loterias",
-   "Minas Gerais",
-   "Belo Horizonte",
-   "Ribeirão das Neves"
-  ]
- },
- {
   "id": "091716_0",
   "data": "2026-12-10T09:26:26-03:00",
   "titulo": "Operação do MPMG e da PM mira grupo do tráfico no Aglomerado da Serra, em BH, com 69 investigados",
@@ -7489,6 +7470,25 @@
    "Verão",
    "Segurança",
    "Eduardo Cavaliere"
+  ]
+ },
+ {
+  "id": "132314_77",
+  "data": "2026-12-12T13:23:27-03:00",
+  "titulo": "São Paulo recebe a primeira Virada Indígena neste fim de semana, com shows, oficinas e moda de graça",
+  "linha_fina": "Evento no Tendal da Lapa vai das 10h às 22h no sábado e no domingo e espera reunir até 3 mil pessoas.",
+  "categoria": "brasil",
+  "texto": "<p>A capital paulista recebe neste fim de semana a primeira edição da Virada Indígena. O evento acontece no Tendal da Lapa, das 10h às 22h, no sábado (12) e no domingo (13), com entrada gratuita e aberta ao público.</p>\n<p>A programação reúne artes, saberes e formas de expressão dos povos originários para celebrar a diversidade das culturas indígenas. Estão previstas apresentações musicais, oficinas, sessões de cinema, exposição de arte, venda de artesanato, desfile de moda indígena, gastronomia e danças.</p>\n<p>Entre as atrações musicais estão Katu Mirim, Brô MC's, Surara dos Tapajós, Tainara Takuá, Owerá, Wescritor e Maryta de Humahuaca. O espaço dedicado à literatura e à oralidade indígena terá a presença da escritora e cineasta Gleycielli Nonato Guató, autora do livro \"Corixo dos Bichos\".</p>\n<p>A Virada também abre espaço para debates sobre bioeconomia, saúde ancestral, direitos, justiça climática e a trajetória de luta dos povos indígenas no país.</p>\n<p>A iniciativa foi construída com a participação do Conselho Indígena Vozes Originárias. A curadoria desta primeira edição é de Ivone Pankararu e Blanca Aymara, integrantes do conselho. A coordenação geral é de Ana Tupinambá, e a direção-geral, de Fernanda Manzoli.</p>\n<p>Os organizadores esperam reunir até 3 mil pessoas nos dois dias de evento. A programação completa, com os horários de cada atração, é divulgada nas redes sociais da Virada Indígena.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/132314_77.jpg",
+  "credito_foto": "Festival Brasil É Terra Indígena/Agência Brasil",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "São Paulo",
+   "Virada Indígena",
+   "Povos Indígenas",
+   "Cultura",
+   "Música"
   ]
  }
 ]
