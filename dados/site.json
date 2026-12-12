@@ -1,23 +1,5 @@
 [
  {
-  "id": "181413_22",
-  "data": "2026-12-09T18:16:59-03:00",
-  "titulo": "Presidente da Colômbia diz que helicóptero foi alvo de atentado com drone; uma mulher morreu",
-  "linha_fina": "Abelardo de la Espriella afirma que era o alvo do ataque em Pasto e liga o caso ao narcotráfico.",
-  "categoria": "mundo",
-  "texto": "<p>O presidente da Colômbia, Abelardo de la Espriella, afirmou nesta quarta-feira (9) que o helicóptero usado por ele foi alvo de um atentado em Pasto, no sudoeste do país. Segundo comunicado publicado pelo próprio presidente nas redes sociais, uma mulher morreu e um homem está em estado crítico.</p>\n<p>De acordo com De la Espriella, os responsáveis lançaram um drone, que não atingiu a aeronave e caiu a algumas quadras do heliporto. O presidente disse que as primeiras investigações indicam que ele seria o alvo e que o ataque também teria mirado a equipe de segurança e as aeronaves usadas na visita oficial à cidade. Ele não informou se estava a bordo no momento do ataque nem deu mais detalhes.</p>\n<p>O presidente afirmou ter ordenado às forças de segurança que identifiquem, capturem e levem à Justiça os autores, e sugeriu ligação do caso com o narcotráfico. \"Aos narcoterroristas, reitero: vocês não vão me intimidar\", escreveu. Ele também garantiu que as operações militares e policiais vão continuar.</p>\n<p>O atentado ocorre em meio a uma ofensiva do governo contra grupos armados. Segundo a agência Reuters, citada pelo g1, ao menos dez suspeitos de integrar o Clã do Golfo foram mortos em um bombardeio das Forças Armadas no departamento de Antioquia.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/181413_22.jpg",
-  "credito_foto": "Charlie Cordero/Reuters",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Colômbia",
-   "Abelardo de la Espriella",
-   "Atentado",
-   "Mundo"
-  ]
- },
- {
   "id": "181418_63",
   "data": "2026-12-09T18:17:00-03:00",
   "titulo": "Falha em sistema de reservas cancela mais de 100 voos no Japão e afeta 14 mil passageiros",
@@ -7491,6 +7473,24 @@
    "Minas Gerais",
    "Energia",
    "Política"
+  ]
+ },
+ {
+  "id": "222948_122",
+  "data": "2026-12-11T22:30:05-03:00",
+  "titulo": "Homem avança com motosserra contra manifestantes que protestavam contra Milei em Mar del Plata",
+  "linha_fina": "Médico de 50 anos feriu uma mulher no braço e o chefe da polícia local na mão; ele foi detido, acusado e depois liberado.",
+  "categoria": "mundo",
+  "texto": "<p>Um homem de 50 anos avançou com uma motosserra contra manifestantes que protestavam contra a visita do presidente da Argentina, Javier Milei, a Mar del Plata, nesta sexta-feira (11). As cenas foram exibidas ao vivo pela TV argentina C5N e circularam nas redes sociais.</p>\n<p>Segundo a imprensa argentina, o homem não chegou a ligar a motosserra, mas usou o equipamento para agredir os participantes do protesto. Uma mulher sofreu um corte no braço, e o chefe da Polícia de Mar del Plata teve um pequeno ferimento na mão ao tentar contê-lo.</p>\n<p>O protesto reunia moradores da cidade, integrantes de organizações sociais e movimentos comunitários, partidos de esquerda e sindicatos. Milei estava em Mar del Plata para inaugurar um centro de formação profissional.</p>\n<p>De acordo com o jornal Clarín, o agressor é um médico apontado como militante libertário, corrente política do presidente. A motosserra é um dos símbolos da campanha de Milei, que prometia \"cortar\" gastos do Estado.</p>\n<p>O homem foi levado para uma delegacia, acusado de incitar a violência em via pública e de portar armas não regulamentadas. A motosserra foi apreendida, mas ele foi liberado em seguida, segundo a imprensa local. Até a publicação desta matéria, o governo argentino não havia comentado o caso.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-11/222948_122.jpg",
+  "credito_foto": "Reprodução/C5N",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "Argentina",
+   "Javier Milei",
+   "Mar del Plata",
+   "Mundo"
   ]
  }
 ]

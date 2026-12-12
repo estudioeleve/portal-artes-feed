@@ -115860,5 +115860,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-11/221345_19.jpg",
   "media_id": "18039024356889911"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "22:30",
+  "id": "222948_122",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Homem avança com motosserra contra manifestantes que protestavam contra Milei em Mar del Plata",
+  "titulo_orig": "Homem ameaça manifestantes contrários a Milei com motosserra | G1",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/11/homem-e-detido-apos-ameacar-manifestantes-contrarios-a-milei-com-motosserra.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
