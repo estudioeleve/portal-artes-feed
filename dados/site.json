@@ -1,42 +1,5 @@
 [
  {
-  "id": "092408_50",
-  "data": "2026-12-10T09:26:27-03:00",
-  "titulo": "Chuvas deixam famílias desalojadas e casas interditadas em cidades de São Paulo; nova frente fria chega nesta quinta",
-  "linha_fina": "Itapetininga, Lorena, Ribeirão Pires e Jacareí tiveram estragos; em Taubaté, mulher e criança foram resgatadas de carro ilhado.",
-  "categoria": "brasil",
-  "texto": "<p>As chuvas que atingiram o estado de São Paulo na quarta-feira (9) provocaram alagamentos e a interdição de casas em pelo menos quatro municípios, segundo a Defesa Civil Estadual. Em Itapetininga, na região metropolitana de Sorocaba, cinco casas foram inundadas e seis pessoas tiveram de ir para a casa de parentes.</p>\n<p>Em Lorena, no Vale do Paraíba, uma família também precisou deixar a residência. Em Ribeirão Pires, na Grande São Paulo, duas casas foram interditadas de forma preventiva por causa de um deslizamento de terra no bairro Ouro Fino; ninguém se feriu. Em Jacareí, 12 imóveis foram atingidos pela água, mas não houve desalojados. Em Taubaté, uma mulher e uma criança foram resgatadas pelo Corpo de Bombeiros depois de ficarem ilhadas dentro de um carro numa rua alagada.</p>\n<p>Na capital paulista, a força da água arrastou veículos, que ficaram empilhados, e causou estragos em ruas do Campo Limpo, na zona sul, sem registro de desalojados. Houve ainda deslizamento na rodovia SP-342 e danos a uma ponte em Águas da Prata, transbordamento de córrego em Monte Mor e queda de árvores e muros em Serra Negra.</p>\n<p>Os maiores acumulados em 12 horas, segundo o boletim das 6h40 desta quinta (10), foram de 99 milímetros na estação de Valparaíso/Bento de Abreu, na região de Araçatuba, 72 mm em Canas e 69 mm em Sertãozinho. A previsão é de avanço de uma nova frente fria, com pancadas intermitentes e rajadas de vento fortes ao longo do dia, principalmente na faixa leste do estado.</p>\n<p>Na quarta, o governo paulista decretou situação de emergência por 180 dias em dez cidades da região de Campinas atingidas pelas chuvas de domingo e segunda (6 e 7), entre elas Americana, Piracicaba, Santa Bárbara d'Oeste e Sumaré, e anunciou R$ 100 milhões em linhas de crédito pelo Desenvolve SP e pelo Banco do Povo.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/092408_50.jpg",
-  "credito_foto": "Foto: Defesa Civil SP/Divulgação (via Agência Brasil)",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "São Paulo",
-   "Chuva",
-   "Defesa Civil",
-   "Brasil"
-  ]
- },
- {
-  "id": "092412_49",
-  "data": "2026-12-10T09:26:28-03:00",
-  "titulo": "Alerj aprova política contra furto de cabos e obriga ferros-velhos a comprovar origem do material",
-  "linha_fina": "Comerciantes de sucata terão de informar procedência e emitir nota; Light diz ter prejuízo de mais de R$ 12 milhões com furtos em 2026.",
-  "categoria": "politica",
-  "texto": "<p>A Assembleia Legislativa do Rio de Janeiro (Alerj) aprovou na quarta-feira (9) o projeto de lei que cria a Política Estadual de Prevenção e Combate aos Crimes de Furto, Roubo e Receptação de Cabos e Fios Metálicos. A proposta mira principalmente ferros-velhos e estabelecimentos que compram e vendem sucata.</p>\n<p>Pelo texto, os comerciantes serão obrigados a informar a procedência dos materiais que compram ou vendem, registrar com precisão cada transação e emitir nota fiscal de compra e de venda. As empresas também terão de se credenciar nos órgãos estaduais e municipais competentes.</p>\n<p>As regras valem para pessoas físicas e jurídicas que comprem, vendam, armazenem, beneficiem, reciclem ou transportem materiais metálicos de uso residencial, comercial, industrial ou de concessionárias de serviços públicos, mesmo quando recebidos de graça. Cabos de fibra óptica e fios de cobre usados na transmissão de energia também entram na norma.</p>\n<p>Autor do projeto, o deputado estadual Rodrigo Amorim (PL) afirmou que o material furtado é trocado por drogas e revendido em ferros-velhos. \"É uma vergonha o que acontece no Rio em relação a esse crime, que é fácil de ser combatido\", declarou, defendendo penas mais duras e uma política permanente de combate.</p>\n<p>Segundo a concessionária Light, o prejuízo com furtos de cabos no estado em 2026 já passa de R$ 12 milhões. De janeiro a outubro, a empresa registrou 905 furtos e cerca de 94 quilômetros de fios levados.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/092412_49.jpg",
-  "credito_foto": "Foto: Bru-nO/Pixabay (via Agência Brasil)",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "Rio de Janeiro",
-   "Alerj",
-   "Furto de cabos",
-   "Segurança",
-   "Política"
-  ]
- },
- {
   "id": "092738_e-bh",
   "data": "2026-12-10T09:31:04-03:00",
   "titulo": "Metrô com Linha 2 até 2028 e 850 ônibus novos: Estado faz balanço da mobilidade na Grande BH",
@@ -7489,6 +7452,45 @@
    "MPMG",
    "Minas Gerais",
    "Justiça"
+  ]
+ },
+ {
+  "id": "151146_30",
+  "data": "2026-12-12T15:14:19-03:00",
+  "titulo": "Ônibus do Move pega fogo na Praça da Estação e motorista tira 15 passageiros a tempo",
+  "linha_fina": "Articulado da linha 505 (Morro Alto/Hospitais) pegou fogo na Avenida dos Andradas; ninguém ficou ferido",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Um ônibus articulado do Move pegou fogo e ficou completamente destruído na tarde deste sábado (12), na Avenida dos Andradas, na região da Praça da Estação, no Centro de Belo Horizonte. Ninguém ficou ferido.</p>\n<p>O coletivo fazia a linha 505 (Morro Alto/Hospitais) e levava 15 passageiros. Segundo o motorista, que preferiu não se identificar, o veículo tinha deixado a área hospitalar e voltava para o bairro Morro Alto quando, já perto da Praça da Estação, ele ouviu um barulho no motor e viu fumaça saindo da parte de trás.</p>\n<p>O condutor parou o ônibus e tirou todos os passageiros antes que as chamas se espalhassem. Depois, ainda tentou combater o fogo sozinho, mas não conseguiu conter o incêndio, que tomou o veículo inteiro.</p>\n<p>A fumaça escura se espalhou pela Praça da Estação e pôde ser vista de outros bairros da capital, como o Luxemburgo, na região Centro-Sul. O trecho da Avenida dos Andradas foi interditado para o trabalho do Corpo de Bombeiros, que apagou as chamas.</p>\n<p>A causa do incêndio ainda vai ser apurada. Imagens que circulam nas redes sociais mostram o articulado reduzido à estrutura, com os vidros quebrados e o interior carbonizado.</p>\n<p>Esse é mais um ônibus destruído na Grande BH nas últimas semanas: segundo levantamento da imprensa da capital, é o sétimo caso desde novembro. Quem passar pela região deve ficar atento a possíveis desvios até a liberação completa da via.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/151146_30.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Move",
+   "Praça da Estação",
+   "Avenida dos Andradas",
+   "Corpo de Bombeiros",
+   "Transporte"
+  ]
+ },
+ {
+  "id": "151215_19",
+  "data": "2026-12-12T15:14:19-03:00",
+  "titulo": "Bombeiros resgatam lobo-guará ferido à beira de rodovia no Sul de Minas",
+  "linha_fina": "Animal, espécie ameaçada, tinha vários ferimentos e dificuldade para andar entre Cristina e Minduri",
+  "categoria": "minas-gerais",
+  "texto": "<p>O Corpo de Bombeiros resgatou na manhã deste sábado (12) um lobo-guará ferido às margens de uma rodovia entre os municípios de Cristina e Minduri, no Sul de Minas. O chamado foi atendido pelo Pelotão de São Lourenço por volta das 8h.</p>\n<p>Uma mulher avisou os militares depois de ver o animal em situação de risco à beira da pista. No local, a equipe encontrou o lobo-guará com vários ferimentos pelo corpo e dificuldade para se locomover.</p>\n<p>Para não agravar as lesões, os bombeiros usaram técnicas e equipamentos próprios para o manejo de animais silvestres na captura. O lobo foi colocado numa caixa de transporte e levado ao Sítio Estrela, onde passou a ser avaliado por uma equipe veterinária.</p>\n<p>A origem dos ferimentos não foi identificada durante o atendimento, e ainda não há previsão de quando o animal poderá ser devolvido à natureza.</p>\n<p>O lobo-guará é o maior canídeo silvestre da América do Sul e é considerado vulnerável à extinção. Atropelamentos em rodovias estão entre as principais ameaças à espécie, comum no Cerrado e em áreas de Minas Gerais.</p>\n<p>Ao avistar um animal silvestre ferido, a orientação é não tentar pegá-lo e acionar o Corpo de Bombeiros pelo telefone 193 ou a Polícia Militar de Meio Ambiente.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/151215_19.jpg",
+  "credito_foto": "Divulgação/CBMMG",
+  "fonte": "A Gazeta RM",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "Lobo-guará",
+   "Corpo de Bombeiros",
+   "Sul de Minas",
+   "Meio Ambiente"
   ]
  }
 ]
