@@ -117228,5 +117228,19 @@
   "tipo": "reels",
   "portal": "luziense",
   "obs": "não repetir; só fato novo (depoimento, indiciamento, estado da vítima)"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "15:15",
+  "id": "151146_30",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Ônibus do Move pega fogo na Praça da Estação e motorista tira 15 passageiros a tempo",
+  "titulo_orig": "Vídeo mostra ônibus do Move completamente destruído após incêndio na Praça da Estação, em BH; veja",
+  "link": "https://www.otempo.com.br/cidades/2026/12/12/video-mostra-onibus-do-move-completamente-destruido-apos-incendio-na-praca-da-estacao-em-bh-veja",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-12/151146_30.jpg",
+  "media_id": "17920568097551469"
  }
 ]

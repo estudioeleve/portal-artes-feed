@@ -1123,3 +1123,4 @@
 2026-12-12 12:40 121449_11: painel bloqueado nesta sessão (too many actions); publicado pelo Windsor COM collaborators=@portallpolitica
 12/12/2026 13:22 131659_30: painel 'too many actions' (2 links); publicado pelo Windsor COM collaborators=@portallcomercio
 12/12/2026 14:17 rodada-noticias: 141212_32 painel 'too many actions' (Meta sem chave); publicado pelo Windsor COM collaborators=@portallcomercio
+12/12/2026 15:15 rodada-noticias: painel deu 'too many actions' e API Meta sem chave; 151146_30 (moldura one) saiu pelo Windsor
