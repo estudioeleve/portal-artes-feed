@@ -1105,3 +1105,4 @@
 11/12/2026 21:16 rodada 21h: painel 'too many actions' (API Meta sem chave); 211142_6 (moldura one) publicado pelo Windsor
 11/12/2026 21:25 212000_israel (Reels Luziense, baleado no Duquesa 2) saiu pelo Windsor SEM COLLAB @portaluziense (painel: too many actions; create_video_post não aceita collaborators)
 11/12/2026 22:17 rodada 22h: painel 'too many actions' (API Meta sem chave); 221216_141 (moldura one) publicado pelo Windsor
+11/12/2026 22:29 rodada 22h: 221345_19 (moldura one) publicado pelo Windsor (painel bloqueado: too many actions)
