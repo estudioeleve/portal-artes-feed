@@ -1108,3 +1108,4 @@
 11/12/2026 22:29 rodada 22h: 221345_19 (moldura one) publicado pelo Windsor (painel bloqueado: too many actions)
 2026-12-11 23:17 rodada noticias: painel 'too many actions' (231201_195 e seguintes); publicado pelo Windsor (moldura one, sem collab).
 2026-12-11 23:30 231205_216: painel bloqueado (too many actions); Windsor COM collaborators=@portallcomercio.
+2026-12-12 06:18 rodada 06h: painel 'too many actions' (API Meta sem chave); 061303_86 (moldura one) publicado pelo Windsor
