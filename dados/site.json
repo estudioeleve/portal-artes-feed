@@ -1,23 +1,5 @@
 [
  {
-  "id": "151208_199",
-  "data": "2026-12-10T15:16:27-03:00",
-  "titulo": "Vespasiano em alerta: temporal com raios e granizo pode atingir a cidade até as 9h de sexta (11)",
-  "linha_fina": "Alerta vale da tarde desta quinta (10) até as 9h de sexta (11), com rajadas de vento e possibilidade de granizo.",
-  "categoria": "vespasiano",
-  "texto": "<p>A Defesa Civil de Vespasiano, na Região Metropolitana de Belo Horizonte, emitiu alerta para chuvas intensas entre a tarde e a noite desta quinta-feira (10). Segundo o aviso, o tempo instável deve continuar até as 9h desta sexta-feira (11).</p><p>Além da chuva forte, a previsão inclui raios, trovoadas, rajadas de vento de moderadas a fortes e possibilidade de queda de granizo em pontos da cidade. O alerta foi elaborado com base em dados do Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden) e da Coordenadoria Estadual de Defesa Civil (Cedec).</p><p>A Prefeitura orienta a população a evitar áreas sujeitas a alagamento e a não atravessar ruas tomadas pela água, seja a pé ou de carro. Também é importante manter distância de árvores, postes e estruturas metálicas durante a tempestade e não procurar abrigo debaixo de árvores, por causa do risco de queda de galhos e de descargas elétricas.</p><p>Outras recomendações comuns em períodos de temporal são desligar aparelhos elétricos da tomada, recolher objetos soltos em quintais e varandas e acompanhar os avisos oficiais. Moradores de áreas de risco devem ficar atentos a rachaduras, estalos em paredes e mudança na cor da água de córregos.</p><p>Em caso de emergência, os telefones são 199 (Defesa Civil), 3622-9970 (Defesa Social), 192 (Samu) e 193 (Corpo de Bombeiros). O Portal ONE News segue acompanhando a situação em Vespasiano, Santa Luzia e demais cidades do Vetor Norte.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/151208_199.jpg",
-  "credito_foto": "Imagem ilustrativa/Por Dentro de Tudo",
-  "fonte": "Prefeitura de Vespasiano",
-  "resumos": "",
-  "tags": [
-   "Vespasiano",
-   "Defesa Civil",
-   "Chuva",
-   "Grande BH"
-  ]
- },
- {
   "id": "151200_65",
   "data": "2026-12-10T15:16:28-03:00",
   "titulo": "Dupla em moto invade salão de beleza no Savassi, em Ribeirão das Neves, e mata cliente com 18 tiros",
@@ -7477,6 +7459,25 @@
    "SUS",
    "Saúde",
    "Santa Casa"
+  ]
+ },
+ {
+  "id": "200000_israel",
+  "data": "2026-12-12T19:59:35-03:00",
+  "titulo": "Baleado no Duquesa 2 está consciente; suspeito preso é solto após testemunha voltar atrás",
+  "linha_fina": "O homem detido neste sábado foi solto depois que a testemunha voltou atrás no reconhecimento.",
+  "categoria": "santa-luzia",
+  "texto": "Gian Lucca, baleado na noite de sexta-feira (11) no bairro Duquesa 2, em Santa Luzia, passou por cirurgia no Hospital João XXIII, em Belo Horizonte, e já respira sem a ajuda de aparelhos.\n\nA informação sobre o estado de saúde de Gian Lucca foi passada ao Portal ONE News por uma pessoa de dentro do Hospital João XXIII que teve acesso a ele. Segundo essa fonte, ele passou por um procedimento cirúrgico, foi extubado, está consciente e não corre risco de vida.\n\nO hospital ainda não confirmou oficialmente essa informação.\n\nO suspeito preso neste sábado (12) foi liberado logo em seguida. No começo, a testemunha que estava no carro com Gian Lucca reconheceu o homem para os policiais. Depois, voltou atrás, disse que não era ele e retirou o depoimento.\n\nO Portal ONE News continua acompanhando o caso e trará novas informações em breve.",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/200000_israel.jpg",
+  "credito_foto": "",
+  "fonte": "Informações de bastidor do Hospital João XXIII e apuração do Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Duquesa 2",
+   "Santa Luzia",
+   "Hospital João XXIII",
+   "Gian Lucca",
+   "segurança"
   ]
  }
 ]
