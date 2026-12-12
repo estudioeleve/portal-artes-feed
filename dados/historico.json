@@ -115734,5 +115734,19 @@
   "fonte": "Israel",
   "arte": "dados/reels/massa-de-ouro-inauguracao-2026-12-11.mp4",
   "media_id": "18141024502659338"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "22:17",
+  "id": "221216_141",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "SABARÁ",
+  "titulo": "Rodovia entre Sabará e Caeté terá obras de emergência e caminhão pesado deve usar a BR-381",
+  "titulo_orig": "Rodovia 262, que liga Sabará a Caeté, passará por reparos emergenciais; BR-381 vira alternativa",
+  "link": "https://www.otempo.com.br/cidades/2026/12/11/rodovia-262-que-liga-sabara-a-caete-passara-por-reparos-emergenciais-br-381-vira-alternativa",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-11/221216_141.jpg",
+  "media_id": "18035422289914646"
  }
 ]
