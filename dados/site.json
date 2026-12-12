@@ -1,24 +1,5 @@
 [
  {
-  "id": "151306_474",
-  "data": "2026-12-10T15:16:14-03:00",
-  "titulo": "Incêndio destrói ônibus estacionado no São Judas, em Ribeirão das Neves, e deixa 140 famílias sem luz",
-  "linha_fina": "Chamas atingiram o telhado de uma casa vizinha; polícia fala em possível pane elétrica, que depende de perícia.",
-  "categoria": "ribeirao-das-neves",
-  "texto": "<p>Um ônibus estacionado foi destruído por um incêndio no bairro São Judas, em Ribeirão das Neves, na Região Metropolitana de Belo Horizonte. As chamas chegaram a atingir uma casa próxima e a fiação elétrica da rua.</p><p>Mais de 3 mil litros de água foram usados para controlar o fogo. Por segurança, a energia foi desligada durante o combate às chamas, e cerca de 140 famílias da região ficaram sem luz.</p><p>Segundo a polícia, o incêndio pode ter sido causado por uma pane elétrica no veículo, mas a causa só será confirmada pela perícia. O motorista do ônibus foi identificado e, segundo as informações apuradas, não mora na casa atingida.</p><p>A Defesa Civil avaliou a residência e constatou que os danos ficaram restritos ao telhado. Ninguém ficou ferido. Moradores contaram que levaram um grande susto com o tamanho das chamas. \"Eu morri de medo porque eu nunca vi isso\", disse dona Odete, vizinha do local.</p><p>A empresa responsável pelo ônibus ainda não havia se pronunciado até a publicação da reportagem original. Em caso de incêndio em veículos, a orientação é manter distância, não tentar apagar o fogo sozinho e acionar o Corpo de Bombeiros pelo telefone 193.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/151306_474.jpg",
-  "credito_foto": "Reprodução/Record TV Minas",
-  "fonte": "R7",
-  "resumos": "",
-  "tags": [
-   "Ribeirão das Neves",
-   "Incêndio",
-   "Corpo de Bombeiros",
-   "Cemig",
-   "Grande BH"
-  ]
- },
- {
   "id": "151208_199",
   "data": "2026-12-10T15:16:27-03:00",
   "titulo": "Vespasiano em alerta: temporal com raios e granizo pode atingir a cidade até as 9h de sexta (11)",
@@ -7478,6 +7459,24 @@
    "Mercado Central",
    "Belotur",
    "Copa do Mundo"
+  ]
+ },
+ {
+  "id": "191600_126",
+  "data": "2026-12-12T19:16:09-03:00",
+  "titulo": "Betim entrega 548 óculos de grau gratuitos a pacientes do SUS atendidos em mutirão nesta segunda (14)",
+  "linha_fina": "Retirada será das 9h às 16h no Centro Administrativo, no bairro Brasileia, para quem passou pela Carreta da Saúde da Santa Casa",
+  "categoria": "betim",
+  "texto": "<p>Usuários do SUS em Betim que passaram pelo mutirão oftalmológico da Carreta da Saúde da Santa Casa e receberam receita de lentes corretivas vão ganhar óculos de grau de graça. Ao todo, 548 óculos serão entregues nesta segunda-feira (14).</p><p>A retirada será das 9h às 16h, no auditório Ady Rosa de Freitas, dentro do Centro Administrativo de Betim, na Rua Pará de Minas, 640, no bairro Brasileia.</p><p>O mutirão da Santa Casa aconteceu entre 23 e 26 de novembro. Nesses quatro dias, as unidades móveis ofereceram cerca de 960 consultas com oftalmologista e 360 exames de ultrassonografia de articulações, vias urinárias, região pélvica e abdome total.</p><p>A ação levou atendimento especializado à população e ajudou a reduzir as filas de espera da rede pública da cidade, onde consultas com especialistas costumam demorar meses.</p><p>Quem foi atendido na carreta e recebeu a prescrição deve comparecer no dia e horário informados para buscar os óculos.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/191600_126.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Betim",
+   "SUS",
+   "Saúde",
+   "Santa Casa"
   ]
  }
 ]
