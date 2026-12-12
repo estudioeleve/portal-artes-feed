@@ -117732,5 +117732,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-12/181328_21.jpg",
   "media_id": "18135570835837112"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "18:17",
+  "id": "181645_33",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Morre Jairo Diniz, dono do restaurante Porteira Velha, tradicional comerciante de Betim",
+  "titulo_orig": "Morre Jairo Diniz, tradicional comerciante de Betim, proprietário do Porteira Velha",
+  "link": "https://portalagita.com.br/morre-jairo-diniz-tradicional-comerciante-de-betim-proprietario-do-porteira-velha/",
+  "fonte": "Portal Agita",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "18:17",
+  "id": "181654_110",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "REGIÃO METROPOLITANA",
+  "titulo": "Vacimóvel leva vacinação a comunidades rurais de Baldim de 14 a 16 de dezembro; veja o roteiro",
+  "titulo_orig": "Vacimóvel leva vacinação a comunidades de Baldim entre os dias 14 e 16 de dezembro",
+  "link": "https://pordentrodetudo.com.br/vacimovel-leva-vacinacao-a-comunidades-de-baldim-entre-os-dias-14-e-16-de-dezembro/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

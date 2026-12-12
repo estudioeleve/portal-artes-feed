@@ -1,42 +1,5 @@
 [
  {
-  "id": "131719_19",
-  "data": "2026-12-10T13:26:51-03:00",
-  "titulo": "Prefeitura de Pedro Leopoldo faz operação tapa-buracos na Rua Coronel Cândido Viana",
-  "linha_fina": "Serviço desta quinta faz parte da rotina de manutenção das vias; motoristas e pedestres devem redobrar a atenção no trecho.",
-  "categoria": "pedro-leopoldo",
-  "texto": "<p>Equipes da Prefeitura de Pedro Leopoldo realizam nesta quinta-feira (10) a operação tapa-buracos na Rua Coronel Cândido Viana. O serviço de manutenção busca melhorar as condições de tráfego e a segurança de motoristas e pedestres que passam pela via.</p><p>Segundo a prefeitura, os trabalhos fazem parte da rotina de manutenção urbana do município, com equipes atuando em diferentes pontos da cidade para recuperar o asfalto.</p><p>Com o período de chuvas, a demanda por reparos no pavimento costuma aumentar, já que a água acelera o surgimento de buracos. A administração municipal não informou um prazo para a conclusão do serviço na rua.</p><p>Quem passar pelo trecho durante a operação deve reduzir a velocidade e redobrar a atenção, por causa da presença de trabalhadores e máquinas na pista. Moradores podem pedir reparo em outras ruas pelos canais de atendimento da prefeitura.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/131719_19.jpg",
-  "credito_foto": "Imagem ilustrativa/Por Dentro de Tudo",
-  "fonte": "Prefeitura de Pedro Leopoldo",
-  "resumos": "",
-  "tags": [
-   "Pedro Leopoldo",
-   "Tapa-buracos",
-   "Prefeitura de Pedro Leopoldo",
-   "Trânsito"
-  ]
- },
- {
-  "id": "131725_35",
-  "data": "2026-12-10T13:26:51-03:00",
-  "titulo": "Vespasiano tem Feira de Natal neste sábado (12), das 9h às 17h, na Feira Municipal do Piquim",
-  "linha_fina": "Edição especial da Feira Vespá reúne expositores na região central e é vitrine para pequenos empreendedores da cidade.",
-  "categoria": "comercio",
-  "texto": "<p>Vespasiano recebe neste sábado (12) a Feira de Natal, edição especial da Feira Vespá. O evento acontece das 9h às 17h na Feira Municipal Geraldino Luiz da Silva, conhecida como Piquim, na região central da cidade, segundo a Prefeitura de Vespasiano.</p><p>A feira é uma opção de passeio para as famílias no clima de fim de ano e também uma oportunidade para quem quer comprar presentes e produtos de Natal sem sair da cidade.</p><p>Para os pequenos empreendedores, artesãos e produtores locais, feiras como essa são uma vitrine importante em dezembro, mês em que o comércio costuma ter o maior movimento do ano por causa do 13º salário e das festas.</p><p>Quem tem um pequeno negócio e quer participar das próximas edições da Feira Vespá pode procurar a prefeitura para saber como funciona o cadastro de expositores. Para o público, a dica é anotar o horário e o local e chegar cedo para aproveitar a programação.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/131725_35.jpg",
-  "credito_foto": "Imagem ilustrativa/Por Dentro de Tudo",
-  "fonte": "Prefeitura de Vespasiano",
-  "resumos": "",
-  "tags": [
-   "Vespasiano",
-   "Feira Vespá",
-   "Natal",
-   "Comércio",
-   "Empreendedorismo"
-  ]
- },
- {
   "id": "132120_4",
   "data": "2026-12-10T13:26:52-03:00",
   "titulo": "Milei promulga reforma do Banco Central da Argentina, que proíbe financiar o governo e foca no valor do peso",
@@ -7490,6 +7453,42 @@
    "Defesa Civil",
    "Venda Nova",
    "Granizo"
+  ]
+ },
+ {
+  "id": "181645_33",
+  "data": "2026-12-12T18:17:06-03:00",
+  "titulo": "Morre Jairo Diniz, dono do restaurante Porteira Velha, tradicional comerciante de Betim",
+  "linha_fina": "Empresário de 70 anos morreu neste sábado (12); velório será no domingo, no Jardins Cemitério Parque",
+  "categoria": "luto",
+  "texto": "<p>Morreu na manhã deste sábado (12), aos 70 anos, o empresário Jairo dos Santos Diniz, figura conhecida em Betim, na Região Metropolitana de Belo Horizonte, e proprietário do restaurante Porteira Velha.</p>\n<p>O restaurante fica às margens da BR-381, no bairro Paulo Camilo, e é um dos estabelecimentos mais tradicionais da região. Ao longo dos anos, o Porteira Velha se tornou parte da história do comércio e da gastronomia da cidade, frequentado por moradores e por quem passa pela rodovia.</p>\n<p>Jairo deixa três filhos e cinco netos. A causa da morte não foi divulgada.</p>\n<p>O velório será realizado neste domingo (13), a partir das 10h, no Jardins Cemitério Parque, no bairro Açude, em Betim. O sepultamento está marcado para as 17h.</p>\n<p>O Portal ONE News se solidariza com a família e os amigos de Jairo Diniz neste momento de dor.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/181645_33.jpg",
+  "credito_foto": "Reprodução/Portal Agita",
+  "fonte": "Portal Agita",
+  "resumos": "",
+  "tags": [
+   "Betim",
+   "Luto",
+   "Porteira Velha",
+   "Comércio"
+  ]
+ },
+ {
+  "id": "181654_110",
+  "data": "2026-12-12T18:17:06-03:00",
+  "titulo": "Vacimóvel leva vacinação a comunidades rurais de Baldim de 14 a 16 de dezembro; veja o roteiro",
+  "linha_fina": "Unidade móvel atende das 8h30 às 15h30 em Quilombo, São Vicente, Mucambo, Gentio e outras comunidades",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>A Prefeitura de Baldim, por meio da Secretaria Municipal de Saúde, divulgou o roteiro do Vacimóvel, a unidade móvel de vacinação que vai percorrer comunidades do município entre os dias 14 e 16 de dezembro. O atendimento será das 8h30 às 15h30, em todos os dias.</p>\n<p>Na segunda-feira (14), o Vacimóvel passa pelas comunidades Quilombo, São Vicente, Vargem Grande e Saco. Na terça-feira (15), é a vez de Mucambo, Barreiro, Botafogo e Bateia. Na quarta-feira (16), o atendimento será em Gentio e São Geraldo.</p>\n<p>A orientação é ir ao ponto de atendimento da própria comunidade levando a caderneta de vacinação, para que a equipe confira quais doses estão em atraso e atualize o esquema vacinal.</p>\n<p>Segundo a Prefeitura, a ação busca facilitar o acesso de moradores da zona rural que têm dificuldade para se deslocar até as unidades de saúde.</p>\n<p>Manter a vacinação em dia é especialmente importante no fim do ano, período de viagens, encontros de família e maior circulação de vírus respiratórios.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/181654_110.jpg",
+  "credito_foto": "Imagem ilustrativa/Por Dentro de Tudo",
+  "fonte": "Prefeitura de Baldim",
+  "resumos": "",
+  "tags": [
+   "Baldim",
+   "Vacinação",
+   "Saúde",
+   "Vacimóvel"
   ]
  }
 ]
