@@ -1,23 +1,5 @@
 [
  {
-  "id": "171319_67",
-  "data": "2026-12-09T17:17:34-03:00",
-  "titulo": "Mestre Corvão, de Ribeirão das Neves, é convidado de encontro internacional de capoeira nos Estados Unidos",
-  "linha_fina": "Capoeirista nevense conduziu atividade no Batizado & Formatura 2026, em Cambridge, na região de Boston.",
-  "categoria": "ribeirao-das-neves",
-  "texto": "<p>A capoeira de Ribeirão das Neves ganhou espaço fora do país neste início de dezembro. O nevense Mestre Corvão foi um dos mestres convidados do Batizado & Formatura 2026, encontro promovido pela Associação de Capoeira Mandingueiros dos Palmares (MDP) entre os dias 1º e 5 de dezembro, na região de Boston, no estado de Massachusetts, nos Estados Unidos.</p><p>As atividades foram sediadas em Cambridge e reuniram mestres, contramestres, formados e alunos em cinco dias de vivências, oficinas técnicas, rodas abertas e cerimônias de troca de cordas. O evento teve a supervisão do Grão-Mestre Chuvisco.</p><p>Pela agenda oficial, Mestre Corvão conduziu uma atividade na quarta-feira, 2 de dezembro, das 18h30 às 19h30, na King Open School, em Cambridge. Ele dividiu a programação da noite com Mestre John e com a roda coletiva dos participantes.</p><p>Também participaram do encontro nomes como Mestre Gasparzinho, Mestre Totinho, Mestra Tigresa e Mestre Gordinho. O encerramento, no sábado (5), teve batizados infantis, apresentações de convidados e entrega de graduações na Darby Vassal Upper School.</p><p>A presença do mestre nevense no evento reforça a circulação de mestres e fazedores de cultura de Ribeirão das Neves no circuito internacional da capoeira, manifestação reconhecida como patrimônio cultural brasileiro e que reúne praticantes em dezenas de países.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/171319_67.jpg",
-  "credito_foto": "Reprodução/RibeiraoDasNeves.net",
-  "fonte": "RibeiraoDasNeves.net",
-  "resumos": "",
-  "tags": [
-   "Ribeirão das Neves",
-   "Capoeira",
-   "Cultura",
-   "Estados Unidos"
-  ]
- },
- {
   "id": "171327_17",
   "data": "2026-12-09T17:17:34-03:00",
   "titulo": "Consórcio responsável por torre que caiu e matou seis trabalhadores no Norte de Minas diz que vai colaborar com as apurações",
@@ -7492,6 +7474,24 @@
    "UPA São Benedito",
    "PMMG",
    "Segurança"
+  ]
+ },
+ {
+  "id": "221357_118",
+  "data": "2026-12-11T22:15:43-03:00",
+  "titulo": "Parque da Cascata, em Sete Lagoas, será reaberto em fevereiro com restaurante e quadras de areia",
+  "linha_fina": "Prefeitura assinou termo que passa a gestão do parque na Serra de Santa Helena a um restaurante da cidade por 30 meses, sem custo ao município.",
+  "categoria": "minas-gerais",
+  "texto": "<p>O Parque da Cascata, na Serra de Santa Helena, em Sete Lagoas, vai voltar a receber visitantes em 1º de fevereiro de 2027. Nesta sexta-feira (11), a Prefeitura assinou o termo de outorga que transfere a gestão e a exploração comercial do espaço ao restaurante Ares da Serra, vencedor da licitação concluída em outubro.</p>\n<p>A empresa, que já funciona na própria Serra de Santa Helena e é administrada pelo empresário Caio César Barbosa, vai cuidar do parque por 30 meses. Segundo a Prefeitura, o acordo foi fechado sem custo para os cofres públicos.</p>\n<p>O projeto prevê duas quadras de areia para modalidades como beach tennis, vôlei e futevôlei, parquinho infantil, mesas de pingue-pongue, além das trilhas e do acesso à área de contemplação da cascata. Na parte de alimentação, o parque terá restaurante, sorveteria, lanchonete e uma loja de lembranças.</p>\n<p>O prefeito Douglas Melo disse que o parque é muito querido pelos moradores e pelos turistas e que a reabertura vai oferecer mais opções a quem visita a serra. Segundo ele, a Serra de Santa Helena recebe cerca de 8 mil pessoas por fim de semana. \"Já marque na agenda: 1º de fevereiro será a reabertura tão aguardada\", afirmou.</p>\n<p>Caio César Barbosa afirmou que a proposta é criar um espaço de convivência e esporte para que as pessoas aproveitem o parque, as trilhas e a cascata. Até a reabertura, a empresa deve fazer as adequações previstas no projeto.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-11/221357_118.jpg",
+  "credito_foto": "Reprodução/Mega Cidade",
+  "fonte": "Mega Cidade",
+  "resumos": "",
+  "tags": [
+   "Sete Lagoas",
+   "Parque da Cascata",
+   "Serra de Santa Helena",
+   "Turismo"
   ]
  }
 ]
