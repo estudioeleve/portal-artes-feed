@@ -116000,5 +116000,19 @@
   "fonte": "Metrópoles",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "23:30",
+  "id": "231205_216",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Greve de ônibus aumenta custos de bares e restaurantes de BH, que pagam aplicativo para funcionários",
+  "titulo_orig": "Greve de ônibus eleva custos de bares e restaurantes em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/colunas/diario-do-comercio/economia/greve-de-onibus-eleva-custos-de-bares-e-restaurantes-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-11/231205_216.jpg",
+  "media_id": "17918690025489185"
  }
 ]
