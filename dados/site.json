@@ -1,24 +1,5 @@
 [
  {
-  "id": "112856_1",
-  "data": "2026-12-10T11:35:28-03:00",
-  "titulo": "Imagens sacras furtadas há 30 anos de igrejas de Congonhas e Ouro Branco são recuperadas",
-  "linha_fina": "Nossa Senhora da Soledade e Divino Espírito Santo voltam às comunidades; uma estava em leilão na Bahia e a outra foi entregue anonimamente ao Iphan.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Duas imagens sacras furtadas de igrejas da Região Central de Minas Gerais na década de 1990 foram recuperadas após cerca de 30 anos. As peças representam Nossa Senhora da Soledade, padroeira do distrito de Lobo Leite, em Congonhas, e o Divino Espírito Santo, de Itatiaia, distrito de Ouro Branco.</p><p>A imagem do Divino Espírito Santo, furtada em 1994, foi localizada em um leilão na Bahia. Já a de Nossa Senhora da Soledade, levada da capela de Lobo Leite em 1996, foi entregue anonimamente à sede do Instituto do Patrimônio Histórico e Artístico Nacional (Iphan), em São Paulo, sem documentação de origem.</p><p>A escultura de madeira policromada havia sofrido alterações nas características originais, o que dificultou a identificação. Técnicos do Instituto Estadual do Patrimônio Histórico e Artístico de Minas Gerais (Iepha-MG) fizeram exames com luz ultravioleta, analisaram detalhes físicos da peça e compararam com fotografias históricas e com a Lista de Bens Culturais Desaparecidos do instituto.</p><p>Segundo o diretor de Conservação e Restauração do Iepha-MG, Ítallo Marcos Ribeiro Gabriel, a devolução vai além da obra de arte: representa a restituição de parte da história, da identidade, da memória e da fé das comunidades.</p><p>A imagem do Divino Espírito Santo será entregue à comunidade nesta sexta-feira (11). A de Nossa Senhora da Soledade retorna a Congonhas na próxima quarta-feira (16), durante uma missa festiva.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/112856_1.jpg",
-  "credito_foto": "Divulgação",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Congonhas",
-   "Ouro Branco",
-   "Iepha-MG",
-   "Iphan",
-   "Patrimônio"
-  ]
- },
- {
   "id": "113426_4",
   "data": "2026-12-10T11:35:28-03:00",
   "titulo": "Cruzeiro recusa troca de Fabrício Bruno por Paulo Henrique e cobra mais de 7 milhões de euros do Vasco",
@@ -7493,6 +7474,25 @@
    "Betânia",
    "BHTrans",
    "Trânsito"
+  ]
+ },
+ {
+  "id": "171359_25",
+  "data": "2026-12-12T17:16:05-03:00",
+  "titulo": "Compras de Natal de última hora aumentam o risco de golpes na internet; veja como se proteger",
+  "linha_fina": "Especialistas alertam para lojas falsas, links por mensagem e ofertas boas demais; dezembro concentra tentativas de fraude no comércio online.",
+  "categoria": "brasil",
+  "texto": "<p>A correria das compras de Natal de última hora é também o período em que os golpistas mais atuam na internet. O alerta é de especialistas em segurança digital ouvidos pela Agência Brasil, que apontam a pressa, o grande volume de compras e a busca por preços baixos como os principais ingredientes para que o consumidor caia em fraudes.</p>\n<p>Segundo o coordenador dos cursos de Tecnologia em Segurança da Informação e Segurança Cibernética do Senac, Evandro Carlos Teruel, datas em que existe o hábito de presentear, como Dia das Crianças, Black Friday e Natal, sempre registram aumento no número de mensagens fraudulentas recebidas pelas pessoas.</p>\n<p>Os números confirmam o alerta. Levantamento da Serasa Experian mostra que, em dezembro de 2025, foram registradas mais de 155 mil tentativas de fraude no comércio eletrônico, e 73,7% delas se concentraram nos primeiros 20 dias do mês, justamente antes da semana do Natal. Em pesquisa feita em novembro deste ano, 22% dos entrevistados disseram já ter recebido alguma tentativa de golpe relacionada às compras ou aos presentes de Natal, e outros 11% desconfiavam ter sido vítimas.</p>\n<p>Para o professor de cibersegurança da Fundação Getulio Vargas (FGV) Álvaro Martins, deixar as compras para a última hora gera urgência, e os criminosos sabem explorar isso com ferramentas de inteligência artificial, lojas de fachada e anúncios com preços muito atraentes. A distração típica do fim de ano também pesa, segundo a consultoria Forvis Mazars.</p>\n<p>Na maioria dos casos, a fraude começa com uma mensagem por e-mail, SMS ou WhatsApp, ou com um anúncio em rede social, que leva a vítima para um site falso. Por isso, a orientação é desconfiar de ofertas muito abaixo do preço de mercado, conferir com atenção o endereço da página, pesquisar a reputação da loja em sites de reclamação, preferir meios de pagamento que permitam contestação e nunca pagar por links recebidos sem conferir a origem.</p>\n<p>Quem for vítima de golpe deve registrar boletim de ocorrência, avisar o banco ou a operadora do cartão imediatamente e guardar prints das conversas e dos comprovantes de pagamento.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/171359_25.jpg",
+  "credito_foto": "Marcello Casal Jr./Agência Brasil",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "Natal",
+   "Golpes",
+   "Compras online",
+   "Serasa",
+   "Segurança"
   ]
  }
 ]
