@@ -117150,5 +117150,61 @@
   "media_id": "18138676519753998",
   "tipo": "reels",
   "portal": "one"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "14:16",
+  "id": "141340_186",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Fachin diz que STF funciona de forma prejudicada sem o 11º ministro, vaga há mais de 400 dias",
+  "titulo_orig": "STF funciona de forma prejudicada sem 11º ministro, diz Fachin",
+  "link": "https://www.poder360.com.br/poder-justica/stf-funciona-de-forma-prejudicada-sem-11o-ministro-diz-fachin/",
+  "fonte": "Poder360",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "14:16",
+  "id": "141347_57",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Trump e Xi Jinping terão jantar em Miami na terça (15), no fim da cúpula do G20",
+  "titulo_orig": "Trump e Xi Jinping terão jantar bilateral em meio a tensões comerciais entre EUA e China | G1",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/12/trump-e-xi-jinping-terao-jantar-bilateral-em-meio-a-tensoes-comerciais-entre-eua-e-china.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "14:16",
+  "id": "141353_17",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Lula diz que envia na segunda-feira (14) projeto de lei contra supersalários no serviço público",
+  "titulo_orig": "Lula anuncia envio de projeto contra supersalários ao Congresso na segunda-feira",
+  "link": "https://veronoticias.com/politica/lula-anuncia-envio-de-projeto-contra-supersalarios-ao-congresso-na-segunda-feira/",
+  "fonte": "Vero Notícias",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "14:16",
+  "id": "141430_243",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Uberlândia e Estado são condenados a pagar R$ 100 mil por divulgar foto de crianças como \"líderes de gangue\"",
+  "titulo_orig": "Correio do Povo Penedo - Uberlândia e Minas pagarão R$ 100 mil por expor crianças",
+  "link": "https://correiodopovo-al.com.br/noticia/2026/12/12/uberlandia-e-minas-pagarao-r-100-mil-por-expor-criancas",
+  "fonte": "Correio do Povo Penedo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
