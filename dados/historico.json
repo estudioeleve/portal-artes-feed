@@ -117354,5 +117354,19 @@
   "fonte": "G1",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "15:27",
+  "id": "151215_19",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Bombeiros resgatam lobo-guará ferido à beira de rodovia no Sul de Minas",
+  "titulo_orig": "Bombeiros resgatam lobo-guará ferido às margens de rodovia entre Cristina e Minduri, MG - A Gazeta RM",
+  "link": "https://agazetarm.com.br/bombeiros-resgatam-lobo-guara-ferido-as-margens-de-rodovia-entre-cristina-e-minduri-mg/",
+  "fonte": "A Gazeta RM",
+  "arte": "artes/2026-12-12/151215_19.jpg",
+  "media_id": "18004123365044139"
  }
 ]
