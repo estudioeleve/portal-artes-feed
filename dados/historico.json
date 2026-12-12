@@ -117900,5 +117900,19 @@
   "fonte": "O TEMPO Betim",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "19:27",
+  "id": "191207_207",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "DAS do MEI de dezembro vence num domingo e pode ser pago até segunda (21) sem multa",
+  "titulo_orig": "DAS do MEI de dezembro tem vencimento prorrogado para 21/12 - Imprensa 24h",
+  "link": "https://imprensa24h.com.br/das-do-mei-dezembro-vencimento-prorrogado-21-dezembro-valores/",
+  "fonte": "Imprensa 24h",
+  "arte": "artes/2026-12-12/191207_207.jpg",
+  "media_id": "18125695711985830"
  }
 ]
