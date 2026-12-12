@@ -1,24 +1,5 @@
 [
  {
-  "id": "181410_91",
-  "data": "2026-12-09T18:16:59-03:00",
-  "titulo": "Natal em BH: Sindilojas sugere que lojas e shoppings abram às 9h e fechem às 22h; veja os horários",
-  "linha_fina": "Sugestão do sindicato patronal vale para shoppings, Centro e bairros; nos dias 24 e 31 o comércio deve fechar às 18h.",
-  "categoria": "comercio",
-  "texto": "<p>O Sindicato do Comércio Varejista e Lojista de Belo Horizonte (Sindilojas-BH) enviou aos comerciantes da capital uma sugestão de horários de funcionamento para o período de festas de fim de ano. A principal novidade é que os shoppings abram às 9h e fechem às 22h, em vez do horário estendido até as 23h que costuma ser adotado em dezembro.</p>\n<p>O comunicado foi encaminhado aos lojistas na segunda-feira (7) e divulgado nas redes sociais da entidade. A sugestão também vale para as lojas do Centro e dos bairros. Para elas, a indicação é funcionar até as 20h entre os dias 18 e 23 de dezembro e até as 21h no dia 20. Nas vésperas de Natal e de Ano-Novo, dias 24 e 31, shoppings e lojas de rua abririam às 9h e encerrariam o expediente às 18h.</p>\n<p>De acordo com o presidente do Sindilojas-BH, Salvador Ohana, o horário foi pensado junto com o sindicato dos trabalhadores. A justificativa é a dificuldade dos funcionários para voltar para casa: quem sai às 23h muitas vezes não encontra ônibus. Ohana afirma que a sugestão não tem relação com a nova escala de trabalho 5x2, que passa a valer em 16 de dezembro, e reforça que não se trata de proibição: cada lojista pode decidir.</p>\n<p>Sobre os feriados, o presidente lembrou que a convenção coletiva já prevê funcionamento das 14h às 20h. A exceção é o último domingo antes do Natal, com abertura das 10h às 22h. Ele disse ainda que um novo acordo coletivo está em negociação e que, na avaliação dele, teria sido melhor a nova escala começar só em janeiro.</p>\n<p>A CDL-BH vê a mudança na jornada com cautela. O gerente jurídico da entidade, Alexandre Dinelli, explica que os novos divisores deixam a hora extra e a hora noturna mais caras. Mesmo assim, ele avalia que o Natal, melhor período de vendas do ano, é o momento para o lojista e o empreendedor estudarem ajustes nas escalas e nos horários estendidos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-09/181410_91.jpg",
-  "credito_foto": "Arquivo/Agência Brasil",
-  "fonte": "Metrópoles",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Sindilojas-BH",
-   "CDL-BH",
-   "Natal",
-   "Comércio"
-  ]
- },
- {
   "id": "181413_22",
   "data": "2026-12-09T18:16:59-03:00",
   "titulo": "Presidente da Colômbia diz que helicóptero foi alvo de atentado com drone; uma mulher morreu",
@@ -7491,6 +7472,25 @@
    "Natal",
    "Aglomerado da Serra",
    "Álvaro Damião"
+  ]
+ },
+ {
+  "id": "221909_91",
+  "data": "2026-12-11T22:19:30-03:00",
+  "titulo": "Cemig planeja investir R$ 40,5 bilhões até 2031, mas plano será revisto no governo Cleitinho",
+  "linha_fina": "Estatal prevê R$ 7,4 bilhões em 2027, 80% na distribuição de energia; governador eleito promete cortar gastos da empresa e da Gasmig.",
+  "categoria": "minas-gerais",
+  "texto": "<p>A Cemig anunciou nesta sexta-feira (11) que pretende investir R$ 7,4 bilhões em 2027, cerca de 10% a mais que os R$ 6,7 bilhões previstos para 2026. O valor faz parte de um plano de R$ 40,5 bilhões em investimentos entre 2027 e 2031, divulgado em fato relevante ao mercado.</p>\n<p>Segundo a estatal mineira, os recursos vão permitir aproveitar oportunidades do setor elétrico, aumentar a confiabilidade do sistema e acelerar a transição energética. A maior parte do dinheiro de 2027, cerca de R$ 6 bilhões, ou 80% do total, vai para a distribuição de energia, área que chega diretamente à casa dos consumidores. Em seguida vêm transmissão (R$ 778 milhões), geração (R$ 256 milhões), gás natural (R$ 231 milhões) e geração distribuída (R$ 202 milhões).</p>\n<p>O planejamento foi aprovado pelo conselho de administração na quinta-feira (10), mas passará por revisão no primeiro trimestre de 2027, já sob o governo de Cleitinho Azevedo (Republicanos), eleito governador de Minas. Em entrevista ao Brazil Journal, o presidente da Cemig, Otto Levy, disse que gostaria de ver a empresa voltar a investir mais em geração, área que, segundo ele, ficou sub-representada.</p>\n<p>O plano chega num momento de expectativa sobre o futuro da companhia. No início de dezembro, Cleitinho prometeu cortar despesas da Cemig e da Gasmig, como carros corporativos e um restaurante exclusivo para diretores, com custo anual de cerca de R$ 3 milhões. A festa de fim de ano da empresa já havia sido cancelada por causa da transição.</p>\n<p>O governador eleito também sinalizou que quer criar um mecanismo para direcionar parte dos lucros das estatais a obras de infraestrutura, diante da dívida de cerca de R$ 200 bilhões do Estado.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-11/221909_91.jpg",
+  "credito_foto": "Reprodução/Seu Dinheiro",
+  "fonte": "Seu Dinheiro",
+  "resumos": "",
+  "tags": [
+   "Cemig",
+   "Cleitinho",
+   "Minas Gerais",
+   "Energia",
+   "Política"
   ]
  }
 ]
