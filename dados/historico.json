@@ -118440,5 +118440,19 @@
   "fonte": "TV Sim Brasil",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "23:16",
+  "id": "231335_1",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Congresso libera doação de empresas e discute projeto que favorece políticos nos bancos",
+  "titulo_orig": "Congresso negocia pautas de interesse próprio no fim da legislatura",
+  "link": "https://www1.folha.uol.com.br/poder/2026/12/congresso-negocia-pautas-de-interesse-proprio-no-fim-da-legislatura.shtml",
+  "fonte": "Folha de S.Paulo",
+  "arte": "artes/2026-12-12/231335_1.jpg",
+  "media_id": "18065540099799396"
  }
 ]
