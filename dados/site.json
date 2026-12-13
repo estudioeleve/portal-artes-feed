@@ -1,23 +1,5 @@
 [
  {
-  "id": "221432_42",
-  "data": "2026-12-10T22:17:22-03:00",
-  "titulo": "Traseira de carreta sai da pista na MG-424, na entrada do bairro São Miguel, em Matozinhos",
-  "linha_fina": "Cavalo mecânico ficou sobre a pista no sentido Sete Lagoas; não há registro de feridos e trecho estava sem sinalização",
-  "categoria": "matozinhos",
-  "texto": "<p>A parte traseira de uma carreta saiu da pista na noite desta quinta-feira (10) na MG-424, na altura da entrada do bairro São Miguel, em Matozinhos, na Grande BH. Segundo as informações divulgadas, o veículo derrapou e o reboque parou às margens da rodovia.</p>\n<p>O cavalo mecânico, a parte da frente da carreta, permaneceu sobre a pista e bloqueava o sentido Sete Lagoas. Até a última atualização, não havia registro de feridos.</p>\n<p>O trecho estava sem sinalização no momento da ocorrência, o que aumenta o risco para quem passa pelo local, principalmente à noite. Motoristas que seguem pela MG-424 entre Matozinhos e Sete Lagoas devem reduzir a velocidade e redobrar a atenção na região do São Miguel.</p>\n<p>A MG-424 é uma das principais ligações do Vetor Norte da Grande BH, usada diariamente por quem viaja entre Belo Horizonte, Vespasiano, Pedro Leopoldo, Matozinhos e Sete Lagoas, inclusive por veículos de carga.</p>\n<p>Não havia informação, até a publicação, sobre a causa da derrapagem nem sobre a previsão de retirada da carreta. Em caso de emergência na rodovia, a orientação é acionar a Polícia Militar Rodoviária pelo 190.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-10/221432_42.jpg",
-  "credito_foto": "Reprodução/Por Dentro de Tudo",
-  "fonte": "Por Dentro de Tudo",
-  "resumos": "",
-  "tags": [
-   "Matozinhos",
-   "MG-424",
-   "São Miguel",
-   "Trânsito"
-  ]
- },
- {
   "id": "221837_59",
   "data": "2026-12-10T22:18:49-03:00",
   "titulo": "Enade 2025: 81% dos formandos de cursos a distância e tecnológicos são os primeiros da família na faculdade",
@@ -7486,6 +7468,25 @@
    "Donald Trump",
    "Eleições",
    "Mundo"
+  ]
+ },
+ {
+  "id": "081346_111",
+  "data": "2026-12-13T08:19:48-03:00",
+  "titulo": "Varejo de Minas cresce 3,7% em outubro puxado pelos supermercados; lojas de roupas e móveis vendem menos",
+  "linha_fina": "Alta mineira ficou bem acima da média nacional, de 0,1%, segundo a Fecomércio MG com dados do IBGE; móveis e eletrodomésticos caíram 11,1%.",
+  "categoria": "comercio",
+  "texto": "<p>O volume de vendas do comércio varejista de Minas Gerais cresceu 3,7% em outubro de 2026 em relação a setembro, já descontados os efeitos sazonais. O dado foi compilado pela Fecomércio MG a partir da Pesquisa Mensal de Comércio do IBGE. No mesmo período, a média nacional avançou apenas 0,1%.</p><p>Na comparação com outubro de 2025, o varejo mineiro teve alta de 4,4%, contra 1,7% no país. No acumulado de janeiro a outubro, o comércio ampliado do estado, que inclui também veículos e material de construção, cresceu 3,3%, enquanto a média brasileira foi de 1,1%.</p><p>Segundo a federação, o resultado não significa uma recuperação igual para todos os ramos. O desempenho foi puxado principalmente por hipermercados, supermercados, alimentos, bebidas e fumo, segmento que responde por 32,2% do índice mineiro e cresceu 13,5% em relação a outubro do ano passado.</p><p>Já os produtos que o consumidor pode deixar para comprar depois tiveram queda forte. Móveis e eletrodomésticos recuaram 11,1%, e tecidos, vestuário e calçados, 10,9%. Também caíram combustíveis (7,1%), artigos de uso pessoal e doméstico (6,3%), produtos farmacêuticos (4,1%) e livros e papelaria (2,8%).</p><p>Para o lojista, os números mostram um consumidor que prioriza o essencial. Com o 13º salário e as compras de Natal em dezembro, os segmentos de roupas, calçados e presentes têm a chance de recuperar parte das perdas, o que reforça a importância de promoções, condições de pagamento e boa exposição dos produtos na reta final do ano.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/081346_111.jpg",
+  "credito_foto": "Divulgação/Diário do Comércio (imagem ilustrativa)",
+  "fonte": "Fecomércio MG / IBGE",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "Fecomércio MG",
+   "Varejo",
+   "Supermercados",
+   "Comércio"
   ]
  }
 ]
