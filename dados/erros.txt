@@ -1126,3 +1126,4 @@
 12/12/2026 15:15 rodada-noticias: painel deu 'too many actions' e API Meta sem chave; 151146_30 (moldura one) saiu pelo Windsor
 12/12/2026 16:17 rodada-noticias: 161408_36 painel 'too many actions' (2 links; Meta sem chave); publicado pelo Windsor COM collaborators=@portaluziense
 2026-12-12 18:29 181157_3: painel 'too many actions'; publicado pelo Windsor COM collaborators=@portaluziense
+12/12/2026 21:28 rodada 21h: 211225_10 painel deu 'Only photo or video can be accepted' com o link jsDelivr; saiu com o link raw.
