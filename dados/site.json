@@ -1,24 +1,5 @@
 [
  {
-  "id": "111405_39",
-  "data": "2026-12-11T11:18:09-03:00",
-  "titulo": "Motorista de aplicativo é preso com 13 kg de maconha e cocaína na BR-381, em Igarapé",
-  "linha_fina": "Droga estava num saco atrás do banco; segundo a PRF, a carga sairia de Guarulhos (SP) para Governador Valadares",
-  "categoria": "regiao-metropolitana",
-  "texto": "<p>Um motorista de aplicativo de 24 anos foi preso pela Polícia Rodoviária Federal (PRF) na madrugada desta sexta-feira (11), na BR-381, em Igarapé, na Região Metropolitana de Belo Horizonte, suspeito de transportar cerca de 13 quilos de drogas.</p>\n<p>A abordagem aconteceu por volta das 2h, no km 518 da rodovia. Segundo a PRF, os policiais sentiram cheiro de entorpecente vindo de um saco branco que estava atrás do banco do motorista.</p>\n<p>Dentro do saco havia sete tabletes de substância com características de skunk, um tipo de maconha, e outros seis tabletes de cocaína, somando cerca de 13 kg.</p>\n<p>De acordo com a PRF, o condutor disse que trabalhava como motorista de aplicativo e que a droga seria levada de Guarulhos, em São Paulo, para Governador Valadares, no Vale do Rio Doce.</p>\n<p>O suspeito foi preso em flagrante e levado, com o material apreendido, para a Central de Flagrantes da Polícia Civil em Betim. O caso segue com a Polícia Civil.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-11/111405_39.jpg",
-  "credito_foto": "Divulgação/PRF",
-  "fonte": "Estado de Minas",
-  "resumos": "",
-  "tags": [
-   "Igarapé",
-   "BR-381",
-   "PRF",
-   "Tráfico de Drogas",
-   "Segurança"
-  ]
- },
- {
   "id": "111423_105",
   "data": "2026-12-11T11:18:09-03:00",
   "titulo": "Fim de semana tem quatro estações do metrô fechadas e segunda tem greve de ônibus: veja como se programar em BH",
@@ -7476,6 +7457,25 @@
    "Teto",
    "Viviane Batidão",
    "Música"
+  ]
+ },
+ {
+  "id": "152302_8",
+  "data": "2026-12-13T15:23:18-03:00",
+  "titulo": "Posse de Lula em 5 de janeiro será de manhã: veja os horários do desfile, da subida da rampa e da festa na Esplanada",
+  "linha_fina": "Cerimônia no Congresso começa às 10h; shows do \"Festival do Brasil\" vão das 11h às 23h, com estrutura para 50 mil pessoas na Praça dos Três Poderes.",
+  "categoria": "politica",
+  "texto": "<p>A posse do presidente Luiz Inácio Lula da Silva (PT) para o quarto mandato será na terça-feira, 5 de janeiro de 2027, e vai acontecer pela manhã. É a primeira posse presidencial na nova data, definida por uma mudança na Constituição; antes, a cerimônia era sempre em 1º de janeiro.</p>\n<p>A equipe do presidente pediu ao Congresso que a solenidade fosse de manhã, a partir das 9h, e não à tarde, como é tradicional. O motivo é a festa com shows na Esplanada dos Ministérios. O pedido foi atendido, e a programação foi confirmada pela primeira-dama Janja Lula da Silva no sábado (12), durante uma transmissão ao vivo com o presidente e o deputado federal André Janones (Rede-MG).</p>\n<p>Pela programação, a Esplanada abre às 6h. Às 9h, Lula chega à Catedral de Brasília e, às 9h10, segue em desfile em carro aberto até o Congresso Nacional. A posse no Congresso está marcada para as 10h e deve durar entre 1h15 e 1h30. Às 11h30, o presidente sobe a rampa do Palácio do Planalto e, ao meio-dia, faz o pronunciamento ao povo no Parlatório. Depois, dá posse aos ministros.</p>\n<p>A festa, chamada de \"Festival do Brasil\", vai das 11h às 23h na Esplanada, com uma breve participação de Lula no palco prevista para as 17h. A Praça dos Três Poderes recebe uma estrutura com capacidade para 50 mil pessoas, em frente à rampa do Planalto. Entre as atrações anunciadas estão Roger Waters, Zeca Pagodinho, Maria Rita e Xamã; segundo o governo, os artistas não vão receber cachê.</p>\n<p>De acordo com o Palácio do Planalto, a estrutura do palco será paga pelo governo federal, pelo governo do Distrito Federal e por empresas. Os demais custos do evento cultural, como a logística dos artistas, serão cobertos por patrocínio privado, por meio de chamada pública da Embratur publicada na quarta-feira (9). No dia 2 de dezembro, o governo destinou R$ 15 milhões do Orçamento ao Ministério da Cultura, em recursos que podem ser usados na posse.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/152302_8.jpg",
+  "credito_foto": "Ricardo Stuckert/PR",
+  "fonte": "Correio do Povo",
+  "resumos": "",
+  "tags": [
+   "Lula",
+   "Posse Presidencial",
+   "Brasília",
+   "Janja",
+   "Política"
   ]
  }
 ]
