@@ -118748,5 +118748,47 @@
   "fonte": "Imprensa 24h",
   "arte": "artes/2026-12-13/071217_88.jpg",
   "media_id": "18136353932485950"
+ },
+ {
+  "data": "2026-12-13",
+  "hora": "07:19",
+  "id": "071543_76",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "ATLÉTICO",
+  "titulo": "Reinier volta a correr e entra na fase final da recuperação de lesão na coxa no Atlético",
+  "titulo_orig": "Reinier avança em recuperação e se prepara para retorno ao Atlético",
+  "link": "https://conexao424.com.br/atacante-do-atletico-reinier-avanca-em-recuperacao-de-lesao-voltando/",
+  "fonte": "Conexão 424",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-13",
+  "hora": "07:19",
+  "id": "071839_25",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Projeto que libera políticos em agências reguladoras pode beneficiar até 129 parlamentares que não se reelegeram",
+  "titulo_orig": "Projeto que flexibiliza indicações para agências pode beneficiar até 129 parlamentares derrotados",
+  "link": "https://www.estadao.com.br/politica/projeto-que-flexibiliza-indicacoes-para-agencias-reguladoras-pode-beneficiar-129-parlamentares/",
+  "fonte": "Estadão",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-13",
+  "hora": "07:19",
+  "id": "071843_63",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Governo Lula tenta tirar da oposição o protagonismo na segurança pública com ministério e penas mais duras",
+  "titulo_orig": "De ministério a atuação em pautas, governo tenta limitar protagonismo da oposição na segurança | Política | O Globo",
+  "link": "https://oglobo.globo.com/google/amp/politica/noticia/2026/12/13/de-ministerio-a-atuacao-em-pautas-governo-tenta-limitar-protagonismo-da-oposicao-na-seguranca.ghtml",
+  "fonte": "O GLOBO",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
