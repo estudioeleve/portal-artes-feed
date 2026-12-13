@@ -118314,5 +118314,47 @@
   "fonte": "Poder360",
   "arte": "artes/2026-12-12/221443_106.jpg",
   "media_id": "18094168553258974"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "22:32",
+  "id": "221521_58",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "ENTRETENIMENTO",
+  "titulo": "Paolla Oliveira troca de roupa às pressas e vai ao show de Henrique & Juliano no Maracanã",
+  "titulo_orig": "Henrique & Juliano: Paolla Oliveira e mais famosos curtem show da dupla no Maracanã | Gshow",
+  "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/henrique-e-juliano-famosos-curtem-show-da-dupla-no-maracana.ghtml",
+  "fonte": "Gshow",
+  "arte": "artes/2026-12-12/221521_58.jpg",
+  "media_id": "18139415242753642"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "22:33",
+  "id": "223210_152",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Rogério Marinho lista cinco propostas na disputa pela presidência do Senado, entre elas não aumentar impostos",
+  "titulo_orig": "Rogério Marinho lista cinco propostas para presidir o Senado",
+  "link": "https://agorarn.com.br/politica/rogerio-marinho-cinco-propostas-senado/",
+  "fonte": "Agora RN",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "22:33",
+  "id": "223236_270",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "BRASIL",
+  "titulo": "Trabalhador de 23 anos morre soterrado após pilares de concreto desabarem em obra de galpão em Mato Grosso",
+  "titulo_orig": "Piauiense morre soterrado após pilares de concreto desabarem em obra no Mato Grosso",
+  "link": "https://a10mais.com/noticias/geral/piauiense-morre-soterrado-apos-pilares-de-concreto-desabarem-em-obra-no-mato-grosso-48691.html",
+  "fonte": "A10+",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
