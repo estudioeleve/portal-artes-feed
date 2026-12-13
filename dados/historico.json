@@ -118160,5 +118160,33 @@
   "fonte": "G1",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "21:16",
+  "id": "211616_16",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Disputa pelo comando do Senado provoca novo atrito público entre Michelle e Flávio Bolsonaro",
+  "titulo_orig": "Disputa do Senado provoca novo atrito entre Michelle e Flávio",
+  "link": "https://www.gazetadopovo.com.br/republica/disputa-pelo-comando-do-senado-provoca-novo-atrito-entre-michelle-e-flavio-bolsonaro/",
+  "fonte": "Gazeta do Povo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "21:16",
+  "id": "211625_28",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Mulher é presa em Estrela do Sul suspeita de aplicar golpe do falso cadastro de benefício social em idosos",
+  "titulo_orig": "Polícia Civil e Polícia Militar prendem mulher suspeita de aplicar golpes na região - Gazeta do Triângulo",
+  "link": "https://gazetadotriangulo.com.br/policia-civil-e-policia-militar-prendem-mulher-suspeita-de-aplicar-golpes-na-regiao/",
+  "fonte": "Gazeta do Triângulo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
