@@ -1,23 +1,5 @@
 [
  {
-  "id": "071510_33",
-  "data": "2026-12-11T07:16:52-03:00",
-  "titulo": "BH reforça vacinação contra a dengue para crianças e adolescentes de 10 a 14 anos antes das chuvas",
-  "linha_fina": "Vacina está em 154 centros de saúde; esquema tem duas doses com intervalo de três meses",
-  "categoria": "saude",
-  "texto": "<p>A Prefeitura de Belo Horizonte está reforçando a vacinação contra a dengue para crianças e adolescentes de 10 a 14 anos. Com a chegada do período de chuvas e o aumento das temperaturas, o risco de proliferação do mosquito Aedes aegypti cresce, e a vacina é uma das principais formas de proteger esse público de complicações da doença.</p>\n<p>A vacina Qdenga está disponível em 154 centros de saúde da capital, no Serviço de Atenção à Saúde do Viajante e em postos extras. Em 2026, já foram aplicadas mais de 36 mil doses na cidade, sendo cerca de 12 mil primeiras doses e mais de 24 mil segundas doses.</p>\n<p>O esquema vacinal é de duas doses, com intervalo de três meses entre elas. Por isso, a orientação aos pais e responsáveis é conferir o cartão de vacinação e levar os filhos a um dos postos para começar ou completar a imunização. O secretário municipal de Saúde, Miguel Duarte, reforçou o pedido para que as famílias garantam as duas doses.</p>\n<p>A vacina não substitui o combate ao mosquito. O último Levantamento Rápido de Índices para Aedes aegypti (LIRAa) mostrou que cerca de 83% dos focos estão dentro das casas. A recomendação é fazer uma vistoria semanal nos quintais e nos ambientes internos, eliminando tudo o que possa acumular água, como calhas, caixas-d'água destampadas, vasos de plantas, pneus e garrafas.</p>\n<p>Moradores de outras cidades da Grande BH, como Santa Luzia e Vespasiano, devem procurar a unidade de saúde do próprio município para saber a disponibilidade da vacina e o público atendido.</p>\n<p>Mais informações sobre locais e horários de vacinação estão no portal da Prefeitura de Belo Horizonte.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-11/071510_33.jpg",
-  "credito_foto": "Divulgação/PBH",
-  "fonte": "Prefeitura de Belo Horizonte",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Dengue",
-   "Vacinação",
-   "Saúde"
-  ]
- },
- {
   "id": "071523_14",
   "data": "2026-12-11T07:16:52-03:00",
   "titulo": "Hotéis para pets de BH esperam lotação máxima no Natal e nas férias; procura chega a triplicar",
@@ -7489,6 +7471,25 @@
    "PMMG",
    "Rolezinho",
    "Segurança"
+  ]
+ },
+ {
+  "id": "111616_61",
+  "data": "2026-12-13T11:16:27-03:00",
+  "titulo": "Natal: veja como escolher brinquedos seguros e evitar acidentes com as crianças",
+  "linha_fina": "Selo do Inmetro, indicação de idade e cuidado com peças pequenas, pilhas de botão e ímãs estão entre as orientações de pediatras.",
+  "categoria": "brasil",
+  "texto": "<p>Com o Natal chegando, pais e responsáveis precisam redobrar a atenção na hora de escolher os brinquedos das crianças. Produtos sem certificação ou inadequados para a idade podem causar acidentes como engasgo e intoxicação.</p>\n<p>No Brasil, brinquedos para crianças de até 14 anos precisam ser registrados no Inmetro. O selo do instituto mostra que o produto passou por exigências de segurança, como controle de substâncias tóxicas e de inflamabilidade, e que a faixa etária indicada está correta. Em novembro de 2025, a Operação Natal Seguro do Inmetro apreendeu mais de 90 mil produtos irregulares, muitos deles sem o selo obrigatório.</p>\n<p>Segundo o pediatra Tiago Dalcin, do Departamento Científico de Segurança da Sociedade Brasileira de Pediatria (SBP), muitos acidentes envolvem brinquedos comprados às pressas ou pela internet, sem selo e sem indicação de idade. Os riscos aumentam nas férias de dezembro e janeiro, quando as crianças ganham presentes e passam mais tempo em casa.</p>\n<p>Entre os perigos mais comuns, o pediatra cita peças pequenas que se soltam, pilhas e baterias de botão fáceis de alcançar, ímãs pequenos e potentes, cordões longos que podem enforcar, tintas e plásticos com substâncias tóxicas e brinquedos com som alto demais, que podem prejudicar a audição.</p>\n<p>A SBP lembra que a escolha certa precisa vir acompanhada de outros cuidados: supervisão de um adulto durante a brincadeira, manutenção dos brinquedos e armazenamento correto.</p>\n<p>Nas compras pela internet, a orientação dos órgãos de defesa do consumidor é pesquisar a reputação da loja, verificar se o vendedor é certificado, procurar reclamações anteriores e desconfiar de fotos que não correspondem ao produto. Antes de pagar, confira na descrição se o brinquedo tem o selo do Inmetro e a idade indicada.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/111616_61.jpg",
+  "credito_foto": "Foto: Rovena Rosa/Agência Brasil",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "Natal",
+   "Brinquedos",
+   "Inmetro",
+   "Crianças",
+   "Sociedade Brasileira de Pediatria"
   ]
  }
 ]
