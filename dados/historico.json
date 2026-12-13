@@ -119154,5 +119154,33 @@
   "fonte": "CBN",
   "arte": "artes/2026-12-13/101456_67.jpg",
   "media_id": "18662893375009812"
+ },
+ {
+  "data": "2026-12-13",
+  "hora": "10:20",
+  "id": "101959_14",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Fungo e bactéria do bem elevam em 26% a produção de banana no Norte de Minas, mostra estudo da Embrapa",
+  "titulo_orig": "Bioinsumos elevam em 26% a produtividade de bananal em Minas Gerais | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/agro/bioinsumos-elevam-em-26-a-produtividade-de-bananal-em-minas-gerais/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-13",
+  "hora": "10:20",
+  "id": "102003_37",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "CRUZEIRO",
+  "titulo": "Depois de voos divididos por Amsterdã, Lisboa e Paris, Sada Cruzeiro chega à Polônia para estrear no Mundial na terça",
+  "titulo_orig": "Sada Cruzeiro atualiza viagem ao Mundial após série de imprevistos: 'Mais perto do destino'",
+  "link": "https://www.otempo.com.br/sports/volei/2026/12/13/sada-cruzeiro-atualiza-viagem-ao-mundial-apos-serie-de-imprevistos-mais-perto-do-destino",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
