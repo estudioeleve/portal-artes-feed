@@ -118454,5 +118454,33 @@
   "fonte": "Folha de S.Paulo",
   "arte": "artes/2026-12-12/231335_1.jpg",
   "media_id": "18065540099799396"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "23:17",
+  "id": "231646_111",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "BRASIL",
+  "titulo": "Caciques de vários estados vão à Aldeia Marakanã, no Rio, pedir a demarcação do território indígena",
+  "titulo_orig": "Aldeia Marakanã recebe caciques do país em apoio à demarcação",
+  "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/aldeia-marakana-recebe-caciques-do-pais-em-apoio-demarcacao",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "23:17",
+  "id": "231651_63",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Prefeitos pedem canal permanente com o Congresso para serem ouvidos antes de novas obrigações",
+  "titulo_orig": "O Otimista - Prefeitos cobram canal permanente de negociação com o Congresso",
+  "link": "https://ootimista.com.br/noticias/prefeitos-cobram-canal-permanente-de-negociacao-com-o-congresso?category=politic&page=1",
+  "fonte": "O Otimista",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
