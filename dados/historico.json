@@ -119980,5 +119980,19 @@
   "fonte": "TV Sim Brasil",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-13",
+  "hora": "16:18",
+  "id": "161548_11",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Rodoviários suspendem greve de ônibus marcada para esta segunda (14) na Grande BH",
+  "titulo_orig": "Sindicato suspende greve do transporte coletivo da Grande BH que ocorreria nesta segunda (14) | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/sindicato-suspende-greve-do-transporte-coletivo-da-grande-bh-que-ocorreria-nesta-segunda-14/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-13/161548_11.jpg",
+  "media_id": "18002768651830310"
  }
 ]
