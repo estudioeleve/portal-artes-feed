@@ -1,24 +1,5 @@
 [
  {
-  "id": "141340_186",
-  "data": "2026-12-12T14:15:58-03:00",
-  "titulo": "Fachin diz que STF funciona de forma prejudicada sem o 11º ministro, vaga há mais de 400 dias",
-  "linha_fina": "Cadeira de Luís Roberto Barroso está vazia desde outubro de 2025; Senado rejeitou Jorge Messias em abril",
-  "categoria": "politica",
-  "texto": "<p>O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou que a Corte funciona de forma prejudicada por estar com apenas dez integrantes. A declaração foi dada na sexta-feira (11), em evento na Faculdade de Direito da Universidade de São Paulo (USP).</p>\n<p>\"O STF precisa de 11 integrantes para funcionar adequadamente e já faz algum tempo que nós estamos apenas com 10 integrantes. Portanto, faz falta, sim, e nós almejamos que essa lacuna seja preenchida o mais breve possível\", disse o ministro.</p>\n<p>A cadeira está vaga desde outubro de 2025, quando o ministro Luís Roberto Barroso se aposentou. São mais de 400 dias sem a 11ª vaga preenchida, o período mais longo desde a redemocratização.</p>\n<p>Em novembro de 2025, o presidente Luiz Inácio Lula da Silva indicou o advogado-geral da União, Jorge Messias. O nome foi aprovado pela Comissão de Constituição e Justiça (CCJ) do Senado em 29 de abril de 2026, por 16 votos a 11, mas rejeitado no plenário no mesmo dia, por 42 votos a 34. Foi a primeira vez em 132 anos que o Senado derrubou um indicado ao Supremo.</p>\n<p>Desde então, Lula não apresentou um novo nome. A escolha do próximo ministro precisa passar por sabatina na CCJ e por votação no plenário do Senado.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/141340_186.jpg",
-  "credito_foto": "Reprodução/Poder360",
-  "fonte": "Poder360",
-  "resumos": "",
-  "tags": [
-   "STF",
-   "Edson Fachin",
-   "Lula",
-   "Senado",
-   "Política"
-  ]
- },
- {
   "id": "141347_57",
   "data": "2026-12-12T14:15:59-03:00",
   "titulo": "Trump e Xi Jinping terão jantar em Miami na terça (15), no fim da cúpula do G20",
@@ -7483,6 +7464,25 @@
    "Luana Lopes Lara",
    "Kalshi",
    "Timóteo"
+  ]
+ },
+ {
+  "id": "185300_israel",
+  "data": "2026-12-14T18:55:37-03:00",
+  "titulo": "Paralisação dos rodoviários provoca caos e superlotação nas estações de ônibus e metrô de BH",
+  "linha_fina": "Passageiros relatam estações de metrô superlotadas e estações de ônibus completamente paradas no fim da tarde desta segunda (14).",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A paralisação dos rodoviários provoca caos nas estações de ônibus e de metrô de Belo Horizonte no fim da tarde desta segunda-feira (14). Passageiros relatam superlotação nas estações do metrô e estações de ônibus completamente paradas, sem coletivos em circulação.</p>\n<p>Imagens enviadas ao Portal ONE News mostram plataformas lotadas, com passageiros aglomerados à espera de uma alternativa para seguir viagem no horário de maior movimento, quando muita gente volta do trabalho para casa.</p>\n<p>A nova paralisação acontece em meio à negociação salarial entre motoristas e empresas de ônibus da Grande BH, que vinha sendo mediada pelo Tribunal Regional do Trabalho (TRT). A greve geral prevista para esta segunda havia sido suspensa no fim de semana.</p>\n<p>Quem precisa se deslocar deve planejar o trajeto com antecedência, considerar alternativas e acompanhar as informações oficiais sobre o funcionamento do transporte coletivo.</p>\n<p>O Portal ONE News segue acompanhando a situação nas estações e vai atualizar as informações sobre a paralisação.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/185300_israel.jpg",
+  "credito_foto": "Foto: Reprodução/Portal ONE News",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Greve de Ônibus",
+   "Metrô BH",
+   "Rodoviários",
+   "Transporte"
   ]
  }
 ]
