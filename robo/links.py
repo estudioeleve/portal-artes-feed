@@ -13,7 +13,7 @@ n=next(o for o in json.load(open(f'{R}/dados/lote.json')) if o['id']==i)
 # Traz o histórico mais novo do GitHub: outra rodada pode estar rodando ao mesmo tempo (Betim saiu 2 vezes em 02/11).
 subprocess.run(['git','-C',R,'pull','-q','--rebase','--autostash','origin','main'],check=True)
 sys.path.insert(0,B);from repetido import achar
-h=achar(n)
+h=achar(n,so_instagram=True)
 if h:
   print('REPETIDO: NÃO PUBLIQUE.',i,'já saiu em',h['data'],h.get('hora',''),'(',h.get('media_id'),')',h.get('titulo','')[:90]);sys.exit(1)
 from foto_repetida import achar_foto

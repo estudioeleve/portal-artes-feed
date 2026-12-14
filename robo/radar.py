@@ -30,7 +30,7 @@ def add(bloco,fonte,titulo,link,ts,gn=False):
   if not titulo: return
   p=prio(fonte,titulo)
   if p==0: return  # Santa Luzia de outro estado
-  if now-ts>(max(H,48) if p==1 else H)*3600: return  # Santa Luzia: olha até 2 dias para trás
+  if now-ts>(max(H,24) if p==1 else H)*3600: return  # Santa Luzia: até 24 h (Israel, 14/12/2026: notícia em tempo real, nada de 2 dias atrás)
   out.append(dict(bloco=bloco,fonte=fonte,titulo=titulo,link=link,ts=min(ts,now),gnews=gn,concorrente=conc(fonte,link,titulo),prio=p))
 for bloco,u in F['rss']:
   try:
@@ -47,7 +47,7 @@ for bloco,u in F['paginas_g1']:
       add(bloco,'g1.globo.com',json.loads('"'+t+'"'),l,calendar.timegm((int(dt[1]),int(dt[2]),int(dt[3]),23,59,0)) - 6*3600)
   except Exception as ex: print('erro',u,ex,file=sys.stderr)
 for bloco,q in F['gnews']:
-  u='https://news.google.com/rss/search?q='+urllib.parse.quote(q+(' when:2d' if 'Santa Luzia' in q else ' when:1d'))+'&hl=pt-BR&gl=BR&ceid=BR:pt-419'
+  u='https://news.google.com/rss/search?q='+urllib.parse.quote(q+(' when:1d' if 'Santa Luzia' in q else ' when:12h'))+'&hl=pt-BR&gl=BR&ceid=BR:pt-419'
   try:
     for e in feedparser.parse(u).entries:
       t=e.get('published_parsed');src=(e.get('source') or {}).get('title','')
@@ -55,13 +55,15 @@ for bloco,q in F['gnews']:
   except Exception as ex: print('erro',q,ex,file=sys.stderr)
 hist=json.load(open(f'{R}/dados/historico.json')) if os.path.exists(f'{R}/dados/historico.json') else []
 def palavras(s): return set(w for w in norm(s).split() if len(w)>3)
-vistos=[palavras(h.get('titulo_orig',''))|palavras(h.get('titulo','')) for h in hist]
+vistos=[palavras(h.get('titulo_orig',''))|palavras(h.get('titulo','')) for h in hist if h.get('media_id')!='SITE']  # só o que já foi para o Instagram barra (14/12/2026)
+site_vistos=[palavras(h.get('titulo_orig',''))|palavras(h.get('titulo','')) for h in hist if h.get('media_id')=='SITE']
 def parecido(a,lst): return any(len(a & b)>=max(4,0.5*len(a)) for b in lst)
 links={h.get('link') for h in hist}
 uniq=[];ja=[]
 for o in sorted(out,key=lambda x:(x['concorrente'],x['gnews'],-x['ts'])):
   w=palavras(o['titulo'])
   if o['link'] in links or parecido(w,vistos) or parecido(w,ja): continue
+  o['ja_no_site']=parecido(w,site_vistos)
   ja.append(w);uniq.append(o)
 uniq.sort(key=lambda x:-x['ts'])
 for i,o in enumerate(uniq): o['n']=i;o['hora']=time.strftime('%d/%m %H:%M',time.gmtime(o['ts']-3*3600))

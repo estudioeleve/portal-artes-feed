@@ -31,13 +31,16 @@ def proibido(o):
   if re.search(r'plantao fake|plantoes? fantasmas?|plantoes? ?.?fantasmas?',t): return True
   if 'santa luzia' in t and 'plant' in t and re.search(r'fraude|fantasma|fake|madalena parrillo|sao benedito',t): return True
   return False
-def achar(o,H=None):
-  """Devolve o registro já publicado igual/parecido ao item o (ou None)."""
+def achar(o,H=None,so_instagram=False):
+  """Devolve o registro já publicado igual/parecido ao item o (ou None).
+  so_instagram=True (links.py, antes de postar no Instagram): matéria que saiu SÓ no site não barra o Instagram
+  (Israel, 14/12/2026: a greve saiu só no site o dia todo e nada foi para o Instagram)."""
   if proibido(o): return dict(data='PROIBIDO',hora='',media_id='PROIBIDO',titulo='Assunto proibido pelo Israel: Plantão Fake / plantões fantasmas de Santa Luzia')
   H=historico() if H is None else H
   lk=norm_link(o.get('link'))
   for h in H:
     if h.get('id')==o.get('id'): continue
+    if so_instagram and h.get('media_id')=='SITE': continue
     if lk and norm_link(h.get('link'))==lk: return h
     # pedido_israel: matéria que o Israel mandou na conversa (fato novo de tema já publicado): só o link igual barra
     if o.get('pedido_israel'): continue

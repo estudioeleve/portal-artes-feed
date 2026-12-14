@@ -1,6 +1,12 @@
 # Robô de notícias do Portal ONE News: regras de cada rodada
 
 
+## ⚡ TEMPO REAL E ASSUNTO QUENTE (Israel, 14/12/2026: "a greve de ônibus está acontecendo e nenhuma postagem sobre isso... o robô está buscando notícia antiga")
+- O que aconteceu em 14/12: a greve de ônibus teve 3 matérias novas no dia (passageiros sem ônibus, TRT sem acordo, ônibus parados na Av. Amazonas), **todas só no site**, e nada no Instagram. Causa: a matéria ia primeiro para o site e depois a trava REPETIDO barrava o Instagram. **Corrigido**: matéria que saiu só no site não barra mais o Instagram (`repetido.py`, `so_instagram`), e o radar marca `ja_no_site: true` nessas pautas.
+- **Assunto quente do dia** (greve, paralisação, chuva forte, apagão, falta d'água, acidente grave, crime de grande repercussão, decisão que muda a vida do morador): **todo fato novo vai para o Instagram**, não só para o site, e passa na frente das pautas comuns da rodada (logo depois de Santa Luzia). Pauta do radar com `ja_no_site: true` e assunto quente: poste no Instagram a mesma matéria (não reescreva para o site de novo).
+- **Primeiro o que está acontecendo agora**: escolha as pautas pelo horário (`hora` do radar), das últimas 3 horas primeiro. Nada com mais de 24 horas, nem de Santa Luzia (o radar já corta: Santa Luzia até 24 h; Google Notícias até 12 h).
+- Fato que já saiu no Instagram não volta com outro título: 14/12 15h58, **ônibus parados na Avenida Amazonas depois da audiência sem acordo no TRT** (`154200_israel`, Instagram ONE). Não repetir; só fato novo (assembleia, acordo, nova paralisação, audiência de quarta 16/12).
+
 ## POSTAGEM PELA API OFICIAL DA META (Israel, 25/11/2026 12h)
 - App "Robo Portal ONE" (portfólio portalonenews) + usuário do sistema RoboPortalONE. A chave fica no cofre do ambiente Default (Segredos de rede, graph.facebook.com) — nunca no repositório, nunca na conversa.
 - `robo/publicar.py` agora tenta 1º a API da Meta (collab funciona em foto, carrossel E Reels) e só se ela não responder usa o painel; o Windsor continua como último recurso (Reels pelo Windsor saem SEM collab).
