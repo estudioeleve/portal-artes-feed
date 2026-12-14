@@ -31,10 +31,20 @@ def proibido(o):
   if re.search(r'plantao fake|plantoes? fantasmas?|plantoes? ?.?fantasmas?',t): return True
   if 'santa luzia' in t and 'plant' in t and re.search(r'fraude|fantasma|fake|madalena parrillo|sao benedito',t): return True
   return False
+# LISTA NEGRA DE FOTOS (Israel, 14/12/2026): o Instagram removeu um post e restringiu a página por causa de foto
+# da AgNews (fotógrafo Marcelo Sá Barretto). Nenhuma foto deles, nem no Instagram nem no site.
+LISTA_NEGRA_FOTO=['agnews','ag news','ag-news','marcelo sa barretto','marcelo barretto','marcelo sa barreto']
+def foto_bloqueada(o):
+  t=' '.join(str(o.get(k) or '') for k in ('credito_foto','credito_site','legenda','foto','foto_url','url_foto','texto','texto_site'))
+  t=unicodedata.normalize('NFKD',t.lower()).encode('ascii','ignore').decode()
+  t=re.sub(r'[^a-z0-9 \-]',' ',t)
+  return next((n for n in LISTA_NEGRA_FOTO if n in t),None)
 def achar(o,H=None,so_instagram=False):
   """Devolve o registro já publicado igual/parecido ao item o (ou None).
   so_instagram=True (links.py, antes de postar no Instagram): matéria que saiu SÓ no site não barra o Instagram
   (Israel, 14/12/2026: a greve saiu só no site o dia todo e nada foi para o Instagram)."""
+  fb=foto_bloqueada(o)
+  if fb: return dict(data='FOTO BLOQUEADA',hora='',media_id='FOTO_BLOQUEADA',titulo=f'Foto da lista negra ({fb}): troque a foto (outra fonte) ou não publique — Israel, 14/12/2026')
   if proibido(o): return dict(data='PROIBIDO',hora='',media_id='PROIBIDO',titulo='Assunto proibido pelo Israel: Plantão Fake / plantões fantasmas de Santa Luzia')
   H=historico() if H is None else H
   lk=norm_link(o.get('link'))

@@ -1,6 +1,12 @@
 # Robô de notícias do Portal ONE News: regras de cada rodada
 
 
+## ⛔ LISTA NEGRA DE FOTOS (Israel, 14/12/2026: o Instagram removeu nossa foto e restringiu a página)
+- Post removido: show de Henrique & Juliano no Maracanã (13/12), com foto de **Marcelo Sá Barretto/AgNews**. O Israel acredita que é a 2ª denúncia dessa agência.
+- **Nunca usar foto da AgNews nem do fotógrafo Marcelo Sá Barretto**, nem no Instagram nem no site, nem recortada, nem como "reprodução". Se a matéria só tiver foto deles: procure outra foto (fonte oficial, assessoria, Agência Brasil, divulgação do artista com crédito, foto nossa) ou **não faça a matéria**.
+- A trava é automática: `repetido.py` (usada por coletar.py, site.py e links.py) responde **FOTO BLOQUEADA** quando o crédito, a legenda ou o endereço da foto tiver AgNews/Marcelo Sá Barretto. Não contorne: troque a foto.
+- Cuidado redobrado com foto de famosos (shows, festas, bastidores): agências de celebridades costumam denunciar. Prefira a foto que o próprio artista ou a assessoria divulgou.
+
 ## ⚡ TEMPO REAL E ASSUNTO QUENTE (Israel, 14/12/2026: "a greve de ônibus está acontecendo e nenhuma postagem sobre isso... o robô está buscando notícia antiga")
 - O que aconteceu em 14/12: a greve de ônibus teve 3 matérias novas no dia (passageiros sem ônibus, TRT sem acordo, ônibus parados na Av. Amazonas), **todas só no site**, e nada no Instagram. Causa: a matéria ia primeiro para o site e depois a trava REPETIDO barrava o Instagram. **Corrigido**: matéria que saiu só no site não barra mais o Instagram (`repetido.py`, `so_instagram`), e o radar marca `ja_no_site: true` nessas pautas.
 - **Assunto quente do dia** (greve, paralisação, chuva forte, apagão, falta d'água, acidente grave, crime de grande repercussão, decisão que muda a vida do morador): **todo fato novo vai para o Instagram**, não só para o site, e passa na frente das pautas comuns da rodada (logo depois de Santa Luzia). Pauta do radar com `ja_no_site: true` e assunto quente: poste no Instagram a mesma matéria (não reescreva para o site de novo).
