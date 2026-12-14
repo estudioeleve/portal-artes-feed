@@ -121534,5 +121534,19 @@
   "fonte": "Congresso em Foco",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-14",
+  "hora": "09:25",
+  "id": "122004_8",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Por causa da escala 5x2, Massas Torre deixa de abrir às segundas-feiras em Pedro Leopoldo",
+  "titulo_orig": "Por causa da nova escala 5x2, Massas Torre deixará de abrir às segundas-feiras em Pedro Leopoldo",
+  "link": "https://pordentrodetudo.com.br/por-causa-da-nova-escala-5x2-massas-torre-deixara-de-abrir-as-segundas-feiras-em-pedro-leopoldo/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-12-14/122004_8.jpg",
+  "media_id": "17962536603280712"
  }
 ]
