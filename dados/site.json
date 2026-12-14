@@ -1,24 +1,5 @@
 [
  {
-  "id": "231419_62",
-  "data": "2026-12-11T23:16:02-03:00",
-  "titulo": "Cobrado pela CVM, Banco do Brasil consulta o governo, mas Fazenda não confirma sucessor de Tarciana",
-  "linha_fina": "Ministério da Fazenda disse não ter informações a divulgar ao mercado sobre a indicação de Rossano Maranhão para a presidência do banco.",
-  "categoria": "politica",
-  "texto": "<p>Cobrado pela Comissão de Valores Mobiliários (CVM) a esclarecer a sucessão da presidente Tarciana Medeiros, o Banco do Brasil procurou o governo federal em busca de informações sobre quem vai assumir o comando da instituição. A consulta, no entanto, terminou sem confirmação.</p>\n<p>Em comunicado ao mercado divulgado nesta sexta-feira (11), o BB informou que o Ministério da Fazenda declarou \"não ter conhecimento de informações que devam ser divulgadas ao mercado sobre a indicação de novo Presidente do BB\".</p>\n<p>A CVM acionou o banco na quarta-feira (9), um dia depois da divulgação de notícias de que o presidente Lula havia escolhido Rossano Maranhão para comandar a instituição. O órgão questionou a veracidade da informação e, caso fosse verdadeira, por que o banco não havia publicado um fato relevante.</p>\n<p>Na resposta enviada na quinta-feira (10), o BB lembrou que cabe ao presidente da República nomear o presidente do banco e afirmou não ter recebido qualquer manifestação do Planalto sobre o assunto. O banco disse ainda que havia pedido informações à União, sua acionista controladora.</p>\n<p>Segundo o Metrópoles, Tarciana Medeiros deve deixar a presidência do Banco do Brasil no fim de dezembro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-11/231419_62.jpg",
-  "credito_foto": "Divulgação/Fernando Santos/BB",
-  "fonte": "Metrópoles",
-  "resumos": "",
-  "tags": [
-   "Banco do Brasil",
-   "CVM",
-   "Tarciana Medeiros",
-   "Rossano Maranhão",
-   "Lula"
-  ]
- },
- {
   "id": "061303_86",
   "data": "2026-12-12T06:16:24-03:00",
   "titulo": "Explosões em fábrica de explosivos perto de Belgrado, na Sérvia, deixam 700 feridos",
@@ -7475,6 +7456,24 @@
    "Pesquisa Ipsos",
    "Governo Federal",
    "Política"
+  ]
+ },
+ {
+  "id": "132153_4",
+  "data": "2026-12-14T10:22:07-03:00",
+  "titulo": "Filho é preso suspeito de tentar matar a mãe em Uberlândia; mulher de 60 anos teve 60% do couro cabeludo arrancado",
+  "linha_fina": "Vizinho ouviu gritos e chamou a PM; câmeras da casa registraram o ataque. Vítima está em estado grave no HC-UFU.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Um homem de 37 anos foi preso suspeito de tentar matar a própria mãe, de 60 anos, na casa onde os dois moravam, no bairro Jardim Holanda, em Uberlândia, no Triângulo Mineiro, na tarde deste domingo (13). Segundo a Polícia Militar, ele usou pedaços de cerâmica, telhas, tijolos, madeira e ferramentas para agredir a mulher.</p><p>De acordo com o Serviço de Atendimento Móvel de Urgência (Samu), a vítima também foi arrastada pelos cabelos e sofreu escalpelamento de cerca de 60% do couro cabeludo. Ela foi levada em estado grave para o Hospital de Clínicas da Universidade Federal de Uberlândia (HC-UFU). Os nomes de mãe e filho não foram divulgados.</p><p>A PM foi chamada por um vizinho que ouviu gritos vindos da casa. Quando os militares chegaram, uma equipe do Samu já esperava para prestar socorro, mas o imóvel estava fechado. Com a ajuda de uma vizinha, os policiais pularam o muro e encontraram a mulher caída nos fundos. As portas estavam bloqueadas por móveis e eletrodomésticos, e o suspeito estava deitado na cama de um dos quartos, fingindo dormir.</p><p>Segundo a polícia, as câmeras de segurança da própria casa registraram o ataque. Por volta das 13h06, o filho atacou a mãe na cozinha e a arrastou até os fundos, onde continuou as agressões. Depois, desligou o quadro de energia, e a gravação foi interrompida.</p><p>Questionado pelos militares, o homem disse que não conhecia a mulher, apresentou falas desconexas e afirmou ser esquizofrênico. Ainda segundo a PM, ele já tinha sido levado à delegacia em 2018 por agressão contra a mãe.</p><p>Em nota, a Polícia Civil informou que a prisão em flagrante foi ratificada por tentativa de homicídio e que o suspeito foi levado ao sistema prisional. O caso é investigado pela Delegacia Especializada de Atendimento à Mulher de Uberlândia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/132153_4.jpg",
+  "credito_foto": "Foto: Divulgação/PMMG",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "Uberlândia",
+   "PMMG",
+   "Violência contra a mulher",
+   "Polícia Civil"
   ]
  }
 ]
