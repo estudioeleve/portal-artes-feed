@@ -123158,5 +123158,19 @@
   "fonte": "Moon BH",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-14",
+  "hora": "20:20",
+  "id": "231547_23",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Imagens aéreas mostram fila de mais de 1 km de ônibus do Move parados na Avenida Pedro I, em BH",
+  "titulo_orig": "Greve de ônibus em BH: imagens aéreas registram fila de ônibus parados na Av. Pedro I, na Pampulha | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/greve-de-onibus-em-bh-imagens-aereas-registram-fila-de-onibus-parados-na-av-pedro-i-na-pampulha/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-14/231547_23.jpg",
+  "media_id": "17964774531296233"
  }
 ]
