@@ -1,25 +1,5 @@
 [
  {
-  "id": "141212_32",
-  "data": "2026-12-12T14:15:58-03:00",
-  "titulo": "Lula critica pedido do comércio e da indústria para adiar a escala 5x2, que começa na quarta (16)",
-  "linha_fina": "Presidente diz que não há necessidade de atrasar a nova jornada; PGR defendeu adiamento no STF a pedido da CNC e da CNI",
-  "categoria": "comercio",
-  "texto": "<p>O presidente Luiz Inácio Lula da Silva criticou neste sábado (12) os pedidos de entidades do comércio e da indústria para adiar a entrada em vigor da escala 5x2, a nova jornada de trabalho com cinco dias trabalhados e dois de descanso, que substitui a escala 6x1. Pela regra atual, a mudança começa a valer na quarta-feira (16).</p>\n<p>A nova jornada está prevista na Emenda Constitucional nº 141/2026 e foi regulamentada pelo Decreto nº 13.173/2026. Ela reduz a carga semanal de 44 para 42 horas, com dois dias de descanso por semana.</p>\n<p>A declaração foi feita durante uma transmissão ao vivo com o deputado federal André Janones, no Palácio da Alvorada. Segundo Lula, a mudança já passou por todos os trâmites: foi debatida, aprovada pelo Congresso e sancionada. \"Não tem necessidade nenhuma de atrasar\", afirmou. O presidente disse ainda que ligou para o procurador-geral da República, Paulo Gonet, para manifestar a posição contrária ao adiamento, e defendeu que eventuais problemas sejam resolvidos em mesa de negociação.</p>\n<p>Na sexta-feira (11), Gonet enviou ao Supremo Tribunal Federal (STF) uma manifestação que acolhe em parte as ações da Confederação Nacional do Comércio (CNC) e da Confederação Nacional da Indústria (CNI). As entidades alegam que o prazo de 60 dias dado pelo Congresso é curto para adaptar as escalas e fechar acordos nas convenções coletivas das diferentes categorias.</p>\n<p>O governo federal, por meio da Advocacia-Geral da União, pediu ao STF que rejeite as ações e mantenha o início da nova jornada sem redução salarial. O ministro do Trabalho, Luiz Marinho, também defendeu a manutenção da data.</p>\n<p>Para o lojista e o pequeno empreendedor, o recado é se preparar: enquanto o STF não decidir sobre o pedido de adiamento, vale a data de 16 de dezembro. A orientação é revisar desde já as escalas da equipe, conferir a convenção coletiva da categoria e conversar com o contador ou o sindicato patronal para evitar problemas trabalhistas no início da nova regra.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/141212_32.jpg",
-  "credito_foto": "Ricardo Stuckert/PR",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "Escala 5x2",
-   "Lula",
-   "STF",
-   "PGR",
-   "Comércio",
-   "CNC"
-  ]
- },
- {
   "id": "141340_186",
   "data": "2026-12-12T14:15:58-03:00",
   "titulo": "Fachin diz que STF funciona de forma prejudicada sem o 11º ministro, vaga há mais de 400 dias",
@@ -7484,6 +7464,25 @@
    "Segurança",
    "Violência Sexual",
    "Grande BH"
+  ]
+ },
+ {
+  "id": "212034_120",
+  "data": "2026-12-14T18:20:57-03:00",
+  "titulo": "Mineira de BH de 30 anos entra na lista da Forbes das 100 mulheres mais poderosas do mundo",
+  "linha_fina": "Luana Lopes Lara, cofundadora da Kalshi, estreia no ranking de 2026; ela cresceu em Timóteo e foi bailarina antes do MIT.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Uma mulher nascida em Belo Horizonte está entre as 100 mulheres mais poderosas do mundo em 2026. A empresária Luana Lopes Lara, de 30 anos, entrou pela primeira vez no ranking da revista Forbes e ocupa a 100ª posição da lista, divulgada no último dia 7.</p>\n<p>Luana é cofundadora e diretora de operações da Kalshi, empresa norte-americana que atua no mercado de previsões. Ela também é apontada como a bilionária mais jovem do mundo a construir a própria fortuna, sem herança. A lista da Forbes reúne mulheres com influência em áreas como política, tecnologia, finanças, negócios e entretenimento.</p>\n<p>Nascida em Belo Horizonte em 1996, Luana passou boa parte da infância e da adolescência em Timóteo, no Vale do Aço. Filha de uma professora de matemática e de um engenheiro, ela estudou na Escola do Teatro Bolshoi no Brasil, em Joinville (SC), e chegou a trabalhar profissionalmente como bailarina na Áustria. Na juventude, também se destacou em olimpíadas de física e astronomia.</p>\n<p>Depois, foi aprovada no Massachusetts Institute of Technology (MIT), nos Estados Unidos, onde estudou ciência da computação e matemática. Foi na universidade que conheceu Tarek Mansour, com quem fundou a Kalshi em 2018. Antes disso, passou por empresas do mercado financeiro internacional, como Citadel, Bridgewater Associates e Five Rings Capital.</p>\n<p>A Kalshi trabalha com mercados preditivos, em que os usuários compram e vendem contratos ligados a acontecimentos futuros, em temas como economia, política, esportes e clima. Em outubro de 2026, a empresa anunciou uma rodada de investimentos de US$ 1 bilhão, que elevou o valor de mercado para US$ 40 bilhões.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/212034_120.jpg",
+  "credito_foto": "Reprodução/SouBH",
+  "fonte": "SouBH e Forbes",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Forbes",
+   "Luana Lopes Lara",
+   "Kalshi",
+   "Timóteo"
   ]
  }
 ]
