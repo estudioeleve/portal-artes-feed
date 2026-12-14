@@ -1,24 +1,5 @@
 [
  {
-  "id": "171721_29",
-  "data": "2026-12-11T17:19:00-03:00",
-  "titulo": "DER-MG começa na segunda reparo emergencial na MGC-262, entre Sabará e Caeté; trecho terá Pare e Siga",
-  "linha_fina": "Abatimento no km 291 obriga obra de cinco a oito dias; caminhões acima de 5 toneladas devem usar a BR-381",
-  "categoria": "sabara",
-  "texto": "<p>Quem usa a MGC-262 entre Sabará e Caeté, na Região Metropolitana de Belo Horizonte, precisa se programar a partir desta segunda-feira (14). O Departamento de Estradas de Rodagem de Minas Gerais (DER-MG) vai começar um reparo emergencial no km 291 da rodovia, onde técnicos encontraram um abatimento no asfalto.</p>\n<p>Enquanto a obra durar, o tráfego no ponto vai funcionar no sistema Pare e Siga, com uma faixa liberada de cada vez, das 8h às 17h. Veículos com carga acima de cinco toneladas não vão poder passar pelo local. A previsão do órgão é que o serviço leve de cinco a oito dias.</p>\n<p>Segundo o DER-MG, o problema foi identificado em vistorias feitas nos dias 30 de novembro e 4 de dezembro pela equipe da unidade regional de Belo Horizonte. A avaliação foi de que era preciso agir de forma preventiva para impedir que o afundamento do pavimento aumentasse, principalmente agora, no período de chuvas.</p>\n<p>A alternativa indicada para caminhões e outros veículos pesados é a BR-381, que também liga a capital à região de Caeté. Para os carros de passeio, a recomendação é sair mais cedo e contar com possíveis filas nos horários de obra.</p>\n<p>O DER-MG pede atenção redobrada aos motoristas no trecho, respeito à sinalização e às orientações dos trabalhadores que vão controlar o fluxo. Motociclistas e quem trafega à noite também devem reduzir a velocidade ao se aproximar do ponto da obra, já que a pista pode ter desníveis.</p>\n<p>A MGC-262 é uma das principais ligações entre Sabará e Caeté e recebe movimento diário de moradores que trabalham em Belo Horizonte, além de transporte de cargas. Ao fim do reparo, o tráfego deve voltar ao normal nos dois sentidos, sem restrição para veículos pesados.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-11/171721_29.jpg",
-  "credito_foto": "DER-MG/Divulgação",
-  "fonte": "Agência Minas",
-  "resumos": "",
-  "tags": [
-   "Sabará",
-   "Caeté",
-   "MGC-262",
-   "DER-MG",
-   "Trânsito"
-  ]
- },
- {
   "id": "171727_40",
   "data": "2026-12-11T17:19:00-03:00",
   "titulo": "\"Eu ganhei o Natal\": motorista de lotação perde R$ 200 em padaria de Matozinhos e recebe o dinheiro de volta",
@@ -7469,6 +7450,25 @@
    "Atlético",
    "Porto Alegre",
    "Esporte"
+  ]
+ },
+ {
+  "id": "213000_israel",
+  "data": "2026-12-13T21:29:24-03:00",
+  "titulo": "Velas acesas e muita fé marcam a despedida do 282º Jubileu da padroeira em Santa Luzia",
+  "linha_fina": "Procissão luminosa com a imagem de Santa Luzia percorreu as ruas do Centro Histórico e encerrou o último dia do Jubileu 2026.",
+  "categoria": "santa-luzia",
+  "texto": "<p>Com velas nas mãos, milhares de devotos acompanharam neste domingo (13) a procissão luminosa com a venerada imagem de Santa Luzia, no encerramento do último dia do 282º Jubileu da padroeira da cidade.</p>\n<p>O cortejo percorreu as ruas do Centro Histórico de Santa Luzia, passando pela região do Santuário. As imagens aéreas mostram as ruas tomadas por fiéis com velas acesas, em um dos momentos mais emocionantes da festa.</p>\n<p>Em publicação nas redes sociais, a Prefeitura de Santa Luzia agradeceu \"por mais um ano de bênçãos\" e pediu que a padroeira continue intercedendo pela cidade e por todas as famílias santa-luzienses.</p>\n<p>O Jubileu de Santa Luzia é uma das festas religiosas mais tradicionais de Minas Gerais e reúne devotos de toda a Região Metropolitana de Belo Horizonte.</p>\n<p><em>Vídeo: Prefeitura de Santa Luzia</em></p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/213000_israel.jpg",
+  "credito_foto": "Foto: Reprodução/Prefeitura de Santa Luzia",
+  "fonte": "Prefeitura de Santa Luzia",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Jubileu de Santa Luzia",
+   "Procissão",
+   "Centro Histórico",
+   "Prefeitura de Santa Luzia"
   ]
  }
 ]
