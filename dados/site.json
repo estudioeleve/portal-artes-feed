@@ -1,23 +1,5 @@
 [
  {
-  "id": "111448_69",
-  "data": "2026-12-12T11:16:56-03:00",
-  "titulo": "Rayssa Leal transforma títulos no skate em negócio milionário, com oito patrocinadores aos 18 anos",
-  "linha_fina": "Especialista estima que a imagem da skatista pode valer centenas de milhões de reais; ela busca o quinto título mundial.",
-  "categoria": "esporte",
-  "texto": "<p>Aos 18 anos, Rayssa Leal já foi além das pistas e se tornou um dos nomes mais valiosos do esporte mundial. Com oito patrocinadores, a skatista maranhense transformou os resultados em um negócio movido por contratos publicitários, parcerias com marcas internacionais e presença na moda.</p><p>O carisma e a espontaneidade da \"Fadinha\" ajudam a atrair até quem não acompanha o skate. Para a estrategista de marketing que cuida da imagem da atleta, Tatiana Braga, a autenticidade é o que mais chama a atenção das empresas: dar liberdade para Rayssa ser quem ela é mostra a força dela para as marcas.</p><p>Segundo Tatiana, a skatista conversa com públicos de idades diferentes: inspira as crianças, que acompanham a história dela desde pequena, e também conquista adultos que a veem como ídolo.</p><p>Para o professor de marketing esportivo da ESPM Marcelo Vergilio de Toledo, o valor comercial da imagem da brasileira pode chegar a algumas centenas de milhões de reais. Ele cita a carreira iniciada cedo, a boa história, a empatia com o público, o domínio das redes e o desempenho nas competições.</p><p>Nos últimos meses, Rayssa também apareceu em desfiles de grandes grifes, como a Louis Vuitton, em Paris, reforçando a presença no universo da moda.</p><p>Dentro das pistas, a skatista segue em busca do quinto título mundial e mantém o posto de uma das principais atletas do Brasil.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/111448_69.jpg",
-  "credito_foto": "Reprodução/Instagram",
-  "fonte": "ge",
-  "resumos": "",
-  "tags": [
-   "Rayssa Leal",
-   "Skate",
-   "Marketing esportivo",
-   "Esporte"
-  ]
- },
- {
   "id": "121436_12",
   "data": "2026-12-12T12:18:42-03:00",
   "titulo": "Diego Sanches vence Wanderley Porto por 25 a 16 e vai presidir a Câmara de BH em 2027 e 2028",
@@ -7481,6 +7463,25 @@
    "Flávio Dino",
    "Trabalho",
    "Comércio"
+  ]
+ },
+ {
+  "id": "192343_104",
+  "data": "2026-12-14T16:23:55-03:00",
+  "titulo": "Pedro Patrus defende candidatura própria do PT à Prefeitura de BH em 2028 e saída do partido do governo Damião",
+  "linha_fina": "Vereador quer que o nome comece a ser construído em 2027; Beatriz Cerqueira e Macaé Evaristo aparecem entre os interessados.",
+  "categoria": "politica",
+  "texto": "<p>A eleição municipal de 2028 já movimenta o PT em Belo Horizonte. O vereador Pedro Patrus publicou nesta segunda-feira (14) um posicionamento em defesa de uma candidatura própria do partido à Prefeitura da capital, com a construção do nome começando já em 2027.</p>\n<p>Patrus argumenta que o resultado da eleição de 2026 mostra que o PT tem condições de ser protagonista na cidade. \"É fundamental que o PT tenha um nome consolidado e legitimado pelo partido para assumir essa tarefa, estabelecer uma referência pública e iniciar um processo de diálogo permanente com a população\", escreveu. O pai dele, o deputado federal Patrus Ananias, disputou o governo de Minas neste ano e foi derrotado.</p>\n<p>Crítico da gestão do prefeito Álvaro Damião (União Brasil), o vereador também defende que integrantes do PT deixem cargos na prefeitura. \"Não há condições políticas de alguns setores do PT continuarem caminhando junto com a gestão de Álvaro Damião e, mais do que isso, é preciso que o partido adote uma posição em relação a esse governo\", afirmou.</p>\n<p>Hoje há petistas no Executivo municipal, como o subsecretário de Gestão Ambiental e do Clima, Dimi Chaves, e a subsecretária de Assistência Social, Luana de Souza. Luana deve deixar o posto no início do ano para assumir uma cadeira na Câmara Municipal, como suplente do vereador Pedro Rousseff, eleito deputado federal.</p>\n<p>As conversas sobre nomes ainda estão no começo, mas algumas lideranças já demonstraram interesse em disputar a prefeitura, como as deputadas estaduais Beatriz Cerqueira e Macaé Evaristo. Outra possibilidade citada é a ex-deputada federal Áurea Carolina, do PSol, que poderia mudar de partido para concorrer.</p>\n<p>A direção do PT em Belo Horizonte ainda não se manifestou oficialmente sobre a proposta de candidatura própria nem sobre a permanência de filiados no governo municipal.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/192343_104.jpg",
+  "credito_foto": "Foto: Fabiano Domingues/PBH",
+  "fonte": "Metrópoles",
+  "resumos": "",
+  "tags": [
+   "Pedro Patrus",
+   "PT",
+   "Eleições 2028",
+   "Belo Horizonte",
+   "Álvaro Damião"
   ]
  }
 ]
