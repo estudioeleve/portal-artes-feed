@@ -1,23 +1,5 @@
 [
  {
-  "id": "111422_184",
-  "data": "2026-12-12T11:16:55-03:00",
-  "titulo": "Queda de torre que matou seis em Bocaiuva é o pior acidente de trabalho de Minas em 2026, diz superintendente",
-  "linha_fina": "Superintendência Regional do Trabalho e Polícia Civil investigam a causa; estado já soma mais de 20 mortes por quedas no ano.",
-  "categoria": "minas-gerais",
-  "texto": "<p>A queda de uma torre de energia que matou seis trabalhadores em Bocaiuva, no Norte de Minas, é o acidente de trabalho mais grave registrado no estado em 2026. A avaliação é do superintendente regional do Trabalho em Minas Gerais, Carlos Calazans.</p><p>Segundo ele, uma equipe da Superintendência Regional do Trabalho já investiga as causas. Serão analisados o cumprimento das normas de segurança, a documentação da obra e as condições de trabalho dos profissionais. Calazans destacou que Minas já soma mais de 20 acidentes fatais relacionados a quedas neste ano.</p><p>A Polícia Civil também apura o caso. De acordo com o delegado regional Bruno Rezende, a estrutura cedeu durante o serviço de montagem, mas ainda não foi possível identificar o que provocou o colapso.</p><p>A torre fazia parte da construção de uma linha de transmissão que vai ligar as subestações Janaúba 6 e Presidente Juscelino. A Axia Energia venceu o leilão do empreendimento em 2023 e contratou um consórcio para executar a obra.</p><p>Os seis trabalhadores estavam a uma altura estimada entre 30 e 35 metros quando a estrutura desabou. Eles eram de outros estados e morreram no local.</p><p>Depois do acidente, a Axia Energia paralisou todas as obras de linhas de transmissão, e o consórcio responsável informou que vai colaborar com as investigações.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/111422_184.jpg",
-  "credito_foto": "Divulgação/Superintendência Regional do Trabalho em MG",
-  "fonte": "O Norte",
-  "resumos": "",
-  "tags": [
-   "Bocaiuva",
-   "Norte de Minas",
-   "Acidente de trabalho",
-   "Polícia Civil"
-  ]
- },
- {
   "id": "111448_69",
   "data": "2026-12-12T11:16:56-03:00",
   "titulo": "Rayssa Leal transforma títulos no skate em negócio milionário, com oito patrocinadores aos 18 anos",
@@ -7480,6 +7462,25 @@
    "Judiciário",
    "Supersalários",
    "Política"
+  ]
+ },
+ {
+  "id": "191839_89",
+  "data": "2026-12-14T16:23:18-03:00",
+  "titulo": "Fim da escala 6x1: STF já tem 3 votos para manter o início da nova jornada nesta quarta-feira (16)",
+  "linha_fina": "Cármen Lúcia acompanhou Dino e Moraes contra o adiamento; julgamento virtual termina às 23h59 de terça, véspera da mudança.",
+  "categoria": "politica",
+  "texto": "<p>O Supremo Tribunal Federal (STF) tem três votos a zero para manter o cronograma de implantação da escala de trabalho 5x2, do jeito que foi aprovado pelo Congresso Nacional. Nesta segunda-feira (14), a ministra Cármen Lúcia acompanhou os ministros Flávio Dino, relator dos processos, e Alexandre de Moraes. Se esse entendimento prevalecer, a nova jornada, com dois dias de descanso por semana, começa a valer nesta quarta-feira (16).</p>\n<p>Os ministros julgam em sessão virtual se mantêm ou adiam o início do período de transição da redução de jornada. O julgamento está previsto para terminar às 23h59 de terça-feira (15), na véspera da entrada em vigor das novas regras. Dino antecipou o voto no domingo.</p>\n<p>Para os casos em que não houver acordo ou convenção coletiva até terça, o relator propõe que a carga horária seja dividida em cinco dias de até 8h24, sem pagamento de hora extra pelos 24 minutos além da oitava hora. Essa regra valeria até 15 de dezembro de 2027. Dino também propõe que as duas folgas sejam, como regra, na mesma semana, uma delas de preferência no domingo. A negociação coletiva poderia adiar os descansos, desde que o trabalhador tenha os dois dias garantidos.</p>\n<p>No voto, o ministro afirmou que eventuais dificuldades devem ser tratadas caso a caso, conforme cada atividade, sem adiar a mudança para todos. \"Não vislumbro razões de ordem constitucional que justifiquem a prorrogação generalizada\", escreveu.</p>\n<p>O julgamento acontece em meio a uma divergência entre o governo federal e a Procuradoria-Geral da República sobre o prazo de adaptação das empresas. O procurador-geral, Paulo Gonet, defende o adiamento da primeira etapa, enquanto o governo defende o cronograma aprovado pelo Congresso.</p>\n<p>Para o comércio, a decisão tem efeito imediato: com o fim de ano e o movimento do Natal, lojistas e pequenos empresários precisam fechar as escalas de dezembro já considerando as duas folgas semanais ou o acordo coletivo da categoria.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/191839_89.jpg",
+  "credito_foto": "Foto: Reprodução/TV Senado",
+  "fonte": "O Globo",
+  "resumos": "",
+  "tags": [
+   "STF",
+   "Escala 6x1",
+   "Flávio Dino",
+   "Trabalho",
+   "Comércio"
   ]
  }
 ]
