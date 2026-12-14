@@ -120680,5 +120680,19 @@
   "fonte": "ge.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-13",
+  "hora": "21:31",
+  "id": "213000_israel",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Velas acesas e muita fé marcam a despedida do 282º Jubileu da padroeira em Santa Luzia",
+  "titulo_orig": "",
+  "link": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/0e6aef49909da4aa6cebdea830541cca785bef88/dados/reels/jubileu-2026-despedida-israel.mp4",
+  "fonte": "",
+  "arte": "dados/reels/jubileu-2026-despedida-israel.mp4",
+  "media_id": "18147120850617656"
  }
 ]
