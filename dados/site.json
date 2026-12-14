@@ -1,24 +1,5 @@
 [
  {
-  "id": "151606_65",
-  "data": "2026-12-12T15:17:42-03:00",
-  "titulo": "Janja estima 500 mil pessoas na posse de Lula e confirma shows de Zeca Pagodinho e Tom Morello",
-  "linha_fina": "Festa de 5 de janeiro, em Brasília, terá ainda Maria Rita, Xamã, Roger Waters e outros artistas, que não vão cobrar cachê, segundo a primeira-dama",
-  "categoria": "politica",
-  "texto": "<p>A primeira-dama Rosângela da Silva, a Janja, disse neste sábado (12) que espera um público de 500 mil pessoas na posse do presidente Lula, marcada para 5 de janeiro, em Brasília. Ela também anunciou que Zeca Pagodinho e Tom Morello, guitarrista da banda Rage Against the Machine, vão se apresentar na festa.</p>\n<p>O anúncio foi feito durante uma live transmitida pelo deputado André Janones (Rede-MG). Segundo Janja, os artistas não vão cobrar pelas apresentações. Ela chamou a programação de \"Festival do Brasil\".</p>\n<p>Também estão na lista Maria Rita, MC Cabelinho, A Cor do Som, Roberta Sá, Xamã, Geraldo Azevedo, Fafá de Belém, Chico César, Zélia Duncan, Maria Gadu, Nação Zumbi e Johnny Hooker. Já tinham sido confirmados o britânico Roger Waters, ex-Pink Floyd, além de Teresa Cristina, Diogo Nogueira, Fresno, Jão, Liniker, Daniela Mercury e Gaby Amarantos.</p>\n<p>No início do mês, o governo reservou R$ 15 milhões ao Ministério da Cultura depois de a pasta pedir verba extra para eventos culturais, entre eles a posse. Em nota, o ministério afirmou que pretende fazer o festival sem usar esse dinheiro, com patrocínio privado. A Embratur tenta captar até R$ 45 milhões.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/151606_65.jpg",
-  "credito_foto": "Reprodução/ICL Notícias",
-  "fonte": "Folhapress",
-  "resumos": "",
-  "tags": [
-   "Lula",
-   "Janja",
-   "Posse",
-   "Brasília",
-   "Zeca Pagodinho"
-  ]
- },
- {
   "id": "151647_22",
   "data": "2026-12-12T15:17:42-03:00",
   "titulo": "Leonardo aceita desafio de recordista e ergue caneca de 20 kg para tomar drink; vídeo viraliza",
@@ -7480,6 +7461,26 @@
    "Estação Pampulha",
    "Rodoviários",
    "Transporte"
+  ]
+ },
+ {
+  "id": "200500_israel",
+  "data": "2026-12-14T20:12:44-03:00",
+  "titulo": "Motorista critica sindicato e líder de movimento que 'meteu o pé' quando a polícia chegou",
+  "linha_fina": "Em vídeo gravado em estação do Move durante a paralisação em BH, rodoviário diz que categoria é tratada como 'lixo' e que ninguém veio representá-la",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Em meio à paralisação dos rodoviários nesta segunda-feira (14), um motorista de ônibus gravou um vídeo em uma estação do Move, em Belo Horizonte, criticando tanto o Sindicato dos Trabalhadores em Transportes Rodoviários de BH e Região (STTRBH) quanto um representante do Movimento dos Motoristas Unidos (MMU), grupo de rodoviários dissidentes que bloqueou estações da capital durante a tarde.</p>\n<p>No vídeo, publicado nas redes do STTRBH, o motorista afirma que os motoristas estão sendo tratados como \"lixo\" e cobra os sindicatos: \"Vocês representam até quem? Porque para nós aqui não veio um representar nós aqui\", diz.</p>\n<p>Ele também acusa o representante do MMU de ter abandonado o protesto quando a polícia chegou. Segundo o motorista, na hora em que o policial apertou, o representante teria dito \"eu não, vou meter o pé\" e \"saiu fora\" quando a polícia voltou para prendê-lo. As imagens terminam com motoristas e passageiros deixando a plataforma.</p>\n<p>A paralisação acontece depois que uma audiência de conciliação no Tribunal Regional do Trabalho de Minas Gerais (TRT-MG) terminou sem acordo nesta segunda. A greve geral, que estava marcada para hoje, havia sido suspensa pelo sindicato, o que gerou revolta em parte da categoria. Durante a tarde, ônibus foram parados na Avenida Amazonas e as estações Pampulha, Diamante e Barreiro chegaram a ser bloqueadas.</p>\n<p>O espaço está aberto para manifestação do STTRBH e do Movimento dos Motoristas Unidos.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/200500_israel.jpg",
+  "credito_foto": "Reprodução/Instagram @sttrbh",
+  "fonte": "Instagram @sttrbh",
+  "resumos": "",
+  "tags": [
+   "greve de ônibus",
+   "motoristas",
+   "STTRBH",
+   "MMU",
+   "Belo Horizonte",
+   "paralisação"
   ]
  }
 ]
