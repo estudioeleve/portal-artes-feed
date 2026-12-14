@@ -3,6 +3,7 @@
 
 ## ⛔ LISTA NEGRA DE FOTOS (Israel, 14/12/2026: o Instagram removeu nossa foto e restringiu a página)
 - Post removido: show de Henrique & Juliano no Maracanã (13/12), com foto de **Marcelo Sá Barretto/AgNews**. O Israel acredita que é a 2ª denúncia dessa agência.
+- **Gshow também está banido** (Israel, 14/12/2026 19h45: a matéria removida veio do Gshow): nenhuma matéria nem foto tirada do Gshow.
 - **Nunca usar foto da AgNews nem do fotógrafo Marcelo Sá Barretto**, nem no Instagram nem no site, nem recortada, nem como "reprodução". Se a matéria só tiver foto deles: procure outra foto (fonte oficial, assessoria, Agência Brasil, divulgação do artista com crédito, foto nossa) ou **não faça a matéria**.
 - A trava é automática: `repetido.py` (usada por coletar.py, site.py e links.py) responde **FOTO BLOQUEADA** quando o crédito, a legenda ou o endereço da foto tiver AgNews/Marcelo Sá Barretto. Não contorne: troque a foto.
 - Cuidado redobrado com foto de famosos (shows, festas, bastidores): agências de celebridades costumam denunciar. Prefira a foto que o próprio artista ou a assessoria divulgou.

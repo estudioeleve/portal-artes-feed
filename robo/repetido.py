@@ -33,7 +33,7 @@ def proibido(o):
   return False
 # LISTA NEGRA DE FOTOS (Israel, 14/12/2026): o Instagram removeu um post e restringiu a página por causa de foto
 # da AgNews (fotógrafo Marcelo Sá Barretto). Nenhuma foto deles, nem no Instagram nem no site.
-LISTA_NEGRA_FOTO=['agnews','ag news','ag-news','marcelo sa barretto','marcelo barretto','marcelo sa barreto']
+LISTA_NEGRA_FOTO=['gshow','g show','agnews','ag news','ag-news','marcelo sa barretto','marcelo barretto','marcelo sa barreto']
 def foto_bloqueada(o):
   t=' '.join(str(o.get(k) or '') for k in ('credito_foto','credito_site','legenda','foto','foto_url','url_foto','texto','texto_site'))
   t=unicodedata.normalize('NFKD',t.lower()).encode('ascii','ignore').decode()
