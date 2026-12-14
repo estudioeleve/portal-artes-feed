@@ -1,23 +1,5 @@
 [
  {
-  "id": "151552_34",
-  "data": "2026-12-12T15:17:42-03:00",
-  "titulo": "Centenas de pessoas vão a zoológico no Japão se despedir do macaco Punch, que andava abraçado a uma pelúcia",
-  "linha_fina": "Macaco órfão de 16 meses, que viralizou ao carregar um orangotango de pelúcia, morreu na sexta-feira após perder o apetite",
-  "categoria": "mundo",
-  "texto": "<p>Centenas de pessoas, muitas delas chorando, foram neste sábado (12) ao zoológico de Ichikawa, nos arredores de Tóquio, no Japão, para homenagear o macaco Punch. O filhote órfão, que ficou famoso nas redes sociais por andar sempre agarrado a um orangotango de pelúcia maior que ele, morreu na sexta-feira (11), aos 16 meses.</p>\n<p>Segundo o Jardim Zoológico e Botânico Municipal de Ichikawa, Punch tinha parado de se alimentar normalmente na quarta-feira. Exames apontaram uma possível balantidíase, infecção intestinal causada por um protozoário. A causa da morte ainda será investigada.</p>\n<p>Rejeitado pela mãe logo depois de nascer, o macaco-japonês passou a carregar a pelúcia para todo lado, e as imagens conquistaram admiradores em vários países. A notícia da morte provocou uma onda de tristeza na internet.</p>\n<p>Muitos fãs já esperavam na porta do zoológico antes da abertura. Eles levaram flores, maçãs, bananas e outras oferendas, colocadas sobre uma mesa decorada com fotos do animal. Diante do recinto, uma placa dizia: \"Obrigado. Descanse em paz\". Ao longo do dia, longas filas se formaram no local.</p>\n<p>Uma visitante de 35 anos contou que, no início, achou que a notícia fosse falsa e conferiu várias vezes o site do zoológico. \"Ainda não consigo aceitar que ele realmente morreu\", disse.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/151552_34.jpg",
-  "credito_foto": "Kim Kyung-Hoon/Reuters",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Japão",
-   "Macaco Punch",
-   "Zoológico de Ichikawa",
-   "Viralizou"
-  ]
- },
- {
   "id": "151606_65",
   "data": "2026-12-12T15:17:42-03:00",
   "titulo": "Janja estima 500 mil pessoas na posse de Lula e confirma shows de Zeca Pagodinho e Tom Morello",
@@ -7479,6 +7461,25 @@
    "Escala 5x2",
    "Comércio",
    "Empreendedorismo"
+  ]
+ },
+ {
+  "id": "192000_israel",
+  "data": "2026-12-14T19:25:20-03:00",
+  "titulo": "Na greve, passageiros descem dos ônibus e andam pela avenida na Estação Pampulha",
+  "linha_fina": "Passageira relata agonia com ônibus parados; paralisação dos rodoviários causa transtornos no trânsito de BH e na volta para casa.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A greve dos rodoviários obrigou passageiros a descer dos ônibus e seguir a pé pela avenida, nas proximidades da Estação Pampulha, em Belo Horizonte, nesta segunda-feira (14). Imagens enviadas ao Portal ONE News mostram uma longa fila de coletivos parados e dezenas de pessoas caminhando pelo acostamento e pela pista.</p>\n<p>Mais cedo, uma passageira relatou momentos de agonia no local. \"O pessoal, a situação aqui é difícil. Estamos aqui na Estação Pampulha. Os ônibus estão todos parados\", contou. Segundo ela, muita gente estava descendo dos ônibus para ir a pé para casa, e a situação na estação era complicada.</p>\n<p>A paralisação já causa grandes transtornos no trânsito da capital e para quem tenta voltar para casa. No fim da tarde, passageiros também relataram superlotação nas estações do metrô e estações de ônibus completamente paradas.</p>\n<p>A nova paralisação acontece em meio à negociação salarial entre motoristas e empresas de ônibus da Grande BH, que vinha sendo mediada pelo Tribunal Regional do Trabalho (TRT).</p>\n<p>Quem precisa se deslocar deve planejar o trajeto, considerar alternativas e acompanhar as informações oficiais sobre o transporte coletivo. O Portal ONE News segue acompanhando a situação.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/192000_israel.jpg",
+  "credito_foto": "Foto: Reprodução/Portal ONE News",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Greve de Ônibus",
+   "Estação Pampulha",
+   "Rodoviários",
+   "Transporte"
   ]
  }
 ]
