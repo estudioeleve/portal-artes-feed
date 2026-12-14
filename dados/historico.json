@@ -122850,5 +122850,19 @@
   "fonte": "SouBH",
   "arte": "artes/2026-12-14/212034_120.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-14",
+  "hora": "18:33",
+  "id": "211528_433",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "MATOZINHOS",
+  "titulo": "Matozinhos passa a emitir alvará de funcionamento só pela internet e acaba com o provisório",
+  "titulo_orig": "Matozinhos digitaliza emissão de alvarás de funcionamento e acaba com documentos provisórios em 2027",
+  "link": "https://portalimpactto.com.br/noticia/20079/matozinhos-digitaliza-emissao-de-alvaras-de-funcionamento-e-acaba-com-documentos-provisorios-em-2027",
+  "fonte": "Impactto News",
+  "arte": "artes/2026-12-14/211528_433.jpg",
+  "media_id": "18003067338103757"
  }
 ]
