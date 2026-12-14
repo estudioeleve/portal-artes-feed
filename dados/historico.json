@@ -121646,5 +121646,19 @@
   "fonte": "CartaCapital",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-14",
+  "hora": "10:21",
+  "id": "131524_65",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Homem é procurado suspeito de atear fogo em pessoa na Avenida Nossa Senhora de Fátima, em BH",
+  "titulo_orig": "Suspeito de atear fogo em uma pessoa em avenida de BH é procurado pela polícia",
+  "link": "https://www.otempo.com.br/cidades/2026/12/14/suspeito-de-atear-fogo-em-uma-pessoa-em-avenida-de-bh-e-procurado-pela-policia",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-14/131524_65.jpg",
+  "media_id": "18410636584201931"
  }
 ]
