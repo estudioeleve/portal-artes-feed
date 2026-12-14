@@ -122570,5 +122570,19 @@
   "fonte": "Metrópoles",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-14",
+  "hora": "16:34",
+  "id": "191818_30",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Salário mínimo de 2027 deve ser de R$ 1.743: veja o que muda para o lojista e para o MEI",
+  "titulo_orig": "Salário mínimo 2027 deve ser de R$ 1.743; falta o decreto | Rede globo",
+  "link": "https://redeglobo.globo.com/rpc/noticia/salario-minimo-2027.ghtml",
+  "fonte": "Globo",
+  "arte": "artes/2026-12-14/191818_30.jpg",
+  "media_id": "18374184379247300"
  }
 ]
