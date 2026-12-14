@@ -122122,5 +122122,33 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-14",
+  "hora": "13:18",
+  "id": "161729_155",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Marina Sena confirma Bloco Marinada só em BH no Carnaval de 2027 e promete estrutura maior",
+  "titulo_orig": "Marina Sena confirma Bloco Marinada exclusivo em BH para o Carnaval 2027",
+  "link": "https://www.em.com.br/cultura/2026/12/7554001-marina-sena-confirma-bloco-marinada-exclusivo-em-bh-para-o-carnaval-2027.html",
+  "fonte": "Estado de Minas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-14",
+  "hora": "13:18",
+  "id": "161740_127",
+  "bloco": "rmbh",
+  "portal": "politica",
+  "ed": "REGIÃO METROPOLITANA",
+  "titulo": "Prefeito de Nova Lima defende transporte metropolitano integrado e liderança do governo Cleitinho",
+  "titulo_orig": "João Marcelo, prefeito de Nova Lima, defende ampliação da integração metropolitana | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/economia/negocios/eloos/cidades-e-infraestrutura/joao-marcelo-prefeito-de-nova-lima-defende-ampliacao-da-integracao-metropolitana/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
