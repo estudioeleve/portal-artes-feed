@@ -120708,5 +120708,19 @@
   "fonte": "Rede 98",
   "arte": "artes/2026-12-13/211800_90.jpg",
   "media_id": "18662388844029628"
+ },
+ {
+  "id": "denuncia_17532",
+  "data": "2026-12-13",
+  "hora": "21:58",
+  "media_id": "18090264938717633",
+  "titulo": "Denúncia do leitor 17532",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:17532",
+  "arte": ""
  }
 ]
