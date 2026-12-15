@@ -124643,5 +124643,19 @@
   "fonte": "Estado de Minas",
   "arte": "artes/2026-12-15/151526_101.jpg",
   "media_id": "18125849284982779"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "12:43",
+  "id": "151545_38",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Ex-empresário deixa rotina de 16 horas, vende café nas ruas de BH e passa de 100 copos por dia",
+  "titulo_orig": "Empresário abandona ambiente corporativo, decide vender café e chocolate quente e faz sucesso em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/empresario-abandona-ambiente-corporativo-decide-vender-cafe-e-chocolate-quente-e-faz-sucesso-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-15/151545_38.jpg",
+  "media_id": "17893256046620717"
  }
 ]
