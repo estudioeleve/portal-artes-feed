@@ -1,23 +1,5 @@
 [
  {
-  "id": "081745_103",
-  "data": "2026-12-13T08:19:07-03:00",
-  "titulo": "Republicanos vencem as duas últimas vagas na Louisiana, e democratas fecham a Câmara dos EUA com 85 cadeiras de vantagem",
-  "linha_fina": "Composição final ficou em 260 deputados democratas e 175 republicanos; partido de oposição a Trump controla também o Senado.",
-  "categoria": "mundo",
-  "texto": "<p>Os republicanos venceram, neste sábado (12), as duas últimas disputas por vagas na Câmara dos Representantes dos Estados Unidos, realizadas na Louisiana. Com o resultado, ficou definida a composição final da Casa: 260 cadeiras para os democratas e 175 para os republicanos, uma vantagem de 85 assentos para o partido de oposição ao presidente Donald Trump.</p><p>Segundo projeções da imprensa americana, o deputado estadual Gabe Firment venceu no 5º distrito, região de perfil rural, e o senador estadual Blake Miguez ficou com a vaga do 6º distrito, que inclui a capital, Baton Rouge. Os dois eram favoritos contra as democratas Patricia Moore e Chauna Banks.</p><p>Os democratas já tinham garantido o controle da Câmara nas eleições de meio de mandato de 3 de novembro, mas o tamanho da maioria só foi definido agora, com o fim do calendário eleitoral. Na Louisiana, candidatos de partidos diferentes disputam a mesma eleição, e há segundo turno quando ninguém passa da metade dos votos.</p><p>Pesquisas Reuters/Ipsos feitas perto da eleição mostraram que muitos eleitores viam o voto como forma de rejeitar Trump e suas políticas, e a economia foi um dos principais fatores do avanço democrata. Com a Câmara e uma maioria de 56 a 44 no Senado, os democratas ampliam a força no Congresso para os dois últimos anos do mandato do republicano.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/081745_103.jpg",
-  "credito_foto": "Kathleen Flynn/Reuters",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Estados Unidos",
-   "Donald Trump",
-   "Eleições",
-   "Mundo"
-  ]
- },
- {
   "id": "081346_111",
   "data": "2026-12-13T08:19:48-03:00",
   "titulo": "Varejo de Minas cresce 3,7% em outubro puxado pelos supermercados; lojas de roupas e móveis vendem menos",
@@ -7477,6 +7459,25 @@
    "Mineração",
    "CFEM",
    "Nova Lima"
+  ]
+ },
+ {
+  "id": "125900_israel",
+  "data": "2026-12-15T13:00:48-03:00",
+  "titulo": "IPVA 2027: veja quando vence o seu pelo final da placa — calendário completo na legenda",
+  "linha_fina": "Pagamento começa a vencer em 15 de fevereiro, com até 6% de desconto; taxa de licenciamento custa R$ 36,09",
+  "categoria": "minas-gerais",
+  "texto": "<p>Já tem data para pagar o IPVA 2027 em Minas Gerais. A Secretaria de Estado de Fazenda (SEF-MG) divulgou nesta terça-feira (15) a escala de vencimentos do imposto, que começa em <strong>15 de fevereiro</strong> e segue o final da placa do veículo. Quem quiser se adiantar já pode pagar a partir de <strong>4 de janeiro</strong>, quando os bancos começam a receber.</p>\n<h3>Calendário do IPVA 2027 por final de placa</h3>\n<ul>\n<li><strong>Placas 1 e 2:</strong> cota única ou 1ª parcela em 15/2; 2ª parcela em 15/3; 3ª parcela em 14/4</li>\n<li><strong>Placas 3 e 4:</strong> 16/2; 16/3; 15/4</li>\n<li><strong>Placas 5 e 6:</strong> 17/2; 17/3; 16/4</li>\n<li><strong>Placas 7 e 8:</strong> 18/2; 18/3; 19/4</li>\n<li><strong>Placas 9 e 0:</strong> 19/2; 19/3; 20/4</li>\n</ul>\n<h3>Como ganhar até 6% de desconto</h3>\n<p>Quem pagar em cota única tem 3% de desconto. O programa Bom Pagador dá mais 3% para os veículos com todos os débitos de 2025 e 2026 pagos em dia, e esse desconto já vem aplicado automaticamente. Somando os dois, o abatimento chega a 6%. Quem preferir pode dividir em três parcelas, sem desconto.</p>\n<h3>Taxa de licenciamento</h3>\n<p>A taxa de licenciamento (TRLAV) é cobrada à parte, custa <strong>R$ 36,09</strong> e vence em <strong>31 de março</strong> para todas as placas. Ela também precisa ser paga pelos donos de veículos isentos do IPVA.</p>\n<h3>Quem está isento</h3>\n<p>Segundo a SEF-MG, 4.662.463 veículos com 20 anos ou mais de fabricação estão isentos do IPVA em 2027. A isenção é automática e não vale para ônibus, micro-ônibus e veículos de carga.</p>\n<h3>Como consultar e pagar</h3>\n<p>O valor pode ser consultado com o número do Renavam no site da Fazenda (fazenda.mg.gov.br), no aplicativo MG App ou pelo telefone 155. O pagamento pode ser feito por Pix, DAE, internet banking, caixas eletrônicos e agentes autorizados.</p>\n<p><strong>Atenção ao golpe:</strong> a Secretaria de Fazenda não envia boletos nem links de pagamento por mensagem, e-mail ou redes sociais. Use apenas o site oficial ou o MG App.</p>\n<h3>Quem atrasa paga multa</h3>\n<p>O atraso do IPVA gera multa de 0,3% ao dia até o 30º dia e de 20% depois disso, além de juros pela Selic.</p>\n<p>O governo prevê arrecadar R$ 13,22 bilhões com o IPVA em 2027, alta de 9,58% em relação a 2026.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/125900_israel.jpg",
+  "credito_foto": "Divulgação/SEF-MG",
+  "fonte": "Secretaria de Estado de Fazenda de Minas Gerais",
+  "resumos": "",
+  "tags": [
+   "IPVA 2027",
+   "Minas Gerais",
+   "calendário IPVA",
+   "licenciamento",
+   "SEF-MG"
   ]
  }
 ]
