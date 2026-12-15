@@ -124833,16 +124833,30 @@
  },
  {
   "id": "134000_israel",
-  "data": "2026-12-15T13:50",
+  "data": "2026-12-15",
   "tipo": "imagem",
   "titulo": "Greve: motoristas avisam que 8 pontos de BH e Grande BH ficarão sem embarque nesta quarta",
-  "ig_media": "18124067422975231"
+  "ig_media": "18124067422975231",
+  "hora": "13:50",
+  "media_id": "18124067422975231",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "link": "",
+  "arte": ""
  },
  {
   "id": "135500_israel",
-  "data": "2026-12-15T14:05",
+  "data": "2026-12-15",
   "tipo": "carrossel",
   "titulo": "Entenda por que a greve dos ônibus continua em BH mesmo com proposta na Justiça",
-  "ig_media": "18088760654359702"
+  "ig_media": "18088760654359702",
+  "hora": "14:05",
+  "media_id": "18088760654359702",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "link": "",
+  "arte": ""
  }
 ]
