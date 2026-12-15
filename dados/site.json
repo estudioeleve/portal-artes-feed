@@ -1,25 +1,5 @@
 [
  {
-  "id": "101456_67",
-  "data": "2026-12-13T10:19:00-03:00",
-  "titulo": "Prefeitura de BH garante Carnaval 2027 mesmo após Cleitinho cortar patrocínio de R$ 15 milhões",
-  "linha_fina": "PBH diz que os recursos da festa estão assegurados; blocos temem pelas avenidas sonorizadas e governo eleito promete nova parceria.",
-  "categoria": "politica",
-  "texto": "<p>A Prefeitura de Belo Horizonte afirmou neste domingo (13) que os recursos necessários para o Carnaval de 2027 estão garantidos, mesmo depois de o governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), anunciar a suspensão de um patrocínio de R$ 15 milhões da Companhia de Desenvolvimento de Minas Gerais (Codemge), uma das principais apoiadoras da festa.</p>\n<p>O anúncio foi feito em um vídeo publicado nas redes sociais. Nele, Cleitinho aparece ao telefone com Leonardo Bortoletto, que vai assumir a presidência da Codemge em janeiro, e pede que o patrocínio previsto para o Carnaval da capital seja retirado. O governador eleito justificou a decisão pela situação financeira do Estado e disse que a medida é de economia, e não um ataque à festa.</p>\n<p>De acordo com a prefeitura, o dinheiro da estatal seria aplicado na estrutura das vias sonorizadas, os percursos com som instalado ao longo do trajeto dos blocos de rua. Nas últimas edições, essa estrutura foi viabilizada com a participação do Governo de Minas. A empresa municipal de turismo informou que continua trabalhando na captação de patrocínios e na construção de novas parcerias com a iniciativa privada.</p>\n<p>A garantia do município, no entanto, não tranquilizou todos. Representantes dos principais blocos de rua de BH demonstraram preocupação com a possível retirada do investimento e avaliam que a medida pode comprometer as avenidas sonorizadas, que concentram parte importante dos desfiles nos quatro dias de folia.</p>\n<p>O peso da festa para a economia da cidade é grande. Segundo a prefeitura, o Carnaval de 2026 reuniu mais de 6 milhões de foliões, movimentou R$ 1,4 bilhão e gerou cerca de 25 mil postos de trabalho diretos e indiretos. A ocupação hoteleira chegou a 83%.</p>\n<p>Depois da repercussão, a equipe do governo eleito informou que procura uma alternativa para substituir o patrocínio da Codemge e que uma nova parceria deve ser anunciada nos próximos dias. Até lá, prefeitura e blocos seguem com o planejamento do Carnaval de 2027.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/101456_67.jpg",
-  "credito_foto": "Foto: Reprodução/CBN",
-  "fonte": "CBN",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Carnaval",
-   "Cleitinho",
-   "Codemge",
-   "Prefeitura de Belo Horizonte",
-   "Política"
-  ]
- },
- {
   "id": "101611_41",
   "data": "2026-12-13T10:19:00-03:00",
   "titulo": "Barco Capivarã faz passeios noturnos na Lagoa da Pampulha para ver as luzes de Natal",
@@ -7475,6 +7455,26 @@
    "Justinópolis",
    "Emprego",
    "Mart Minas"
+  ]
+ },
+ {
+  "id": "134000_israel",
+  "data": "2026-12-15T13:38:42-03:00",
+  "titulo": "Greve: motoristas avisam que 8 pontos de BH e Grande BH ficarão sem embarque nesta quarta",
+  "linha_fina": "Mensagens entre grevistas citam as estações Pampulha, Venda Nova e Vilarinho, as avenidas Afonso Pena, Pedro II e Amazonas, Contagem e Justinópolis",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A paralisação dos ônibus em Belo Horizonte e na Região Metropolitana deve continuar nesta quarta-feira (16). É o que indicam mensagens que circulam em grupos de WhatsApp de motoristas ligados ao movimento grevista, com uma lista de <strong>oito pontos</strong> onde o embarque de passageiros deve ser interrompido.</p>\n<h3>Os 8 pontos citados pelos motoristas</h3>\n<ul>\n<li>Estação Pampulha</li>\n<li>Estação Venda Nova</li>\n<li>Estação Vilarinho</li>\n<li>Avenida Afonso Pena</li>\n<li>Avenida Pedro II</li>\n<li>Avenida Amazonas</li>\n<li>Contagem</li>\n<li>Justinópolis, distrito de Ribeirão das Neves</li>\n</ul>\n<p>Segundo os avisos, com esses pontos fechados não haverá como chegar ao Centro de ônibus. Os textos orientam a população a evitar o transporte coletivo durante o ato e pedem apoio à categoria, dizendo que quem decidir pegar ônibus já está ciente da greve.</p>\n<h3>Decisão pode sair na audiência</h3>\n<p>A ameaça de novos bloqueios acontece depois de mais uma reunião sem acordo nesta terça (15) entre a Prefeitura de Belo Horizonte, o sindicato das empresas (Setra) e os representantes dos trabalhadores. O prefeito Álvaro Damião disse esperar que a solução saia na audiência de conciliação marcada para esta quarta. Os motoristas cobram reajuste salarial e aumento do tíquete-alimentação.</p>\n<h3>O que fazer</h3>\n<p>Os avisos ainda não foram confirmados oficialmente pelos sindicatos nem pela Prefeitura. Quem depende de ônibus nesta quarta deve se programar, buscar alternativas de transporte e acompanhar os canais da BHTrans e do Portal ONE News antes de sair de casa.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/134000_israel.jpg",
+  "credito_foto": "Divulgação/PBH",
+  "fonte": "Mensagens do movimento grevista",
+  "resumos": "",
+  "tags": [
+   "greve de ônibus",
+   "Belo Horizonte",
+   "Move",
+   "Vilarinho",
+   "Contagem",
+   "Ribeirão das Neves"
   ]
  }
 ]
