@@ -1,24 +1,5 @@
 [
  {
-  "id": "081346_111",
-  "data": "2026-12-13T08:19:48-03:00",
-  "titulo": "Varejo de Minas cresce 3,7% em outubro puxado pelos supermercados; lojas de roupas e móveis vendem menos",
-  "linha_fina": "Alta mineira ficou bem acima da média nacional, de 0,1%, segundo a Fecomércio MG com dados do IBGE; móveis e eletrodomésticos caíram 11,1%.",
-  "categoria": "comercio",
-  "texto": "<p>O volume de vendas do comércio varejista de Minas Gerais cresceu 3,7% em outubro de 2026 em relação a setembro, já descontados os efeitos sazonais. O dado foi compilado pela Fecomércio MG a partir da Pesquisa Mensal de Comércio do IBGE. No mesmo período, a média nacional avançou apenas 0,1%.</p><p>Na comparação com outubro de 2025, o varejo mineiro teve alta de 4,4%, contra 1,7% no país. No acumulado de janeiro a outubro, o comércio ampliado do estado, que inclui também veículos e material de construção, cresceu 3,3%, enquanto a média brasileira foi de 1,1%.</p><p>Segundo a federação, o resultado não significa uma recuperação igual para todos os ramos. O desempenho foi puxado principalmente por hipermercados, supermercados, alimentos, bebidas e fumo, segmento que responde por 32,2% do índice mineiro e cresceu 13,5% em relação a outubro do ano passado.</p><p>Já os produtos que o consumidor pode deixar para comprar depois tiveram queda forte. Móveis e eletrodomésticos recuaram 11,1%, e tecidos, vestuário e calçados, 10,9%. Também caíram combustíveis (7,1%), artigos de uso pessoal e doméstico (6,3%), produtos farmacêuticos (4,1%) e livros e papelaria (2,8%).</p><p>Para o lojista, os números mostram um consumidor que prioriza o essencial. Com o 13º salário e as compras de Natal em dezembro, os segmentos de roupas, calçados e presentes têm a chance de recuperar parte das perdas, o que reforça a importância de promoções, condições de pagamento e boa exposição dos produtos na reta final do ano.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/081346_111.jpg",
-  "credito_foto": "Divulgação/Diário do Comércio (imagem ilustrativa)",
-  "fonte": "Fecomércio MG / IBGE",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "Fecomércio MG",
-   "Varejo",
-   "Supermercados",
-   "Comércio"
-  ]
- },
- {
   "id": "091340_16",
   "data": "2026-12-13T09:17:44-03:00",
   "titulo": "Desmoronamento em garimpo ilegal mata uma pessoa em Taquaraçu de Minas, na Grande BH",
@@ -7478,6 +7459,26 @@
    "calendário IPVA",
    "licenciamento",
    "SEF-MG"
+  ]
+ },
+ {
+  "id": "131500_israel",
+  "data": "2026-12-15T13:15:30-03:00",
+  "titulo": "Greve dos ônibus segue sem acordo e Damião diz que o fim será decidido nesta quarta",
+  "linha_fina": "Reunião entre Prefeitura, empresas e trabalhadores terminou sem solução nesta terça (15); prefeito aposta em audiência de conciliação",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A greve do transporte coletivo em Belo Horizonte e na Região Metropolitana vai continuar pelo menos até esta quarta-feira (16). A reunião desta terça (15) entre a Prefeitura de BH, o Sindicato das Empresas de Transporte de Passageiros (Setra) e os representantes dos trabalhadores terminou <strong>sem acordo</strong>.</p>\n<p>A expectativa de que a paralisação acabasse ainda na manhã desta terça caiu por terra. Mais cedo, o prefeito Álvaro Damião (União Brasil) chegou a afirmar que tinha costurado um entendimento entre os grevistas e o sindicato patronal, mas a proposta não se confirmou na mesa de negociação.</p>\n<h3>Decisão fica para a audiência de conciliação</h3>\n<p>Em entrevista no início da tarde, Damião disse acreditar que a saída virá nesta quarta, em uma audiência de conciliação com os sindicatos das empresas e dos trabalhadores. Segundo ele, as partes vão se reunir para definir os parâmetros do acordo e a expectativa é de que \"tudo possa ser solucionado\".</p>\n<p>O prefeito também lembrou que existe uma decisão judicial (liminar) proibindo a paralisação, e disse que a Prefeitura não esperava que os ônibus parassem nesta terça.</p>\n<h3>O que os motoristas pedem</h3>\n<p>A categoria cobra o reajuste salarial, que segundo os trabalhadores não acontece há seis anos e já estaria previsto no subsídio que a Prefeitura repassa às empresas, além do aumento do tíquete-alimentação para <strong>R$ 1.100</strong>. Damião afirma que mantém contato direto com o sindicato patronal, com o sindicato dos trabalhadores e com o Movimento dos Motoristas Unidos (MMU), grupo de rodoviários que lidera parte dos protestos.</p>\n<h3>Passageiro segue sem ônibus</h3>\n<p>Enquanto não há acordo, quem depende do transporte coletivo na capital e na Grande BH deve continuar enfrentando pontos cheios, atrasos e falta de ônibus. A orientação é se programar com antecedência e acompanhar as atualizações do Portal ONE News.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/131500_israel.jpg",
+  "credito_foto": "Divulgação/PBH",
+  "fonte": "Entrevista do prefeito Álvaro Damião à imprensa",
+  "resumos": "",
+  "tags": [
+   "greve de ônibus",
+   "Álvaro Damião",
+   "Belo Horizonte",
+   "Setra",
+   "motoristas",
+   "transporte coletivo"
   ]
  }
 ]
