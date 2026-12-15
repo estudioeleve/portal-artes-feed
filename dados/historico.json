@@ -123452,5 +123452,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-14/011453_41.jpg",
   "media_id": "18102415796441484"
+ },
+ {
+  "data": "2026-12-14",
+  "hora": "22:27",
+  "id": "222700_israel",
+  "bloco": "institucional",
+  "portal": "one",
+  "ed": "BASTIDORES",
+  "titulo": "O governador eleito de Minas repostou o Portal ONE News",
+  "titulo_orig": "",
+  "link": "pedido-israel-222700",
+  "fonte": "Portal ONE News",
+  "arte": "artes/2026-12-14/cleitinho_repost_1.jpg",
+  "media_id": "18148857160594657"
  }
 ]
