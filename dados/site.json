@@ -1,24 +1,5 @@
 [
  {
-  "id": "191220_49",
-  "data": "2026-12-12T19:14:57-03:00",
-  "titulo": "Moraes vota para condenar Tagliaferro, ex-assessor do TSE, a 11 anos e 4 meses de prisão",
-  "linha_fina": "Relator aponta quatro crimes ligados ao vazamento de mensagens do TSE; julgamento virtual da Primeira Turma vai até 18 de dezembro",
-  "categoria": "politica",
-  "texto": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), votou pela condenação de Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão. O voto foi apresentado no julgamento virtual da Primeira Turma, iniciado na sexta-feira (11) e com término previsto para 18 de dezembro.</p><p>Relator do caso, Moraes atribui ao réu quatro crimes: violação de sigilo funcional, coação no curso do processo, embaraço a investigação envolvendo organização criminosa e tentativa de abolição violenta do Estado Democrático de Direito. A pena proposta soma 10 anos e 8 meses de reclusão, em regime inicial fechado, e 8 meses de detenção, em regime aberto, além de multa de 80 dias-multa, cada um no valor de um salário mínimo.</p><p>Tagliaferro chefiou a Assessoria Especial de Enfrentamento à Desinformação do TSE. A ação penal trata do vazamento de conversas e informações internas do STF e da Corte Eleitoral, material divulgado em parte em reportagem da Folha de S.Paulo em agosto de 2024. Para a Procuradoria-Geral da República, o ex-assessor repassou dados protegidos por sigilo e ameaçou divulgar novos conteúdos para pressionar autoridades.</p><p>No voto, Moraes cita mensagens extraídas de aparelhos eletrônicos e declarações públicas do réu, entre elas uma entrevista de julho de 2025 em que Tagliaferro disse que o material exposto era apenas \"a pontinha do iceberg\". O ministro também menciona uma campanha de arrecadação via Pix ligada à promessa de divulgar novos dados.</p><p>A defesa, feita pela Defensoria Pública da União (DPU), contesta a autoria dos vazamentos e a validade das provas. Os defensores afirmam que terceiros tiveram acesso ao celular do ex-assessor e questionam a apreensão de um aparelho em 2023 sem autorização judicial.</p><p>Ainda faltam os votos dos ministros Flávio Dino, presidente da Turma, Cristiano Zanin e Cármen Lúcia.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/191220_49.jpg",
-  "credito_foto": "Reprodução/Jurinews",
-  "fonte": "Jurinews",
-  "resumos": "",
-  "tags": [
-   "STF",
-   "Alexandre de Moraes",
-   "Eduardo Tagliaferro",
-   "TSE",
-   "Política"
-  ]
- },
- {
   "id": "191158_15",
   "data": "2026-12-12T19:14:57-03:00",
   "titulo": "Ribeirão das Neves divulga resultado final do Cadastro de Creche 2027; veja como conferir",
@@ -7483,6 +7464,26 @@
    "Geraldo Alckmin",
    "Congresso Nacional",
    "Política"
+  ]
+ },
+ {
+  "id": "224500_israel",
+  "data": "2026-12-14T22:46:56-03:00",
+  "titulo": "Dono do Estado de Minas e da TV Alterosa demite 166 funcionários em Minas",
+  "linha_fina": "Cortes atingem 112 trabalhadores administrativos e 54 jornalistas; sindicatos dizem que não houve aviso prévio e vão acionar o MPT",
+  "categoria": "minas-gerais",
+  "texto": "<p>O grupo Diários Associados, dono do jornal Estado de Minas, da TV Alterosa e do Portal Uai, começou nesta segunda-feira (14) a demitir 166 funcionários em Minas Gerais. Segundo os sindicatos dos Jornalistas, dos Trabalhadores da Administração e dos Gráficos, os cortes atingem 112 trabalhadores da área administrativa e 54 jornalistas.</p>\n<p>De acordo com as entidades, a direção do grupo comunicou as demissões por e-mail na noite da última sexta-feira (11), por volta das 20h. Ao mesmo tempo, o Correio Braziliense, também controlado pelos Associados, passa por uma reorganização que prevê 146 demissões em Brasília. Somando Minas e o Distrito Federal, são 338 trabalhadores atingidos.</p>\n<h3>Sindicatos vão acionar o MPT</h3>\n<p>Os sindicatos afirmam que não houve aviso prévio e informaram que vão acionar o Ministério Público do Trabalho em Minas Gerais (MPT-MG). Segundo as entidades, o pedido de uma reunião antecipada com a direção da empresa foi recusado, e o encontro segue marcado para quarta-feira (16).</p>\n<p>Em novembro, o grupo já havia dispensado 26 operários do parque gráfico do Estado de Minas, depois de terceirizar a impressão do jornal. Segundo os sindicatos, nenhum deles recebeu a totalidade das verbas rescisórias dentro do prazo legal.</p>\n<h3>Crise no grupo</h3>\n<p>O grupo enfrenta dificuldades financeiras há alguns anos, com registros de atrasos no pagamento de salários e benefícios. No início de dezembro, profissionais do Correio Braziliense chegaram a suspender uma greve depois que a empresa se comprometeu a quitar salários atrasados e parte do 13º.</p>\n<p>Nas redes sociais e em blogs que cobrem os bastidores da mídia, circulam informações sobre a possibilidade de até 300 desligamentos na TV Alterosa, afiliada do SBT em Minas, e de um novo pedido de recuperação judicial. Até a publicação desta matéria, não havia confirmação oficial de nenhuma das duas informações.</p>\n<p>O Portal ONE News procurou os Diários Associados e o espaço está aberto para manifestação do grupo.</p>",
+  "foto": "",
+  "credito_foto": "",
+  "fonte": "Sindicatos dos Jornalistas, da Administração e dos Gráficos; Poder360; Brasil 247",
+  "resumos": "",
+  "tags": [
+   "Diários Associados",
+   "TV Alterosa",
+   "Estado de Minas",
+   "demissões",
+   "jornalistas",
+   "Minas Gerais"
   ]
  }
 ]
