@@ -1,23 +1,5 @@
 [
  {
-  "id": "151855_89",
-  "data": "2026-12-13T15:21:45-03:00",
-  "titulo": "Gusttavo Lima anuncia que fará só 20 shows em 2027 para ficar mais tempo com a família",
-  "linha_fina": "Depois de quase 170 apresentações em 2026, o sertanejo quer fazer de dois a três shows por mês no ano que vem.",
-  "categoria": "entretenimento",
-  "texto": "<p>O cantor Gusttavo Lima anunciou neste sábado (12) que vai reduzir bastante a agenda de shows em 2027 para passar mais tempo com a família. A declaração foi dada em entrevista coletiva nos bastidores do festival Buteco, no estádio MorumBIS, em São Paulo.</p>\n<p>Segundo o sertanejo, a ideia é fazer apenas 20 apresentações ao longo do próximo ano, com uma média de dois a três shows por mês. A mudança é grande em relação ao ritmo atual: a previsão é que ele encerre 2026 com quase 170 shows. Em 2025, foram cerca de 50 apresentações.</p>\n<p>Gusttavo Lima é casado com a modelo e influenciadora Andressa Suita, com quem tem dois filhos, Gabriel e Samuel. Foi para ficar mais perto deles que o cantor disse ter decidido diminuir o ritmo de trabalho depois de um ano de agenda intensa.</p>\n<p>Ele não detalhou quais shows já estão confirmados para o ano que vem nem se a redução valerá também para 2028.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/151855_89.jpg",
-  "credito_foto": "Reprodução/Instagram de Andressa Suita",
-  "fonte": "O Popular",
-  "resumos": "",
-  "tags": [
-   "Gusttavo Lima",
-   "Andressa Suita",
-   "Sertanejo",
-   "Entretenimento"
-  ]
- },
- {
   "id": "151904_21",
   "data": "2026-12-13T15:21:45-03:00",
   "titulo": "Atriz Clara Moneke anuncia a morte do pai, Chiedu: \"Meu guerreiro, meu herói\"",
@@ -7482,6 +7464,24 @@
    "Matías Viña",
    "Flamengo",
    "Futebol"
+  ]
+ },
+ {
+  "id": "212108_125",
+  "data": "2026-12-15T18:21:22-03:00",
+  "titulo": "Nova lei garante a idosos acesso a tecnologias para cuidar da memória e da saúde mental",
+  "linha_fina": "Lei 15.582 muda o Estatuto da Pessoa Idosa e inclui capacitação para uso de internet e aplicativos no SUS; regra vale em 180 dias.",
+  "categoria": "saude",
+  "texto": "<p>Foi publicada nesta terça-feira (15), no Diário Oficial da União, a Lei nº 15.582, que muda o Estatuto da Pessoa Idosa para garantir o acesso a tecnologias voltadas à preservação da saúde mental e cognitiva. A nova regra entra em vigor 180 dias após a publicação.</p>\n<p>O foco da lei é estimular capacidades como a memória e o aprendizado, além de ajudar a prevenir e tratar transtornos mentais e cognitivos, comuns com o avanço da idade.</p>\n<p>O texto altera o artigo 15 do estatuto, que trata da atenção integral à saúde da pessoa idosa pelo Sistema Único de Saúde (SUS). Com a mudança, essas políticas passam a incluir a garantia de acesso às tecnologias da informação e comunicação, como computadores, internet e aplicativos, e também a capacitação para que os idosos aprendam a usar essas ferramentas.</p>\n<p>Os números mostram que ainda há um caminho a percorrer. Segundo a Pnad Contínua de 2025, do IBGE, 74,5% das pessoas idosas acessavam a internet no país, enquanto a média nacional, considerando a população a partir de 10 anos, chegava a 90,5%.</p>\n<p>O tema ganha peso com o envelhecimento rápido da população. De acordo com o Censo de 2022, o número de pessoas idosas no Brasil cresceu 56% em 12 anos e já passa de 32 milhões, segundo destacou o Palácio do Planalto.</p>\n<p>A partir da entrada em vigor, caberá aos gestores do SUS organizar as ações para colocar a nova garantia em prática.</p>\n",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/212108_125.jpg",
+  "credito_foto": "Foto: Reprodução/TV Brasil",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "Idosos",
+   "Saúde Mental",
+   "SUS",
+   "Estatuto da Pessoa Idosa"
   ]
  }
 ]
