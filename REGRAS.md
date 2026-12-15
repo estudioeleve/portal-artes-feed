@@ -647,3 +647,9 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 - 02/12 09h16 a matéria "Desaprovação de Lula cai para 49,2%..." (post 13332) entrou no carrossel da home sem foto (fundo azul vazio). Corrigido com a foto da pesquisa AtlasIntel anterior (mídia 5365).
 - 02/12 13h14 de novo ("Ribeirão das Neves ganha cinco unidades do Supermercados BH", post 13429): a foto estava no site.json mas o site não conseguiu baixar. Corrigido e, a partir de 02/12 14h50, O PRÓPRIO SITE SE PROTEGE: matéria do robô que chegar sem foto entra em RASCUNHO (não aparece no site) e o site tenta baixar a foto de novo a cada leitura do site.json; quando consegue, publica sozinho. Então mantenha sempre o campo `foto` no site.json (não apague) para ela ser publicada.
 - Depois de publicar no site, confira `featured_media` do post (GET /wp-json/wp/v2/posts/<id>): se vier 0, suba a foto (da matéria original, ou uma já usada no site no mesmo assunto) e defina como destaque na hora. Sem foto boa, deixe o post em rascunho; nunca publicado sem imagem.
+
+## BANCO DE FOTOS DE AUTORIDADES (15/12/2026)
+- Fotos oficiais guardadas em `banco/<pessoa>/` (pasta no GitHub, os robôs enxergam) com `indice.json` (arquivo, crédito, descrição, foco, usada_em).
+- Antes de usar foto de autoridade que já tem banco (ex.: Álvaro Damião → `banco/damiao/`), escolha a foto que combina com o assunto (reunião, obra, discurso) e que NÃO foi usada nas últimas matérias (ver `usada_em`); depois acrescente o id da matéria em `usada_em`. Pedido do Israel: não ficar repetindo a mesma foto.
+- Notícia negativa/tensa (greve, crise, crítica): não usar foto da pessoa sorrindo.
+- Crédito do site = campo `credito` do índice. Nunca pôr no banco foto de AgNews, Marcelo Sá Barretto ou Gshow.

@@ -1,0 +1,82 @@
+[
+ {
+  "arquivo": "banco/damiao/damiao_retrato_oficial.jpg",
+  "credito": "Divulgação/PBH",
+  "descricao": "Retrato oficial sorrindo, com bandeiras (já usada em 14/12 e 15/12 — evitar em notícia negativa)",
+  "foco": [
+   0.55,
+   0.3
+  ],
+  "fonte": "PBH",
+  "usada_em": [
+   "221500_israel",
+   "131500_israel"
+  ]
+ },
+ {
+  "arquivo": "banco/damiao/damiao_palanque_lula.jpg",
+  "credito": "Divulgação/PBH",
+  "descricao": "Discursando em púlpito ao lado de Lula (anúncio de ônibus elétricos)",
+  "foco": [
+   0.33,
+   0.35
+  ],
+  "fonte": "prefeitura.pbh.gov.br",
+  "usada_em": []
+ },
+ {
+  "arquivo": "banco/damiao/damiao_reuniao_mesa.jpg",
+  "credito": "Divulgação/PBH",
+  "descricao": "Comandando reunião na mesa da Prefeitura (bom para negociação/reunião)",
+  "foco": [
+   0.6,
+   0.45
+  ],
+  "fonte": "prefeitura.pbh.gov.br",
+  "usada_em": []
+ },
+ {
+  "arquivo": "banco/damiao/damiao_visita_obra.jpg",
+  "credito": "Rodrigo Clemente/PBH",
+  "descricao": "Caminhando em visita a obras (Praça do Papa)",
+  "foco": [
+   0.57,
+   0.42
+  ],
+  "fonte": "prefeitura.pbh.gov.br",
+  "usada_em": []
+ },
+ {
+  "arquivo": "banco/damiao/damiao_capacete_obra.jpg",
+  "credito": "Divulgação/PBH",
+  "descricao": "De capacete subindo em obra (Casa da Mulher Brasileira)",
+  "foco": [
+   0.55,
+   0.5
+  ],
+  "fonte": "prefeitura.pbh.gov.br",
+  "usada_em": []
+ },
+ {
+  "arquivo": "banco/damiao/damiao_tribuna_camara.jpg",
+  "credito": "Rodrigo Clemente/PBH",
+  "descricao": "Na tribuna da Câmara Municipal de BH (posse)",
+  "foco": [
+   0.83,
+   0.3
+  ],
+  "fonte": "prefeitura.pbh.gov.br",
+  "usada_em": []
+ },
+ {
+  "arquivo": "banco/damiao/damiao_barco_pampulha.jpg",
+  "credito": "Divulgação/PBH",
+  "descricao": "Em barco na Lagoa da Pampulha",
+  "foco": [
+   0.63,
+   0.4
+  ],
+  "fonte": "prefeitura.pbh.gov.br",
+  "usada_em": []
+ }
+]
