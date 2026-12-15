@@ -124629,5 +124629,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "12:30",
+  "id": "151526_101",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Greve de ônibus faz idoso de 75 anos, com artrose, dormir fora de casa e andar a pé pelo Centro",
+  "titulo_orig": "Greve de ônibus obriga idoso de 75 anos a dormir fora de casa",
+  "link": "https://www.em.com.br/gerais/2026/12/7554637-greve-de-onibus-obriga-idoso-de-75-anos-a-dormir-fora-de-casa.html",
+  "fonte": "Estado de Minas",
+  "arte": "artes/2026-12-15/151526_101.jpg",
+  "media_id": "18125849284982779"
  }
 ]
