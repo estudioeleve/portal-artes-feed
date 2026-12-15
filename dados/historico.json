@@ -125684,5 +125684,17 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-15/221608_100.jpg",
   "media_id": "18021460505973790"
+ },
+ {
+  "id": "rsouza_collab",
+  "data": "2026-12-15T19:45",
+  "tipo": "reels",
+  "titulo": "R Souza Higienização (collab)",
+  "ig_link": "https://www.instagram.com/reel/Dg_HdfNtImT/",
+  "collabs": [
+   "higienizacao_r.souza_cp",
+   "portallcomercio",
+   "portaluziense"
+  ]
  }
 ]
