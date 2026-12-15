@@ -124671,5 +124671,17 @@
   "fonte": "SEF-MG",
   "arte": "artes/2026-12-15/125900_israel.jpg",
   "media_id": "18142977499640643"
+ },
+ {
+  "id": "tiacarol_collab",
+  "data": "2026-12-15T13:15",
+  "tipo": "carrossel",
+  "titulo": "Natal na Tia Carol Pets (collab)",
+  "ig_media": "18140733007663089",
+  "collabs": [
+   "tiacarolpets",
+   "redepop.santaluzia",
+   "portaluziense"
+  ]
  }
 ]
