@@ -123648,5 +123648,19 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-14/021433_69.jpg",
   "media_id": "17943191079406993"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "00:58",
+  "id": "denuncia_18111",
+  "bloco": "denuncia",
+  "portal": "luz",
+  "ed": "DENÚNCIA · SANTA LUZIA",
+  "titulo": "Raio X estragado no Hospital Madalena e paciente vai de ambulância para a UPA São Benedito",
+  "titulo_orig": "",
+  "link": "https://portalonenews.com.br/?p=18111",
+  "fonte": "Fabrício Bom Pastor",
+  "arte": "dados/reels/den-18111.mp4",
+  "media_id": "18131457332482680"
  }
 ]
