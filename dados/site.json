@@ -1,24 +1,5 @@
 [
  {
-  "id": "221500_80",
-  "data": "2026-12-12T22:17:02-03:00",
-  "titulo": "Secretário de Saúde de Minas aceita convite e vai continuar no cargo no próximo governo",
-  "linha_fina": "No posto desde março de 2021, o médico radiologista diz que a missão da nova gestão é ampliar o acesso à saúde, com foco no interior.",
-  "categoria": "saude",
-  "texto": "<p>O secretário de Estado de Saúde de Minas Gerais confirmou que aceitou o convite do governador eleito para continuar à frente da pasta a partir de janeiro de 2027. A confirmação foi dada na sexta-feira (11).</p><p>Segundo o secretário, o pedido do próximo governo é ampliar o acesso aos serviços de saúde em todo o estado, com atenção especial ao interior. Ele afirmou que a área será prioridade na nova gestão.</p><p>Médico radiologista, ele está no cargo desde março de 2021, quando assumiu em plena pandemia de Covid-19, e permaneceu na função nas gestões seguintes. Antes, presidiu a Fundação Hospitalar do Estado de Minas Gerais (Fhemig).</p><p>Entre as propostas do governador eleito para a saúde estão a regionalização do atendimento, com serviços mais perto dos pacientes, a redução das filas do SUS, a criação de uma tabela estadual de procedimentos, o fortalecimento da atenção básica e a recuperação de leitos e centros cirúrgicos que hoje estão subutilizados.</p><p>Até a última atualização, a assessoria do governador eleito ainda não havia confirmado oficialmente a permanência do secretário.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/221500_80.jpg",
-  "credito_foto": "Foto: Reprodução/g1 Minas",
-  "fonte": "g1 Minas",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "Saúde",
-   "Secretaria de Estado de Saúde",
-   "Governo de Minas",
-   "SUS"
-  ]
- },
- {
   "id": "221503_1",
   "data": "2026-12-12T22:17:02-03:00",
   "titulo": "Justin Timberlake contesta livro de Britney Spears em documentário e diz que não vai pedir desculpas",
@@ -7491,6 +7472,26 @@
    "Estação Diamante",
    "Greve de Ônibus",
    "PMMG"
+  ]
+ },
+ {
+  "id": "111540_80",
+  "data": "2026-12-15T08:19:36-03:00",
+  "titulo": "Move e linhas da Estação Vilarinho param na greve e passageiros ficam a pé em Venda Nova",
+  "linha_fina": "Ônibus da estação aderiram à paralisação nesta terça (15); Barreiro, Diamante, Pampulha e Ibirité também foram afetadas.",
+  "categoria": "venda-nova",
+  "texto": "<p>Os ônibus da Estação Vilarinho, em Venda Nova, Belo Horizonte, aderiram à paralisação dos motoristas e não estavam operando na manhã desta terça-feira (15). Avisos colados nas catracas informavam aos passageiros que o Move e as linhas de bairro não estavam saindo.</p>\n<p>Imagens obtidas pela Itatiaia mostram a estação cheia, com muitas pessoas que tiveram de descer dos coletivos e buscar outra forma de chegar ao trabalho. Segundo a Prefeitura de Belo Horizonte, a operação da Estação Venda Nova também foi afetada.</p>\n<p>A paralisação atinge outros pontos da capital. As estações Barreiro, Diamante e Pampulha amanheceram paradas e, na Grande BH, a Estação Ibirité também. Na Avenida Afonso Pena, no Centro, motoristas estacionaram os ônibus em fila e deixaram os passageiros. Até o início da manhã, a Estação São Gabriel funcionava normalmente.</p>\n<p>O movimento foi convocado na noite de segunda-feira (14) por um grupo independente de motoristas, horas depois de a audiência no Tribunal Regional do Trabalho (TRT-MG) terminar sem acordo definitivo. As empresas ofereceram 5,63% de recomposição salarial e aumento do vale-alimentação de R$ 900 para R$ 1.040, proposta que não agradou a categoria. A federação dos trabalhadores pede 7% de reajuste, vale-alimentação de R$ 1.200 e a incorporação do adicional de 20% ao piso.</p>\n<p>Uma nova rodada de negociação direta entre os sindicatos está prevista para esta terça, e uma audiência de conciliação no TRT está marcada para quarta-feira (16), às 8h30.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/111540_80.jpg",
+  "credito_foto": "Imagens cedidas à Itatiaia",
+  "fonte": "Rádio Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Venda Nova",
+   "Estação Vilarinho",
+   "Move",
+   "Greve de Ônibus",
+   "Transporte"
   ]
  }
 ]
