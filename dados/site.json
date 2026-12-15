@@ -1,23 +1,5 @@
 [
  {
-  "id": "181654_110",
-  "data": "2026-12-12T18:17:06-03:00",
-  "titulo": "Vacimóvel leva vacinação a comunidades rurais de Baldim de 14 a 16 de dezembro; veja o roteiro",
-  "linha_fina": "Unidade móvel atende das 8h30 às 15h30 em Quilombo, São Vicente, Mucambo, Gentio e outras comunidades",
-  "categoria": "regiao-metropolitana",
-  "texto": "<p>A Prefeitura de Baldim, por meio da Secretaria Municipal de Saúde, divulgou o roteiro do Vacimóvel, a unidade móvel de vacinação que vai percorrer comunidades do município entre os dias 14 e 16 de dezembro. O atendimento será das 8h30 às 15h30, em todos os dias.</p>\n<p>Na segunda-feira (14), o Vacimóvel passa pelas comunidades Quilombo, São Vicente, Vargem Grande e Saco. Na terça-feira (15), é a vez de Mucambo, Barreiro, Botafogo e Bateia. Na quarta-feira (16), o atendimento será em Gentio e São Geraldo.</p>\n<p>A orientação é ir ao ponto de atendimento da própria comunidade levando a caderneta de vacinação, para que a equipe confira quais doses estão em atraso e atualize o esquema vacinal.</p>\n<p>Segundo a Prefeitura, a ação busca facilitar o acesso de moradores da zona rural que têm dificuldade para se deslocar até as unidades de saúde.</p>\n<p>Manter a vacinação em dia é especialmente importante no fim do ano, período de viagens, encontros de família e maior circulação de vírus respiratórios.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/181654_110.jpg",
-  "credito_foto": "Imagem ilustrativa/Por Dentro de Tudo",
-  "fonte": "Prefeitura de Baldim",
-  "resumos": "",
-  "tags": [
-   "Baldim",
-   "Vacinação",
-   "Saúde",
-   "Vacimóvel"
-  ]
- },
- {
   "id": "191220_49",
   "data": "2026-12-12T19:14:57-03:00",
   "titulo": "Moraes vota para condenar Tagliaferro, ex-assessor do TSE, a 11 anos e 4 meses de prisão",
@@ -7482,6 +7464,25 @@
    "Transporte",
    "Estação Pampulha",
    "STTRBH"
+  ]
+ },
+ {
+  "id": "012031_83",
+  "data": "2026-12-14T22:21:11-03:00",
+  "titulo": "Fazenda quer limitar supersalários a até 25% acima do teto; governo decide estratégia nesta terça",
+  "linha_fina": "Alckmin ouve líderes da Câmara e do Senado para definir se o governo apresenta projeto próprio ou substitutivo às propostas que já tramitam",
+  "categoria": "politica",
+  "texto": "<p>O Ministério da Fazenda trabalha para limitar os supersalários do serviço público a até 25% acima do teto previsto na Constituição. Desde 1997, nenhum servidor pode ganhar mais que um ministro do Supremo Tribunal Federal, cuja remuneração hoje é de R$ 46.366,19. Na prática, porém, verbas indenizatórias conhecidas como penduricalhos fazem muitos salários ultrapassarem esse limite.</p>\n<p>Segundo a revista VEJA, o governo Lula deve decidir entre a noite desta segunda-feira (14) e esta terça-feira (15) como vai encaminhar a proposta ao Congresso Nacional. O Palácio do Planalto quer que o texto tramite a tempo de ser votado ainda este ano e teme que a discussão se perca em detalhes técnicos que acabem enfraquecendo a medida.</p>\n<p>Com o presidente Lula nos Estados Unidos para a reunião do G20, o vice-presidente Geraldo Alckmin (PSB) está ouvindo lideranças da Câmara e do Senado. A dúvida é se o governo apresenta um substitutivo aos três projetos de lei sobre o tema que já aguardam votação ou se envia um projeto próprio.</p>\n<p>A Fazenda também tenta convencer os políticos a não entrar em discussões separadas para cada carreira. Magistrados, membros do Ministério Público, defensores públicos e advogados do Executivo somam mais de 90% dos servidores que seriam atingidos, mas cada instituição tem regras próprias de remuneração. Militares das Forças Armadas e funcionários do Itamaraty, que também seguem regras específicas, tornam o tema ainda mais complexo.</p>\n<p>A proposta enfrenta resistência das associações dessas categorias. A posição da Fazenda, apoiada por Lula, é que uma regra geral já teria impacto importante no momento em que se discute quem paga a conta do ajuste fiscal.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/012031_83.jpg",
+  "credito_foto": "Geraldo Magela/Agência Senado/Divulgação",
+  "fonte": "VEJA",
+  "resumos": "",
+  "tags": [
+   "Supersalários",
+   "Ministério da Fazenda",
+   "Geraldo Alckmin",
+   "Congresso Nacional",
+   "Política"
   ]
  }
 ]
