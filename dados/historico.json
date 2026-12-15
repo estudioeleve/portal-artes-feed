@@ -124082,5 +124082,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-15/111540_80.jpg",
   "media_id": "18070781465513082"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "08:46",
+  "id": "111530_335",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Lei do Simples e do MEI faz 20 anos e Brasil já tem mais de 24 milhões de pequenos negócios",
+  "titulo_orig": "Lei Geral da Micro e Pequena Empresa completa 20 anos e país ultrapassa 24 milhões de pequenos negócios",
+  "link": "https://fenacon.org.br/noticias/lei-geral-da-micro-e-pequena-empresa-completa-20-anos-e-pais-ultrapassa-24-milhoes-de-pequenos-negocios/",
+  "fonte": "Sistema FENACON",
+  "arte": "artes/2026-12-15/111530_335.jpg",
+  "media_id": "18660891670032136"
  }
 ]
