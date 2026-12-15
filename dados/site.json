@@ -1,24 +1,5 @@
 [
  {
-  "id": "101611_41",
-  "data": "2026-12-13T10:19:00-03:00",
-  "titulo": "Barco Capivarã faz passeios noturnos na Lagoa da Pampulha para ver as luzes de Natal",
-  "linha_fina": "Saídas especiais às 19h em dezembro; ingresso custa R$ 20, com meia de R$ 10 e R$ 12 para moradores de BH.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>O Capivarã, barco turístico que navega pela Lagoa da Pampulha, em Belo Horizonte, está fazendo passeios noturnos durante o mês de dezembro. As saídas especiais acontecem às 19h e permitem ver, a partir da água, a iluminação de Natal do Conjunto Moderno da Pampulha, patrimônio da humanidade.</p>\n<p>Além da decoração na orla, o próprio barco e o Centro de Atendimento ao Turista (CAT) Veveco, onde é feito o embarque, também receberam iluminação especial para a temporada de fim de ano.</p>\n<p>Os passeios noturnos são uma opção a mais. As viagens regulares continuam às sextas-feiras, sábados e domingos, com saídas às 10h30, 13h30, 15h30 e 17h.</p>\n<p>Os ingressos custam R$ 20 (inteira), R$ 10 (meia-entrada) e R$ 12 para moradores de Belo Horizonte. Alguns públicos têm direito à gratuidade. As entradas podem ser compradas na bilheteria do local ou pelo Portal Belo Horizonte, e é possível reservar com até seis meses de antecedência.</p>\n<p>O passeio foi bem recebido desde a estreia. Entre 10 de outubro e 9 de novembro, o Capivarã levou mais de 2,8 mil passageiros em 60 saídas, com ocupação média de 60%. Segundo a Prefeitura de Belo Horizonte, a avaliação média foi de 4,86 pontos, numa escala de 1 a 5, e 72,4% dos participantes eram moradores da capital ou da região metropolitana.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/101611_41.jpg",
-  "credito_foto": "Foto: Reprodução/Rede 98",
-  "fonte": "Rede 98",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Pampulha",
-   "Capivarã",
-   "Natal",
-   "Turismo"
-  ]
- },
- {
   "id": "101509_71",
   "data": "2026-12-13T10:19:00-03:00",
   "titulo": "Vendas pela internet crescem quase 25% e comércio eletrônico deve faturar R$ 260 bilhões em 2026",
@@ -7475,6 +7456,26 @@
    "Vilarinho",
    "Contagem",
    "Ribeirão das Neves"
+  ]
+ },
+ {
+  "id": "135500_israel",
+  "data": "2026-12-15T13:54:41-03:00",
+  "titulo": "Entenda por que a greve dos ônibus continua em BH mesmo com proposta na Justiça",
+  "linha_fina": "Empresas oferecem 5,63% de reajuste e vale de R$ 1.040; motoristas querem 10% mais a inflação, piso de R$ 4.383 e os 20% de quem dirige e cobra no salário",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A greve dos motoristas de ônibus de Belo Horizonte e da Região Metropolitana chega à quarta-feira (16) sem acordo. A proposta apresentada na Justiça do Trabalho foi recusada pelo Sindicato dos Trabalhadores em Transportes Rodoviários de BH e Região (STTRBH), que diz que os números estão longe do que a categoria merece. Entenda, ponto a ponto, onde está o impasse.</p>\n<h3>O que foi proposto no TRT</h3>\n<ul>\n<li><strong>5,63%</strong> de reajuste nos salários;</li>\n<li>vale-alimentação passando de R$ 900 para <strong>R$ 1.040</strong> (cerca de 15% a mais);</li>\n<li>com o reajuste, o piso dos motoristas iria de R$ 3.184,02 para cerca de <strong>R$ 3.363</strong>.</li>\n</ul>\n<h3>O que os motoristas pedem</h3>\n<ul>\n<li>reajuste de <strong>10% mais a inflação</strong> medida pelo INPC;</li>\n<li>piso salarial de <strong>R$ 4.383</strong>;</li>\n<li>vale-alimentação de <strong>R$ 1.100</strong>;</li>\n<li>que o adicional de <strong>20%</strong> pago a quem dirige e também cobra a passagem seja incorporado ao salário.</li>\n</ul>\n<h3>Por que o adicional de 20% pesa tanto</h3>\n<p>Desde que os cobradores deixaram de existir em boa parte das linhas, muitos motoristas passaram a fazer as duas funções: dirigir e receber a passagem. Hoje eles recebem um adicional por isso, mas a categoria quer que esse valor passe a fazer parte do salário, o que aumenta também férias, 13º e outros direitos calculados sobre a remuneração. As empresas afirmam que as mudanças pedidas têm impacto financeiro e operacional no sistema.</p>\n<h3>O que acontece agora</h3>\n<p>Nesta terça (15), uma reunião entre a Prefeitura de BH, o sindicato das empresas (Setra-BH) e os trabalhadores terminou sem solução. A expectativa está na <strong>audiência de conciliação no TRT-MG, nesta quarta (16), às 8h30</strong>. Enquanto isso, mensagens entre grevistas falam em parar oito pontos de BH e da Grande BH, entre eles as estações Pampulha, Venda Nova e Vilarinho.</p>\n<p>Quem depende de ônibus deve se programar e acompanhar as atualizações do Portal ONE News antes de sair de casa.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/135500_israel.jpg",
+  "credito_foto": "Divulgação/PBH",
+  "fonte": "TRT-MG e STTRBH",
+  "resumos": "",
+  "tags": [
+   "greve de ônibus",
+   "Belo Horizonte",
+   "TRT-MG",
+   "STTRBH",
+   "Setra-BH",
+   "motoristas"
   ]
  }
 ]
