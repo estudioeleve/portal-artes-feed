@@ -124674,7 +124674,7 @@
  },
  {
   "id": "tiacarol_collab",
-  "data": "2026-12-15T13:15",
+  "data": "2026-12-15",
   "tipo": "carrossel",
   "titulo": "Natal na Tia Carol Pets (collab)",
   "ig_media": "18140733007663089",
@@ -124682,13 +124682,27 @@
    "tiacarolpets",
    "redepop.santaluzia",
    "portaluziense"
-  ]
+  ],
+  "hora": "13:15",
+  "media_id": "18140733007663089",
+  "bloco": "comercio",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "link": "",
+  "fonte": ""
  },
  {
   "id": "131500_israel",
-  "data": "2026-12-15T13:25",
+  "data": "2026-12-15",
   "tipo": "imagem",
   "titulo": "Greve dos ônibus segue sem acordo e Damião diz que o fim será decidido nesta quarta",
-  "ig_media": "18119952344116207"
+  "ig_media": "18119952344116207",
+  "hora": "13:25",
+  "media_id": "18119952344116207",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "link": "",
+  "fonte": ""
  }
 ]
