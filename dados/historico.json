@@ -123942,5 +123942,19 @@
   "fonte": "g1.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "08:20",
+  "id": "111513_62",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Ônibus é atingido por pedra ao tentar furar bloqueio na Estação Diamante; PM leva dois homens",
+  "titulo_orig": "Ônibus tenta furar bloqueio e é atingido por pedra na Estação Diamante, em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/onibus-tenta-furar-bloqueio-e-e-atingido-por-pedra-na-estacao-diamante-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-15/111513_62.jpg",
+  "media_id": "18463830853126947"
  }
 ]
