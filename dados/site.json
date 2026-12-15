@@ -1,24 +1,5 @@
 [
  {
-  "id": "211225_10",
-  "data": "2026-12-12T21:15:23-03:00",
-  "titulo": "Corpo de homem desaparecido desde quinta é encontrado na Represa Santana, em Itabira",
-  "linha_fina": "Anízio das Dores Batista Junior, de 29 anos, era procurado pelos Bombeiros desde quinta-feira (10)",
-  "categoria": "minas-gerais",
-  "texto": "<p>O Corpo de Bombeiros Militar de Minas Gerais encerrou neste sábado (12) as buscas por Anízio das Dores Batista Junior, de 29 anos, em Itabira, na região Central do estado. O corpo do homem foi encontrado pela manhã na região da Barragem Santana, onde ele havia sido visto pela última vez.</p><p>Anízio estava desaparecido desde a quinta-feira (10). Segundo o 6º Pelotão de Bombeiros de Itabira, a corporação foi acionada pela família, por meio do Centro de Operações de Bombeiros (Cobom), que relatou o sumiço dele nas imediações da represa.</p><p>Nos dois primeiros dias, os militares fizeram varreduras técnicas e buscas detalhadas na área seca ao redor do ponto indicado pelos parentes. Por volta das 10h50 deste sábado, o corpo emergiu na superfície da água e foi retirado pela equipe.</p><p>Depois do resgate, a perícia da Polícia Civil fez os trabalhos no local, e o corpo foi encaminhado para os procedimentos legais. Os bombeiros informaram que não foi possível confirmar outras informações sobre as circunstâncias do afogamento.</p><p>A corporação manifestou solidariedade à família e reforçou o alerta para os cuidados em represas, rios e lagoas, principalmente nesta época de calor e férias: evitar locais fundos ou sem supervisão e, em caso de emergência, ligar para o 193.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-12/211225_10.jpg",
-  "credito_foto": "Reprodução/Itabira Online",
-  "fonte": "Itabira Online e Corpo de Bombeiros",
-  "resumos": "",
-  "tags": [
-   "Itabira",
-   "Corpo de Bombeiros",
-   "Represa Santana",
-   "Afogamento",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "211216_115",
   "data": "2026-12-12T21:15:24-03:00",
   "titulo": "PM é acusada de agressão, racismo e de forjar drogas em abordagem a batalha de rimas em Uberlândia",
@@ -7491,6 +7472,25 @@
    "Pampulha",
    "Academia da Cidade",
    "Saúde"
+  ]
+ },
+ {
+  "id": "092137_26",
+  "data": "2026-12-15T06:21:49-03:00",
+  "titulo": "Teto do Simples parado desde 2018: CACB pede correção pela inflação para pequeno negócio não pagar mais imposto",
+  "linha_fina": "Com preços reajustados, o faturamento sobe mesmo sem vender mais, e a empresa pode mudar de faixa ou sair do regime.",
+  "categoria": "comercio",
+  "texto": "<p>A Confederação das Associações Comerciais e Empresariais do Brasil (CACB) defende que os limites de faturamento do Simples Nacional sejam corrigidos todo ano pela inflação. Segundo a entidade, sem essa atualização, pequenos negócios podem subir de faixa de tributação ou até perder o direito ao regime mesmo vendendo a mesma quantidade de produtos ou serviços.</p>\n<p>O problema acontece porque o enquadramento leva em conta a receita bruta. Quando o comerciante reajusta os preços para acompanhar o aumento dos custos, o faturamento cresce em reais, ainda que o volume de vendas e o lucro fiquem iguais. Esse crescimento só no papel pode resultar em imposto maior.</p>\n<p>Hoje, o limite anual é de R$ 360 mil para a microempresa. Acima disso e até R$ 4,8 milhões, o negócio pode continuar no Simples como empresa de pequeno porte. O teto de R$ 4,8 milhões para o mercado interno está congelado desde 2018.</p>\n<p>O presidente da CACB, Alfredo Cotait Neto, afirma que a revisão deve valer para todas as categorias de pequenos negócios, para que as empresas possam crescer sem sair do regime simplificado. Dirigentes de associações comerciais avaliam que a correção também diminuiria o receio de crescer.</p>\n<p>A cobrança ganha força nos 20 anos da Lei Geral das Micro e Pequenas Empresas, de 2006. Para o microempreendedor individual (MEI), a Lei Complementar 238, de outubro de 2026, já mudou as regras: o teto anual, de R$ 81 mil em 2026, passa para R$ 110 mil em 2027 e R$ 140 mil em 2028, e o MEI poderá ter dois empregados, e não mais um.</p>\n<p>Segundo a Receita Federal, o país tinha cerca de 28 milhões de optantes pelo Simples até 5 de dezembro, quase 19 milhões deles MEIs. Para o lojista, a dica é acompanhar o faturamento acumulado mês a mês com o contador e planejar reajustes e investimentos para não ser pego de surpresa na mudança de faixa.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/092137_26.jpg",
+  "credito_foto": "Foto: Reprodução/Vitória News",
+  "fonte": "CACB e Receita Federal",
+  "resumos": "",
+  "tags": [
+   "Simples Nacional",
+   "MEI",
+   "CACB",
+   "Comércio",
+   "Economia"
   ]
  }
 ]
