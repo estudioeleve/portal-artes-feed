@@ -124503,5 +124503,19 @@
   "fonte": "Portal A12",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "12:18",
+  "id": "151503_104",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Damião só aceita conversar com motoristas em greve depois que ônibus deixarem a Afonso Pena",
+  "titulo_orig": "Damião condiciona reunião com rodoviários à retirada de ônibus da Afonso Pena, dizem motoristas",
+  "link": "https://rede98.com.br/noticias/bh-regiao/damiao-exige-retirada-onibus-afonso-pena-reuniao/",
+  "fonte": "Rede 98",
+  "arte": "artes/2026-12-15/151503_104.jpg",
+  "media_id": "17948625327381048"
  }
 ]
