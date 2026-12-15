@@ -7450,26 +7450,6 @@
   ]
  },
  {
-  "id": "224500_israel",
-  "data": "2026-12-14T22:46:56-03:00",
-  "titulo": "Dono do Estado de Minas e da TV Alterosa demite 166 funcionários em Minas",
-  "linha_fina": "Cortes atingem 112 trabalhadores administrativos e 54 jornalistas; sindicatos dizem que não houve aviso prévio e vão acionar o MPT",
-  "categoria": "minas-gerais",
-  "texto": "<p>O grupo Diários Associados, dono do jornal Estado de Minas, da TV Alterosa e do Portal Uai, começou nesta segunda-feira (14) a demitir 166 funcionários em Minas Gerais. Segundo os sindicatos dos Jornalistas, dos Trabalhadores da Administração e dos Gráficos, os cortes atingem 112 trabalhadores da área administrativa e 54 jornalistas.</p>\n<p>De acordo com as entidades, a direção do grupo comunicou as demissões por e-mail na noite da última sexta-feira (11), por volta das 20h. Ao mesmo tempo, o Correio Braziliense, também controlado pelos Associados, passa por uma reorganização que prevê 146 demissões em Brasília. Somando Minas e o Distrito Federal, são 338 trabalhadores atingidos.</p>\n<h3>Sindicatos vão acionar o MPT</h3>\n<p>Os sindicatos afirmam que não houve aviso prévio e informaram que vão acionar o Ministério Público do Trabalho em Minas Gerais (MPT-MG). Segundo as entidades, o pedido de uma reunião antecipada com a direção da empresa foi recusado, e o encontro segue marcado para quarta-feira (16).</p>\n<p>Em novembro, o grupo já havia dispensado 26 operários do parque gráfico do Estado de Minas, depois de terceirizar a impressão do jornal. Segundo os sindicatos, nenhum deles recebeu a totalidade das verbas rescisórias dentro do prazo legal.</p>\n<h3>Crise no grupo</h3>\n<p>O grupo enfrenta dificuldades financeiras há alguns anos, com registros de atrasos no pagamento de salários e benefícios. No início de dezembro, profissionais do Correio Braziliense chegaram a suspender uma greve depois que a empresa se comprometeu a quitar salários atrasados e parte do 13º.</p>\n<p>Nas redes sociais e em blogs que cobrem os bastidores da mídia, circulam informações sobre a possibilidade de até 300 desligamentos na TV Alterosa, afiliada do SBT em Minas, e de um novo pedido de recuperação judicial. Até a publicação desta matéria, não havia confirmação oficial de nenhuma das duas informações.</p>\n<p>O espaço está aberto para manifestação dos Diários Associados.</p>",
-  "foto": "",
-  "credito_foto": "",
-  "fonte": "Sindicatos dos Jornalistas, da Administração e dos Gráficos; Poder360; Brasil 247",
-  "resumos": "",
-  "tags": [
-   "Diários Associados",
-   "TV Alterosa",
-   "Estado de Minas",
-   "demissões",
-   "jornalistas",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "225000_israel",
   "data": "2026-12-14T22:51:39-03:00",
   "titulo": "Denunciado na Farra do INSS, Euclydes Pettersen é o mais cotado para secretaria de Cleitinho",
@@ -7487,6 +7467,26 @@
    "INSS",
    "Operação Sem Desconto",
    "Segov"
+  ]
+ },
+ {
+  "id": "224500_israel",
+  "data": "2026-12-14T22:52:37-03:00",
+  "titulo": "Dono do Estado de Minas e da TV Alterosa demite 166 funcionários em Minas",
+  "linha_fina": "Cortes atingem 112 trabalhadores administrativos e 54 jornalistas; sindicatos dizem que não houve aviso prévio e vão acionar o MPT",
+  "categoria": "minas-gerais",
+  "texto": "<p>O grupo Diários Associados, dono do jornal Estado de Minas, da TV Alterosa e do Portal Uai, começou nesta segunda-feira (14) a demitir 166 funcionários em Minas Gerais. Segundo os sindicatos dos Jornalistas, dos Trabalhadores da Administração e dos Gráficos, os cortes atingem 112 trabalhadores da área administrativa e 54 jornalistas.</p>\n<p>De acordo com as entidades, a direção do grupo comunicou as demissões por e-mail na noite da última sexta-feira (11), por volta das 20h. Ao mesmo tempo, o Correio Braziliense, também controlado pelos Associados, passa por uma reorganização que prevê 146 demissões em Brasília. Somando Minas e o Distrito Federal, são 338 trabalhadores atingidos.</p>\n<h3>Sindicatos vão acionar o MPT</h3>\n<p>Os sindicatos afirmam que não houve aviso prévio e informaram que vão acionar o Ministério Público do Trabalho em Minas Gerais (MPT-MG). Segundo as entidades, o pedido de uma reunião antecipada com a direção da empresa foi recusado, e o encontro segue marcado para quarta-feira (16).</p>\n<p>Em novembro, o grupo já havia dispensado 26 operários do parque gráfico do Estado de Minas, depois de terceirizar a impressão do jornal. Segundo os sindicatos, nenhum deles recebeu a totalidade das verbas rescisórias dentro do prazo legal.</p>\n<h3>Crise no grupo</h3>\n<p>O grupo enfrenta dificuldades financeiras há alguns anos, com registros de atrasos no pagamento de salários e benefícios. No início de dezembro, profissionais do Correio Braziliense chegaram a suspender uma greve depois que a empresa se comprometeu a quitar salários atrasados e parte do 13º.</p>\n<p>Nas redes sociais e em blogs que cobrem os bastidores da mídia, circulam informações sobre a possibilidade de até 300 desligamentos na TV Alterosa, afiliada do SBT em Minas, e de um novo pedido de recuperação judicial. Até a publicação desta matéria, não havia confirmação oficial de nenhuma das duas informações.</p>\n<p>O espaço está aberto para manifestação dos Diários Associados.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/224500_israel.jpg",
+  "credito_foto": "Reprodução",
+  "fonte": "Sindicatos dos Jornalistas, da Administração e dos Gráficos; Poder360; Brasil 247",
+  "resumos": "",
+  "tags": [
+   "Diários Associados",
+   "TV Alterosa",
+   "Estado de Minas",
+   "demissões",
+   "jornalistas",
+   "Minas Gerais"
   ]
  }
 ]
