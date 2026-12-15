@@ -1,23 +1,5 @@
 [
  {
-  "id": "121342_16",
-  "data": "2026-12-13T12:16:40-03:00",
-  "titulo": "FURIA vence a NAVI, é campeã do Major de Singapura e Brasil volta ao topo do CS após dez anos",
-  "linha_fina": "Time brasileiro venceu a final por 3 a 1, faturou US$ 500 mil e deu a FalleN o terceiro título de Major da carreira.",
-  "categoria": "esporte",
-  "texto": "<p>O Brasil voltou ao topo do Counter-Strike mundial. A FURIA conquistou neste domingo (13) o PGL Major Singapore 2026, o principal torneio da modalidade, ao vencer a europeia NAVI por 3 mapas a 1 na grande final. Além do troféu, a equipe levou o prêmio de US$ 500 mil, cerca de R$ 2,8 milhões.</p>\n<p>A vitória veio com parciais de 13 a 5 na Dust2, 13 a 7 na Ancient, derrota por 8 a 13 na Inferno e 13 a 4 na Cache. No caminho até a decisão, o time passou por Ninjas in Pyjamas, NAVI e 1w Team na segunda fase e por Team Spirit e 1w Team nos playoffs.</p>\n<p>É a primeira vez em dez anos que uma equipe brasileira é campeã mundial de CS. Os títulos anteriores foram em 2016, ainda na versão Global Offensive, com o elenco liderado por Gabriel \"FalleN\", que na época defendia a Luminosity Gaming e depois a SK Gaming.</p>\n<p>Com a conquista, FalleN chega ao terceiro título de Major e entra no grupo dos maiores vencedores da história do jogo. O veterano, que planejava se aposentar no fim deste ano, decidiu estender a carreira por mais uma temporada.</p>\n<p>\"Estes caras nos ajudaram a reviver o CS brasileiro e colocar a FURIA onde nós sempre sonhamos\", disse o jogador depois da final. O título vem depois de a equipe bater na trave no Major anterior, em Colônia, quando perdeu a decisão para a Team Falcons.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/121342_16.jpg",
-  "credito_foto": "PGL/Divulgação",
-  "fonte": "ge",
-  "resumos": "",
-  "tags": [
-   "FURIA",
-   "Counter-Strike",
-   "FalleN",
-   "Esports"
-  ]
- },
- {
   "id": "121325_4",
   "data": "2026-12-13T12:16:40-03:00",
   "titulo": "Barragens da Pampulha e de outros três pontos de BH não têm sistema completo de alerta, aponta MPMG",
@@ -7476,6 +7458,25 @@
    "AMUB",
    "Avenida Afonso Pena",
    "Transporte"
+  ]
+ },
+ {
+  "id": "181938_96",
+  "data": "2026-12-15T15:19:49-03:00",
+  "titulo": "Grande BH concentra R$ 41,7 bilhões dos investimentos privados em infraestrutura atraídos por Minas desde 2023",
+  "linha_fina": "Segundo o Governo de Minas, 14 projetos captados na região podem gerar mais de 23 mil empregos diretos.",
+  "categoria": "comercio",
+  "texto": "<p>A Região Metropolitana de Belo Horizonte concentra R$ 41,7 bilhões dos mais de R$ 58,1 bilhões em investimentos privados em infraestrutura atraídos por Minas Gerais entre 2023 e 2026, segundo dados do Governo do Estado. Mais de dois terços do total ficaram na Grande BH.</p><p>De acordo com a Secretaria de Estado de Desenvolvimento Econômico (Sede-MG) e a agência Invest Minas, os 14 projetos captados recentemente no setor têm potencial para gerar mais de 23 mil empregos diretos na região.</p><p>Um dos exemplos citados pelo Estado é a nova fábrica de transformadores da Nansen, em Betim, com investimento de R$ 265 milhões, 300 vagas diretas e expectativa de outras 800 indiretas. A unidade foi viabilizada pelo programa Supriminas, em parceria com a Cemig.</p><p>O governo também cita o edital Come to Minas, lançado em 2024 em Portugal com a Fapemig, que atraiu 33 projetos e quase R$ 19 milhões. Entre os contemplados está a Wabtec, que recebeu mais de R$ 3,9 milhões para desenvolver sistemas de otimização do tráfego ferroviário no centro de engenharia da empresa em Contagem.</p><p>Para o comerciante e o pequeno empreendedor da Grande BH, novos empregos significam mais renda circulando nos bairros. Vale acompanhar as vagas abertas pelas empresas que chegam e as oportunidades de virar fornecedor local, com apoio de entidades como Sebrae e CDL.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/181938_96.jpg",
+  "credito_foto": "Agência Minas",
+  "fonte": "Governo de Minas Gerais (Sede-MG)",
+  "resumos": "",
+  "tags": [
+   "Região Metropolitana",
+   "Investimentos",
+   "Empregos",
+   "Sede-MG",
+   "Comércio"
   ]
  }
 ]
