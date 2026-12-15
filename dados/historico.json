@@ -125096,5 +125096,19 @@
   "fonte": "Mega Cidade",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "15:19",
+  "id": "181500_31",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Passageiro se revolta com ônibus parado na greve e quebra duas janelas do coletivo na Pedro II",
+  "titulo_orig": "Em meio a greve de ônibus em BH, passageiro se revolta com motorista e quebra duas janelas de coletivo | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/em-meio-a-greve-de-onibus-em-bh-passageiro-se-revolta-com-motorista-e-quebra-duas-janelas-de-coletivo/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-15/181500_31.jpg",
+  "media_id": "17921251890507237"
  }
 ]
