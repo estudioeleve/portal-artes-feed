@@ -125822,5 +125822,19 @@
   "fonte": "agenciabrasil.ebc.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "20:31",
+  "id": "231705_mara",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Senado aprova projeto que deixa lojistas divulgarem vídeos de furtos e crimes dentro das lojas",
+  "titulo_orig": "Senado aprova divulgação de imagens de crimes no comércio; texto volta à Câmara",
+  "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-divulgacao-de-imagens-de-crimes-no-comercio-texto-volta-a-camara",
+  "fonte": "Agência Senado",
+  "arte": "artes/2026-12-15/231705_mara.jpg",
+  "media_id": "18069539642803688"
  }
 ]
