@@ -1,23 +1,5 @@
 [
  {
-  "id": "091746_74",
-  "data": "2026-12-14T06:20:57-03:00",
-  "titulo": "Congresso retira aumento do Imposto de Renda sobre a atividade rural que atingiria 537 mil produtores",
-  "linha_fina": "PL 6.155/2026 vai à sanção, mas cria cobrança de 5% sobre LCAs, CRAs e Fiagros, o que preocupa a bancada do agro",
-  "categoria": "politica",
-  "texto": "<p>A Câmara dos Deputados aprovou em definitivo, na sexta-feira (11), o Projeto de Lei 6.155/2026 sem o trecho que aumentaria a cobrança de Imposto de Renda sobre os rendimentos da atividade rural. Segundo a Frente Parlamentar da Agropecuária (FPA), a retirada do dispositivo foi resultado da articulação da bancada.</p><p>De acordo com estimativas da Confederação da Agricultura e Pecuária do Brasil (CNA), a mudança poderia atingir 537 mil produtores rurais, o equivalente a 55% dos que declaram Imposto de Renda. O texto também manteve as isenções de outros três instrumentos financeiros ligados ao agronegócio.</p><p>O setor, porém, ainda vê riscos no financiamento da produção. O projeto prevê a cobrança de 5% de Imposto de Renda sobre as Letras de Crédito do Agronegócio (LCAs), os Certificados de Recebíveis do Agronegócio (CRAs) e os rendimentos dos Fiagros vindos de títulos incentivados. Para a bancada, a medida pode tornar esses investimentos menos atraentes e reduzir a oferta de crédito rural.</p><p>Dados do Ministério da Agricultura e Pecuária mostram o tamanho desse mercado: o estoque de LCAs era de R$ 562,94 bilhões em outubro, e o de CRAs, de R$ 173,37 bilhões. O volume dos Fiagros dobrou entre janeiro e setembro, de R$ 43,99 bilhões para R$ 88,36 bilhões.</p><p>Na PEC 26/2026, da reforma tributária, foi mantida a possibilidade de usar créditos acumulados de PIS/Pasep e Cofins para compensar débitos da nova Contribuição sobre Bens e Serviços (CBS), mecanismo importante para o capital de giro de cooperativas e agroindústrias. O projeto de lei segue para sanção presidencial, e a PEC, para promulgação.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/091746_74.jpg",
-  "credito_foto": "Pixabay",
-  "fonte": "Agrolink",
-  "resumos": "",
-  "tags": [
-   "Imposto de Renda",
-   "Agronegócio",
-   "Congresso Nacional",
-   "Política"
-  ]
- },
- {
   "id": "091749_45",
   "data": "2026-12-14T06:20:57-03:00",
   "titulo": "Vasco sonda Fabrício Bruno, mas Cruzeiro não quer negociar o zagueiro; entenda os motivos",
@@ -7488,6 +7470,25 @@
    "Ônibus",
    "Segurança",
    "Operação Dracarys"
+  ]
+ },
+ {
+  "id": "121954_71",
+  "data": "2026-12-16T09:20:04-03:00",
+  "titulo": "Homem agride ex, foge a 140 km/h com os três filhos no carro e é preso na BR-365, em Patos de Minas",
+  "linha_fina": "Bebê de nove meses estava no banco da frente, sem cadeirinha; perseguição de 3 km terminou com bloqueio da pista pela PM.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Um homem foi preso em flagrante pela Polícia Militar na noite desta terça-feira (15) depois de agredir a ex-companheira em Patos de Minas, no Alto Paranaíba, e fugir em alta velocidade pela BR-365 levando os três filhos no carro, entre eles um bebê de nove meses.</p><p>Segundo o relato da vítima à polícia, o homem foi até a casa dela dizendo que levaria o filho caçula, sob a alegação de maus-tratos. Quando a mãe se recusou a entregar a criança, ele a agrediu com socos e puxões de cabelo e foi embora com as três crianças. O bebê estava no banco da frente, sem cadeirinha.</p><p>Por volta das 22h, equipes da PM receberam informações sobre o carro, um Fiat Uno cinza, e localizaram o veículo perto do trevo de acesso à MG-188, sentido Coromandel. O motorista ignorou os sinais de parada e fugiu a cerca de 140 km/h, fazendo ultrapassagens proibidas. Outros motoristas precisaram desviar pelo acostamento e pela contramão para evitar batidas.</p><p>O acompanhamento durou cerca de três quilômetros e só terminou quando viaturas de apoio bloquearam a pista. Cercado, o suspeito se recusou a sair do carro e resistiu à abordagem. Segundo o registro policial, mesmo depois de imobilizado ele continuou hostil e fez ameaças aos militares.</p><p>Aos policiais, o homem admitiu a discussão e confirmou que levou o bebê sem autorização. Ele alegou que a criança estaria na casa da avó, sem a mãe, havia cerca de cinco dias.</p><p>Os conselhos tutelares de Patrocínio e de Patos de Minas acompanharam a ocorrência e deram a guarda provisória das crianças, por 30 dias, a uma filha maior de idade do suspeito.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/121954_71.jpg",
+  "credito_foto": "Reprodução/PMMG",
+  "fonte": "Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Patos de Minas",
+   "PMMG",
+   "BR-365",
+   "Violência Doméstica",
+   "Minas Gerais"
   ]
  }
 ]
