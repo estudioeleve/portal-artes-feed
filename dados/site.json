@@ -1,24 +1,5 @@
 [
  {
-  "id": "021917_212",
-  "data": "2026-12-13T23:19:35-03:00",
-  "titulo": "Cotado para ministério de Lula, Aguinaldo Ribeiro tenta levar marco da inteligência artificial à votação na Câmara",
-  "linha_fina": "Relator do PL 2.338/2023, aprovado no Senado em 2024, deputado se movimenta em pauta cara ao governo; big techs resistem ao texto",
-  "categoria": "politica",
-  "texto": "<p>O deputado Aguinaldo Ribeiro (PP-PB), cotado para assumir o Ministério do Desenvolvimento, Indústria, Comércio e Serviços no próximo mandato do presidente Luiz Inácio Lula da Silva, está se movimentando para colocar em votação na Câmara o marco regulatório da inteligência artificial, do qual é relator.</p>\n<p>A iniciativa é vista como um gesto de aproximação com o Palácio do Planalto. A regulamentação da inteligência artificial é uma das pautas defendidas pelo governo e pelo PT, e a votação daria ao deputado a chance de entregar um tema relevante ao Executivo no momento em que se discute sua entrada no ministério.</p>\n<p>O texto em discussão é o PL 2.338/2023, aprovado pelo Senado em dezembro de 2024 e enviado à Câmara em 2025. A proposta cria regras para o desenvolvimento e o uso de sistemas de inteligência artificial no Brasil, com obrigações proporcionais aos riscos de cada aplicação, mecanismos de fiscalização e garantias ligadas à proteção de dados e aos direitos autorais.</p>\n<p>O projeto enfrenta resistência das empresas de tecnologia. Representantes do setor argumentam que o excesso de exigências pode elevar custos, inibir investimentos e prejudicar a inovação, além de reduzir a competitividade das empresas brasileiras frente ao mercado internacional.</p>\n<p>Já o governo e setores do PT defendem uma regulação mais rigorosa, com limites ao uso da tecnologia, proteção de direitos individuais e regras para o conteúdo usado no treinamento dos modelos de inteligência artificial, além de medidas para reduzir riscos de discriminação.</p>\n<p>O debate opõe a preocupação com a competitividade à defesa de mecanismos de proteção e responsabilização, num cenário em que ainda não há consenso internacional sobre o melhor modelo de regulação.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/021917_212.jpg",
-  "credito_foto": "Reprodução/Poder360",
-  "fonte": "Poder360",
-  "resumos": "",
-  "tags": [
-   "Aguinaldo Ribeiro",
-   "Inteligência artificial",
-   "Câmara dos Deputados",
-   "Lula",
-   "Política"
-  ]
- },
- {
   "id": "091547_11",
   "data": "2026-12-14T06:20:55-03:00",
   "titulo": "Jornalista de Vespasiano lança romance feito com conversas reais com duas IAs",
@@ -7485,6 +7466,25 @@
    "Quem Ama Cuida",
    "TV Globo",
    "Saúde"
+  ]
+ },
+ {
+  "id": "083300_israel",
+  "data": "2026-12-16T08:33:51-03:00",
+  "titulo": "Homem de 42 anos é encontrado morto com mãos e pés amarrados no Palmital, em Santa Luzia",
+  "linha_fina": "Vítima tinha uma perfuração em um dos olhos; crime teria acontecido na Rua Tiradentes. Polícia investiga.",
+  "categoria": "santa-luzia",
+  "texto": "<p>Mais um homicídio foi registrado em Santa Luzia, na Região Metropolitana de Belo Horizonte. Um homem de 42 anos foi encontrado morto na manhã desta quarta-feira (16), no bairro Palmital.</p>\n<p>Segundo as primeiras informações, o crime teria acontecido na Rua Tiradentes. A vítima foi encontrada com os pés e as mãos amarrados e com uma perfuração em um dos olhos.</p>\n<p>A polícia investiga o caso. Até o momento, não há informações sobre suspeitos nem sobre a identidade da vítima.</p>\n<p>As informações foram obtidas com exclusividade pelo Portal ONE News, que acompanha o caso e vai atualizar a matéria assim que houver novos detalhes, como a identificação do homem, a linha de investigação e a eventual prisão de suspeitos.</p>\n<p>Quem tiver informações que possam ajudar a polícia pode fazer uma denúncia anônima pelo Disque-Denúncia Unificado, no telefone 181, ou acionar a Polícia Militar pelo 190.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/083300_israel.jpg",
+  "credito_foto": "Imagem ilustrativa",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Palmital",
+   "Homicídio",
+   "Polícia",
+   "Segurança"
   ]
  }
 ]
