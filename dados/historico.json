@@ -127255,5 +127255,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-16/141442_41.jpg",
   "media_id": "18138527242790343"
+ },
+ {
+  "data": "2026-12-16",
+  "hora": "11:20",
+  "id": "142016_88",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "STF rejeita recurso do PSD por 7 a 3 e mantém Douglas Ruas eleito governador do Rio sem segundo turno",
+  "titulo_orig": "STF rejeita recurso do PSD e mantém vitória de Douglas Ruas no RJ",
+  "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/stf-rejeita-recurso-do-psd-e-mantem-vitoria-de-douglas-ruas-no-rj",
+  "fonte": "Agência Brasil",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

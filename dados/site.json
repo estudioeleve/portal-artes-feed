@@ -1,23 +1,5 @@
 [
  {
-  "id": "111527_123",
-  "data": "2026-12-14T08:18:06-03:00",
-  "titulo": "MC Livinho anuncia pausa na carreira por tempo indeterminado após terminar em 3º no Dança dos Famosos",
-  "linha_fina": "Funkeiro diz que vai deixar palcos e gramados em 2027 para viajar e cuidar do filho e da família",
-  "categoria": "entretenimento",
-  "texto": "<p>O cantor MC Livinho anunciou que vai fazer uma pausa na carreira em 2027, por tempo indeterminado. A revelação foi feita em entrevista durante a final do Dança dos Famosos, no domingo (13), no Domingão com Huck.</p>\n<p>O funkeiro disse que pretende se afastar dos palcos e também do futebol, onde se aventurou como jogador profissional. \"Agora, ano que vem é pausa, não vou jogar, não. Vou seguir a minha vida de uma forma mais anônima, viajando, fazendo meus planos, assim, mais pessoais, e vai ser incrível\", declarou.</p>\n<p>Sem previsão de volta, o artista afirmou que quer priorizar o convívio com o filho e com a família. \"Por tempo indeterminado. Vou cuidar do meu filhão, da minha família, é isso que é mais importante para mim\", disse.</p>\n<p>Na competição, Livinho dançou ao lado da professora Beatriz Feitosa e chegou à grande final, disputando o troféu com Mell Muzzillo e Breno Ferreira. Ele terminou em terceiro lugar. A atriz Mell Muzzillo e o professor Dani Norton foram os campeões da temporada.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/111527_123.jpg",
-  "credito_foto": "Beatriz Damy/Gshow",
-  "fonte": "Gshow",
-  "resumos": "",
-  "tags": [
-   "MC Livinho",
-   "Dança dos Famosos",
-   "Funk",
-   "Entretenimento"
-  ]
- },
- {
   "id": "111539_45",
   "data": "2026-12-14T08:18:06-03:00",
   "titulo": "Minas tem uma tentativa de golpe por telefone a cada segundo e é o 3º estado com mais ligações suspeitas",
@@ -7492,6 +7474,25 @@
    "Belo Horizonte",
    "Minas Gerais",
    "Matrícula"
+  ]
+ },
+ {
+  "id": "142016_88",
+  "data": "2026-12-16T11:20:33-03:00",
+  "titulo": "STF rejeita recurso do PSD por 7 a 3 e mantém Douglas Ruas eleito governador do Rio sem segundo turno",
+  "linha_fina": "Partido de Eduardo Paes queria que os votos anulados de Garotinho contassem no cálculo da maioria absoluta; caso ainda cabe recurso no TSE",
+  "categoria": "politica",
+  "texto": "<p>O Supremo Tribunal Federal (STF) rejeitou o recurso do PSD que pedia segundo turno na eleição para governador do Rio de Janeiro. No julgamento virtual, encerrado às 23h59 desta terça-feira (15), a Corte formou maioria de sete votos a três contra a ação, o que mantém a vitória de Douglas Ruas (PL) já no primeiro turno.</p>\n<p>Acompanharam o relator, ministro Cristiano Zanin, os ministros Alexandre de Moraes, Dias Toffoli, Cármen Lúcia, Nunes Marques, André Mendonça e Luiz Fux. Zanin já havia negado o pedido individualmente antes de levar o caso ao plenário virtual.</p>\n<h3>Por que o recurso foi negado</h3>\n<p>A maioria entendeu que o STF não era o caminho adequado para discutir o caso neste momento, porque o processo ainda não terminou no Tribunal Superior Eleitoral (TSE), onde cabe recurso. Ficaram vencidos os ministros Gilmar Mendes, Flávio Dino e Edson Fachin, que votaram para que a Corte continuasse analisando se os eleitores fluminenses deveriam voltar às urnas para escolher entre Douglas Ruas e o ex-prefeito do Rio Eduardo Paes (PSD).</p>\n<h3>Os votos de Garotinho</h3>\n<p>A ação questiona a decisão do TSE que anulou os cerca de 274 mil votos dados a Anthony Garotinho (Republicanos) no primeiro turno. Garotinho concorreu com a candidatura sub judice. O PSD sustenta que esses votos deveriam entrar na base de cálculo da maioria absoluta. Se fossem considerados, Ruas poderia não ter alcançado mais da metade dos votos válidos, o que obrigaria a realização de segundo turno.</p>\n<p>Com a decisão do Supremo, segundo a Agência Brasil, o resultado proclamado continua valendo, e a discussão segue apenas no âmbito da Justiça Eleitoral.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/142016_88.jpg",
+  "credito_foto": "Foto: Fernando Frazão/Agência Brasil",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "STF",
+   "Douglas Ruas",
+   "Eduardo Paes",
+   "Rio de Janeiro",
+   "Política"
   ]
  }
 ]
