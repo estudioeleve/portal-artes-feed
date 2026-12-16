@@ -128104,5 +128104,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-16",
+  "hora": "17:20",
+  "id": "201640_37",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Ônibus voltam a parar na Estação Barreiro horas após acordo no TRT; assembleia é nesta quinta",
+  "titulo_orig": "Nova paralisação de ônibus é registrada em Belo Horizonte na tarde desta quarta-feira (16)",
+  "link": "https://rede98.com.br/noticias/bh-regiao/nova-paralisacao-de-onibus-e-registrada-em-belo-horizonte-na-tarde-desta-quarta-feira-16/",
+  "fonte": "Rede 98",
+  "arte": "artes/2026-12-16/201640_37.jpg",
+  "media_id": "17890613550503727"
  }
 ]
