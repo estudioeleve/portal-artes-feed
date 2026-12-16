@@ -1,23 +1,5 @@
 [
  {
-  "id": "211824_99",
-  "data": "2026-12-13T21:20:35-03:00",
-  "titulo": "Presidente da Microsoft pede ao novo Congresso dos EUA que acelere regras para a inteligência artificial",
-  "linha_fina": "Brad Smith fala em \"tempestade perfeita\" com a onda de ciberataques e defende salvaguardas legais para a IA.",
-  "categoria": "mundo",
-  "texto": "<p>O presidente da Microsoft, Brad Smith, pediu ao novo Congresso dos Estados Unidos, que terá maioria democrata, que acelere a regulamentação da inteligência artificial. Para ele, são necessárias salvaguardas legais que deem à população confiança de que a tecnologia pode ser usada para o bem.</p>\n<p>Em entrevista ao programa The Sunday Briefing, da Fox News, Smith disse que o mundo vive uma \"tempestade perfeita\". Ele citou a multiplicação de ciberataques, que tem deixado instituições sérias sem condições de acompanhar todas as correções de segurança necessárias.</p>\n<p>Na semana passada, o executivo já tinha publicado um longo artigo defendendo regras mais rígidas para os modelos de IA mais avançados. Segundo ele, a tecnologia está avançando mais rápido do que a capacidade coletiva de manter as pessoas seguras.</p>\n<p>Smith afirmou que o governo precisa de respaldo legal e que o público e as empresas precisam de padrões claros. Para ele, este é o momento de Washington, e em especial do novo Congresso, agir com mais rapidez.</p>\n<p>A cobrança acontece depois de uma onda de ataques a alvos que vão de órgãos públicos a supermercados. O FBI alertou que órgãos do governo americano têm enfrentado invasões de criminosos que usam IA para agir em velocidade que humanos não conseguem acompanhar, e o governador de Maryland, Wes Moore, decretou estado de emergência depois de ataques no estado. O executivo também disse que os EUA precisam vencer a corrida da IA contra a China sem abrir mão da segurança pública.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/211824_99.jpg",
-  "credito_foto": "Foto: Reprodução/InfoMoney",
-  "fonte": "InfoMoney",
-  "resumos": "",
-  "tags": [
-   "Microsoft",
-   "Inteligência Artificial",
-   "Estados Unidos",
-   "Tecnologia"
-  ]
- },
- {
   "id": "211827_30",
   "data": "2026-12-13T21:20:35-03:00",
   "titulo": "Mell Muzzillo e o professor Dani Norton vencem a Dança dos Famosos 2026 com quase todas as notas 10",
@@ -7481,6 +7463,24 @@
    "PMMG",
    "Júri popular",
    "Segurança"
+  ]
+ },
+ {
+  "id": "092157_227",
+  "data": "2026-12-16T06:22:11-03:00",
+  "titulo": "Adolescente de 15 anos que dirigia caminhonete morre após capotamento na BR-262, em Pará de Minas",
+  "linha_fina": "Segundo a PRF, o veículo perdeu o controle numa curva e capotou no canteiro central; outro adolescente, de 15 anos, ficou ferido.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Um adolescente de 15 anos morreu e outro, da mesma idade, ficou ferido no capotamento de uma caminhonete GM Montana na tarde desta terça-feira (15), no km 400 da BR-262, em Pará de Minas, no Centro-Oeste de Minas Gerais.</p>\n<p>Segundo a Polícia Rodoviária Federal (PRF), os dois ocupantes do veículo eram moradores de Antunes (MG). De acordo com o levantamento feito no local, a caminhonete perdeu o controle ao passar por uma curva e capotou no canteiro central da rodovia.</p>\n<p>Com o impacto, o adolescente que estava ao volante foi arremessado para fora do veículo e morreu ainda no local. O passageiro teve ferimentos e foi levado para um hospital de Pará de Minas. O estado de saúde dele não foi informado.</p>\n<p>A PRF não informou de quem era a caminhonete nem como o adolescente, que pela idade não pode ter carteira de habilitação, estava dirigindo o veículo. As circunstâncias do acidente devem ser apuradas pela Polícia Civil.</p>\n<p>No Brasil, só pode tirar a carteira de motorista quem tem 18 anos ou mais. Entregar a direção de um veículo a pessoa não habilitada é infração e pode ser crime, segundo o Código de Trânsito Brasileiro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/092157_227.jpg",
+  "credito_foto": "Reprodução/Patrocínio Online",
+  "fonte": "Polícia Rodoviária Federal",
+  "resumos": "",
+  "tags": [
+   "Pará de Minas",
+   "BR-262",
+   "PRF",
+   "Acidente"
   ]
  }
 ]
