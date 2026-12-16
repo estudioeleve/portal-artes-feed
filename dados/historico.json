@@ -125990,5 +125990,33 @@
   "fonte": "g1.globo.com",
   "arte": "artes/2026-12-15/002046_196.jpg",
   "media_id": "17934237669425879"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "22:09",
+  "id": "denuncia_18429",
+  "bloco": "denuncia",
+  "portal": "luz",
+  "ed": "DENÚNCIA · SANTA RITA",
+  "titulo": "Leitora relata falta de coleta de lixo no bairro Santa Rita nesta terça-feira",
+  "titulo_orig": "",
+  "link": "https://portalonenews.com.br/?p=18429",
+  "fonte": "Lourdes Gonçalves",
+  "arte": "artes/denuncias/2026-12-15/denuncia_18429.jpg",
+  "media_id": "17923750596538178"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "22:09",
+  "id": "denuncia_18452",
+  "bloco": "denuncia",
+  "portal": "luz",
+  "ed": "DENÚNCIA · DUQUESA 2",
+  "titulo": "Lixo transborda de lixeira e leitor cobra coleta regular na Rua das Margaridas",
+  "titulo_orig": "",
+  "link": "https://portalonenews.com.br/?p=18452",
+  "fonte": "Faça sua denúncia",
+  "arte": "dados/reels/den-18452.mp4",
+  "media_id": "18124958615087765"
  }
 ]
