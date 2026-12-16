@@ -164,7 +164,7 @@ def main():
             print('ERRO limite de 100 posts em 24h do Instagram (vale para Meta, painel e Windsor)'); sys.exit(1)
         print('aviso: API da Meta falhou (' + str(e)[:200] + '); tentando o painel')
     trava = '/tmp/painel_bloqueado'
-    if os.path.exists(trava) and time.time() - os.path.getmtime(trava) < 3 * 3600:
+    if os.path.exists(trava) and time.time() - os.path.getmtime(trava) < 20 * 60:
         print('ERRO painel bloqueado pelo Instagram nesta sessão (too many actions); use o Windsor'); sys.exit(1)
     chave = os.environ.get('ROBO_CHAVE', '').strip()
     if not chave:
@@ -187,7 +187,18 @@ def main():
             if time.time() > limite:
                 raise RuntimeError('o Instagram demorou demais para preparar a mídia')
             time.sleep(5)
-        r = chamar({'etapa': 'publicar', 'conta': 'portalonenews', 'criacao': criacao}, chave)
+        # 16/12/2026: "too many actions" é bloqueio curto do Instagram. Em vez de desistir na hora
+        # (e cair no Windsor, que não põe collab em Reels), espera e tenta publicar o MESMO
+        # contêiner de novo (ele vale 24 h): 1, 2 e 4 minutos.
+        for espera in (60, 120, 240, None):
+            try:
+                r = chamar({'etapa': 'publicar', 'conta': 'portalonenews', 'criacao': criacao}, chave)
+                break
+            except Exception as e2:
+                if 'too many actions' not in str(e2).lower() or espera is None:
+                    raise
+                print(f'aviso: Instagram pediu pausa (too many actions); nova tentativa em {espera}s', flush=True)
+                time.sleep(espera)
     except Exception as e:
         if 'too many actions' in str(e).lower():
             open(trava, 'w').write(str(e))

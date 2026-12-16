@@ -47,8 +47,10 @@ def ocr():
         _ocr = easyocr.Reader(['pt', 'en'], gpu=False, verbose=False)
     return _ocr
 
-def detectar(img, rostos, placas=True, imgsz=1280):
-    """Devolve caixas (x0,y0,x1,y1) a tapar: placas e, se pedido, cabeças."""
+def detectar(img, rostos, placas=True, imgsz=1280, usar_ocr=True, faixa_placa=False):
+    """Devolve caixas (x0,y0,x1,y1) a tapar: placas e, se pedido, cabeças.
+    faixa_placa (16/12/2026): tapa também a faixa de baixo de cada veículo, onde fica a placa,
+    mesmo quando o OCR não acha o texto (carro andando, cortado na borda, placa de lado)."""
     H, W = img.shape[:2]
     r = yolo()(img, verbose=False, conf=0.25, imgsz=imgsz)[0]
     veic, pess = [], []
@@ -56,7 +58,11 @@ def detectar(img, rostos, placas=True, imgsz=1280):
         if int(c) in VEIC: veic.append(b)
         elif int(c) == 0: pess.append(b)
     out = []
-    if placas and veic:
+    if placas and faixa_placa:
+        for vx0, vy0, vx1, vy1 in veic:
+            w, h = vx1 - vx0, vy1 - vy0
+            out.append((vx0 + 0.12 * w, vy0 + 0.55 * h, vx1 - 0.12 * w, vy1 + 0.04 * h))
+    if placas and veic and usar_ocr:
         esc = 1.0
         if max(H, W) > 1600: esc = 1600 / max(H, W)
         peq = cv2.resize(img, (int(W * esc), int(H * esc))) if esc < 1 else img
@@ -132,12 +138,18 @@ def video(a):
     H, W = fr.shape[:2]
     vw = cv2.VideoWriter(f'{tmp}/v.mp4', cv2.VideoWriter_fourcc(*'mp4v'), fps, (W, H))
     man = manuais(a.caixa); vivas = []; n = 0; total = 0
-    passo = max(1, int(round(fps / 2)))  # ~2 detecções por segundo (antes a cada 5 quadros: lento demais, trava de 30 min vencia)
+    # 16/12/2026: placas escaparam com 2 checagens/s. Agora: veículos/rostos ~4x por segundo
+    # (YOLO é rápido), OCR da placa 2x por segundo, faixa da placa em todo veículo e caixas com folga.
+    passo = max(1, int(round(fps / 4)))
+    passo_ocr = max(1, int(round(fps / 2)))
+    def folga(c, f=0.15):
+        x0, y0, x1, y1 = c; dx, dy = (x1 - x0) * f, (y1 - y0) * f
+        return (max(0, int(x0 - dx)), max(0, int(y0 - dy)), min(W, int(x1 + dx)), min(H, int(y1 + dy)))
     while ok:
         if n % passo == 0:
-            novas = detectar(fr, a.rostos, imgsz=640)
+            novas = [folga(c) for c in detectar(fr, a.rostos, imgsz=640, usar_ocr=(n % passo_ocr == 0), faixa_placa=True)]
             total += len(novas)
-            vivas = [(c, n) for c in novas] + [(c, t) for c, t in vivas if n - t <= 2 * passo]
+            vivas = [(c, n) for c in novas] + [(c, t) for c, t in vivas if n - t <= 3 * passo]
         cx = [c for c, _ in vivas] + man
         fr = tapar(fr, cx)
         if a.tudo: fr = borrar_tudo(fr)
