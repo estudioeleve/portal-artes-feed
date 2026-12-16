@@ -1,23 +1,5 @@
 [
  {
-  "id": "211820_22",
-  "data": "2026-12-13T21:20:35-03:00",
-  "titulo": "Colégio Pio XII de BH esclarece que segue funcionando após fechamento de escola com o mesmo nome em Juiz de Fora",
-  "linha_fina": "Instituição salesiana da capital diz que não tem ligação com o Politécnico Pio XII e que as matrículas para 2027 estão abertas.",
-  "categoria": "educacao",
-  "texto": "<p>O Colégio Pio XII, de Belo Horizonte, divulgou neste domingo (13) um comunicado para esclarecer que continua em pleno funcionamento. A nota foi publicada depois de uma confusão causada pelo fechamento de uma escola com o mesmo nome em Juiz de Fora, na Zona da Mata.</p>\n<p>A tradicional instituição da capital mineira afirmou que não tem nenhum vínculo com o colégio do interior. Segundo o texto, as atividades pedagógicas e administrativas seguem normalmente e as matrículas para o ano letivo de 2027 estão abertas.</p>\n<p>O colégio de BH também reforçou que mantém sua missão educativa baseada nos valores salesianos, na qualidade do ensino e na formação integral dos estudantes.</p>\n<p>A dúvida surgiu porque o Colégio Politécnico Pio XII, de Juiz de Fora, anunciou a suspensão temporária das atividades letivas e não abriu matrículas para 2027. A escola funcionou por mais de 60 anos na cidade e teve mais de 100 mil alunos ao longo da história.</p>\n<p>Pais e responsáveis que tenham dúvidas sobre matrículas devem procurar diretamente a secretaria de cada instituição.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/211820_22.jpg",
-  "credito_foto": "Foto: Reprodução/Google Street View",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Colégio Pio XII",
-   "Juiz de Fora",
-   "Educação"
-  ]
- },
- {
   "id": "211824_99",
   "data": "2026-12-13T21:20:35-03:00",
   "titulo": "Presidente da Microsoft pede ao novo Congresso dos EUA que acelere regras para a inteligência artificial",
@@ -7480,6 +7462,25 @@
    "Educação",
    "Tempo integral",
    "Escolas"
+  ]
+ },
+ {
+  "id": "091535_218",
+  "data": "2026-12-16T06:21:21-03:00",
+  "titulo": "Sargento da PM vai a júri popular pela morte da capitã Michele Leão, em BH, e continua preso",
+  "linha_fina": "Juíza manteve a prisão preventiva de Eduardo Abner, que vai responder por feminicídio com meio cruel e sem chance de defesa da vítima.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>O sargento da Polícia Militar Eduardo Abner Pereira de Oliveira, de 37 anos, vai a júri popular pela morte da mulher dele, a capitã da PM Michele Leão Azevedo, em Belo Horizonte. A decisão foi tomada nesta terça-feira (15) pela juíza Ana Carolina Rauen Lopes de Souza, do 1º Tribunal do Júri Sumariante da capital, que também manteve a prisão preventiva do acusado.</p>\n<p>O militar vai responder por feminicídio com as qualificadoras de violência doméstica e familiar, meio cruel e recurso que dificultou a defesa da vítima. O processo corre em segredo de Justiça. Ao encerrar a fase de instrução, a magistrada entendeu que há elementos suficientes para que o caso seja julgado pelo Conselho de Sentença, formado por jurados.</p>\n<p>O caso veio à tona em 20 de junho, quando a capitã foi levada já sem vida ao Hospital Odilon Behrens pelo próprio marido. Na ocasião, o sargento disse que ela teria caído de uma escada. A equipe médica, porém, encontrou sinais de violência que não combinavam com o relato.</p>\n<p>A investigação da Polícia Civil apontou que a oficial tinha uma lesão no rosto e que já estava morta havia horas quando chegou ao hospital. O sargento foi preso e, desde então, segue detido.</p>\n<p>A data do julgamento ainda não foi marcada. A defesa ainda pode recorrer da decisão que mandou o caso a júri.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/091535_218.jpg",
+  "credito_foto": "Reprodução/g1",
+  "fonte": "TJMG",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Feminicídio",
+   "PMMG",
+   "Júri popular",
+   "Segurança"
   ]
  }
 ]
