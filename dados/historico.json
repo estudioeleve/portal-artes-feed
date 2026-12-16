@@ -126032,5 +126032,19 @@
   "fonte": "Faça sua denúncia",
   "arte": "artes/denuncias/2026-12-15/denuncia_18155.jpg",
   "media_id": "18137382364755715"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "22:30",
+  "id": "denuncia_18450",
+  "bloco": "denuncia",
+  "portal": "luz",
+  "ed": "DENÚNCIA · TRÊS CORAÇÕES",
+  "titulo": "Fiscal do povo mostra buracos na Rua Maracandi e pede solução para problema antigo",
+  "titulo_orig": "",
+  "link": "https://portalonenews.com.br/?p=18450",
+  "fonte": "Fabricio Bom Pastor",
+  "arte": "dados/reels/den-18450.mp4",
+  "media_id": "18160188424478277"
  }
 ]
