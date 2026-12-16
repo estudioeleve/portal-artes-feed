@@ -166,5 +166,15 @@
   "data_email": "2026-12-07 11:46",
   "tipo": "acuse",
   "media_id": ""
+ },
+ {
+  "protocolos": [
+   "OC-2026-18429",
+   "OC-2026-18452"
+  ],
+  "origem": "direct do Instagram (Israel encaminhou)",
+  "status": "publicada",
+  "media_id": "18104027822387538",
+  "data": "2026-12-15"
  }
 ]
