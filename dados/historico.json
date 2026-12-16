@@ -125976,5 +125976,19 @@
   "fonte": "Conexão 424",
   "arte": "artes/2026-12-15/001902_1.jpg",
   "media_id": "18135466126693024"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "21:36",
+  "id": "002046_196",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "LAGOA SANTA",
+  "titulo": "Polícia investiga influenciadores que simularam invasão e sequestro em condomínio de Lagoa Santa",
+  "titulo_orig": "Polícia Civil apura vídeos de Emilly Vick e Leozinho que simulam invasão, vandalismo e sequestro em condomínio de MG",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/policia-civil-apura-videos-de-influenciadores-que-simulam-invasao-vandalismo-e-sequestro-em-condominio-de-mg.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-15/002046_196.jpg",
+  "media_id": "17934237669425879"
  }
 ]
