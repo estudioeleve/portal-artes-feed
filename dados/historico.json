@@ -128300,5 +128300,18 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-16/211856_40.jpg",
   "media_id": "18124498121102001"
+ },
+ {
+  "id": "weend_collab",
+  "data": "2026-12-16T18:39",
+  "tipo": "reels",
+  "titulo": "Weend Cosmetics 50% (collab)",
+  "ig_media": "18119523809593745",
+  "ig_link": "https://www.instagram.com/reel/DhBlmKxApyr/",
+  "collabs": [
+   "weendcosmetics",
+   "fernandasalomaobeauty",
+   "portaluziense"
+  ]
  }
 ]
