@@ -67,7 +67,7 @@ def juntar_videos(arqs,saida,total=45.0,minimo=4.0,maximo=15.0):
     n+=1
   fc.append(''.join(f'[v{k}][a{k}]' for k in range(n))+f'concat=n={n}:v=1:a=1[v][a]')
   subprocess.run(['ffmpeg','-y','-loglevel','error',*inp,'-filter_complex',';'.join(fc),'-map','[v]','-map','[a]',
-                  '-c:v','libx264','-preset','veryfast','-crf','18','-c:a','aac','-b:a','160k',saida],check=True)
+                  '-c:v','libx264','-preset','fast','-crf','17','-c:a','aac','-b:a','160k',saida],check=True)
   return saida
 
 MULTI='/tmp/den_multi'   # transcrições dos vídeos (fora do repositório, que é público)
@@ -77,7 +77,7 @@ def concatenar(partes,saida):
   ent=[]
   for p_ in partes: ent+=['-i',p_]
   subprocess.run(['ffmpeg','-y','-loglevel','error',*ent,'-filter_complex',fc,'-map','[v]','-map','[a]',
-                  '-c:v','libx264','-preset','veryfast','-crf','18','-c:a','aac','-b:a','160k','-movflags','+faststart',saida],check=True)
+                  '-c:v','libx264','-preset','fast','-crf','17','-c:a','aac','-b:a','160k','-movflags','+faststart',saida],check=True)
   return saida
 
 def montar_varios(i,arqs,saida):

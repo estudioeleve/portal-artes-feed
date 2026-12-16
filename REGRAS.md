@@ -659,3 +659,8 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 - Fazer TUDO sozinho nos painéis, sites e apps (Meta, Instagram, Hostinger, WordPress, Windsor etc.): clicar, aprovar, "Continuar", "Salvar", configurar. O Israel deixou tudo em aprovação automática porque confia.
 - Só pedir ao Israel o que, por regra jurídica ou de segurança, só ele pode fazer: digitar senha ou código de verificação. Nunca pedir para ele apertar OK, Continuar ou qualquer botão.
 - Se algo falhar, avisar na hora (sem ficar calado) e tentar de novo por outro caminho até dar certo. Chave/token vencido: renovar sozinho.
+
+## QUALIDADE DOS VÍDEOS (Israel, 16/12/2026: "estão saindo com a resolução lá embaixo")
+- Todo Reels sai em 1080×1920 com qualidade alta: x264 crf 17, até 12 Mbps (antes o encerramento limitava a 4,5 Mbps e derrubava a qualidade de todo Reels).
+- Nunca reduzir um vídeo que chegou em resolução maior só para caber no GitHub: vídeo acima de ~90 MB vai pela mídia do WordPress do site (link público) e não pelo GitHub.
+- Se o vídeo recebido já vier em baixa (ex.: 720×1280), avisar o Israel na hora para ele mandar o original.

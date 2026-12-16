@@ -52,7 +52,7 @@ def main():
                 '-map', '[v]', '-map', '[a]', '-c:a', 'aac', '-b:a', '128k']
     else:
         cmd += ['-filter_complex', zoom, '-map', '[v]']
-    cmd += ['-t', str(DUR), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-r', '30', corpo]
+    cmd += ['-t', str(DUR), '-c:v', 'libx264', '-preset', 'fast', '-crf', '17', '-r', '30', corpo]
     subprocess.run(cmd, check=True)
     subprocess.run(['python3', os.path.join(AQUI, 'encerramento.py'), corpo, a.saida, '--portal', a.portal], check=True)
     print('ok', a.saida, 'linhas do título:', linhas)
