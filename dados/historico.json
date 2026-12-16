@@ -126975,5 +126975,19 @@
   "fonte": "Faça sua denúncia",
   "arte": "dados/reels/den-17932.mp4",
   "media_id": "18083218772413713"
+ },
+ {
+  "data": "2026-12-16",
+  "hora": "10:02",
+  "id": "denuncia_17702",
+  "bloco": "denuncia",
+  "portal": "luz",
+  "ed": "DENÚNCIA · SÃO BENEDITO",
+  "titulo": "Moradora pede capina em beco tomado pelo mato no São Benedito, em Santa Luzia",
+  "titulo_orig": "",
+  "link": "https://portalonenews.com.br/?p=17702",
+  "fonte": "Fabricio Bom Pastor",
+  "arte": "dados/reels/den-17702.mp4",
+  "media_id": "18157401763543300"
  }
 ]
