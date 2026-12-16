@@ -1,23 +1,5 @@
 [
  {
-  "id": "111539_45",
-  "data": "2026-12-14T08:18:06-03:00",
-  "titulo": "Minas tem uma tentativa de golpe por telefone a cada segundo e é o 3º estado com mais ligações suspeitas",
-  "linha_fina": "Levantamento aponta 31,8 milhões de chamadas fraudulentas bloqueadas em um ano; cobrança indevida é o golpe mais comum",
-  "categoria": "minas-gerais",
-  "texto": "<p>Minas Gerais registrou 31,8 milhões de tentativas de golpe por telefone bloqueadas entre novembro de 2025 e outubro de 2026. A média é de cerca de 87 mil ligações fraudulentas por dia, ou uma por segundo, segundo levantamento da empresa de tecnologia DMA.</p>\n<p>O estudo, que ouviu 56,9 mil moradores mineiros, coloca Minas em terceiro lugar no país em volume de chamadas suspeitas interceptadas, atrás apenas de São Paulo e do Rio de Janeiro. No mesmo período, o Brasil teve 371,3 milhões de tentativas bloqueadas, e o estado respondeu por 8,6% do total.</p>\n<p>A queixa mais comum entre os mineiros é a cobrança indevida, citada por 37,5% dos entrevistados, acima da média nacional de 35,5%. Nesse tipo de golpe, os criminosos fazem ligações insistentes cobrando dívidas que não existem ou que já foram pagas.</p>\n<p>Em seguida aparecem a tentativa de coletar dados pessoais, relatada por 20,8%, com golpistas se passando por atendentes de bancos, e a falsa confirmação de compra, com 19,8%. Nesse último caso, o criminoso simula uma transação para convencer a vítima a passar senhas ou fazer transferências.</p>\n<p>A orientação é desconfiar de cobranças por telefone, conferir qualquer pendência nos aplicativos e canais oficiais das empresas e nunca informar senhas, códigos ou dados pessoais em ligações. Em caso de golpe, a vítima deve registrar boletim de ocorrência e avisar o banco imediatamente.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/111539_45.jpg",
-  "credito_foto": "Reprodução/Itatiaia (imagem ilustrativa)",
-  "fonte": "Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "Golpe",
-   "Segurança",
-   "Celular"
-  ]
- },
- {
   "id": "111444_0",
   "data": "2026-12-14T08:18:10-03:00",
   "titulo": "Três irmãos são internados após mãe usar veneno para pragas de plantas contra piolhos em Ibirité",
@@ -7493,6 +7475,27 @@
    "Eduardo Paes",
    "Rio de Janeiro",
    "Política"
+  ]
+ },
+ {
+  "id": "113500_israel",
+  "data": "2026-12-16T11:36:04-03:00",
+  "titulo": "Greve dos ônibus: sindicato e empresas fecham acordo no TRT, e assembleia decide hoje",
+  "linha_fina": "Acordo prevê 5,6% de reajuste e vale-alimentação de R$ 1.100; adicional de quem dirige e cobra fica sem definição e volta à mesa",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Depois de dias de paralisação, o sindicato dos motoristas de ônibus e as empresas de transporte de Belo Horizonte e da Região Metropolitana fecharam um acordo nesta quarta-feira (16), em audiência de conciliação no Tribunal Regional do Trabalho de Minas Gerais (TRT-MG). A proposta ainda precisa ser aprovada pelos rodoviários em <strong>assembleia marcada para esta tarde</strong>.</p>\n<h3>O que foi acertado</h3>\n<ul>\n<li><strong>5,6%</strong> de reajuste nos salários;</li>\n<li>vale-alimentação de <strong>R$ 1.100</strong> (a proposta anterior era de R$ 1.039,86);</li>\n<li>criação de uma comissão para discutir a implantação da <strong>escala 5x2</strong>.</li>\n</ul>\n<h3>O que ficou de fora</h3>\n<p>Não houve consenso sobre o adicional pago aos motoristas que também cobram a passagem, o chamado \"motocob\". A categoria queria que esse valor fosse incorporado ao salário, mas o tema ficou sem definição e deve voltar à mesa de negociação. Uma nova audiência no TRT-MG foi marcada para <strong>sexta-feira (18)</strong>.</p>\n<h3>E os ônibus?</h3>\n<p>A expectativa é de que a greve fique suspensa até a assembleia dos trabalhadores. Ainda não há confirmação de quando o atendimento volta ao normal em todas as linhas. A audiência foi conduzida pelo desembargador José Marlon de Freitas, que antes se reuniu com integrantes do movimento independente de motoristas, com os sindicatos e com o superintendente regional do Trabalho, Carlos Calazans.</p>\n<p>O Portal ONE News acompanha a assembleia e traz o resultado assim que for divulgado.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/113500_israel.jpg",
+  "credito_foto": "Divulgação/PBH",
+  "fonte": "Audiência de conciliação no TRT-MG",
+  "resumos": "",
+  "tags": [
+   "greve de ônibus",
+   "acordo",
+   "TRT-MG",
+   "STTRBH",
+   "Setra-BH",
+   "Belo Horizonte",
+   "motoristas"
   ]
  }
 ]
