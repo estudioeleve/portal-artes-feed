@@ -126186,5 +126186,19 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-15/012705_10.jpg",
   "media_id": "17922528744548368"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "23:00",
+  "id": "denuncia_18427",
+  "bloco": "denuncia",
+  "portal": "luz",
+  "ed": "DENÚNCIA · AVENIDA DAS INDÚSTRIAS",
+  "titulo": "Fiscal do povo alerta para bueiro sem tampa em curva da Avenida das Indústrias",
+  "titulo_orig": "",
+  "link": "https://portalonenews.com.br/?p=18427",
+  "fonte": "Fabricio Bom Pastor",
+  "arte": "dados/reels/den-18427.mp4",
+  "media_id": "18085042256757479"
  }
 ]
