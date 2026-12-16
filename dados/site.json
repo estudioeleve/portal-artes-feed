@@ -1,23 +1,5 @@
 [
  {
-  "id": "171924_22",
-  "data": "2026-12-14T14:20:34-03:00",
-  "titulo": "Governo de Minas entrega título de terra a mais de 13 mil famílias de agricultores desde 2023",
-  "linha_fina": "Programa de Regularização Fundiária Rural da Seapa concede o documento de graça e abre acesso a crédito, PAA, Pnae e Pronaf.",
-  "categoria": "minas-gerais",
-  "texto": "<p>O Governo de Minas informou que, de 2023 até julho deste ano, 13.063 famílias de agricultores familiares receberam o título das terras onde vivem e produzem. A entrega faz parte do Programa de Regularização Fundiária Rural, executado pela Secretaria de Estado de Agricultura, Pecuária e Abastecimento (Seapa), e foi divulgada no balanço de gestão 2023-2026.</p>\n<p>Para comparação, entre 2015 e 2018 foram concedidos 3.726 títulos. Segundo o superintendente de Regularização Fundiária da Seapa, Pedro Garcia, viver em terra sem registro é um problema histórico que passa de geração em geração, e muitos produtores não têm dinheiro para registrar o imóvel. Pelo programa, o título é entregue de graça.</p>\n<p>Com a terra regularizada, o agricultor ganha segurança jurídica, fica mais protegido contra invasões, tem a sucessão familiar facilitada e vê o imóvel valorizar. O documento também abre portas para o crédito rural e para programas como o de Aquisição de Alimentos (PAA), o Nacional de Alimentação Escolar (Pnae) e o Pronaf.</p>\n<p>Outro ganho é a facilidade para pedir aposentadoria rural e conseguir a instalação de energia elétrica na propriedade, como no caso de produtores do Norte de Minas que passaram anos sem luz por não terem o registro da terra.</p>\n<p>Quem tem interesse em regularizar a propriedade deve procurar a Emater-MG ou o sindicato rural do município para saber como entrar no programa.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/171924_22.jpg",
-  "credito_foto": "Foto: Divulgação/Seapa",
-  "fonte": "Agência Minas",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "Seapa",
-   "Agricultura Familiar",
-   "Regularização Fundiária"
-  ]
- },
- {
   "id": "181426_41",
   "data": "2026-12-14T15:17:19-03:00",
   "titulo": "Erosão destrói escada que era o único acesso a casas no Jardim Daliana, em Vespasiano",
@@ -7510,6 +7492,25 @@
    "Matemática",
    "Escola Municipal Carolina Maria de Jesus",
    "Olimpíada"
+  ]
+ },
+ {
+  "id": "202119_68",
+  "data": "2026-12-16T17:21:34-03:00",
+  "titulo": "Diego Sanches quer audiências da Câmara de BH à noite e nos fins de semana para ampliar participação",
+  "linha_fina": "Presidente eleito do Legislativo para 2027-2028 defende independência sem antagonismo com a Prefeitura e equipe de transição.",
+  "categoria": "politica",
+  "texto": "<p>O presidente eleito da Câmara Municipal de Belo Horizonte, vereador Diego Sanches (Solidariedade), anunciou que pretende fazer audiências públicas em horários alternativos, à noite e nos fins de semana, a partir de janeiro, quando assume o comando do Legislativo. O objetivo, segundo ele, é permitir que mais moradores acompanhem e participem das discussões sobre os temas da cidade.</p>\n<p>A proposta foi apresentada nesta quarta-feira (16), em entrevista ao programa Dia a Dia da Política, da Rádio Itatiaia. \"Nós temos projetos inovadores que queremos apresentar em breve para a sociedade de Belo Horizonte, que são, por exemplo, as audiências públicas externas aos finais de semana, à noite, para garantir a participação política de fato da sociedade nas pautas da cidade\", declarou.</p>\n<p>A ideia é reduzir a dificuldade de quem quer acompanhar a Câmara, mas não consegue ir às reuniões no horário comercial. Sanches também citou o fortalecimento da Escola do Legislativo como uma das frentes de sua gestão, para que os cidadãos conheçam melhor o funcionamento da Casa e acompanhem as decisões dos vereadores.</p>\n<p>Sobre a relação com a Prefeitura, o vereador, eleito com apoio do prefeito Álvaro Damião, defendeu a independência entre os poderes, mas sem confronto permanente. \"Nós temos que garantir a independência do poder legislativo, as prerrogativas dos parlamentares que foram eleitos de forma legítima e democrática, mas sem antagonismo. No final das contas, o nosso objetivo é o mesmo, é o desenvolvimento econômico e social da nossa cidade\", afirmou.</p>\n<p>Sanches também defendeu uma equipe de transição com a atual presidência da Câmara, exercida por Juliano Lopes (Podemos). Questionado sobre pedidos de impeachment e de CPIs, ele disse que esses instrumentos são prerrogativas dos vereadores e devem ser respeitados, mas que cada pedido precisa passar por avaliação jurídica antes de seguir adiante.</p>\n<p>Diego Sanches foi eleito no sábado (12) para presidir a Câmara no biênio 2027-2028, por 25 votos a 16.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/202119_68.jpg",
+  "credito_foto": "Reprodução/Rádio Itatiaia",
+  "fonte": "Rádio Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Câmara de BH",
+   "Diego Sanches",
+   "Política",
+   "Participação popular"
   ]
  }
 ]
