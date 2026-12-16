@@ -1,24 +1,5 @@
 [
  {
-  "id": "181426_41",
-  "data": "2026-12-14T15:17:19-03:00",
-  "titulo": "Erosão destrói escada que era o único acesso a casas no Jardim Daliana, em Vespasiano",
-  "linha_fina": "Moradores dizem que estão há 15 dias sem passagem segura; Prefeitura promete escadaria provisória e obra de drenagem",
-  "categoria": "vespasiano",
-  "texto": "<p>Moradores do bairro Jardim Daliana, em Vespasiano, na Grande BH, estão com dificuldade para entrar e sair de casa desde que a única escada que ligava o grupo de residências à rua foi destruída por uma erosão. O estrago aconteceu durante uma chuva forte há cerca de 15 dias, segundo os moradores, e desde então a passagem virou um barranco coberto por lonas.</p><p>As imagens exibidas pela RecordTV Minas mostram o solo cedido ao lado de um muro, degraus quebrados e moradores tentando se equilibrar no que sobrou do acesso. Idosos, crianças e pessoas que carregam compras precisam se arriscar no trecho todos os dias.</p><p>Os moradores contam que a escada não foi construída pelo poder público. \"A escada nem foi a prefeitura que fez. Foi a gente aqui\", disse um dos residentes à reportagem. Eles afirmam que já pediram ajuda à Prefeitura várias vezes, mas que até agora não houve solução definitiva.</p><p>Procurada, a Prefeitura de Vespasiano informou que está ciente do problema e que providencia a compra de materiais para construir uma escadaria provisória no local. A administração também prometeu fazer manutenção no sistema de drenagem da área, para evitar que a água da chuva volte a abrir a erosão.</p><p>A Prefeitura não informou prazo para a instalação da escada provisória nem para a obra de drenagem. Com a temporada de chuvas em andamento na Região Metropolitana, os moradores temem que o buraco aumente e atinja as casas mais próximas.</p><p>Em caso de risco imediato, como trincas nas paredes, portas emperrando ou deslizamento de terra, a orientação é acionar a Defesa Civil pelo telefone 199 ou o Corpo de Bombeiros pelo 193.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/181426_41.jpg",
-  "credito_foto": "Foto: Reprodução/RecordTV Minas",
-  "fonte": "R7",
-  "resumos": "",
-  "tags": [
-   "Vespasiano",
-   "Jardim Daliana",
-   "Chuva",
-   "Erosão",
-   "Prefeitura de Vespasiano"
-  ]
- },
- {
   "id": "181451_21",
   "data": "2026-12-14T15:17:19-03:00",
   "titulo": "Motoristas param ônibus na Avenida Amazonas horas depois de audiência sem acordo no TRT",
@@ -7511,6 +7492,25 @@
    "Diego Sanches",
    "Política",
    "Participação popular"
+  ]
+ },
+ {
+  "id": "211702_74",
+  "data": "2026-12-16T18:20:22-03:00",
+  "titulo": "IPVA 2027: Fazenda de Minas alerta para boletos e links falsos; pagamento só começa em janeiro",
+  "linha_fina": "Golpistas usam páginas falsas e mensagens com Pix e boletos; guia oficial sai só no site da SEF-MG ou no MG App.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Com os valores e o calendário do IPVA 2027 já divulgados em Minas Gerais, os donos de veículos precisam redobrar o cuidado para não cair em golpes. O pagamento do imposto só começa em janeiro de 2027, e qualquer oferta de antecipação, boleto ou link que prometa facilitar a quitação antes disso deve ser tratada com desconfiança.</p>\n<p>Os criminosos costumam montar páginas que imitam os sites de órgãos públicos e disparar mensagens por aplicativos, e-mail e redes sociais com links que geram boletos e códigos Pix falsos. Em alguns casos, oferecem descontos maiores do que os concedidos pelo governo, justamente para atrair as vítimas. Segundo a Secretaria de Estado de Fazenda (SEF-MG), foram recebidas 2,6 mil denúncias de golpes envolvendo o IPVA em 2025.</p>\n<p>A orientação oficial é consultar o valor e emitir o Documento de Arrecadação Estadual (DAE) ou o código Pix somente pelo site da Fazenda, fazenda.mg.gov.br, ou pelo aplicativo MG App. O pagamento também pode ser feito pelo internet banking, nos terminais de autoatendimento ou nos guichês dos bancos credenciados, bastando informar o número do Renavam. Entre as instituições autorizadas estão Bradesco, Sicoob, Mercantil, Caixa, lotéricas, Banco do Brasil, Mais BB, Itaú e Santander.</p>\n<p>Quem pagar por Pix deve conferir os dados antes de confirmar: o beneficiário tem que ser o Estado de Minas Gerais, CNPJ 18.715.615/0001-60, e as instituições emissoras devem ser o Itaú Unibanco ou o Santander. Se aparecer o nome de uma pessoa ou de uma empresa desconhecida, não pague.</p>\n<p>A Fazenda reforça que não envia boletos de cobrança pelos Correios, por e-mail ou por outros meios eletrônicos, nem manda links de pagamento por aplicativos de mensagem ou redes sociais. Também é bom evitar os links patrocinados que aparecem no topo das buscas na internet, já que muitos sites falsos usam esse recurso para parecer oficiais.</p>\n<p>Em janeiro de 2026, uma força-tarefa formada pelo Ministério Público de Minas Gerais, pela Secretaria de Fazenda, pela Polícia Civil, pelo Detran-MG e pela Ouvidoria-Geral do Estado divulgou orientações contra esse tipo de crime. Quem cair em um golpe deve registrar boletim de ocorrência e procurar o banco o quanto antes para tentar bloquear a transação.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/211702_74.jpg",
+  "credito_foto": "Foto: Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "IPVA",
+   "Minas Gerais",
+   "Golpe",
+   "Secretaria de Fazenda",
+   "Detran-MG"
   ]
  }
 ]
