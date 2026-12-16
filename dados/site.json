@@ -1,24 +1,5 @@
 [
  {
-  "id": "191818_30",
-  "data": "2026-12-14T16:20:21-03:00",
-  "titulo": "Salário mínimo de 2027 deve ser de R$ 1.743: veja o que muda para o lojista e para o MEI",
-  "linha_fina": "Reajuste de 7,53% segue a regra do INPC mais o PIB; novo piso vale em janeiro e aparece na folha de fevereiro. DAS do MEI sobe para R$ 87,15.",
-  "categoria": "comercio",
-  "texto": "<p>O salário mínimo de 2027 deve ser de R$ 1.743, um aumento de R$ 122, ou 7,53%, sobre os R$ 1.621 em vigor em 2026. O número é o resultado da regra de reajuste em vigor e passa a valer em 1º de janeiro, mas ainda depende da publicação do decreto do governo federal.</p>\n<p>A conta junta a inflação e o crescimento da economia. O INPC acumulou 4,89% em 12 meses até novembro, segundo o IBGE, e o ganho real usa o crescimento do PIB de dois anos antes. Como o PIB de 2025 foi revisado para 2,5%, que é também o limite de aumento real previsto em lei até 2030, o cálculo fica em R$ 1.621 x 1,0489 x 1,025 = R$ 1.742,77, arredondado para R$ 1.743.</p>\n<p>Para o comerciante que tem funcionário com salário vinculado ao mínimo, a mudança precisa entrar no planejamento agora. O novo valor vale para o trabalho de janeiro e aparece na folha paga em fevereiro. O reajuste também puxa encargos, como INSS e FGTS, e mexe em pisos que usam o mínimo como referência. A dica é revisar a folha, o fluxo de caixa e, se necessário, os preços antes de virar o ano.</p>\n<p>Quem é microempreendedor individual também paga mais. A parte do INSS no DAS é de 5% do salário mínimo e deve passar de R$ 81,05 para R$ 87,15 por mês. A esse valor se somam R$ 1 de ICMS, R$ 5 de ISS ou os dois, conforme a atividade. O boleto continua vencendo todo dia 20, e o teto de faturamento do MEI segue em R$ 81 mil por ano.</p>\n<p>O reajuste também alcança benefícios. O BPC é de um salário mínimo, e o limite de renda para ter direito passa a ser de R$ 435,75 por pessoa da família. A parcela do seguro-desemprego não pode ser menor que o mínimo, e o abono PIS/Pasep é de até um salário mínimo. No INSS, quem ganha o piso recebe o pagamento de janeiro entre 25 de janeiro e 5 de fevereiro de 2027.</p>\n<p>O reajuste de quem recebe acima do mínimo no INSS ainda não foi divulgado. O Portal Comércio vai publicar o valor oficial assim que o decreto sair.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/191818_30.jpg",
-  "credito_foto": "Foto: Reprodução/Rede Globo",
-  "fonte": "Rede Globo",
-  "resumos": "",
-  "tags": [
-   "Salário Mínimo",
-   "MEI",
-   "Comércio",
-   "Economia",
-   "INSS"
-  ]
- },
- {
   "id": "191822_26",
   "data": "2026-12-14T16:22:46-03:00",
   "titulo": "Homem é preso suspeito de esfaquear três pessoas em situação de rua que dormiam na Praça Rio Branco, em BH",
@@ -7512,6 +7493,25 @@
    "TCE-MG",
    "Marcílio Barenco",
    "Política",
+   "Minas Gerais"
+  ]
+ },
+ {
+  "id": "212359_90",
+  "data": "2026-12-16T18:24:12-03:00",
+  "titulo": "Estado entrega reforma de R$ 1,36 milhão na Superintendência de Ensino de Januária, no Norte de Minas",
+  "linha_fina": "Unidade atende 19 municípios e 134 escolas estaduais, com quase 36 mil alunos matriculados em 2026.",
+  "categoria": "educacao",
+  "texto": "<p>O Governo de Minas, por meio da Secretaria de Estado de Educação (SEE-MG), inaugurou nesta quarta-feira (16) a reforma e ampliação da sede da Superintendência Regional de Ensino (SRE) de Januária, no Norte de Minas. A obra custou mais de R$ 1,36 milhão.</p>\n<p>As intervenções incluíram a adequação dos banheiros do auditório, a ampliação das salas administrativas e da sala da Inspetoria, a reforma da cobertura do auditório e do estacionamento usado pelos veículos oficiais. Segundo o Estado, a entrega melhora as condições de trabalho dos servidores e o atendimento às comunidades escolares da região.</p>\n<p>A SRE de Januária atende 19 municípios e acompanha 134 escolas estaduais, que somam 35.852 matrículas em 2026. A estrutura tem cerca de 250 servidores e faz o acompanhamento e o suporte às unidades escolares da regional.</p>\n<p>Na cerimônia, o secretário de Estado de Educação, Daniel Medrado, falou dos investimentos feitos na rede nos últimos anos e agradeceu aos profissionais da educação. Para ele, a obra ajuda a garantir que os servidores tenham condições de tomar melhores decisões e realizar ações que façam diferença na vida dos estudantes.</p>\n<p>A superintendente regional de Ensino, Fabrícia Ferreira Mota, disse que a ampliação reforça a qualidade da educação na regional e agradeceu o apoio da secretaria. Participaram da inauguração dirigentes e secretários municipais de educação, gestores escolares e servidores.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/212359_90.jpg",
+  "credito_foto": "Foto: SEE/Divulgação",
+  "fonte": "Agência Minas",
+  "resumos": "",
+  "tags": [
+   "Januária",
+   "Educação",
+   "Secretaria de Estado de Educação",
+   "Norte de Minas",
    "Minas Gerais"
   ]
  }
