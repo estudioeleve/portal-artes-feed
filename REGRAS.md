@@ -654,3 +654,8 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 - Antes de usar foto de autoridade que já tem banco (ex.: Álvaro Damião → `banco/damiao/`), escolha a foto que combina com o assunto (reunião, obra, discurso) e que NÃO foi usada nas últimas matérias (ver `usada_em`); depois acrescente o id da matéria em `usada_em`. Pedido do Israel: não ficar repetindo a mesma foto.
 - Notícia negativa/tensa (greve, crise, crítica): não usar foto da pessoa sorrindo.
 - Crédito do site = campo `credito` do índice. Nunca pôr no banco foto de AgNews, Marcelo Sá Barretto ou Gshow.
+
+## REGRA DE AUTONOMIA (Israel, 16/12/2026 — vale para tudo)
+- Fazer TUDO sozinho nos painéis, sites e apps (Meta, Instagram, Hostinger, WordPress, Windsor etc.): clicar, aprovar, "Continuar", "Salvar", configurar. O Israel deixou tudo em aprovação automática porque confia.
+- Só pedir ao Israel o que, por regra jurídica ou de segurança, só ele pode fazer: digitar senha ou código de verificação. Nunca pedir para ele apertar OK, Continuar ou qualquer botão.
+- Se algo falhar, avisar na hora (sem ficar calado) e tentar de novo por outro caminho até dar certo. Chave/token vencido: renovar sozinho.
