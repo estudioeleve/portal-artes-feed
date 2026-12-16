@@ -1,24 +1,5 @@
 [
  {
-  "id": "191302_114",
-  "data": "2026-12-13T19:14:49-03:00",
-  "titulo": "Conselho do Congresso recomenda mudar a lei para proteger o jornalismo da EBC durante as eleições",
-  "linha_fina": "Proposta separa reportagens da publicidade institucional, depois que cerca de 150 mil conteúdos saíram do ar em julho.",
-  "categoria": "politica",
-  "texto": "<p>O Conselho de Comunicação Social do Congresso Nacional recomendou mudanças na legislação para proteger o conteúdo jornalístico da Empresa Brasil de Comunicação (EBC) durante o período eleitoral. A ideia é separar reportagens e notícias da publicidade institucional e impedir que a empresa tire do ar publicações jornalísticas por causa das restrições da lei eleitoral.</p>\n<p>A recomendação veio depois que a EBC retirou do ar, em 2 de julho de 2026, conteúdos digitais publicados desde janeiro de 2023 pela Agência Brasil, TV Brasil, Rádio Nacional e Radioagência Nacional. Entidades de jornalistas contaram cerca de 150 mil publicações atingidas.</p>\n<p>Na época, a empresa justificou a medida com orientações da Secretaria de Comunicação Social da Presidência, da Advocacia-Geral da União e de sua consultoria jurídica.</p>\n<p>O Conselho propõe que a Lei das Eleições deixe claro que a proibição de publicidade institucional nos três meses antes do pleito não vale para o conteúdo jornalístico produzido por empresas públicas de comunicação e por emissoras públicas e educativas.</p>\n<p>A proteção, porém, teria condições: o material precisa ser informativo, não pode promover autoridades nem pedir votos e deve seguir critérios jornalísticos, como apuração, pluralidade e contraditório. Também não poderá ter impulsionamento pago nem distribuição publicitária bancada pelo poder público.</p>\n<p>A recomendação não muda a lei automaticamente. Para valer, a proposta precisa virar projeto e ser aprovada pela Câmara e pelo Senado, antes de seguir para sanção.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-13/191302_114.jpg",
-  "credito_foto": "Rafa Neddermeyer/Agência Brasil",
-  "fonte": "Metrópoles",
-  "resumos": "",
-  "tags": [
-   "EBC",
-   "Agência Brasil",
-   "Congresso Nacional",
-   "Eleições",
-   "Política"
-  ]
- },
- {
   "id": "191311_150",
   "data": "2026-12-13T19:14:49-03:00",
   "titulo": "Cartão Bônus de Natal de R$ 1.272 deve injetar mais de R$ 4 milhões no comércio de Congonhas",
@@ -7477,6 +7458,24 @@
    "Lei da Reciprocidade",
    "Comércio Exterior",
    "Política"
+  ]
+ },
+ {
+  "id": "230700_israel",
+  "data": "2026-12-15T23:05:39-03:00",
+  "titulo": "Homem de 34 anos é morto a tiros no bairro Bom Destino, em Santa Luzia, na noite desta terça",
+  "linha_fina": "Vítima foi atingida por pelo menos três tiros, segundo as primeiras informações; caso ainda está em apuração",
+  "categoria": "santa-luzia",
+  "texto": "<p>Um homem de 34 anos foi morto a tiros no fim da noite desta terça-feira (15), no bairro Bom Destino, em Santa Luzia, na Região Metropolitana de Belo Horizonte.</p>\n<p>Segundo as primeiras informações, que ainda estão sendo apuradas, a vítima era conhecida como Marlon e tinha o apelido de \"Boca\". Até o momento, sabe-se que ele foi atingido por pelo menos três tiros.</p>\n<p>Moradores da região relatam que o homicídio teria relação com a guerra do tráfico de drogas. Essa versão é de moradores: a motivação do crime ainda não foi confirmada oficialmente.</p>\n<p>Até a publicação desta matéria, o Portal ONE News não tinha informações sobre suspeitos ou prisões.</p>\n<p><strong>Matéria em atualização.</strong> Em instantes, traremos informações mais completas sobre o caso.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/230700_israel.jpg",
+  "credito_foto": "Imagem ilustrativa",
+  "fonte": "",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Bom Destino",
+   "Segurança",
+   "Homicídio"
   ]
  }
 ]
