@@ -126989,5 +126989,33 @@
   "fonte": "Fabricio Bom Pastor",
   "arte": "dados/reels/den-17702.mp4",
   "media_id": "18157401763543300"
+ },
+ {
+  "data": "2026-12-16",
+  "hora": "10:19",
+  "id": "131443_65",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Sindicato cobra Damião no TRT por reunião com motoristas dissidentes; PBH nega acordo",
+  "titulo_orig": "Sindicato cobra explicações de Damião após reunião com grupo dissidente de motoristas em BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/16/sindicato-cobra-explicacoes-de-damiao-apos-reuniao-com-grupo-dissidente-de-motoristas-em-bh",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-16/131443_65.jpg",
+  "media_id": "17906380236609294"
+ },
+ {
+  "data": "2026-12-16",
+  "hora": "10:19",
+  "id": "131434_40",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Greve de ônibus derruba em até 70% o movimento das lojas do Hipercentro de BH a uma semana do Natal",
+  "titulo_orig": " Paralisação esvazia lojas no Hipercentro: comerciantes apontam 70% de queda em Belo Horizonte",
+  "link": "https://noticias.r7.com/minas-gerais/mg-record/video/paralisacao-esvazia-lojas-no-hipercentro-comerciantes-apontam-70-de-queda-em-belo-horizonte-16122026/",
+  "fonte": "R7",
+  "arte": "artes/2026-12-16/131434_40.jpg",
+  "media_id": "SITE"
  }
 ]
