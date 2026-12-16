@@ -126517,5 +126517,19 @@
   "fonte": "Plantão Brasil",
   "arte": "artes/2026-12-16/091535_218.jpg",
   "media_id": "18032844158923406"
+ },
+ {
+  "data": "2026-12-16",
+  "hora": "06:56",
+  "id": "091839_120",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "CONTAGEM",
+  "titulo": "Contagem vai dobrar o tempo integral em 2027 e 7 mil alunos vão passar o dia inteiro na escola",
+  "titulo_orig": "Contagem amplia tempo integral para cerca de 7 mil estudantes em 2027",
+  "link": "https://www.diariodecontagem.com.br/Materia/21213/8/contagem-amplia-tempo-integral-para-cerca-de-7-mil-estudantes-em-2027/",
+  "fonte": "Jornal Diário de Contagem",
+  "arte": "artes/2026-12-16/091839_120.jpg",
+  "media_id": "18116694710178119"
  }
 ]
