@@ -127269,5 +127269,19 @@
   "fonte": "Agência Brasil",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-16",
+  "hora": "11:33",
+  "id": "141649_111",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "MEI: aplicativo da categoria vai ser desativado e os serviços passam para o app da Receita",
+  "titulo_orig": "Receita Federal migra serviços digitais do MEI e desativará aplicativo da categoria",
+  "link": "https://www.contabeis.com.br/noticias/81841/receita-federal-migra-servicos-digitais-do-mei-e-desativara-aplicativo-da-categoria/",
+  "fonte": "Portal Contabeis",
+  "arte": "artes/2026-12-16/141649_111.jpg",
+  "media_id": "18046247507847493"
  }
 ]
