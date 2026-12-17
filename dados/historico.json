@@ -130027,5 +130027,33 @@
   "fonte": "Faça sua denúncia",
   "link": "denuncia:18981",
   "arte": "videos/2026-12-17/denuncia_18981.mp4"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "12:16",
+  "id": "151437_oral",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "URGENTE",
+  "titulo": "BH amplia alerta de deslizamento para cinco regionais, e Inmet prevê tempestade com granizo",
+  "titulo_orig": "BH tem alerta de risco geológico ampliado para cinco regionais após temporal",
+  "link": "https://www.otempo.com.br/cidades/2026/12/17/bh-tem-alerta-de-risco-geologico-ampliado-para-cinco-regionais-apos-temporal",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-17/151437_oral.jpg",
+  "media_id": "17983668731922651"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "12:16",
+  "id": "151439_agem",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "POLÍCIA",
+  "titulo": "Homem é preso suspeito de importunar funcionárias de clínicas de depilação em BH e Contagem",
+  "titulo_orig": "Barbeiro é preso suspeito de se masturbar durante sessões de depilação em clínicas de BH e Contagem",
+  "link": "https://www.otempo.com.br/cidades/2026/12/17/barbeiro-e-preso-suspeito-de-se-masturbar-durante-sessoes-de-depilacao-em-clinicas-de-bh-e-contagem",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-17/151439_agem.jpg",
+  "media_id": "17990352515892250"
  }
 ]
