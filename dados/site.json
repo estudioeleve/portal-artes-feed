@@ -1,23 +1,5 @@
 [
  {
-  "id": "021805_101",
-  "data": "2026-12-14T23:18:13-03:00",
-  "titulo": "Temporal derruba árvore, postes e fiação em Paraopeba; Bombeiros e Cemig isolam rua no Centro",
-  "linha_fina": "Árvore de grande porte caiu na Rua Helvécio Mascarenhas, perto do Fórum, e rompeu a rede elétrica.",
-  "categoria": "minas-gerais",
-  "texto": "<p>O forte temporal que atingiu Paraopeba, na região Central de Minas, na tarde desta segunda-feira (14), derrubou árvores e postes e causou danos à rede elétrica da cidade. O Corpo de Bombeiros foi chamado para atender uma das ocorrências.</p>\n<p>Os militares trabalharam na Rua Helvécio Mascarenhas, no bairro Jardim Clara Nunes, perto do Fórum da Comarca, na região central. Uma árvore de grande porte caiu e ficou atravessada na pista.</p>\n<p>Com a queda, a fiação da rede elétrica se rompeu e ficou no chão, com risco de choque. Equipes da Cemig foram ao local e desligaram a energia para que os bombeiros pudessem cortar e retirar a árvore com segurança. O trecho foi isolado durante o trabalho.</p>\n<p>Segundo os Bombeiros, chovia forte no momento da ocorrência. Não foi informado o horário de conclusão do serviço nem da liberação da via.</p>\n<p>Em caso de fio caído, a orientação é não se aproximar e ligar para a Cemig no 116 ou para os Bombeiros no 193.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/021805_101.jpg",
-  "credito_foto": "Divulgação/Corpo de Bombeiros (via Tecle Mídia)",
-  "fonte": "Tecle Mídia",
-  "resumos": "",
-  "tags": [
-   "Paraopeba",
-   "Chuva",
-   "Corpo de Bombeiros",
-   "Cemig"
-  ]
- },
- {
   "id": "091549_29",
   "data": "2026-12-15T06:18:51-03:00",
   "titulo": "Papelarias de BH entram na volta às aulas com cautela; famílias trocam marcas para economizar",
@@ -7489,6 +7471,25 @@
    "greve de ônibus",
    "BH",
    "transporte coletivo"
+  ]
+ },
+ {
+  "id": "121604_erta",
+  "data": "2026-12-17T09:17:25-03:00",
+  "titulo": "Barreiro fica em risco forte de deslizamento até sexta, e chuva forte pode voltar à tarde em BH",
+  "linha_fina": "Defesa Civil põe Pampulha, Nordeste e Centro-Sul em risco moderado; cerca de 9 mil imóveis ainda estavam sem luz pela manhã",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A Defesa Civil de Belo Horizonte colocou a regional do Barreiro em risco geológico forte para deslizamentos e desmoronamentos. As regiões da Pampulha, Nordeste e Centro-Sul ficaram em risco moderado. O aviso foi emitido depois do temporal da noite de quarta-feira (16/12) e vale até sexta-feira (18/12).</p>\n<p>O Barreiro foi a regional que mais recebeu chuva no temporal: foram 70,8 milímetros entre 21h e meia-noite, segundo a Defesa Civil. Pampulha (55 mm), Oeste (47,4 mm) e Nordeste (47,2 mm) vieram em seguida. Na Grande BH, o Corpo de Bombeiros atendeu 77 ocorrências, entre elas 50 quedas de árvores, 21 resgates de pessoas ilhadas e seis quedas de muros e destelhamentos.</p>\n<p>E a chuva pode voltar nesta quinta-feira (17/12). A previsão indica céu nublado a parcialmente nublado, com pancadas de chuva, por vezes fortes, acompanhadas de raios e rajadas de vento, principalmente a partir da tarde. A máxima prevista em BH é de 31°C.</p>\n<p>Durante o período de risco, a orientação é observar sinais de que o terreno pode ceder: trincas nas paredes, água empoçando no quintal, portas e janelas emperrando, rachaduras no solo, água minando da base do barranco, postes ou árvores inclinados, muros e paredes estufados e estalos. Quem notar algum desses sinais deve sair imediatamente do imóvel e ligar para a Defesa Civil, no 199. Em emergência, o número dos Bombeiros é o 193.</p>\n<p>A Defesa Civil também recomenda não fazer cortes altos nos barrancos, colocar calhas no telhado, consertar vazamentos em caixas-d'água, não jogar lixo ou entulho nas encostas e não despejar esgoto nos barrancos. Na rua, não atravesse trechos alagados e não se abrigue debaixo de árvores ou perto de postes durante tempestades.</p>\n<p>A falta de energia ainda atinge parte da cidade. As rajadas de vento passaram de 80 km/h e deixaram mais de 50 mil imóveis sem luz. Segundo a Cemig, 80% foram religados durante a madrugada, mas cerca de 9 mil clientes continuavam sem energia na manhã desta quinta, com previsão de normalização gradual ao longo do dia.</p>\n<p>Os alertas da Defesa Civil podem ser recebidos por SMS: basta enviar o CEP para o número 40199, sem custo.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/121604_erta.jpg",
+  "credito_foto": "Foto: Divulgação/Defesa Civil de BH (arquivo)",
+  "fonte": "O Tempo e Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Barreiro",
+   "Defesa Civil",
+   "Chuva",
+   "Cemig"
   ]
  }
 ]
