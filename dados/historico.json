@@ -130727,5 +130727,19 @@
   "fonte": "Portal Contábeis",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "16:33",
+  "id": "191817_12",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Artesãos mineiros faturam mais de R$ 1,1 milhão em cinco dias na Feira Nacional de Artesanato",
+  "titulo_orig": "Artesãos apoiados pelo Governo de Minas faturam mais de R$ 1 milhão na 37ª Feira Nacional de Artesanato",
+  "link": "https://desenvolvimento.mg.gov.br/noticias/artesaos-faturam-milhao-feira-artesanato",
+  "fonte": "Secretaria de Estado de Desenvolvimento Econômico",
+  "arte": "artes/2026-12-17/191817_12.jpg",
+  "media_id": "18032555351700259"
  }
 ]
