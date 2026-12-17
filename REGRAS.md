@@ -680,3 +680,4 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 ## ✋ POST QUE MIRA PESSOA OU INSTITUIÇÃO = SÓ COM APROVAÇÃO (Israel, 17/12/2026 15h09)
 - Quando o Israel disser que quer atingir/cutucar uma pessoa, um grupo ou uma instituição (ex.: matéria do vice-prefeito Ilacir Bicalho), NÃO postar: mandar a arte e a legenda e só postar depois que ele aprovar. O resto (pedidos normais) continua saindo na hora.
 - Nesses posts, a cutucada nunca aparece: título com cara de notícia normal, sem pergunta à população, que faça o leitor tirar a conclusão sozinho nos comentários (ex.: "Ilacir Bicalho faz balanço das atuações da Prefeitura de Santa Luzia em 2026. Veja abaixo" — o povo comenta "mas ele é vice?").
+- (Israel, 17/12/2026 15h13) Assunto de Santa Luzia vai SEMPRE na moldura do Portal Luziense (collab @portaluziense), mesmo sendo política da cidade. Portal Política é para política fora de Santa Luzia (estado, país).
