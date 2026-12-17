@@ -130307,5 +130307,19 @@
   "fonte": "Prefeitura de Belo Horizonte",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "13:31",
+  "id": "163106_e-bh",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "REGIÃO METROPOLITANA",
+  "titulo": "Vargem das Flores atinge a capacidade máxima e começa a verter após temporal na Grande BH",
+  "titulo_orig": "Barragem Vargem das Flores atinge a capacidade máxima após temporal na Grande BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/17/barragem-vargem-das-flores-atinge-a-capacidade-maxima-apos-temporal-na-grande-bh",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-17/163106_e-bh.jpg",
+  "media_id": "17903213232395032"
  }
 ]
