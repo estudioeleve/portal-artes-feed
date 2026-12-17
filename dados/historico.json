@@ -129985,5 +129985,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-17/142258_25.jpg",
   "media_id": "17920916280538646"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "11:50",
+  "id": "142324_1",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Vazamento de produto químico em afluente do Rio Doce põe cidades de MG e ES em alerta",
+  "titulo_orig": "Derramamento químico em afluente do Rio Doce coloca cidades de MG e ES em alerta; veja lista",
+  "link": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/17/derramamento-quimico-em-afluente-do-rio-doce-coloca-cidades-de-mg-e-es-em-alerta-veja-lista.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-17/142324_1.jpg",
+  "media_id": "17885124603546015"
  }
 ]
