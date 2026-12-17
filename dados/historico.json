@@ -130755,5 +130755,33 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-17/191843_141.jpg",
   "media_id": "17882504235650871"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "17:20",
+  "id": "201812_60",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Greve de ônibus pode voltar nesta sexta em BH depois que motoristas rejeitaram o acordo no Barreiro",
+  "titulo_orig": "Greve de ônibus em BH pode ser retomada na manhã desta sexta (18) após categoria rejeitar acordo | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/greve-de-onibus-em-bh-pode-ser-retomada-na-manha-desta-sexta-18-apos-categoria-rejeitar-acordo/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-17/201812_60.jpg",
+  "media_id": "17919341355520959"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "17:20",
+  "id": "201753_m-bh",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Confeiteira perde R$ 40 mil em panetones e equipamentos depois que enxurrada invade ateliê em BH",
+  "titulo_orig": "Confeiteira sofre prejuízo de R$ 40 mil após água invadir imóvel",
+  "link": "https://www.otempo.com.br/cidades/2026/12/17/confeiteira-sofre-prejuizo-de-r-40-mil-em-produtos-apos-agua-invadir-imovel-em-bh",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-17/201753_m-bh.jpg",
+  "media_id": "18134713072692714"
  }
 ]
