@@ -129819,17 +129819,31 @@
   "media_id": "17925936183462803"
  },
  {
+  "id": "denuncia_18713",
   "data": "2026-12-17",
-  "hora": "11:20",
-  "id": "141948_html",
+  "hora": "11:07",
+  "media_id": "18113593475303790",
+  "titulo": "Denúncia do leitor OC-2026-18713",
+  "titulo_orig": "",
   "bloco": "rmbh",
-  "portal": "one",
-  "ed": "URGENTE",
-  "titulo": "Inmet emite alerta de tempestade com granizo e ventos fortes para BH e região até a meia-noite",
-  "titulo_orig": "Inmet emite alerta de tempestade e granizo para BH e 12 regiões de Minas",
-  "link": "https://www.em.com.br/gerais/2026/12/7555915-inmet-emite-alerta-de-tempestade-e-granizo-para-bh-e-12-regioes-de-minas.html",
-  "fonte": "www.em.com.br",
-  "arte": "artes/2026-12-17/141948_html.jpg",
-  "media_id": "18130071994908077"
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:18713",
+  "arte": "artes/denuncias/2026-12-17/denuncia_18713.jpg"
+ },
+ {
+  "id": "denuncia_18711",
+  "data": "2026-12-17",
+  "hora": "11:14",
+  "media_id": "18092983829295320",
+  "titulo": "Denúncia do leitor 18711",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:18711",
+  "arte": "artes/denuncias/2026-12-17/denuncia_18711.jpg"
  }
 ]
