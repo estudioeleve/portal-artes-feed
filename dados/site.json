@@ -1,24 +1,5 @@
 [
  {
-  "id": "185300_israel",
-  "data": "2026-12-14T18:55:37-03:00",
-  "titulo": "Paralisação dos rodoviários provoca caos e superlotação nas estações de ônibus e metrô de BH",
-  "linha_fina": "Passageiros relatam estações de metrô superlotadas e estações de ônibus completamente paradas no fim da tarde desta segunda (14).",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A paralisação dos rodoviários provoca caos nas estações de ônibus e de metrô de Belo Horizonte no fim da tarde desta segunda-feira (14). Passageiros relatam superlotação nas estações do metrô e estações de ônibus completamente paradas, sem coletivos em circulação.</p>\n<p>Imagens enviadas ao Portal ONE News mostram plataformas lotadas, com passageiros aglomerados à espera de uma alternativa para seguir viagem no horário de maior movimento, quando muita gente volta do trabalho para casa.</p>\n<p>A nova paralisação acontece em meio à negociação salarial entre motoristas e empresas de ônibus da Grande BH, que vinha sendo mediada pelo Tribunal Regional do Trabalho (TRT). A greve geral prevista para esta segunda havia sido suspensa no fim de semana.</p>\n<p>Quem precisa se deslocar deve planejar o trajeto com antecedência, considerar alternativas e acompanhar as informações oficiais sobre o funcionamento do transporte coletivo.</p>\n<p>O Portal ONE News segue acompanhando a situação nas estações e vai atualizar as informações sobre a paralisação.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/185300_israel.jpg",
-  "credito_foto": "Foto: Reprodução/Portal ONE News",
-  "fonte": "Portal ONE News",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Greve de Ônibus",
-   "Metrô BH",
-   "Rodoviários",
-   "Transporte"
-  ]
- },
- {
   "id": "221614_109",
   "data": "2026-12-14T19:18:24-03:00",
   "titulo": "Sem ônibus, passageira enfrenta chuva a pé da Estação Pampulha até o Vilarinho: 'Uber tá R$ 90'",
@@ -7506,6 +7487,25 @@
    "Mr. Olympia",
    "Luto",
    "Esporte"
+  ]
+ },
+ {
+  "id": "002558_13",
+  "data": "2026-12-16T21:26:09-03:00",
+  "titulo": "Senado derrota governo e aprova manter créditos tributários para Santas Casas e Apaes na reforma tributária",
+  "linha_fina": "Projeto teve 54 votos e segue para a Câmara; governo diz que faltou mostrar o impacto fiscal, estimado em 0,5 ponto na alíquota da CBS.",
+  "categoria": "politica",
+  "texto": "<p>O Senado aprovou nesta quarta-feira (16), em derrota para o governo, um projeto de lei complementar que mantém a imunidade tributária das Santas Casas, das Apaes e de outras entidades filantrópicas que atuam na saúde, na educação e na assistência social. O texto teve 54 votos favoráveis, acima dos 41 necessários, e agora vai para a Câmara dos Deputados.</p><p>A proposta muda a lei que criou a CBS e o IBS, os novos tributos da reforma tributária. Pela regra atual, a imunidade e a isenção anulam os créditos tributários das compras feitas pelas entidades. Com o projeto, as instituições mantêm a imunidade e também o direito a esses créditos.</p><p>A líder do governo no Senado, Teresa Leitão (PT-PE), liberou a base para votar como quisesse, mas disse que o governo era contra o texto por falhas técnicas, e não pelo mérito. \"É um projeto meritório e todos reconhecemos o trabalho de grande importância para o SUS\", afirmou.</p><p>O líder do PT, Camilo Santana (PT-CE), apresentou uma nota técnica da consultoria do Senado segundo a qual faltavam ao projeto o cálculo do impacto fiscal e a indicação de medidas de compensação. Segundo ele, a equipe econômica estima, de forma preliminar, um efeito de 0,5 ponto percentual sobre a alíquota da CBS, fixada em 10,5% para 2027.</p><p>A senadora Damares Alves (Republicanos-DF) reconheceu que falta a demonstração do impacto, mas defendeu que isso pode ser resolvido na Câmara. A votação foi acelerada porque o Congresso tenta limpar a pauta antes do recesso de fim de ano.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/002558_13.jpg",
+  "credito_foto": "Geraldo Magela/Agência Senado",
+  "fonte": "Folha de S.Paulo",
+  "resumos": "",
+  "tags": [
+   "Senado Federal",
+   "Santas Casas",
+   "Apae",
+   "Reforma tributária",
+   "Política"
   ]
  }
 ]
