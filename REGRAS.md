@@ -671,3 +671,8 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 - Todo Reels sai em 1080×1920 com qualidade alta: x264 crf 17, até 12 Mbps (antes o encerramento limitava a 4,5 Mbps e derrubava a qualidade de todo Reels).
 - Nunca reduzir um vídeo que chegou em resolução maior só para caber no GitHub: vídeo acima de ~90 MB vai pela mídia do WordPress do site (link público) e não pelo GitHub.
 - Se o vídeo recebido já vier em baixa (ex.: 720×1280), avisar o Israel na hora para ele mandar o original.
+
+## 🔒 PADRÃO FIXO DA MOLDURA DE DENÚNCIA (Israel, 17/12/2026 11h45: "Eu quero padrão... não faz as coisas da sua cabeça")
+- A moldura das denúncias (feed e Reels) é a do robo/denuncia_arte (degradê de reels: 0→0,40 sem escuro, 0,55=35%, 0,72=75%, 1=92%; feed: curva da moldura do robô). É o padrão usado desde 01/12 e NÃO se altera por conta própria: nada de clarear, escurecer, subir ou descer o degradê, nem "melhorar".
+- Em 17/12 o robô mudou o degradê por conta própria depois de uma reclamação e parou a postagem para perguntar: ERRADO. Voltou ao padrão.
+- Se o Israel reclamar de algo: corrigir na hora, voltando ao PADRÃO já usado, sem parar as postagens e sem perguntar se pode corrigir. Viu erro, corrige. Nunca deixar denúncia aprovada parada.
