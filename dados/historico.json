@@ -129019,5 +129019,19 @@
   "fonte": "G1",
   "arte": "artes/2026-12-16/021800_132.jpg",
   "media_id": "18144863830723808"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "06:21",
+  "id": "091828_21",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Ventos de 82 km/h deixam 50 mil imóveis sem luz em BH, e Defesa Civil alerta para deslizamentos",
+  "titulo_orig": "Temporal em BH: ventos acima de 80 km/h deixam 50 mil casas sem luz",
+  "link": "https://www.em.com.br/gerais/2026/12/7555838-temporal-em-bh-ventos-acima-de-80-km-h-deixam-50-mil-casas-sem-luz.html",
+  "fonte": "Estado de Minas",
+  "arte": "artes/2026-12-17/091828_21.jpg",
+  "media_id": "18087053807341597"
  }
 ]
