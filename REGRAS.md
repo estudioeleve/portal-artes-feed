@@ -8,6 +8,13 @@
 - A trava é automática: `repetido.py` (usada por coletar.py, site.py e links.py) responde **FOTO BLOQUEADA** quando o crédito, a legenda ou o endereço da foto tiver AgNews/Marcelo Sá Barretto. Não contorne: troque a foto.
 - Cuidado redobrado com foto de famosos (shows, festas, bastidores): agências de celebridades costumam denunciar. Prefira a foto que o próprio artista ou a assessoria divulgou.
 
+## 🚨 PLANTÃO EM TEMPO REAL — PRIMEIRA COISA DE TODA RODADA (Israel, 17/12/2026 9h02: "tá tendo greve de ônibus, são 9h02, cadê alguma notícia sobre isso? Vamos ser sempre o jornal que posta horas depois?")
+- O que aconteceu: motoristas bloquearam garagens de ônibus às 6h–7h de 17/12 (Estado de Minas 7h19, O Tempo 8h); as rodadas das 7h e 8h postaram temporal, Simples e Enamed e deixaram a greve só no site. Falha nossa.
+- **Toda rodada começa assim, antes do radar e antes de qualquer outra pauta**: `python3 robo/plantao.py 90` (lê a lista de notícias que O Tempo e Estado de Minas acabaram de publicar, só assuntos quentes e da nossa região, e tira o que já postamos).
+- Cada linha "PLANTÃO" que for FATO NOVO (não repete o que já saiu no Instagram hoje) vira post no Instagram **na hora, primeiro de todos e FORA da cota por hora**, com 🚨 no começo da legenda. Abra o link, confirme o fato, use a foto da matéria com crédito (respeitando a lista negra) e escreva com as nossas palavras. Até 3 posts de plantão por rodada; o resto entra como notícia só do site.
+- Greve, paralisação, temporal, interdição, apagão, falta d'água e qualquer coisa de Santa Luzia e vizinhas: o morador precisa saber AGORA. Melhor postar a atualização curta já do que a matéria completa depois.
+- Ordem da rodada: plantão → Santa Luzia → resto do radar.
+
 ## ⚡ TEMPO REAL E ASSUNTO QUENTE (Israel, 14/12/2026: "a greve de ônibus está acontecendo e nenhuma postagem sobre isso... o robô está buscando notícia antiga")
 - O que aconteceu em 14/12: a greve de ônibus teve 3 matérias novas no dia (passageiros sem ônibus, TRT sem acordo, ônibus parados na Av. Amazonas), **todas só no site**, e nada no Instagram. Causa: a matéria ia primeiro para o site e depois a trava REPETIDO barrava o Instagram. **Corrigido**: matéria que saiu só no site não barra mais o Instagram (`repetido.py`, `so_instagram`), e o radar marca `ja_no_site: true` nessas pautas.
 - **Assunto quente do dia** (greve, paralisação, chuva forte, apagão, falta d'água, acidente grave, crime de grande repercussão, decisão que muda a vida do morador): **todo fato novo vai para o Instagram**, não só para o site, e passa na frente das pautas comuns da rodada (logo depois de Santa Luzia). Pauta do radar com `ja_no_site: true` e assunto quente: poste no Instagram a mesma matéria (não reescreva para o site de novo).
