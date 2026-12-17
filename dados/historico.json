@@ -129005,5 +129005,19 @@
   "fonte": "Portal da Câmara dos Deputados",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-16",
+  "hora": "23:33",
+  "id": "021800_132",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "BRASIL",
+  "titulo": "Ônibus elétrico desgovernado atinge 12 carros e deixa um deles de pé, escorado em poste, em SP",
+  "titulo_orig": "Ônibus elétrico desgovernado arrasta 10 carros e deixa veículo 'de pé', escorado em poste, após alagamento no Centro de SP",
+  "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/onibus-eletrico-desgovernado-bate-em-ao-menos-12-carros-apos-alagamento-travar-transito-no-centro-de-sp.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-16/021800_132.jpg",
+  "media_id": "18144863830723808"
  }
 ]
