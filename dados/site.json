@@ -1,23 +1,5 @@
 [
  {
-  "id": "141523_326",
-  "data": "2026-12-15T11:18:31-03:00",
-  "titulo": "Ataque a tiros deixa um morto e um ferido no bairro Bom Jesus, em Matozinhos",
-  "linha_fina": "Disparos aconteceram na manhã desta terça (15), perto de um depósito usado por empresa que presta serviço à Copasa; polícia apura autoria e motivação.",
-  "categoria": "matozinhos",
-  "texto": "<p>Uma pessoa morreu e outra ficou ferida depois de serem atingidas por tiros na manhã desta terça-feira (15), no bairro Bom Jesus, em Matozinhos, na Grande BH. Equipes policiais foram mobilizadas para o local.</p>\n<p>O ataque aconteceu perto da Mercearia do Betinho, num imóvel que estaria sendo usado como depósito de materiais por uma empreiteira terceirizada que presta serviço à Copasa. Segundo as primeiras informações, o homem ferido trabalha para essa empresa, mas até agora não há nada que indique participação dele na motivação dos disparos.</p>\n<p>A vítima que morreu seria moradora do bairro Teotônio Batista de Freitas, conhecido como bairro da Lua, em Pedro Leopoldo. O mesmo bairro teve outro homicídio no domingo (13), mas não há confirmação de ligação entre os dois casos.</p>\n<p>Os nomes das vítimas, a autoria e a motivação do crime não foram divulgados oficialmente. A polícia segue apurando as circunstâncias do ataque.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/141523_326.jpg",
-  "credito_foto": "Imagem ilustrativa/Por Dentro de Tudo",
-  "fonte": "Por Dentro de Tudo",
-  "resumos": "",
-  "tags": [
-   "Matozinhos",
-   "Pedro Leopoldo",
-   "Segurança",
-   "Polícia"
-  ]
- },
- {
   "id": "141528_119",
   "data": "2026-12-15T11:18:32-03:00",
   "titulo": "Atleta de Ribeirão das Neves, Yasmim Soares conquista o Grand Slam de Taekwondo em Natal",
@@ -7490,6 +7472,25 @@
    "São Geraldo",
    "Guarda Civil Municipal",
    "Segurança"
+  ]
+ },
+ {
+  "id": "163106_e-bh",
+  "data": "2026-12-17T13:31:29-03:00",
+  "titulo": "Vargem das Flores atinge a capacidade máxima e começa a verter após temporal na Grande BH",
+  "linha_fina": "Reservatório entre Betim e Contagem guarda 44 bilhões de litros; Copasa diz que vertimento é natural e não traz risco.",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>As chuvas fortes que atingiram a Região Metropolitana de Belo Horizonte na noite de quarta-feira (16) encheram a barragem Vargem das Flores, entre Betim e Contagem. O reservatório chegou à capacidade máxima e começou a verter na manhã desta quinta-feira (17), segundo a Copasa.</p>\n<p>O vertimento é um processo natural. A barragem tem um vertedouro, estrutura que deixa o excesso de água escoar por um canal até o leito do Ribeirão Betim. Assim, o nível fica dentro dos limites de operação e não há risco de rompimento. A Copasa afirma que monitora a barragem diariamente e faz análises periódicas no maciço, conforme a legislação de segurança de barragens.</p>\n<p>Vargem das Flores tem capacidade para 44 bilhões de litros. Junto com os reservatórios do Rio Manso e de Serra Azul, forma o Sistema Paraopeba, que abastece 55% da Grande BH. Para a companhia, o reservatório cheio amplia a reserva de água e dá mais segurança para os períodos de estiagem.</p>\n<p>Apesar disso, moradores de alguns bairros de Betim enfrentam interrupções pontuais no abastecimento. Segundo a Copasa, a falta d'água é causada por duas intervenções: uma manutenção programada, que parou o fornecimento em parte da região, e um reparo emergencial depois do rompimento de uma adutora no mesmo dia.</p>\n<p>A previsão é que a água volte gradativamente ao longo da noite desta quinta-feira. A Copasa informou que as equipes técnicas estão mobilizadas para concluir os serviços. A Grande BH segue sob alerta do Inmet para tempestade até a meia-noite.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/163106_e-bh.jpg",
+  "credito_foto": "Divulgação/Copasa (via O Tempo)",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Betim",
+   "Contagem",
+   "Vargem das Flores",
+   "Copasa",
+   "Chuva"
   ]
  }
 ]
