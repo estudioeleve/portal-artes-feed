@@ -200,5 +200,47 @@
   "data_email": "2026-12-15",
   "tipo": "para_israel",
   "media_id": ""
+ },
+ {
+  "protocolo": "OC-2026-18711",
+  "data_email": "2026-12-17",
+  "tipo": "resposta",
+  "media_id": "17936366676167125"
+ },
+ {
+  "protocolo": "OC-2026-18713",
+  "data_email": "2026-12-17",
+  "tipo": "resposta",
+  "media_id": "18505704244109886"
+ },
+ {
+  "protocolo": "OC-2026-17702",
+  "data_email": "2026-12-17",
+  "tipo": "resposta",
+  "media_id": "18133829638859903"
+ },
+ {
+  "protocolo": "OC-2026-18450",
+  "data_email": "2026-12-17",
+  "tipo": "resposta",
+  "media_id": "18064589375802916"
+ },
+ {
+  "protocolo": "OC-2026-18739",
+  "data_email": "2026-12-17",
+  "tipo": "resposta",
+  "media_id": "18121350299117911"
+ },
+ {
+  "protocolo": "OC-2026-19023",
+  "data_email": "2026-12-17",
+  "tipo": "resposta",
+  "media_id": "18131248927916436"
+ },
+ {
+  "protocolo": "OC-2026-18665",
+  "data_email": "2026-12-17",
+  "tipo": "pergunta_respondida",
+  "media_id": ""
  }
 ]
