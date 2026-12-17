@@ -129761,5 +129761,19 @@
   "fonte": "www.em.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "10:31",
+  "id": "131835_11",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como o novo ministro da Defesa",
+  "titulo_orig": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
+  "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-marcio-elias-rosa-aliado-de-alckmin-como-ministro-da-defesa.shtml",
+  "fonte": "Folha de S.Paulo",
+  "arte": "artes/2026-12-17/131835_11.jpg",
+  "media_id": "18102146150443444"
  }
 ]
