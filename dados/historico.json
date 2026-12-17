@@ -129173,5 +129173,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-17/091848_10.jpg",
   "media_id": "18122269055006959"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "07:21",
+  "id": "101946_31",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Em dia de enchentes em SP, vereadores aprovam volta da gravata obrigatória na Câmara",
+  "titulo_orig": "Em dia de caos com a chuva em SP, vereadores aprovam retorno do uso obrigatório de gravata no plenário da Câmara",
+  "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/em-dia-de-caos-com-a-chuva-em-sp-vereadores-aprovam-retorno-do-uso-obrigatorio-de-gravata-no-plenario-da-camara.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-17/101946_31.jpg",
+  "media_id": "18039870716889688"
  }
 ]
