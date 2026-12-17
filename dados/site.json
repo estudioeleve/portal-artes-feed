@@ -1,24 +1,5 @@
 [
  {
-  "id": "231720_17",
-  "data": "2026-12-14T20:18:59-03:00",
-  "titulo": "Euclydes Pettersen é o nome mais cotado para a Secretaria de Governo de Cleitinho em Minas",
-  "linha_fina": "Deputado federal do Republicanos é suplente a partir de fevereiro e foi denunciado pela PGR no caso dos descontos no INSS; transição diz que nome não está definido.",
-  "categoria": "politica",
-  "texto": "<p>O deputado federal Euclydes Pettersen (Republicanos) é hoje o nome mais cotado para assumir a Secretaria de Governo de Minas Gerais (Segov) na gestão do governador eleito Cleitinho Azevedo (Republicanos), segundo o portal Metrópoles. A informação foi confirmada por integrantes da equipe de transição e por pessoas ligadas ao parlamentar. Oficialmente, a transição afirma que o nome ainda não está definido.</p><p>Presidente do diretório estadual do Republicanos, Pettersen recebeu 1.015 votos na última eleição e ficou como suplente. Ele poderia continuar na Câmara dos Deputados se algum correligionário eleito assumir cargo no governo estadual. Caso contrário, deixa o mandato em 1º de fevereiro de 2027.</p><p>Cleitinho já disse que quer o irmão gêmeo, o deputado federal eleito Gleidson Azevedo (Republicanos), à frente de uma futura Secretaria de Combate à Corrupção, o que abriria vaga para Pettersen na Câmara caso ele não vire secretário. A criação da nova pasta, porém, depende da Assembleia Legislativa, que só volta do recesso no início de fevereiro.</p><p>Pettersen é um dos denunciados pela Procuradoria-Geral da República (PGR) no inquérito da Operação Sem Desconto, que investiga descontos irregulares em aposentadorias e pensões do INSS. Sem mandato, ele perderia o foro privilegiado. O parlamentar nega participação no esquema e afirma ser alvo de perseguição política por ter apoiado a candidatura de Cleitinho.</p><p>Segundo aliados, a possível escolha se deve à boa relação entre os dois. O governador eleito já destacou, em diferentes ocasiões, a amizade com o deputado.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/231720_17.jpg",
-  "credito_foto": "Reprodução/Redes Sociais",
-  "fonte": "Metrópoles",
-  "resumos": "",
-  "tags": [
-   "Cleitinho",
-   "Euclydes Pettersen",
-   "Governo de Minas",
-   "Republicanos",
-   "Política"
-  ]
- },
- {
   "id": "231436_68",
   "data": "2026-12-14T20:19:03-03:00",
   "titulo": "CDL/BH cobra acordo para encerrar paralisação dos ônibus e evitar prejuízo ao comércio no Natal",
@@ -7496,6 +7477,25 @@
    "Ônibus",
    "Trânsito",
    "SPTrans"
+  ]
+ },
+ {
+  "id": "022109_89",
+  "data": "2026-12-16T23:21:27-03:00",
+  "titulo": "Câmara aprova regra que deixa empresa de saneamento subir tarifa se agência não responder em 30 dias",
+  "linha_fina": "Projeto também proíbe corte de esgoto residencial e exige prova de entrega do aviso antes do corte de água; texto vai ao Senado.",
+  "categoria": "politica",
+  "texto": "<p>A Câmara dos Deputados aprovou um projeto de lei que permite às concessionárias de água e esgoto cobrar uma tarifa maior dos usuários para recompor o equilíbrio financeiro do contrato quando a agência reguladora não responder ao pedido em até 30 dias. O texto, o Projeto de Lei 1922/22, segue agora para o Senado.</p>\n<p>A proposta, de autoria do deputado Afonso Florence (PT-BA) e outros parlamentares, foi aprovada na forma de um substitutivo do relator, deputado Helder Salomão (PT-ES). Pelo texto, a cobrança será feita de forma provisória e cautelar quando a empresa tiver indicado o reajuste como solução para reequilibrar o contrato e não houver manifestação técnica conclusiva do órgão regulador no prazo.</p>\n<p>O aumento provisório terá de ser avisado ao consumidor com 30 dias de antecedência e não poderá atingir as famílias atendidas pela Tarifa Social de Água e Esgoto. Os valores cobrados serão acertados depois, para mais ou para menos, na homologação definitiva da revisão do contrato, com correção monetária.</p>\n<p>Em contrapartida, o projeto proíbe a interrupção do serviço de esgoto para imóveis residenciais, exceto em emergências ou para manutenção. No caso do corte de água por falta de pagamento, que já exige notificação formal, o texto passa a exigir também a comprovação de que o aviso foi entregue no endereço do consumidor.</p>\n<p>A proposta ainda impede que a inadimplência leve ao corte dos serviços de saneamento em estabelecimentos de saúde e em instituições de ensino, entre outros locais considerados essenciais.</p>\n<p>Se aprovada pelo Senado e sancionada, a regra vale para todo o país, inclusive para contratos de concessionárias que atendem Minas Gerais, como a Copasa.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/022109_89.jpg",
+  "credito_foto": "Câmara dos Deputados",
+  "fonte": "Agência Câmara de Notícias",
+  "resumos": "",
+  "tags": [
+   "Câmara dos Deputados",
+   "Saneamento",
+   "Conta de Água",
+   "Copasa",
+   "Política"
   ]
  }
 ]
