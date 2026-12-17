@@ -130167,5 +130167,19 @@
   "fonte": "G1",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_19023",
+  "data": "2026-12-17",
+  "hora": "12:33",
+  "media_id": "18144274594764775",
+  "titulo": "Denúncia do leitor 19023",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:19023",
+  "arte": ""
  }
 ]
