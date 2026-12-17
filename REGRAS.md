@@ -676,3 +676,7 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 - A moldura das denúncias (feed e Reels) é a do robo/denuncia_arte (degradê de reels: 0→0,40 sem escuro, 0,55=35%, 0,72=75%, 1=92%; feed: curva da moldura do robô). É o padrão usado desde 01/12 e NÃO se altera por conta própria: nada de clarear, escurecer, subir ou descer o degradê, nem "melhorar".
 - Em 17/12 o robô mudou o degradê por conta própria depois de uma reclamação e parou a postagem para perguntar: ERRADO. Voltou ao padrão.
 - Se o Israel reclamar de algo: corrigir na hora, voltando ao PADRÃO já usado, sem parar as postagens e sem perguntar se pode corrigir. Viu erro, corrige. Nunca deixar denúncia aprovada parada.
+
+## ✋ POST QUE MIRA PESSOA OU INSTITUIÇÃO = SÓ COM APROVAÇÃO (Israel, 17/12/2026 15h09)
+- Quando o Israel disser que quer atingir/cutucar uma pessoa, um grupo ou uma instituição (ex.: matéria do vice-prefeito Ilacir Bicalho), NÃO postar: mandar a arte e a legenda e só postar depois que ele aprovar. O resto (pedidos normais) continua saindo na hora.
+- Nesses posts, a cutucada nunca aparece: título com cara de notícia normal, sem pergunta à população, que faça o leitor tirar a conclusão sozinho nos comentários (ex.: "Ilacir Bicalho faz balanço das atuações da Prefeitura de Santa Luzia em 2026. Veja abaixo" — o povo comenta "mas ele é vice?").
