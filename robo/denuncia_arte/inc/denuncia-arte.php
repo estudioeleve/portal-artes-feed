@@ -185,9 +185,11 @@ function po_arte_denuncia( $d, $saida ) {
 	po_arte_texto( $im, $selo_txt, $c['selo'], 800, $c['x'] + $pad_x, $y_info + $pad_y + $c['selo'] * 0.12, po_arte_cor( $im, 12, 30, 74 ) );
 	$px = $c['x'] + $sw + round( $c['selo'] * 0.66 );
 	$py = $y_info + ( $selo_h - $c['prot'] * 1.1 ) / 2;
+	if ( '' !== trim( (string) $d['protocolo'] ) ) { // sem protocolo: não escreve "Protocolo" sozinho (17/12/2026)
 	$p1 = 'Protocolo ';
 	po_arte_texto( $im, $p1, $c['prot'], 600, $px, $py, po_arte_cor( $im, 255, 255, 255, 0.92 ) );
 	po_arte_texto( $im, $d['protocolo'], $c['prot'], 800, $px + po_arte_largura( $p1, $c['prot'], 600 ) + 6, $py, $branco );
+	}
 
 	// rodapé do site
 	list( $us, $lado, $ux, $ub ) = $c['url'];
