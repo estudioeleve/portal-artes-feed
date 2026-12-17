@@ -129145,5 +129145,19 @@
   "fonte": "www.radio96fmns.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "06:33",
+  "id": "091639_73",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Vendas do varejo caem 2,9% em novembro, e queda é a maior em quase dois anos, mostra pesquisa",
+  "titulo_orig": "Vendas do varejo recuam 2,9% em novembro, segundo índice da Stone - Associação Comercial e Industrial de Araçatuba",
+  "link": "https://aciara.com.br/vendas-do-varejo-recuam-2-9-em-novembro-segundo-indice-da-stone/",
+  "fonte": "Acia Araçatuba",
+  "arte": "artes/2026-12-17/091639_73.jpg",
+  "media_id": "18613407166068647"
  }
 ]
