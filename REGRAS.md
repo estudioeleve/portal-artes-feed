@@ -681,3 +681,7 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 - Quando o Israel disser que quer atingir/cutucar uma pessoa, um grupo ou uma instituição (ex.: matéria do vice-prefeito Ilacir Bicalho), NÃO postar: mandar a arte e a legenda e só postar depois que ele aprovar. O resto (pedidos normais) continua saindo na hora.
 - Nesses posts, a cutucada nunca aparece: título com cara de notícia normal, sem pergunta à população, que faça o leitor tirar a conclusão sozinho nos comentários (ex.: "Ilacir Bicalho faz balanço das atuações da Prefeitura de Santa Luzia em 2026. Veja abaixo" — o povo comenta "mas ele é vice?").
 - (Israel, 17/12/2026 15h13) Assunto de Santa Luzia vai SEMPRE na moldura do Portal Luziense (collab @portaluziense), mesmo sendo política da cidade. Portal Política é para política fora de Santa Luzia (estado, país).
+
+## 🎉 PAUTAS DO GRUPO BALO (Heberton Lopes) NO E-MAIL DA REDAÇÃO (Israel, 17/12/2026)
+- Os releases do Grupo Balo (shows, corridas, blocos, festivais) viram matéria no padrão do Portal (ed EVENTOS ou ENTRETENIMENTO, moldura ONE News; Santa Luzia = Luziense). Só não fazer o que for publicidade pura.
+- As fotos em alta estão no próprio e-mail: liberar as imagens ("Permitir") e trocar o final "_medium.jpg"/"_small.jpg" do endereço files.pressmanager.net/... por ".jpg" — esse é o arquivo original em alta.
