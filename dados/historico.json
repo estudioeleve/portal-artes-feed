@@ -129971,5 +129971,19 @@
   "fonte": "Terra Brasil Notícias",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "11:39",
+  "id": "142258_25",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Ex-PM é preso em Guarulhos suspeito de ameaçar de morte as deputadas da Assembleia de Minas",
+  "titulo_orig": "Ex-PM é preso em aeroporto por ameaçar matar deputadas e explodir a Assembleia Legislativa de Minas",
+  "link": "https://www.otempo.com.br/cidades/2026/12/17/ex-pm-e-preso-em-aeroporto-por-ameacar-matar-deputadas-e-explodir-a-assembleia-legislativa-de-minas",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-17/142258_25.jpg",
+  "media_id": "17920916280538646"
  }
 ]
