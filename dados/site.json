@@ -1,24 +1,5 @@
 [
  {
-  "id": "021523_245",
-  "data": "2026-12-14T23:17:58-03:00",
-  "titulo": "Matozinhos tem aulas de balé de graça para crianças; inscrição é na Secretaria de Cultura",
-  "linha_fina": "Projeto Movimentar, da Prefeitura, ganhou destaque com apresentação das alunas na programação de Natal da cidade.",
-  "categoria": "matozinhos",
-  "texto": "<p>Crianças de Matozinhos podem fazer aulas de balé sem pagar nada. A informação foi divulgada pelo prefeito da cidade em vídeo nas redes sociais, destacando o projeto social mantido pela Prefeitura, com professores profissionais.</p>\n<p>Para participar, os responsáveis devem procurar a Secretaria de Cultura, no Palácio da Cultura, onde recebem as orientações para entrar no projeto. Dias, horários das aulas e faixa etária não foram divulgados.</p>\n<p>O projeto, chamado Movimentar, ganhou visibilidade nesta semana com a apresentação das alunas em espaço público da cidade, durante a programação de Natal. A apresentação reuniu famílias e moradores, que acompanharam o resultado do trabalho com as crianças.</p>\n<p>A Prefeitura apresenta a iniciativa como uma forma de levar cultura e atividade física às crianças do município, com aulas gratuitas e acompanhamento profissional.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/021523_245.jpg",
-  "credito_foto": "Imagem ilustrativa/Por Dentro de Tudo",
-  "fonte": "Prefeitura de Matozinhos",
-  "resumos": "",
-  "tags": [
-   "Matozinhos",
-   "Balé",
-   "Cultura",
-   "Projeto Movimentar",
-   "Crianças"
-  ]
- },
- {
   "id": "021805_101",
   "data": "2026-12-14T23:18:13-03:00",
   "titulo": "Temporal derruba árvore, postes e fiação em Paraopeba; Bombeiros e Cemig isolam rua no Centro",
@@ -7491,6 +7472,23 @@
    "Polícia",
    "Zona Rural",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "090900_israel",
+  "data": "2026-12-17T09:04:06-03:00",
+  "titulo": "Motoristas bloqueiam garagens de ônibus em BH; categoria decide hoje se aceita o reajuste",
+  "linha_fina": "PM liberou as saídas e ônibus voltaram a circular; assembleia na Estação Barreiro vota proposta de 5,6%",
+  "categoria": "belo-horizonte",
+  "texto": "Motoristas de pelo menos duas empresas de ônibus de Belo Horizonte bloquearam garagens nas primeiras horas desta quinta-feira (17/12), entre elas a da São Dimas, no bairro Engenho Nogueira, na Pampulha. Linhas das regiões Pampulha, Nordeste e Noroeste chegaram a ser afetadas.\n\nA Polícia Militar foi acionada, liberou as saídas e, segundo a Prefeitura de BH, os ônibus voltaram a circular e as estações funcionam normalmente.\n\nA greve está suspensa. Nesta quinta, a categoria faz assembleia na Estação Barreiro para decidir se aceita a proposta de reajuste de 5,6% apresentada pelas empresas. Se a proposta for rejeitada, a paralisação pode voltar.",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/090900_israel.jpg",
+  "credito_foto": "Foto: Redes Sociais / Reprodução (O Tempo)",
+  "fonte": "",
+  "resumos": "",
+  "tags": [
+   "greve de ônibus",
+   "BH",
+   "transporte coletivo"
   ]
  }
 ]
