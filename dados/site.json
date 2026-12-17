@@ -1,24 +1,5 @@
 [
  {
-  "id": "011650_22",
-  "data": "2026-12-14T22:20:17-03:00",
-  "titulo": "Venezuela anuncia indulto a cerca de 1.200 pessoas, entre elas mais de 300 que estão presas",
-  "linha_fina": "Presidente interina Delcy Rodríguez chamou a medida de \"maior indulto da história\"; oposição e entidades criticam a lentidão da anistia",
-  "categoria": "mundo",
-  "texto": "<p>A presidente interina da Venezuela, Delcy Rodríguez, anunciou nesta segunda-feira (14) um indulto presidencial para cerca de 1.200 pessoas. Segundo ela, todas haviam sido processadas ou condenadas por atos de violência política e desestabilização. O anúncio foi feito na televisão estatal.</p>\n<p>De acordo com Rodríguez, o decreto alcança mais de 300 pessoas que estão presas. As demais cumprem medidas cautelares ou regimes alternativos. Ela também disse que, por meio de uma comissão de reforma da Justiça, \"medidas adicionais serão concedidas a mais de 200 pessoas\". Somados, os dois grupos chegam a aproximadamente 1.200 pessoas ligadas a conflitos políticos das últimas duas décadas.</p>\n<p>\"Estamos testemunhando o maior indulto da história, um que reflete o nível de reconciliação e amor que a Venezuela merece e precisa hoje\", declarou a presidente interina. Ela afirmou ainda que pelo menos 1.500 pessoas recuperaram a liberdade e outras 9.000 tiveram processos encerrados por causa de uma lei de anistia aprovada em fevereiro pela Assembleia Nacional.</p>\n<p>A oposição venezuelana e organizações de direitos humanos afirmam há anos que o governo usa as prisões para reprimir quem discorda. O grupo Foro Penal e opositores criticam a aplicação da anistia: segundo eles, o processo avança devagar e muitos pedidos de pessoas que teriam direito ao benefício foram negados. O governo sempre negou manter presos políticos e diz que os detidos cometeram crimes.</p>\n<p>O governo de Rodríguez assumiu o poder depois da captura de Nicolás Maduro em Caracas por tropas dos Estados Unidos, em janeiro. Desde então, o governo interino libertou centenas de pessoas. As solturas são vistas como parte de um conjunto de acordos para normalizar a relação com os Estados Unidos após a mudança no comando do país.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-14/011650_22.jpg",
-  "credito_foto": "Leonardo Fernandez Viloria/Reuters",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Venezuela",
-   "Delcy Rodríguez",
-   "Indulto",
-   "Presos Políticos",
-   "Mundo"
-  ]
- },
- {
   "id": "011647_43",
   "data": "2026-12-14T22:20:17-03:00",
   "titulo": "Assembleia aprova reforço de R$ 8,6 milhões para os Bombeiros de Minas, 21 vezes o previsto",
@@ -7496,6 +7477,24 @@
    "Trabalho",
    "Política",
    "Governo Lula"
+  ]
+ },
+ {
+  "id": "101946_31",
+  "data": "2026-12-17T07:20:38-03:00",
+  "titulo": "Em dia de enchentes em SP, vereadores aprovam volta da gravata obrigatória na Câmara",
+  "linha_fina": "Proposta foi aprovada em votação simbólica enquanto a capital paulista enfrentava alagamentos e mais de 1.200 km de congestionamento",
+  "categoria": "politica",
+  "texto": "<p>Em um dia marcado por alagamentos, transbordamento do Rio Tietê, interdições de vias e mais de 1.200 quilômetros de congestionamento na capital paulista, a Câmara Municipal de São Paulo aprovou nesta quarta-feira (16) a volta da obrigatoriedade do uso de gravata durante as sessões no plenário.</p>\n<p>A proposta é do vereador Rubinho Nunes (União Brasil) e foi aprovada em votação simbólica, sem registro individual de votos no painel eletrônico. O texto entrou como substitutivo a um projeto de resolução de 2011, que tramitava havia 15 anos e tratava de um assunto bem diferente: a reunião de projetos de conteúdo semelhante para análise conjunta.</p>\n<p>Pelo novo texto, os vereadores passam a ser obrigados a usar paletó e gravata nas sessões plenárias. As vereadoras deverão usar traje social compatível com a formalidade do ambiente legislativo. A regra também alcança os assessores credenciados pelas bancadas para acompanhar os trabalhos no plenário.</p>\n<p>A votação teve bate-boca. O vereador Lucas Pavanato (PL), favorável à proposta, discutiu com as vereadoras Marina Bragante (PSB) e Luana Alves (PSOL), que eram contra e classificaram como contrassenso tratar de vestimenta em um dia de enchentes na cidade.</p>\n<p>Além do conteúdo, a forma de aprovação também gerou críticas: apresentar um substitutivo sobre tema diferente do projeto original contraria, em princípio, o que prevê o Regimento Interno da Câmara Municipal.</p>\n<p>Com a aprovação, a exigência de paletó e gravata volta a fazer parte das regras do plenário paulistano.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/101946_31.jpg",
+  "credito_foto": "Reprodução/YouTube Rede Câmara SP",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "São Paulo",
+   "Câmara Municipal de São Paulo",
+   "Chuva",
+   "Política"
   ]
  }
 ]
