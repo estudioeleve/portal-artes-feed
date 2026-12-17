@@ -1,24 +1,5 @@
 [
  {
-  "id": "111530_335",
-  "data": "2026-12-15T08:19:28-03:00",
-  "titulo": "Lei do Simples e do MEI faz 20 anos e Brasil já tem mais de 24 milhões de pequenos negócios",
-  "linha_fina": "Lei Geral da Micro e Pequena Empresa completou 20 anos nesta segunda (14); pequenos negócios são 96% das empresas e 26,5% do PIB.",
-  "categoria": "comercio",
-  "texto": "<p>A Lei Geral da Micro e Pequena Empresa completou 20 anos nesta segunda-feira (14). Sancionada em 14 de dezembro de 2006, a Lei Complementar 123 criou o Simples Nacional e mudou a vida de quem tem comércio, oficina, salão ou pequena indústria no país.</p>\n<p>Os números mostram o tamanho da mudança: o Brasil tinha cerca de 5,3 milhões de pequenos negócios em 2006 e hoje tem mais de 24 milhões de empresas ativas nessa faixa. As micro e pequenas empresas representam mais de 96% dos empreendimentos do país e respondem por 26,5% do Produto Interno Bruto (PIB).</p>\n<p>O Simples Nacional permite pagar vários tributos numa guia única, em vez de recolhimentos separados, o que reduziu a burocracia. A lei também garantiu tratamento diferenciado nas compras públicas, regras simplificadas e mais acesso a crédito e ao mercado, e abriu caminho para a criação do Microempreendedor Individual (MEI).</p>\n<p>Em sessão solene na Câmara dos Deputados, o ministro Paulo Henrique Pereira afirmou que a Lei Geral e o Simples \"promoveram uma revolução na economia brasileira\" e que o próximo passo é avançar nas compras públicas para ampliar as oportunidades dos pequenos negócios.</p>\n<p>O aniversário chega num momento de cobrança do setor. Entidades empresariais pedem a correção dos limites de faturamento do Simples pela inflação: sem a atualização, empresas que não cresceram de verdade podem acabar saindo da faixa e pagando mais imposto. Para o lojista e o pequeno empreendedor, vale acompanhar o tema com o contador e conferir se o negócio continua dentro do enquadramento.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/111530_335.jpg",
-  "credito_foto": "Divulgação/Fenacon",
-  "fonte": "Fenacon",
-  "resumos": "",
-  "tags": [
-   "Simples Nacional",
-   "MEI",
-   "Lei Geral",
-   "Pequenos Negócios",
-   "Comércio"
-  ]
- },
- {
   "id": "111522_42",
   "data": "2026-12-15T08:19:28-03:00",
   "titulo": "Motorista de ônibus diz ter levado golpes de cassetete de policial na Estação Diamante durante greve",
@@ -7494,6 +7475,25 @@
    "PMMG",
    "Furto",
    "Segurança"
+  ]
+ },
+ {
+  "id": "141948_html",
+  "data": "2026-12-17T11:20:16-03:00",
+  "titulo": "Inmet emite alerta de tempestade com granizo e ventos fortes para BH e região até a meia-noite",
+  "linha_fina": "Aviso vale até 23h59 desta quinta (17/12) para a Grande BH e outras 11 regiões de Minas, depois do temporal da noite de quarta.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>O Instituto Nacional de Meteorologia (Inmet) emitiu nesta quinta-feira (17/12) um alerta de perigo para tempestade, com chuva forte, ventos intensos e possibilidade de granizo, para a Região Metropolitana de Belo Horizonte e outras 11 regiões de Minas Gerais. O aviso começou a valer às 8h50 e segue até as 23h59 desta quinta.</p>\n<p>Além da Grande BH, estão sob alerta o Triângulo Mineiro, o Alto Paranaíba, a Central Mineira, a Zona da Mata, o Vale do Rio Doce, o Oeste de Minas, o Sul e Sudoeste, o Campo das Vertentes, o Jequitinhonha e o Noroeste do estado.</p>\n<p>O novo aviso chega depois de uma noite de estragos. O temporal de quarta-feira (16/12) fez o Ribeirão Arrudas subir e alagar trechos da Avenida Teresa Cristina, em BH e em Contagem. O Corpo de Bombeiros registrou 21 resgates de pessoas ilhadas entre a noite de quarta e a madrugada desta quinta, 17 deles na capital. Só no Barreiro choveu 70,8 milímetros em três horas, segundo a Defesa Civil de BH.</p>\n<p>Com o solo encharcado, o risco de alagamentos, quedas de árvores e deslizamentos continua alto. O Inmet orienta não se abrigar debaixo de árvores durante rajadas de vento, não estacionar perto de torres de transmissão e placas de propaganda e evitar usar aparelhos ligados à tomada durante a tempestade.</p>\n<p>Em caso de emergência, a orientação é procurar a Defesa Civil pelo telefone 199 ou o Corpo de Bombeiros pelo 193. Quem mora em área de risco deve ficar atento aos alertas por SMS (cadastro pelo número 40199, enviando o CEP).</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/141948_html.jpg",
+  "credito_foto": "Foto: Leandro Couri/EM/D.A.Press",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Grande BH",
+   "Inmet",
+   "Chuva",
+   "Defesa Civil"
   ]
  }
 ]
