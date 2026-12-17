@@ -1,23 +1,5 @@
 [
  {
-  "id": "201447_52",
-  "data": "2026-12-15T17:17:28-03:00",
-  "titulo": "Chuva forte provoca enxurradas em bairros de São José da Lapa nesta terça-feira",
-  "linha_fina": "Vídeos de moradores mostram muita água descendo pelas ruas dos bairros Primeiro e Cachoeira; Defesa Civil atende 24 horas.",
-  "categoria": "regiao-metropolitana",
-  "texto": "<p>Uma chuva forte atingiu São José da Lapa, no Vetor Norte da Grande BH, na tarde desta terça-feira (15) e provocou enxurradas em diferentes pontos da cidade.</p><p>Vídeos gravados por moradores dos bairros Primeiro e Cachoeira, na divisa com Chácaras Reunidas São Vicente, mostram grande volume de água descendo pelas ruas. Em uma das imagens, um carro atravessa a correnteza levantando água dos dois lados.</p><p>Até a publicação desta matéria, não havia registro oficial de feridos nem de imóveis atingidos.</p><p>Com o tempo instável, a orientação é que motoristas e motociclistas reduzam a velocidade, evitem áreas alagadas e não tentem atravessar enxurradas. Pedestres devem procurar abrigo seguro, longe de árvores e da rede elétrica.</p><p>Em caso de emergência ou situação de risco, a Defesa Civil de São José da Lapa atende 24 horas pelo WhatsApp (31) 2010-1197. A região metropolitana segue sob alerta de chuva forte, com possibilidade de raios, ventos e granizo.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/201447_52.jpg",
-  "credito_foto": "Foto: Reprodução/SJL na Escuta",
-  "fonte": "SJL na Escuta",
-  "resumos": "",
-  "tags": [
-   "São José da Lapa",
-   "Chuva",
-   "Defesa Civil",
-   "Vetor Norte"
-  ]
- },
- {
   "id": "201458_75",
   "data": "2026-12-15T17:17:28-03:00",
   "titulo": "Motorista de ônibus é levado à delegacia após confusão com a Guarda Municipal em protesto na Afonso Pena",
@@ -7496,6 +7478,24 @@
    "Polícia Civil",
    "Depca",
    "Segurança"
+  ]
+ },
+ {
+  "id": "224817_usar",
+  "data": "2026-12-17T19:48:45-03:00",
+  "titulo": "Greve de ônibus: site mostra em tempo real quais linhas estão circulando em BH",
+  "linha_fina": "Mapa do aplicativo Nuuh! mostra ônibus circulando e parados por linha e por região; motoristas podem parar de novo nesta sexta (18).",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Com o impasse entre motoristas e empresas de ônibus e o risco de novas paralisações em Belo Horizonte e na Região Metropolitana, passageiros podem acompanhar pela internet, em tempo real, a circulação dos coletivos. O site do aplicativo Nuuh! mostra num mapa interativo quantos ônibus estão rodando e quantos estão parados, por linha e por região da cidade.</p><p>A ferramenta também identifica as linhas afetadas e as regiões com pontos de paralisação. Há ainda uma busca em que o usuário digita o número da linha e acompanha a posição dos veículos, o que ajuda a decidir se vale esperar no ponto ou buscar outro meio de transporte.</p><p>A dica é útil para esta sexta-feira (18). Nesta quinta (17), em assembleia na Estação Barreiro, motoristas e demais trabalhadores do transporte coletivo rejeitaram por unanimidade a proposta das empresas, de reajuste salarial de 5,6%, que levaria o salário de R$ 3.184 para R$ 3.362,30, e aumento do vale-alimentação de R$ 900 para R$ 1.100.</p><p>A categoria mantém o pedido de 10% de reajuste e vale-alimentação de R$ 1.300, além da incorporação de um adicional de 20%. Com a recusa, o cenário de paralisações segue indefinido, e os motoristas alertam para o risco de novas interrupções.</p><p>Quem depende do ônibus deve conferir a situação da linha antes de sair de casa, sair mais cedo e, se possível, combinar alternativas como metrô, carona ou aplicativos de transporte.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/224817_usar.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Greve de ônibus",
+   "Transporte",
+   "Ônibus"
   ]
  }
 ]
