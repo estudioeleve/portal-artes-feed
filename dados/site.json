@@ -1,24 +1,5 @@
 [
  {
-  "id": "111636_4",
-  "data": "2026-12-15T08:21:07-03:00",
-  "titulo": "Atlético renova com o coordenador Guilherme Alves até o fim de 2027 e aposta na base",
-  "linha_fina": "Ex-atacante vai fazer a ponte entre a base e o elenco principal num ano de orçamento mais curto no clube.",
-  "categoria": "atletico",
-  "texto": "<p>O Atlético renovou o contrato de Guilherme Alves até dezembro de 2027. O ex-atacante, que hoje é coordenador de futebol do clube, vai ter papel importante na integração dos jogadores da base ao elenco profissional.</p>\n<p>A renovação faz parte do plano do Galo para a próxima temporada. Com um orçamento mais curto para 2027, a diretoria pretende depender menos de contratações e aproveitar mais os jovens formados na Cidade do Galo.</p>\n<p>Como coordenador, Guilherme Alves faz a ligação entre jogadores, comissão técnica e dirigentes. Ele também participa da observação e da identificação de talentos e acompanha a passagem dos atletas da base para o time principal.</p>\n<p>O planejamento prevê usar as primeiras rodadas do Campeonato Mineiro como um laboratório. A ideia é que o técnico Eduardo Domínguez observe os jovens em jogos oficiais antes de decidir quem tem condições de seguir no elenco principal ao longo do ano.</p>\n<p>A proximidade com o treinador também pesou na decisão. Além de reforçar o grupo com menos gastos, a estratégia pode valorizar os atletas formados no clube, que, com espaço no time, podem despertar o interesse do mercado mais adiante.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/111636_4.jpg",
-  "credito_foto": "Pedro Souza/Atlético",
-  "fonte": "Atleticomg.net",
-  "resumos": "",
-  "tags": [
-   "Atlético",
-   "Guilherme Alves",
-   "Eduardo Domínguez",
-   "Categorias de Base",
-   "Esporte"
-  ]
- },
- {
   "id": "111555_49",
   "data": "2026-12-15T08:21:07-03:00",
   "titulo": "Maternidade de Pedro Leopoldo vende feijão tropeiro a R$ 15 no sábado para ajudar o hospital",
@@ -7493,6 +7474,25 @@
    "Defesa Civil",
    "Ibama",
    "Meio Ambiente"
+  ]
+ },
+ {
+  "id": "142417_39",
+  "data": "2026-12-17T11:26:56-03:00",
+  "titulo": "Planeta Brasil volta em maio no Mega Space, em Santa Luzia, com Alok, Djonga, Gil e Djavan",
+  "linha_fina": "Festival retorna depois de cinco anos nos dias 15 e 16 de maio de 2027; venda geral de passaportes começa nesta quinta, às 12h.",
+  "categoria": "santa-luzia",
+  "texto": "<p>Santa Luzia vai receber um dos maiores festivais de música de Minas Gerais. O Planeta Brasil anunciou nesta quinta-feira (17/12) que a edição de 2027 será realizada nos dias 15 e 16 de maio no Mega Space, em Santa Luzia, na Região Metropolitana de Belo Horizonte.</p>\n<p>É a volta do festival depois de cinco anos sem edições. Junto com o local, a organização revelou uma nova leva de atrações: Alok, Duquesa, Veigh, o encontro de Djonga com FBC, Pato Fu convidando BNegão, Tali ao lado de Luedji Luna, o projeto Playing For Change e o duo de música eletrônica Dubdogz.</p>\n<p>Os novos nomes se juntam a uma escalação que já tinha Djavan, Gilberto Gil, BaianaSystem, Martinho da Vila e Mart'nália, Cidade Negra, Maria Rita e Seu Jorge, Steel Pulse, Inner Circle, Jão, Lagum, BK' e Baco Exu do Blues. Segundo a organização, outras 30 atrações ainda serão anunciadas nas próximas semanas.</p>\n<p>A pré-venda terminou com os ingressos esgotados. A venda geral de passaportes começa nesta quinta-feira, a partir das 12h. Os preços ainda não foram divulgados.</p>\n<p>Para Santa Luzia, o evento deve movimentar a cidade nos dois dias de festival, com público de toda a Grande BH e de outras regiões. Hotéis, bares, restaurantes, transporte por aplicativo e o comércio do entorno do Mega Space tendem a sentir o aumento do movimento.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/142417_39.jpg",
+  "credito_foto": "Foto: João Rocha/Moodgate",
+  "fonte": "Moodgate",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Planeta Brasil",
+   "Mega Space",
+   "Música",
+   "Entretenimento"
   ]
  }
 ]
