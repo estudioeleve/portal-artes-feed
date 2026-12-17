@@ -1,24 +1,5 @@
 [
  {
-  "id": "121432_20",
-  "data": "2026-12-15T09:17:16-03:00",
-  "titulo": "Em meio à greve, subsídio da PBH às empresas de ônibus vai passar de R$ 1 bilhão em 2027",
-  "linha_fina": "Repasse previsto no Orçamento sobe 17,9% sem aumento na quilometragem; Damião diz que não paga viagem que não foi feita.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A greve dos motoristas de ônibus de Belo Horizonte, que chegou nesta terça-feira (15) ao terceiro dia de paralisações, trouxe de volta ao centro do debate o dinheiro que a Prefeitura repassa às empresas do transporte coletivo. Pelo Orçamento aprovado pela Câmara Municipal no último dia 2, o subsídio vai passar de R$ 1 bilhão em 2027.</p>\n<p>A previsão é de R$ 1,015 bilhão no ano que vem, uma alta de 17,9%, ou R$ 153,4 milhões a mais do que em 2026. A quilometragem que os ônibus devem rodar, porém, continua a mesma: cerca de 157,9 milhões de quilômetros, segundo números do Sindicato dos Auditores Fiscais de BH (Sinfisco). Na prática, o município vai pagar mais pelo mesmo serviço.</p>\n<p>O subsídio, chamado oficialmente de remuneração complementar, cobre a diferença entre o custo de operação do sistema e o que é arrecadado com as passagens. O modelo foi criado por lei municipal em 2023 e liga o pagamento aos quilômetros rodados e a indicadores como cumprimento de viagens, pontualidade, ar-condicionado funcionando e conservação da frota.</p>\n<p>Para 2026, a PBH tinha previsto R$ 756,9 milhões, mesmo com a passagem subindo de R$ 5,75 para R$ 6,25 em janeiro. O valor não foi suficiente: em julho, o Sinfisco alertou que R$ 520 milhões já tinham sido repassados em seis meses. A diferença foi coberta com remanejamentos, o mais recente em 3 de dezembro, quando um decreto destinou mais R$ 40,75 milhões às empresas.</p>\n<p>Na noite de segunda-feira (14), em sua primeira fala pública sobre a greve, o prefeito Álvaro Damião (União Brasil) afirmou nas redes sociais que a Prefeitura \"não é patrão dos motoristas\" e que não haverá \"cheque em branco\" para as concessionárias. Segundo ele, as viagens que não foram feitas durante as paralisações não serão pagas. O prefeito cobrou das empresas uma proposta séria para a categoria e disse que vai fiscalizar a frota mínima determinada pela Justiça.</p>\n<p>Os motoristas recusaram a proposta de 5,63% de reajuste e tíquete-alimentação de R$ 1.040 apresentada no Tribunal Regional do Trabalho. Uma nova rodada de negociação entre os sindicatos está prevista para esta semana.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/121432_20.jpg",
-  "credito_foto": "Foto: Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Greve de Ônibus",
-   "Álvaro Damião",
-   "Transporte",
-   "Política"
-  ]
- },
- {
   "id": "121437_21",
   "data": "2026-12-15T09:17:16-03:00",
   "titulo": "Greve: segundo ônibus é apedrejado na manhã desta terça, agora na fila da Afonso Pena, no Centro de BH",
@@ -7492,6 +7473,25 @@
    "Gaeco",
    "Comando Vermelho",
    "Segurança"
+  ]
+ },
+ {
+  "id": "142926_156",
+  "data": "2026-12-17T11:29:40-03:00",
+  "titulo": "Trocar carteira assinada por MEI pode ser fraude trabalhista, alerta Marinho a empresários",
+  "linha_fina": "Ministro do Trabalho diz que \"é mais barato fazer certo\" e que obrigar funcionário CLT a virar MEI pode render punição à empresa.",
+  "categoria": "comercio",
+  "texto": "<p>O ministro do Trabalho e Emprego, Luiz Marinho, fez um alerta aos empresários: obrigar um funcionário contratado com carteira assinada (CLT) a passar a trabalhar como Microempreendedor Individual (MEI) pode ser considerado fraude trabalhista e render punição à empresa.</p>\n<p>A declaração foi feita na quarta-feira (16/12), durante a apresentação do balanço do Ministério do Trabalho de 2023 a 2026. \"É mais barato fazer certo. As consequências de uma fraude trabalhista são penosas. A gente alerta as empresas: não queiram burlar a legislação\", afirmou.</p>\n<p>Para o lojista e o pequeno empresário, o recado é direto: quem trabalha com horário, subordinação e salário fixo é empregado, e trocar o registro por um contrato com CNPJ de MEI para cortar encargos pode virar processo e multa. Na dúvida, a orientação é procurar o contador ou o sindicato patronal antes de mudar a forma de contratação.</p>\n<p>Marinho também comentou a redução da jornada de trabalho. Ele rejeitou a avaliação de que a mudança vá aumentar a informalidade e disse que as horas trabalhadas além do novo limite devem ser pagas como horas extras. Segundo o ministro, as empresas que negociaram antes se adaptaram com menos problemas.</p>\n<p>Sobre os vales, o ministro disse não esperar mudanças generalizadas nos valores, já que muitos estão fixados em acordos coletivos. Para ele, o vale-alimentação costuma ir para as compras do mês da família, enquanto o vale-refeição pode entrar em negociações. Marinho classificou como \"mesquinha\" uma eventual redução sem justificativa.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/142926_156.jpg",
+  "credito_foto": "Foto: Reprodução/Terra Brasil Notícias",
+  "fonte": "Terra Brasil Notícias",
+  "resumos": "",
+  "tags": [
+   "Luiz Marinho",
+   "MEI",
+   "CLT",
+   "Comércio",
+   "Trabalho"
   ]
  }
 ]
