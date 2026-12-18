@@ -131903,5 +131903,33 @@
   "fonte": "Diário do Comércio",
   "arte": "artes/2026-12-18/092649_38.jpg",
   "media_id": "17960049243303093"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "06:55",
+  "id": "092800_154",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Vai fazer evento em BH no fim de ano? PBH antecipa prazos de licença, e o primeiro vence dia 21",
+  "titulo_orig": "PBH divulga prazos antecipados para licenciar eventos entre o fim de dezembro e início de janeiro | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/pbh-divulga-prazos-antecipados-para-licenciar-eventos-entre-o-fim-de-dezembro-e-inicio-de-janeiro/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-18/092800_154.jpg",
+  "media_id": "18126255382738238"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "06:55",
+  "id": "092756_145",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "ENTRETENIMENTO",
+  "titulo": "Musical \"Claras\", com quatro atrizes vivendo Clara Nunes, estreia nesta sexta no Galpão Cine Horto",
+  "titulo_orig": "Musical 'Claras', tributo a Clara Nunes, estreia em BH nesta sexta (18/12)",
+  "link": "https://www.em.com.br/cultura/2026/12/7556480-musical-claras-tributo-a-clara-nunes-estreia-em-bh-nesta-sexta-18-12.html",
+  "fonte": "Estado de Minas",
+  "arte": "artes/2026-12-18/092756_145.jpg",
+  "media_id": "SITE"
  }
 ]
