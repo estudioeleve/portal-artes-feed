@@ -1,24 +1,5 @@
 [
  {
-  "id": "131622_134",
-  "data": "2026-12-16T10:20:05-03:00",
-  "titulo": "Fazenda tenta barrar ampliação do teto do Simples e do MEI e fala em perda de mais de R$ 100 bilhões",
-  "linha_fina": "Projeto que eleva limites de faturamento está na pauta do Congresso; equipe econômica teme impacto nas contas públicas",
-  "categoria": "comercio",
-  "texto": "<p>O Ministério da Fazenda trabalha para impedir a aprovação no Congresso do projeto que amplia os limites de faturamento do Simples Nacional e do Microempreendedor Individual (MEI). A equipe econômica teme uma forte perda de arrecadação e mais pressão sobre a dívida pública.</p>\n<p>Estudos da Receita Federal sobre uma versão anterior do texto apontaram renúncia superior a R$ 100 bilhões entre 2027 e 2028, se as mudanças fossem aprovadas sem medidas de compensação.</p>\n<h3>O que muda para o pequeno empresário</h3>\n<p>A proposta atualiza os tetos de receita bruta para enquadramento no Simples e no MEI. Na prática, empresas com faturamento maior poderiam entrar no regime simplificado, e negócios que hoje teriam de mudar de faixa ou de regime ao crescer poderiam continuar nele por mais tempo. Nesta quarta-feira, a Câmara tenta votar o aumento do teto do Simples de R$ 4,8 milhões para R$ 7 milhões.</p>\n<p>O Simples reúne vários tributos em uma única guia, com alíquotas em geral menores do que as de outros regimes. Por isso, segundo a Receita, a ampliação reduziria a carga das empresas que já estão no sistema e atrairia novas.</p>\n<h3>Tensão com o Congresso</h3>\n<p>A discussão acontece poucos dias depois de o Congresso aprovar medidas de ajuste fiscal defendidas pela Fazenda para equilibrar as contas públicas. Para o governo, a ampliação seria uma nova renúncia relevante num momento em que tenta recompor receitas e reduzir o déficit.</p>\n<p>Para o comerciante, a orientação é acompanhar a votação com o contador: se o teto subir, quem está perto do limite atual pode ganhar fôlego para crescer sem sair do regime.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/131622_134.jpg",
-  "credito_foto": "Reprodução/BM&C",
-  "fonte": "BM&C News",
-  "resumos": "",
-  "tags": [
-   "Simples Nacional",
-   "MEI",
-   "Ministério da Fazenda",
-   "Receita Federal",
-   "Comércio"
-  ]
- },
- {
   "id": "131505_56",
   "data": "2026-12-16T10:20:10-03:00",
   "titulo": "'Ficou tudo destruído': dona de restaurante do Mercado Novo perde tudo em incêndio e ganha corrente de solidariedade",
@@ -7462,6 +7443,25 @@
    "Servidores",
    "Comércio",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "161407_m-bh",
+  "data": "2026-12-18T13:14:38-03:00",
+  "titulo": "Vítima do incêndio no Assaí, em BH, era um homem de 61 anos; corpo é liberado 15 dias depois",
+  "linha_fina": "Polícia Civil confirmou a identidade por necropsia e exame antropológico no IML; causas do fogo seguem em investigação",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A Polícia Civil de Minas Gerais (PCMG) informou nesta sexta-feira (18) que a vítima do incêndio que destruiu o supermercado Assaí Atacadista e uma academia na Avenida Francisco Sales, no bairro Santa Efigênia, região Centro-Sul de Belo Horizonte, era um homem de 61 anos. A confirmação veio 15 dias depois do fogo, que começou na tarde de 3 de dezembro.</p>\n<p>O corpo foi encontrado pelo Corpo de Bombeiros no meio dos escombros na manhã de 4 de dezembro, depois de uma noite inteira de combate às chamas. Desde então, a identificação dependia de exames no Instituto Médico Legal Dr. André Roquette (IMLAR).</p>\n<p>Segundo a Polícia Civil, a identidade foi confirmada por exames de necropsia e de comparação antropológica. Depois da confirmação, a família foi comunicada e recebeu a certidão de óbito. O corpo já foi liberado para retirada e sepultamento. O nome da vítima não foi divulgado.</p>\n<p>A PCMG segue investigando as causas e as circunstâncias do incêndio. O fogo se concentrou inicialmente na área de uma academia que funcionava no complexo e se espalhou pelo supermercado, formando uma nuvem de fumaça vista de vários pontos da capital.</p>\n<p>No dia do incêndio, duas mulheres foram socorridas depois de inalar fumaça e levadas ao Hospital João XXIII. A fumaça também chegou aos ambulatórios São Vicente, Jenny Faria e Bias Fortes, do Hospital das Clínicas da UFMG, que foram evacuados por precaução, sem danos estruturais. O trânsito da região ficou congestionado durante toda a tarde.</p>\n<p>Nas semanas seguintes, os Bombeiros fizeram buscas no complexo, máquinas começaram a retirar as estruturas destruídas e a rede anunciou a transferência dos funcionários da loja para outras unidades. A investigação da Polícia Civil deve apontar o que provocou o fogo e se houve responsabilidade de alguém.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/161407_m-bh.jpg",
+  "credito_foto": "Divulgação/CBMMG",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Assaí",
+   "Incêndio",
+   "Polícia Civil",
+   "Santa Efigênia"
   ]
  }
 ]
