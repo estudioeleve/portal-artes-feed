@@ -1,24 +1,5 @@
 [
  {
-  "id": "012603_215",
-  "data": "2026-12-15T22:31:35-03:00",
-  "titulo": "Obras na BR-040 mudam o trânsito em nove cidades entre BH e Cristalina até domingo (20); veja os trechos",
-  "linha_fina": "Via Cristais faz recuperação de pavimento à noite em Contagem e obras de balança e ponto de parada em Paraopeba; cronograma pode mudar com chuva.",
-  "categoria": "minas-gerais",
-  "texto": "<p>A concessionária Via Cristais, que administra a BR-040 entre Belo Horizonte e Cristalina (GO), realiza obras em nove cidades do trecho entre esta terça-feira (15) e domingo (20). As intervenções podem provocar desvios e mudanças no fluxo de veículos, por isso o motorista deve redobrar a atenção.</p>\n<p>Na Grande BH, o ponto de atenção é Contagem, onde a recuperação do pavimento é feita à noite, entre 22h e 5h, com possibilidade de bloqueios pontuais e alterações no trânsito.</p>\n<p>Em Paraopeba, a concessionária instala uma balança de pesagem em movimento no km 428, sentido norte, das 7h às 17h, com desvio provisório. Também em Paraopeba, no km 434, sentido BH, seguem as obras de um Ponto de Parada e Descanso para caminhoneiros, com a faixa 2 interditada.</p>\n<p>Durante o dia, há ainda serviços no pavimento entre Caetanópolis e Sete Lagoas (km 442 ao 464), em Curvelo, Paraopeba e Caetanópolis (km 415 ao 455), em Felixlândia e Curvelo, com instalação de tachas refletivas, em São Gonçalo do Abaeté (km 226 ao 230) e em Lagoa Grande (km 111 ao 118), nos dois sentidos.</p>\n<p>A Via Cristais orienta os condutores a respeitar os limites de velocidade, seguir a sinalização dos desvios e planejar a viagem com antecedência, principalmente com o aumento do movimento de fim de ano. O cronograma pode mudar em caso de chuva, já que parte dos serviços no asfalto precisa de tempo seco.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/012603_215.jpg",
-  "credito_foto": "Reprodução/Correio Braziliense",
-  "fonte": "Correio Braziliense",
-  "resumos": "",
-  "tags": [
-   "BR-040",
-   "Contagem",
-   "Sete Lagoas",
-   "Trânsito",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "012816_33",
   "data": "2026-12-15T22:31:35-03:00",
   "titulo": "Mulher condenada por tráfico é presa em Governador Valadares e diz à PM que \"sabia que seria encontrada\"",
@@ -7501,6 +7482,25 @@
    "João Marcelo",
    "Shabab Al-Ahli",
    "Campeonato Mineiro"
+  ]
+ },
+ {
+  "id": "101449_9",
+  "data": "2026-12-18T07:16:26-03:00",
+  "titulo": "Greve de ônibus: Neves tem garagem parada e pontos lotados, e Venda Nova segue fechada",
+  "linha_fina": "Paralisação dos rodoviários continua na Grande BH; nova audiência de conciliação no TRT está marcada para as 17h desta sexta (18).",
+  "categoria": "ribeirao-das-neves",
+  "texto": "<p>A greve dos motoristas de ônibus continua afetando o transporte coletivo em Belo Horizonte e na Região Metropolitana nesta sexta-feira (18). Em Ribeirão das Neves, a garagem de ônibus do bairro Florença amanheceu com os veículos parados, segundo imagens enviadas à Itatiaia, e o Terminal Justinópolis opera com a movimentação comprometida.</p>\n<p>Às margens da BR-040, no bairro Vereda, passageiros se aglomeram nos pontos à espera de transporte. Há relatos de moradores de Justinópolis, do Centro e do Veneza que não conseguiram chegar ao trabalho e precisaram voltar para casa. Trabalhadores também se concentraram em portas de garagens em Belo Horizonte, Lagoa Santa e Vespasiano.</p>\n<p>Na capital, a Estação Venda Nova segue fechada. As estações Barreiro e Diamante estão abertas, mas operam com poucos ônibus, e passageiros relatam linhas sem nenhum coletivo nas primeiras horas da manhã, como a 33 e a 3053. Na Estação São Gabriel, na região Nordeste, a movimentação é considerada normal. Em Santa Luzia, moradores da região do São Benedito também relatam transtornos no terminal.</p>\n<p>A paralisação recomeçou depois que os rodoviários rejeitaram, em assembleia na quinta-feira (17), a proposta discutida no Tribunal Regional do Trabalho de Minas Gerais (TRT-MG): reajuste salarial de 5,6% a partir de janeiro, aumento do vale-refeição de R$ 900 para R$ 1.100 e criação de uma comissão para discutir a nova jornada de trabalho. A incorporação ao salário da gratificação de 20% paga aos motoristas que também fazem a função de cobrador continua sem acordo.</p>\n<p>Um dos impasses nas negociações é a condução das paralisações pela Associação dos Motoristas Unidos do Brasil (AMUB), grupo independente do sindicato que, segundo as informações apresentadas nas audiências, não tem legitimidade legal para representar a categoria.</p>\n<p>Uma nova audiência de conciliação entre trabalhadores e empresas está marcada para as 17h desta sexta, no TRT-MG. Será a terceira tentativa de acordo nesta semana. O Portal ONE News acompanha a situação ao longo do dia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/101449_9.jpg",
+  "credito_foto": "Reprodução/Itatiaia",
+  "fonte": "Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Ribeirão das Neves",
+   "Belo Horizonte",
+   "Greve de Ônibus",
+   "Transporte",
+   "TRT-MG"
   ]
  }
 ]
