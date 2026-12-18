@@ -1,25 +1,5 @@
 [
  {
-  "id": "131443_65",
-  "data": "2026-12-16T10:17:44-03:00",
-  "titulo": "Sindicato cobra Damião no TRT por reunião com motoristas dissidentes; PBH nega acordo",
-  "linha_fina": "Na audiência de conciliação desta quarta, STTRBH questionou encontro do prefeito com o movimento independente; Sumob diz que não houve compromisso",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A audiência de conciliação entre motoristas e empresas de ônibus no Tribunal Regional do Trabalho de Minas Gerais (TRT-MG), na manhã desta quarta-feira (16), ganhou um novo ponto de tensão: a reunião do prefeito de Belo Horizonte, Álvaro Damião (União Brasil), com integrantes do movimento independente de motoristas, grupo que organizou paralisações próprias ao longo da semana.</p>\n<p>Representantes do Sindicato dos Trabalhadores Rodoviários de Belo Horizonte e Região (STTRBH) cobraram explicações sobre o encontro. Segundo eles, depois que os sindicalistas deixaram a Prefeitura, o grupo dissidente foi recebido pelo prefeito, acompanhado de dois vereadores da base, e depois divulgou que Damião teria assumido compromissos sobre o reajuste salarial e a incorporação do adicional pago a quem acumula a função de cobrador.</p>\n<p>Um representante do sindicato classificou a situação como um impasse e disse que a proposta divulgada pelo grupo seria boa para os trabalhadores, mas que era preciso saber se o prefeito de fato havia se comprometido com ela.</p>\n<h3>Prefeitura nega compromisso</h3>\n<p>O superintendente de Mobilidade do Município (Sumob), Frederico Augusto, contestou a versão no próprio tribunal. Segundo ele, o prefeito não assumiu nenhum compromisso de negociação com o movimento independente: apenas ouviu as reivindicações e se comprometeu a conversar com o sindicato para tentar convencê-lo a aceitar a proposta apresentada na audiência.</p>\n<p>Ele também explicou que a Prefeitura identificou a existência do grupo dissidente e procurou o Setra-BH, sindicato das empresas, diante da necessidade de restabelecer o transporte coletivo na cidade.</p>\n<h3>Categoria dividida</h3>\n<p>O movimento independente fez paralisações na segunda (14) e na terça-feira (15), mesmo depois de o STTRBH anunciar a suspensão da greve geral até a audiência. Houve ônibus parados na Avenida Amazonas e em frente à Prefeitura, e passageiros tiveram de descer dos coletivos e seguir a pé.</p>\n<p>Os rodoviários reivindicam reajuste salarial, aumento do vale-alimentação, incorporação ao salário do adicional de 20% e adoção da escala 5x2. As empresas ofereceram reajuste de 5,6% e vale-alimentação de R$ 1.040. O Portal ONE News acompanha o resultado da audiência.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/131443_65.jpg",
-  "credito_foto": "Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Greve de ônibus",
-   "Álvaro Damião",
-   "TRT-MG",
-   "STTRBH",
-   "Transporte"
-  ]
- },
- {
   "id": "131551_182",
   "data": "2026-12-16T10:17:44-03:00",
   "titulo": "TJMG destina R$ 74 milhões para a PM comprar novo avião após queda que matou três militares",
@@ -7469,5 +7449,23 @@
   "fonte": "",
   "resumos": "",
   "tags": []
+ },
+ {
+  "id": "151204_html",
+  "data": "2026-12-18T12:12:33-03:00",
+  "titulo": "Manutenção de emergência da Copasa deixa o bairro Calafate, em BH, sem água nesta sexta",
+  "linha_fina": "Copasa prevê que o abastecimento volte aos poucos ao longo da tarde; imóveis com caixa d'água podem não sentir a falta.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Moradores do bairro Calafate, na Região Oeste de Belo Horizonte, podem ficar sem água nesta sexta-feira (18/12). Segundo a Copasa, uma manutenção operacional de emergência na rede compromete o abastecimento na região.</p>\n<p>A companhia não detalhou qual problema exigiu o reparo nem quantos imóveis são atingidos. De acordo com a Copasa, a previsão é que a água volte de forma gradual ao longo da tarde de hoje, à medida que a rede for sendo recarregada.</p>\n<p>Imóveis que têm caixa d'água podem não sentir a interrupção, já que contam com a reserva armazenada. Para quem não tem reservatório, a orientação é economizar a água disponível até a normalização.</p>\n<p>A Copasa reforça que o uso consciente da água é importante em qualquer época do ano e ainda mais quando há interrupção no fornecimento. Evitar lavar calçadas e carros, tomar banhos curtos e deixar para depois tarefas que gastam muita água, como lavar roupa, ajuda a manter a reserva por mais tempo.</p>\n<p>Se a falta de água continuar depois do prazo informado, o morador pode registrar a ocorrência pelos canais de atendimento da Copasa: o telefone 115, o site e o aplicativo da companhia. É importante informar o endereço completo para que a equipe localize o problema.</p>\n<p>A interrupção acontece em uma semana já complicada para os moradores da capital, que enfrentam a greve dos motoristas de ônibus e a previsão de pancadas de chuva com raios até a manhã de sábado.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/151204_html.jpg",
+  "credito_foto": "Marcos Vieira/EM/D.A Press",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Calafate",
+   "Copasa",
+   "Falta de água"
+  ]
  }
 ]
