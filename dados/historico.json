@@ -133079,5 +133079,19 @@
   "fonte": "Diário do Comércio",
   "arte": "artes/2026-12-18/161619_193.jpg",
   "media_id": "18138193843775617"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "13:42",
+  "id": "161611_71",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "REGIÃO METROPOLITANA",
+  "titulo": "Aeroporto de Confins espera 480 mil passageiros entre 19 de dezembro e 5 de janeiro",
+  "titulo_orig": "Aeroporto de Confins (MG) deve receber 480 mil passageiros no fim de ano | CNN Brasil",
+  "link": "https://www.cnnbrasil.com.br/infra/aeroporto-de-confins-mg-deve-receber-480-mil-passageiros-no-fim-de-ano/",
+  "fonte": "CNN Brasil",
+  "arte": "artes/2026-12-18/161611_71.jpg",
+  "media_id": "18057511172819124"
  }
 ]
