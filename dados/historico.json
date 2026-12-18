@@ -131931,5 +131931,19 @@
   "fonte": "Estado de Minas",
   "arte": "artes/2026-12-18/092756_145.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "07:17",
+  "id": "101449_9",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Greve de ônibus: Neves tem garagem parada e pontos lotados, e Venda Nova segue fechada",
+  "titulo_orig": "Greve de ônibus na Grande BH: Ribeirão das Neves tem estação parada e pontos lotados de passageiros | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/greve-de-onibus-na-grande-bh-ribeirao-das-neves-tem-estacao-parada-e-pontos-lotados-de-passageiros/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-18/101449_9.jpg",
+  "media_id": "17889801471511560"
  }
 ]
