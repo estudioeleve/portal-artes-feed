@@ -1,42 +1,5 @@
 [
  {
-  "id": "101538_25",
-  "data": "2026-12-16T07:17:11-03:00",
-  "titulo": "Governo leiloa por R$ 1 ferrovia de 733 km entre Minas e Rio após estudo apontar prejuízo",
-  "linha_fina": "Leilão na B3 nesta quinta (17) tem só uma proposta para o trecho Iguatama–Barra Mansa, com ramal entre Varginha e Lavras.",
-  "categoria": "minas-gerais",
-  "texto": "<p>O governo federal vai leiloar por apenas R$ 1 um trecho de 733 quilômetros de ferrovia entre Minas Gerais e o Rio de Janeiro. O valor simbólico foi definido depois que estudos apontaram que a exploração da malha pode dar um resultado negativo de R$ 707,9 milhões em 30 anos. O leilão está marcado para esta quinta-feira (17/12), na B3, em São Paulo.</p>\n<p>A ferrovia será devolvida à União pela atual concessionária e precisa de investimentos para recuperar a estrutura e ampliar a capacidade de transporte de cargas. Os cálculos foram feitos pela estatal Infra S.A., ligada ao Ministério dos Transportes, e consideraram custos de recuperação, operação e investimentos, mesmo com prazo de exploração ampliado para até 70 anos.</p>\n<p>Apesar de o ministério ter anunciado em novembro que 11 investidores haviam demonstrado interesse, só um grupo entregou proposta: a Aliseo Empreendimentos e Participações, líder do Consórcio Logístico Integrado Minas Angra. A oferta foi apresentada na segunda-feira (14/12) à Agência Nacional de Transportes Terrestres (ANTT).</p>\n<p>O consórcio disputa o primeiro lote, de 626 quilômetros, que liga Iguatama (MG) a Barra Mansa (RJ) e inclui um ramal entre Varginha e Lavras, no Sul de Minas. O segundo lote, de 107 quilômetros entre Barra Mansa e Angra dos Reis, está desativado e não recebeu propostas. Ele poderia servir para levar café mineiro ao porto e trazer fertilizantes importados.</p>\n<p>O ministro dos Transportes, George Santoro, disse considerar uma vitória ter um interessado em um trecho devolvido pela antiga operadora. Pelas regras do edital, o vencedor do primeiro lote poderá assumir também o segundo, caso não apareçam outros interessados.</p>\n<p>O vencedor terá dois anos para apresentar o projeto de recuperação e desenvolvimento do trecho, segundo o ministro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/101538_25.jpg",
-  "credito_foto": "Ricardo Botelho/Minfra",
-  "fonte": "Folha de S.Paulo",
-  "resumos": "",
-  "tags": [
-   "Ferrovia",
-   "Minas Gerais",
-   "Ministério dos Transportes",
-   "Leilão"
-  ]
- },
- {
-  "id": "101542_8",
-  "data": "2026-12-16T07:17:11-03:00",
-  "titulo": "Pesquisa Atlas: Farmácia Popular gratuita é o maior acerto do governo; arcabouço fiscal, o maior erro",
-  "linha_fina": "Gratuidade dos remédios é aprovada por 86%, e isenção do IR até R$ 5 mil, por 85%; reforma tributária divide os entrevistados.",
-  "categoria": "brasil",
-  "texto": "<p>A gratuidade de todos os medicamentos e itens do programa Farmácia Popular é a decisão do governo do presidente Luiz Inácio Lula da Silva (PT) mais bem avaliada pelos brasileiros, segundo pesquisa AtlasIntel/Bloomberg divulgada nesta quarta-feira (16/12). A medida é vista como acerto por 86% dos entrevistados; 8% a consideram um erro e 6% não souberam responder.</p>\n<p>Em segundo lugar aparece a isenção do Imposto de Renda para quem ganha até R$ 5 mil por mês, apontada como acerto por 85%. Outros 9% avaliam a medida como erro, e 6% não opinaram.</p>\n<p>A assinatura do acordo de livre comércio entre o Mercosul e a União Europeia também foi bem avaliada: 68% a consideram positiva, 12% discordam e 21% não souberam responder.</p>\n<p>Entre as decisões mais criticadas está a adoção do arcabouço fiscal, regra criada para equilibrar as contas públicas. Para 43%, a medida foi um erro, enquanto 39% a aprovam e 19% ficaram indecisos. A reforma tributária divide opiniões: 40% a consideram errada, 38% correta e 22% não responderam.</p>\n<p>A AtlasIntel ouviu 2.572 eleitores entre os dias 11 e 14 de dezembro, por recrutamento digital. A margem de erro é de um ponto percentual, para mais ou para menos, com nível de confiança de 95%. O levantamento foi feito em parceria com a agência Bloomberg.</p>\n<p>Para retirar remédios gratuitos pelo Farmácia Popular, basta apresentar receita médica válida, documento com foto e CPF em uma farmácia credenciada ao programa.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/101542_8.jpg",
-  "credito_foto": "Rodrigo Nunes/MS",
-  "fonte": "CNN Brasil",
-  "resumos": "",
-  "tags": [
-   "AtlasIntel",
-   "Farmácia Popular",
-   "Governo Lula",
-   "Pesquisa",
-   "Imposto de Renda"
-  ]
- },
- {
   "id": "101723_35",
   "data": "2026-12-16T07:18:04-03:00",
   "titulo": "Simone regrava \"Então é Natal\" com o Mundo Bita e faz show gratuito na Bahia",
@@ -7507,6 +7470,45 @@
    "Defesa Civil",
    "Chuva",
    "Cemig"
+  ]
+ },
+ {
+  "id": "131642_8",
+  "data": "2026-12-18T10:19:28-03:00",
+  "titulo": "Subir o teto do Simples pode custar R$ 100 bilhões por ano, diz ministro da Fazenda",
+  "linha_fina": "Proposta na Câmara eleva o limite da última faixa de R$ 4,8 milhões para R$ 7 milhões até 2029; governo ameaça ir ao STF sem compensação.",
+  "categoria": "comercio",
+  "texto": "<p>O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que a ampliação dos limites de faturamento do Simples Nacional, em discussão na Câmara dos Deputados, pode reduzir em até R$ 100 bilhões por ano a arrecadação somada da União, dos estados e dos municípios. Segundo ele, o efeito máximo seria sentido a partir de 2029, quando terminaria a implantação gradual prevista no texto.</p>\n<p>A declaração foi dada em um café da manhã com jornalistas. Durigan disse que o governo pode recorrer ao Supremo Tribunal Federal (STF) caso o Congresso aprove essa e outras medidas com impacto nas contas públicas sem estimativa de custo e sem compensação de receitas.</p>\n<p>O relator da proposta, deputado Jorge Goetten (Republicanos-SC), tenta votar o texto antes do recesso parlamentar. Para reduzir o impacto imediato, ele sugere uma elevação escalonada do teto da última faixa do Simples, que hoje é de R$ 4,8 milhões por ano: o limite passaria para R$ 5,4 milhões em julho de 2027, R$ 6 milhões em 2028 e R$ 7 milhões em 2029.</p>\n<p>A Fazenda, porém, rejeita qualquer modelo que não traga compensação. O ministro afirmou não ser contra a discussão sobre a tributação das empresas, mas disse que não é possível aprovar uma mudança com esse tamanho de impacto fiscal sem indicar de onde virá o dinheiro.</p>\n<p>Para o pequeno empresário, o tema é sensível. Muitas empresas que crescem e se aproximam do teto atual precisam migrar para regimes mais caros e burocráticos, como o lucro presumido. A atualização do limite é uma reivindicação antiga de entidades do comércio e dos serviços, que alegam que o valor não acompanha a inflação.</p>\n<p>A proposta ainda precisa ser votada na Câmara e, depois, no Senado. Até lá, a orientação para quem está perto do limite é planejar o faturamento de 2027 com o contador, considerando as regras atuais.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/131642_8.jpg",
+  "credito_foto": "Foto: Washington Costa/Ministério da Fazenda",
+  "fonte": "Revista Oeste",
+  "resumos": "",
+  "tags": [
+   "Simples Nacional",
+   "Ministério da Fazenda",
+   "Câmara dos Deputados",
+   "Comércio",
+   "Pequenas Empresas"
+  ]
+ },
+ {
+  "id": "131800_84",
+  "data": "2026-12-18T10:19:29-03:00",
+  "titulo": "STF manda bloquear contas e bens de Ibaneis Rocha e Antonio Rueda na investigação do Banco Master",
+  "linha_fina": "Decisão do ministro André Mendonça atinge o ex-governador do DF e o presidente do União Brasil no caso da venda frustrada do Master ao BRB.",
+  "categoria": "politica",
+  "texto": "<p>O ministro André Mendonça, do Supremo Tribunal Federal (STF), determinou o bloqueio de contas bancárias, aplicações financeiras e bens de Ibaneis Rocha e de Antonio Rueda, presidente nacional do União Brasil. A informação foi publicada nesta sexta-feira (18) pela coluna de Lauro Jardim, no jornal O Globo.</p>\n<p>A medida faz parte da investigação que apura suspeitas de fraudes financeiras, corrupção, lavagem de dinheiro e organização criminosa ligadas à negociação, que acabou frustrada, para a venda do Banco Master ao BRB, o banco público do Distrito Federal.</p>\n<p>Segundo a apuração, Ibaneis, que foi alvo de uma operação de busca e apreensão nesta semana, é suspeito de ter recebido propina paga pelo banqueiro Daniel Vorcaro, dono do Master.</p>\n<p>No caso de Rueda, a Polícia Federal aponta que ele teria atuado como intermediário para aproximar Vorcaro do então presidente do BRB, Paulo Henrique Costa, que está preso. A PF investiga pagamentos que somam R$ 15,4 milhões feitos pelo Master ao escritório de advocacia de Rueda.</p>\n<p>Rueda foi eleito deputado federal com 155 mil votos e comanda um dos maiores partidos do país, que negocia espaço no governo federal. Com a decisão, ele fica impedido de movimentar os recursos atingidos pelo bloqueio.</p>\n<p>Até a publicação desta matéria, as defesas dos investigados não haviam se manifestado sobre a decisão. O espaço segue aberto. A investigação continua sob a relatoria de Mendonça no STF.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/131800_84.jpg",
+  "credito_foto": "Foto: Cristiano Mariz/Agência O Globo",
+  "fonte": "O Globo",
+  "resumos": "",
+  "tags": [
+   "STF",
+   "André Mendonça",
+   "Ibaneis Rocha",
+   "Antonio Rueda",
+   "Banco Master",
+   "Política"
   ]
  }
 ]
