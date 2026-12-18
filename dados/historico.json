@@ -131721,5 +131721,19 @@
   "fonte": "Valor Econômico",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "23:30",
+  "id": "022625_oras",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "URGENTE",
+  "titulo": "Defesa Civil emite novo alerta e afasta chance de temporal em BH nesta madrugada de sexta",
+  "titulo_orig": "Defesa Civil emite novo alerta e afasta chance de novo temporal em BH nas próximas horas ",
+  "link": "https://www.otempo.com.br/cidades/2026/12/17/defesa-civil-emite-novo-alerta-e-afasta-chance-de-novo-temporal-em-bh-nas-proximas-horas",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-17/022625_oras.jpg",
+  "media_id": "18401699122167396"
  }
 ]
