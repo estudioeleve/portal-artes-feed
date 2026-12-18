@@ -133695,5 +133695,33 @@
   "fonte": "www.otempo.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "18:15",
+  "id": "211353_cato",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Greve: sete empresas de ônibus de BH rodam com menos de 60% das viagens; três ficam abaixo de 15%",
+  "titulo_orig": "Sete empresas de ônibus de BH operam com menos de 60% das viagens, diz sindicato",
+  "link": "https://www.otempo.com.br/cidades/2026/12/18/sete-empresas-de-onibus-de-bh-operam-com-menos-de-60-das-viagens-diz-sindicato",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-18/211353_cato.jpg",
+  "media_id": "18071426705512600"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "18:15",
+  "id": "211355_html",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "PBH chama de \"inadmissível\" falta de acordo na greve e já desconta R$ 2 milhões das empresas",
+  "titulo_orig": "PBH cobra acordo entre empresas de ônibus e motoristas: 'Inadmissível'",
+  "link": "https://www.em.com.br/gerais/2026/12/7557005-pbh-cobra-acordo-entre-empresas-de-onibus-e-motoristas-inadmissivel.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-18/211355_html.jpg",
+  "media_id": "18082324757439711"
  }
 ]
