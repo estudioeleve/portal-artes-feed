@@ -132183,5 +132183,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-18/112124_32.jpg",
   "media_id": "17972639454013899"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "08:30",
+  "id": "112919_html",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Greve de ônibus deixa trânsito lento na Pedro I, Antônio Carlos e Cristiano Machado nesta sexta",
+  "titulo_orig": "Greve de ônibus provoca lentidão no trânsito de BH nesta sexta (18/12)",
+  "link": "https://www.em.com.br/gerais/2026/12/7556542-greve-de-onibus-provoca-lentidao-no-transito-de-bh-nesta-sexta-18-12.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-18/112919_html.jpg",
+  "media_id": "18139398478679500"
  }
 ]
