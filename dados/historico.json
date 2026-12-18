@@ -132351,5 +132351,19 @@
   "fonte": "Jornal Araxá",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "10:15",
+  "id": "131357_oras",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "URGENTE",
+  "titulo": "BH fica em atenção para temporal com raios e rajadas de 50 km/h até a manhã de sábado (19)",
+  "titulo_orig": "Alerta de chuva e ventos de até 50 km/h coloca BH em atenção nas próximas horas",
+  "link": "https://www.otempo.com.br/cidades/2026/12/18/alerta-de-chuva-e-ventos-de-ate-50-km-h-coloca-bh-em-atencao-nas-proximas-horas",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-18/131357_oras.jpg",
+  "media_id": "17922554631470093"
  }
 ]
