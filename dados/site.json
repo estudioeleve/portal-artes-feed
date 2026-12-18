@@ -1,24 +1,5 @@
 [
  {
-  "id": "171405_23",
-  "data": "2026-12-16T14:16:24-03:00",
-  "titulo": "Secretário de Divinópolis, Igor Cardoso será adjunto de Desenvolvimento Econômico no governo Cleitinho",
-  "linha_fina": "Pasta estadual será comandada por Thiago Toscano, que deixou a presidência da mineradora Itaminas",
-  "categoria": "politica",
-  "texto": "<p>O secretário de Desenvolvimento Econômico e Turismo de Divinópolis, Igor Cardoso, vai deixar a prefeitura para assumir a Secretaria Adjunta de Estado de Desenvolvimento Econômico no governo de Cleitinho Azevedo, que toma posse em janeiro. A definição foi anunciada nesta terça-feira (15).</p>\n<p>A pasta estadual será comandada por Thiago Toscano, que deixou a presidência da mineradora Itaminas para integrar a nova gestão.</p>\n<p>Natural de Carmo da Mata, no Centro-Oeste de Minas, Igor tem 32 anos e é engenheiro. Ele está à frente da secretaria de Divinópolis desde fevereiro de 2025, quando foi convidado pelo então prefeito Gleidson Azevedo (Republicanos), irmão de Cleitinho e deputado federal eleito.</p>\n<p>Durante a gestão municipal, coordenou as ações que levaram Divinópolis a ser o primeiro dos 853 municípios mineiros a receber do Estado o Grau Pleno de Liberdade Econômica, certificação dada a cidades que adotam medidas de desburocratização e incentivo a investimentos e ao empreendedorismo.</p>\n<p>Antes da vida pública, Igor atuou por mais de 14 anos no setor empresarial, principalmente em educação e tecnologia, liderou a ACID Jovem e gerenciou uma rede de investidores. A nomeação reforça a presença de nomes de Divinópolis, base política da família Azevedo, na equipe do futuro governador.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/171405_23.jpg",
-  "credito_foto": "Reprodução/Redes sociais",
-  "fonte": "Portal Gerais",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "Cleitinho",
-   "Governo de Minas",
-   "Divinópolis",
-   "Política"
-  ]
- },
- {
   "id": "171411_127",
   "data": "2026-12-16T14:16:24-03:00",
   "titulo": "Vereador é acusado de dar soco no presidente da Câmara de Santa Rita do Sapucaí durante eleição da Mesa",
@@ -7452,6 +7433,25 @@
    "Palmital",
    "Terminal São Benedito",
    "Greve de Ônibus",
+   "Transporte"
+  ]
+ },
+ {
+  "id": "261218_191353_asse",
+  "data": "2026-12-18T16:14:24-03:00",
+  "titulo": "Rodoviários da Grande BH aceitam acordo, e impasse da greve fica só em BH, que decide no TRT às 17h",
+  "linha_fina": "Sete sindicatos e a Fettrominas aprovaram reajuste de 5,6% e vale-alimentação de R$ 1.100; só o sindicato de BH rejeitou a proposta.",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>A greve dos motoristas de ônibus deu um passo importante rumo ao fim na Região Metropolitana de Belo Horizonte nesta sexta-feira (18). Os sindicatos que representam os rodoviários do transporte metropolitano aprovaram a proposta de acordo apresentada pelo Tribunal Regional do Trabalho de Minas Gerais (TRT-MG). Na capital, porém, o impasse continua: o Sindicato dos Trabalhadores Rodoviários de Belo Horizonte (STTRBH) foi o único a rejeitar os termos.</p>\n<p>Segundo o Sintram, sindicato das empresas do transporte metropolitano, aprovaram a proposta as entidades de Contagem, Betim, Sete Lagoas, Itaúna, Região Metropolitana de Belo Horizonte e Brumadinho e Região, além da Federação dos Trabalhadores em Transportes Rodoviários de Minas Gerais (Fettrominas). O TRT-MG recebeu nesta sexta uma manifestação assinada por sete entidades informando que as assembleias autorizaram a assinatura do acordo.</p>\n<p>A proposta, apresentada na audiência de conciliação de quarta-feira (16), prevê reajuste salarial de 5,6% e aumento do vale-alimentação para R$ 1.100. Também foi combinada a criação de uma comissão para discutir a escala de trabalho 5x2. A incorporação do adicional de motorista-cobrador ao salário, uma das principais reivindicações, ficou sem acordo e será discutida depois.</p>\n<p>Com a recusa do sindicato da capital, o caso de BH depende agora do julgamento do dissídio coletivo pelo TRT-MG, previsto para a audiência marcada para as 17h desta sexta. A manifestação dos sindicatos metropolitanos ainda precisa ser homologada pelo tribunal para valer como acordo.</p>\n<p>A mobilização começou em 11 de dezembro, com uma paralisação sem aviso que fechou terminais e estações da Grande BH. Desde então, houve protestos na Avenida Amazonas, na Estação Pampulha e na porta da Prefeitura de Belo Horizonte, além de superlotação no metrô e trânsito pesado. Para o passageiro, a expectativa agora é saber se a decisão do TRT vai normalizar a frota na capital a partir do fim de semana.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/191353_asse.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Greve de Ônibus",
+   "Belo Horizonte",
+   "Grande BH",
+   "TRT-MG",
    "Transporte"
   ]
  }
