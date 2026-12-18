@@ -1,25 +1,5 @@
 [
  {
-  "id": "001950_159",
-  "data": "2026-12-15T21:22:29-03:00",
-  "titulo": "PM lança Operação Natalina com 45 policiais nas ruas de compras do Centro, Savassi e Barro Preto até o fim do ano",
-  "linha_fina": "Reforço vai até o fim de dezembro e tem apoio de videomonitoramento; CDL-BH diz que a medida dá tranquilidade a lojistas e clientes.",
-  "categoria": "comercio",
-  "texto": "<p>A Polícia Militar lançou nesta terça-feira (15) a Operação Natalina, que reforça o policiamento nas principais regiões de compras de Belo Horizonte até o fim de dezembro. A ação cobre o hipercentro e os bairros Barro Preto, Savassi, Lourdes e Santo Agostinho, onde o movimento de consumidores cresce com o 13º salário e as compras de fim de ano.</p><p>Serão 45 policiais militares fazendo patrulhamento a pé, com apoio de viaturas. As equipes também contam com um sistema de videomonitoramento capaz de identificar pessoas em atitude suspeita e direcionar os policiais para abordagens.</p><p>Segundo o tenente-coronel Eduardo, comandante do 1º Batalhão da PMMG, a operação se soma ao policiamento que já existe na região central, incluindo as bases de segurança comunitária. Ele lembrou que o período de férias escolares e de compras aumenta a circulação de pessoas no Centro.</p><p>O presidente da CDL-BH e do Sebrae Minas, Marcelo de Souza e Silva, acompanhou o lançamento e disse que o reforço dá mais tranquilidade para consumidores, trabalhadores do comércio e lojistas nos últimos dias antes do Natal. De acordo com ele, o policiamento extra está nas ruas desde a Black Friday.</p><p>Outros batalhões da capital também lançaram operações próprias para as áreas comerciais das suas regiões.</p><p>Para o lojista, a dica é aproveitar o período para revisar a segurança da loja: manter câmeras funcionando, evitar acumular dinheiro no caixa e combinar com os funcionários como agir em caso de furto. Em situação suspeita, o telefone da PM é o 190.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/001950_159.jpg",
-  "credito_foto": "Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "PMMG",
-   "CDL-BH",
-   "Natal",
-   "Comércio",
-   "Segurança"
-  ]
- },
- {
   "id": "002029_199",
   "data": "2026-12-15T21:22:29-03:00",
   "titulo": "Caminhão que levava obra de arte com ossos e moedas para o Inhotim perde o freio e bate em carros em Brumadinho",
@@ -7499,6 +7479,25 @@
    "Energia renovável",
    "Ministério das Comunicações",
    "Brasil"
+  ]
+ },
+ {
+  "id": "092459_e-bh",
+  "data": "2026-12-18T06:25:37-03:00",
+  "titulo": "Motoristas fecham garagens em Santa Luzia e Justinópolis e ônibus não saem nesta sexta",
+  "linha_fina": "Rodoviários impedem a saída dos coletivos na manhã desta sexta (18/12); nova reunião no TRT-MG está marcada para as 17h.",
+  "categoria": "santa-luzia",
+  "texto": "<p>Motoristas de ônibus fecharam garagens em Santa Luzia e em Justinópolis, distrito de Ribeirão das Neves, na manhã desta sexta-feira (18/12), e impediram a saída dos coletivos que atendem a Região Metropolitana de Belo Horizonte. Os rodoviários se concentraram nas portas das empresas logo no início da manhã. Por volta das 6h, passageiros também relataram que a Estação Venda Nova, em BH, estava fechada.</p>\n<p>A nova paralisação acontece um dia depois de os rodoviários rejeitarem a proposta de reajuste apresentada pelas empresas de transporte coletivo, na tarde de quinta-feira (17/12). Embora o Sindicato dos Trabalhadores em Transportes Rodoviários de Belo Horizonte e Região (STTRBH) não tenha votado oficialmente pela continuidade do movimento, grupos independentes de motoristas já articulavam a parada para esta sexta.</p>\n<p>A proposta das empresas previa reajuste de 5,6%, o que levaria o salário dos motoristas de R$ 3.184 para R$ 3.362,30, e aumento de 22,22% no vale-alimentação, que passaria de R$ 900 para R$ 1.100. A categoria, porém, mantém o pedido de 10% de reajuste salarial e vale-alimentação de R$ 1.300.</p>\n<p>Outro ponto de conflito é a incorporação do adicional de 20%, conhecido como Mocob, pago pelo acúmulo das funções de dirigir e cobrar passagens. Os motoristas apontam sobrecarga de trabalho, enquanto o presidente do Sindicato das Empresas de Transporte de Passageiros Metropolitano (Sintram), Rubens Lessa, afirmou na quarta-feira (16/12) que não há mais cobrança em dinheiro nos ônibus da capital.</p>\n<p>Entre os trabalhadores, o clima é de insatisfação com o próprio sindicato, que representa a categoria nas rodadas de negociação que resultaram na proposta atual.</p>\n<p>Uma nova reunião entre representantes dos trabalhadores e das empresas está marcada para as 17h desta sexta-feira, no Tribunal Regional do Trabalho de Minas Gerais (TRT-MG), para tentar destravar os pontos que ainda impedem um acordo. Enquanto isso, a orientação para quem depende do transporte coletivo em Santa Luzia e na região é buscar alternativas e acompanhar as atualizações.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/092459_e-bh.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Ribeirão das Neves",
+   "Greve de Ônibus",
+   "Transporte",
+   "STTRBH"
   ]
  }
 ]
