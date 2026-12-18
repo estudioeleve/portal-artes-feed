@@ -692,12 +692,15 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 - Nesses posts, a cutucada nunca aparece: título com cara de notícia normal, sem pergunta à população, que faça o leitor tirar a conclusão sozinho nos comentários (ex.: "Ilacir Bicalho faz balanço das atuações da Prefeitura de Santa Luzia em 2026. Veja abaixo" — o povo comenta "mas ele é vice?").
 - (Israel, 17/12/2026 15h13) Assunto de Santa Luzia vai SEMPRE na moldura do Portal Luziense (collab @portaluziense), mesmo sendo política da cidade. Portal Política é para política fora de Santa Luzia (estado, país).
 
+## 📬 E-MAIL DA REDAÇÃO: OLHAR SEMPRE TODOS (Israel, 18/12/2026)
+- Em toda rodada, abrir a caixa inteira (não só os não lidos): respostas da Prefeitura viram direito de resposta, acusos são só registrados, releases do Grupo Balo/Heberton viram matéria (menos publicidade pura, ex.: guia de cervejas Proibida 18/12 — não feito). Conferir no Instagram/histórico o que já saiu antes de postar.
+
 ## 🎉 PAUTAS DO GRUPO BALO (Heberton Lopes) NO E-MAIL DA REDAÇÃO (Israel, 17/12/2026)
 - Os releases do Grupo Balo (shows, corridas, blocos, festivais) viram matéria no padrão do Portal (ed EVENTOS ou ENTRETENIMENTO, moldura ONE News; Santa Luzia = Luziense). Só não fazer o que for publicidade pura.
 - As fotos em alta estão no próprio e-mail: liberar as imagens ("Permitir") e trocar o final "_medium.jpg"/"_small.jpg" do endereço files.pressmanager.net/... por ".jpg" — esse é o arquivo original em alta.
 
 ## 🖤 TRANSPARÊNCIA NOS CARROSSÉIS DE FOTOS (Israel, 18/12/2026 — "volta e meia começa a dar uma transparência muito preta até o meio")
-- Capa (1ª imagem): moldura padrão de sempre (robo/modelo/moldura.html, degradê sem mudança).
+- Capa (1ª imagem): moldura padrão (robo/modelo/moldura.html) — com a transparência SÓ embaixo, atrás do texto (ajuste de 18/12, 11h29).
 - Da 2ª imagem em diante, em carrossel de fotos (exclusivas ou mandadas por ele): **só a aba/logo do portal, SEM degradê e SEM texto** — `soaba: true` no lote.json (parâmetro `soaba=1` na moldura). Foi o padrão do carrossel de Natal de 05/12 (195700_israel). Não usar mais `semtitulo=1` com degradê nessas fotos.
 - 18/12 ~08h50: greve de ônibus, garagem do bairro Nossa Senhora das Graças (Santa Luzia), 5 fotos exclusivas de Gustavo Maciel | @gsm.clicks; id `084500_israel`; carrossel Luziense, collab @gsm.clicks + @portaluziense, marcado em todas as fotos. **Não repetir.**
 - 18/12/2026 ~11h35: relato recebido pelo WhatsApp do Portal ONE News — paciente em estado terminal em Santa Luzia há ~2 semanas sem visita do SAD (semana passada "carro quebrado", esta semana "sem gasolina"); vídeo já editado por Israel (imagem embaçada + onda de áudio); Reels com moldura de denúncia Luziense, selo "Recebido pelo WhatsApp do Portal ONE News", collab @portaluziense, via API da Meta; e-mail à Prefeitura (imprensa@ + elciothenorio@santaluzia.mg.gov.br) pedindo posicionamento. **Não repetir** (só fato novo: resposta da Prefeitura → direito de resposta).
