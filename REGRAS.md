@@ -5,6 +5,7 @@
   - Vídeo/Reels de notícia, de relato recebido, de vídeo da Prefeitura etc.: `robo/modelo/reels.html` (moldura de Reels do Portal). O crédito/origem vai **na editoria, lá em cima do título** (ex.: domingo: "VÍDEO: PREFEITURA MUNICIPAL DE SANTA LUZIA"; relato do WhatsApp: "RECEBIDO PELO WHATSAPP DO PORTAL ONE NEWS").
   - Moldura de denúncia (`robo/denuncia_arte/gerar.php`): **só para denúncia do sistema do site** (protocolo OC-...). Relato que chega pelo WhatsApp NÃO é denúncia do site → moldura de Reels.
 - Erro de 18/12: relato do SAD (paciente terminal) saiu na moldura de denúncia, com letra menor e selo "Recebido pelo WhatsApp..." — ERRADO. Ele deixou passar só desta vez.
+- **Transparência preta (18/12/2026, 11h29):** em TODAS as molduras (feed de notícia, denúncia feed, Reels) o degradê preto fica SÓ embaixo, atrás do texto — começa no meio da arte (50% no feed, 44% na denúncia, 58% no Reels) e nunca sobe tampando a foto. Já está gravado em moldura.html e denuncia-arte.php; não mexer.
 - Moldura nova só quando o Israel criar junto; aí ela vira padrão e entra aqui.
 
 # Robô de notícias do Portal ONE News: regras de cada rodada

@@ -142,7 +142,7 @@ function po_arte_denuncia( $d, $saida ) {
 
 	// escuro da moldura
 	if ( 'reels' === $f ) po_arte_degrade_v( $im, $W, $H, array( 0, 0, 0 ), array( array( 0, 0 ), array( 0.40, 0 ), array( 0.55, 0.35 ), array( 0.72, 0.75 ), array( 1, 0.92 ) ) );
-	elseif ( 'feed' === $f ) po_arte_degrade_v( $im, $W, $H, array( 0, 0, 0 ), array( array( 0, 0 ), array( 0.263, 0 ), array( 0.374, 0.04 ), array( 0.463, 0.15 ), array( 0.537, 0.32 ), array( 0.597, 0.5 ), array( 0.656, 0.68 ), array( 0.723, 0.86 ), array( 0.789, 0.95 ), array( 0.856, 0.99 ), array( 1, 1 ) ) ); /* mesma curva da moldura do robô, alinhada ao texto da denúncia, que começa ~95 px mais alto (padrão do feed, Israel 01/12) */
+	elseif ( 'feed' === $f ) po_arte_degrade_v( $im, $W, $H, array( 0, 0, 0 ), array( array( 0, 0 ), array( 0.44, 0 ), array( 0.50, 0.10 ), array( 0.56, 0.35 ), array( 0.62, 0.6 ), array( 0.70, 0.8 ), array( 0.80, 0.92 ), array( 1, 1 ) ) ); /* mesma curva da moldura do robô, alinhada ao texto da denúncia, que começa ~95 px mais alto (padrão do feed, Israel 01/12) */
 	else { po_arte_degrade_h( $im, $W, $H, array( 0, 0, 0 ), array( array( 0, 0.95 ), array( 0.40, 0.85 ), array( 0.75, 0.25 ), array( 1, 0 ) ) ); po_arte_degrade_v( $im, $W, $H, array( 0, 0, 0 ), array( array( 0, 0 ), array( 0.5, 0 ), array( 1, 0.6 ) ) ); }
 
 	// aba do portal
