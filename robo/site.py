@@ -17,7 +17,9 @@ for i in sys.argv[1:]:
   falta=[k for k in ('titulo','linha_fina','categoria','texto_site') if not o.get(k)]
   if falta: print(i,'FALTA',falta);continue
   if o['categoria'] not in CATS: print(i,'categoria inválida:',o['categoria'],'| use uma de',sorted(CATS));continue
-  if i in ja: print(i,'já está no site.json');continue
+  # 18/12/2026: ids tipo 113500_israel se repetem em outros dias e o site ignorava a matéria nova -> id do site leva a data
+  sid=i if i[:6].isdigit() and i[6:7]=='_' and len(i)>13 and i[7:13].isdigit() else dia.replace('-','')[2:]+'_'+i
+  if sid in ja or i in ja and any(x['id']==i and x['data'][:10]==dia for x in S): print(i,'já está no site.json');continue
   sys.path.insert(0,B);from repetido import achar
   h=achar(o)
   if h: print(i,'REPETIDO: já saiu em',h['data'],h.get('hora',''),'-',h.get('titulo','')[:80],'-> não vai para o site');continue
@@ -33,7 +35,7 @@ for i in sys.argv[1:]:
     im=cortar(Image.open(f"{R}/{o['foto']}"),fx,fy)
     fn=f'site/{dia}/{i}.jpg';im.save(f'{R}/{fn}',quality=84);foto='https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/'+fn
   cred=o.get('credito_site') or ''
-  S.append(dict(id=i,data=time.strftime('%Y-%m-%dT%H:%M:%S-03:00',time.gmtime(time.time()-3*3600)),titulo=o['titulo'],linha_fina=o['linha_fina'],
+  S.append(dict(id=sid,data=time.strftime('%Y-%m-%dT%H:%M:%S-03:00',time.gmtime(time.time()-3*3600)),titulo=o['titulo'],linha_fina=o['linha_fina'],
     categoria=o['categoria'],texto=o['texto_site'],foto=foto,credito_foto=cred,fonte=o.get('fonte_site',''),resumos=o.get('resumos',''),tags=[t.strip() for t in (o.get('tags') or []) if str(t).strip()][:8]))
   if not o.get('tags'): print(i,'AVISO: sem "tags" (palavras-chave). Ponha 3 a 6 no item (ver REGRAS: PALAVRAS-CHAVE)')
   print(i,'ok | foto' if foto else 'ok | SEM FOTO (o site usa só o texto)')
