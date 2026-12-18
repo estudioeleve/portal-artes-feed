@@ -1,25 +1,5 @@
 [
  {
-  "id": "021739_149",
-  "data": "2026-12-15T23:21:28-03:00",
-  "titulo": "Rodrigo Tavares defende usar dinheiro da venda da Copasa para recuperar estradas de Minas",
-  "linha_fina": "Deputado federal eleito e ex-diretor do DER-MG diz que o Estado tem 5 mil km de rodovias sem asfalto e cerca de 3 mil km em condições precárias.",
-  "categoria": "minas-gerais",
-  "texto": "<p>O deputado federal eleito Rodrigo Tavares (PL-MG) defende que parte do dinheiro da privatização da Copasa seja usada para investir nas rodovias estaduais de Minas Gerais. A declaração foi dada em entrevista à Itatiaia.</p>\n<p>Ex-diretor-geral do Departamento de Estradas de Rodagem de Minas Gerais (DER-MG), Tavares afirmou que o Estado vive uma situação fiscal difícil e terá pouco espaço para novas concessões, já que boa parte das rodovias com maior fluxo de veículos já foi repassada à iniciativa privada. \"A gente tem uma janela de oportunidade grande agora, que é o recurso da Copasa\", disse.</p>\n<p>Segundo ele, a malha rodoviária estadual tem 26 mil quilômetros. Desses, 5 mil ainda não têm asfalto e outros cerca de 3 mil estão em condições precárias. Para o deputado eleito, receitas extras, como a da venda da companhia de saneamento, são necessárias para garantir mais investimento no próximo ciclo.</p>\n<p>Tavares diz que pretende priorizar no mandato os vales do Jequitinhonha e do Mucuri e o Norte de Minas, regiões que, segundo ele, sofrem com a desigualdade na infraestrutura. Ele citou como exemplo os cerca de 100 quilômetros entre Pedra Azul e Almenara, cuja pavimentação é esperada há mais de 40 anos.</p>\n<p>Natural de Teófilo Otoni, advogado e ex-presidente da Invest Minas, Rodrigo Tavares assume em fevereiro de 2027 o primeiro mandato na Câmara dos Deputados.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-15/021739_149.jpg",
-  "credito_foto": "Luiz Santana/ALMG",
-  "fonte": "Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "Copasa",
-   "Rodrigo Tavares",
-   "DER-MG",
-   "Rodovias",
-   "Política"
-  ]
- },
- {
   "id": "021741_202",
   "data": "2026-12-15T23:21:28-03:00",
   "titulo": "Estudo do Insper aponta que favelas do Rio empobreceram no auge das UPPs",
@@ -7502,6 +7482,25 @@
    "Sine",
    "Emprego",
    "Vagas"
+  ]
+ },
+ {
+  "id": "111536_uzia",
+  "data": "2026-12-18T08:16:13-03:00",
+  "titulo": "Greve deixa Estação São Benedito lotada em Santa Luzia, sem nenhum ônibus desde as 4h30",
+  "linha_fina": "Passageiros não conseguem chegar ao trabalho nesta sexta (18/12); nova audiência no TRT-MG está marcada para as 17h.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A paralisação dos motoristas de ônibus deixou passageiros sem transporte em Santa Luzia, na Região Metropolitana de Belo Horizonte, na manhã desta sexta-feira (18/12). A Estação São Benedito, um dos principais pontos de ligação entre a cidade e a capital, ficou lotada ainda no fim da madrugada, segundo imagens enviadas por passageiros ao jornal O Tempo.</p>\n<p>De acordo com os relatos, nenhum coletivo circulava na região desde as 4h30. Muitos trabalhadores ficaram parados na entrada do terminal, ao telefone, tentando avisar a empresa do atraso ou procurando outra forma de chegar a Belo Horizonte, como carro por aplicativo ou carona.</p>\n<p>A falta de ônibus é reflexo do bloqueio feito pelos próprios rodoviários na porta das garagens, que impediram a saída dos veículos logo cedo. A mesma situação foi registrada em Justinópolis, distrito de Ribeirão das Neves, e os efeitos chegaram à Estação Venda Nova, em BH, onde passageiros também se aglomeraram.</p>\n<p>O movimento acontece um dia depois de os motoristas rejeitarem, por unanimidade, a proposta de reajuste de 5,6% apresentada pelas empresas de transporte. A categoria cobra reposição salarial maior e melhores condições de trabalho, e o impasse se arrasta há semanas.</p>\n<p>Uma nova audiência de conciliação entre rodoviários e empresas está marcada para as 17h desta sexta-feira, no Tribunal Regional do Trabalho de Minas Gerais (TRT-MG). Até a publicação desta matéria, não havia previsão de normalização do transporte em Santa Luzia.</p>\n<p>A orientação para quem depende do transporte coletivo é buscar alternativas, avisar o empregador sobre a dificuldade e acompanhar as atualizações sobre a greve ao longo do dia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/111536_uzia.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "São Benedito",
+   "Greve de Ônibus",
+   "Transporte",
+   "TRT-MG"
   ]
  }
 ]
