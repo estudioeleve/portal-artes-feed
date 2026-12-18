@@ -132197,5 +132197,33 @@
   "fonte": "www.em.com.br",
   "arte": "artes/2026-12-18/112919_html.jpg",
   "media_id": "18139398478679500"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "08:40",
+  "id": "112128_107",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Atlético lamenta morte de Murilo Pantolpho, que tocou na Charanga do Galo desde a fundação",
+  "titulo_orig": "'Obrigado por tanto': Atlético lamenta morte de integrante da Charanga do Galo",
+  "link": "https://noataque.com.br/noticia/2026/12/18/obrigado-por-tanto-atletico-lamenta-morte-de-integrante-da-charanga-do-galo/",
+  "fonte": "No Ataque",
+  "arte": "artes/2026-12-18/112128_107.jpg",
+  "media_id": "18104277188217794"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "08:40",
+  "id": "112134_92",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Papai Noel vai mergulhar entre os peixes do Aquário do Zoológico de BH neste domingo (20)",
+  "titulo_orig": "Papai Noel vai mergulhar entre os peixes do Aquário do Zoológico de BH neste domingo",
+  "link": "https://pordentrodetudo.com.br/papai-noel-vai-mergulhar-entre-os-peixes-do-aquario-do-zoologico-de-bh-neste-domingo/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-12-18/112134_92.jpg",
+  "media_id": "SITE"
  }
 ]
