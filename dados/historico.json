@@ -133191,5 +133191,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "14:20",
+  "id": "171615_3",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Sem ônibus na greve, empresas pagam aplicativo e fretado para funcionários chegarem ao trabalho",
+  "titulo_orig": "Sem ônibus, empresas pagam aplicativos e organizam transporte para funcionários na Grande BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/18/sem-onibus-empresas-pagam-aplicativos-e-organizam-transporte-para-funcionarios-na-grande-bh",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-18/171615_3.jpg",
+  "media_id": "18159122509537230"
  }
 ]
