@@ -133023,5 +133023,47 @@
   "fonte": "Mega Cidade",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "13:21",
+  "id": "162059_24",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "ENTRETENIMENTO",
+  "titulo": "Rodox faz penúltimo show da turnê de retorno em BH nesta sexta e promete disco de inéditas em 2027",
+  "titulo_orig": "Rodox volta a BH e planeja primeiro disco de inéditas em mais de 20 anos",
+  "link": "https://www.otempo.com.br/entretenimento/2026/12/18/rodox-volta-a-bh-e-anuncia-planos-de-gravar-primeiro-disco-de-ineditas-em-mais-de-20-anos",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "13:21",
+  "id": "162105_117",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH vai ganhar mais um andar na unidade de acolhimento a migrantes e faz encontro nesta sexta no Centro",
+  "titulo_orig": "BH amplia acolhimento a migrantes e promove encontro nesta sexta-feira (18) para celebrar o Dia Internacional do Migrante",
+  "link": "https://prefeitura.pbh.gov.br/noticias/bh-amplia-acolhimento-migrantes-e-promove-encontro-nesta-sexta-feira-18-para-celebrar-o",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "13:21",
+  "id": "162110_156",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Terminais metropolitanos voltam a operar com oferta reduzida; só a Estação Morro Alto, em Vespasiano, funciona normal",
+  "titulo_orig": "Greve de ônibus na Grande BH: terminais metropolitanos voltam a operar, mas com ofertas reduzidas | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/greve-de-onibus-na-grande-bh-terminais-metropolitanos-voltam-a-operar-mas-com-ofertas-reduzidas/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
