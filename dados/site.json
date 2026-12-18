@@ -1,24 +1,5 @@
 [
  {
-  "id": "101506_33",
-  "data": "2026-12-16T07:17:11-03:00",
-  "titulo": "STF valida Lei da Dosimetria, mas impõe limites à redução de penas de líderes da trama golpista",
-  "linha_fina": "Oito dos dez ministros seguiram o relator Alexandre de Moraes; lei não pode funcionar como anistia, e revisão das penas será analisada caso a caso.",
-  "categoria": "politica",
-  "texto": "<p>O Supremo Tribunal Federal (STF) decidiu, por maioria, que a Lei da Dosimetria é constitucional, mas estabeleceu limites para a redução das penas do ex-presidente Jair Bolsonaro (PL) e de outros líderes condenados pela trama golpista. Prevaleceu o entendimento do relator, ministro Alexandre de Moraes, de que a lei não pode ser usada como uma anistia a crimes contra o Estado Democrático de Direito.</p>\n<p>Dos dez ministros que votaram, oito acompanharam a conclusão do relator. Edson Fachin e Luiz Fux apresentaram divergências parciais, em direções opostas: Fachin defendeu restringir ainda mais os benefícios, enquanto Fux propôs ampliar o alcance da lei.</p>\n<p>Pela decisão, continua possível somar as penas dos crimes de golpe de Estado e de abolição violenta do Estado Democrático de Direito quando eles forem praticados por ações independentes. Também ficam mantidas as restrições previstas na própria lei: a redução de um terço a dois terços da pena para crimes cometidos em contexto de multidão não vale para líderes e financiadores dos atos.</p>\n<p>Isso não impede, porém, que Bolsonaro e outros integrantes do chamado núcleo central sejam beneficiados por outros pontos da legislação. A eventual revisão das penas dependerá da análise individual de cada condenação.</p>\n<p>Entre os votos, Dias Toffoli, Gilmar Mendes e Cristiano Zanin acompanharam o relator. Nunes Marques também votou pela validade da lei e rejeitou os questionamentos sobre a forma como ela tramitou no Congresso Nacional.</p>\n<p>A partir de agora, os pedidos de revisão das penas dos condenados pelos atos golpistas devem ser analisados com base nos critérios fixados pelo Supremo. As defesas poderão apresentar recursos sobre cada caso.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/101506_33.jpg",
-  "credito_foto": "Reprodução/ICL Notícias",
-  "fonte": "ICL Notícias",
-  "resumos": "",
-  "tags": [
-   "STF",
-   "Lei da Dosimetria",
-   "Alexandre de Moraes",
-   "Jair Bolsonaro",
-   "Política"
-  ]
- },
- {
   "id": "101538_25",
   "data": "2026-12-16T07:17:11-03:00",
   "titulo": "Governo leiloa por R$ 1 ferrovia de 733 km entre Minas e Rio após estudo apontar prejuízo",
@@ -7508,6 +7489,24 @@
    "PMMG",
    "Furto de Cobre",
    "Segurança"
+  ]
+ },
+ {
+  "id": "131357_oras",
+  "data": "2026-12-18T10:14:46-03:00",
+  "titulo": "BH fica em atenção para temporal com raios e rajadas de 50 km/h até a manhã de sábado (19)",
+  "linha_fina": "Alerta vale até as 8h de sábado (19); rajadas podem derrubar galhos e cortar a energia. Veja como se proteger.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A Defesa Civil de Belo Horizonte emitiu nesta sexta-feira (18) um alerta de chuva para a capital. O aviso vale até as 8h deste sábado (19) e coloca a cidade em atenção nas próximas horas, em meio a uma semana marcada por temporais e pela greve dos motoristas de ônibus.</p>\n<p>De acordo com o comunicado, a chuva pode vir acompanhada de raios e de rajadas de vento em torno de 50 km/h. Segundo a Defesa Civil, ventos nessa intensidade já são capazes de derrubar galhos de árvores e de provocar cortes no fornecimento de energia elétrica em alguns pontos da cidade.</p>\n<p>O órgão pede que os moradores redobrem a atenção. Nos momentos de chuva forte, a orientação é evitar áreas de inundação e não circular por ruas que costumam alagar ou que ficam perto de córregos e ribeirões. Também não se deve atravessar ruas alagadas nem deixar crianças brincando em enxurradas ou perto de córregos.</p>\n<p>Outra recomendação é não se abrigar nem estacionar veículos debaixo de árvores, justamente por causa do risco de queda de galhos com o vento. Durante as descargas elétricas, o ideal é não ficar em áreas abertas e evitar o uso de aparelhos ligados à tomada.</p>\n<p>Quem mora em encostas e morros deve ficar atento a sinais de risco. Rachaduras nas paredes, fendas ou depressões no terreno e o surgimento de minas d'água devem ser comunicados imediatamente à Defesa Civil.</p>\n<p>Em caso de fios elétricos rompidos, a orientação é nunca se aproximar e ligar na hora para a Cemig, no telefone 116, ou para a Defesa Civil, no 199. O Portal ONE News segue acompanhando a situação do tempo em BH e na Grande BH.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/131357_oras.jpg",
+  "credito_foto": "Foto: Alex de Jesus/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Defesa Civil",
+   "Chuva",
+   "Cemig"
   ]
  }
 ]
