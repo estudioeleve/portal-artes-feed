@@ -1,24 +1,5 @@
 [
  {
-  "id": "191748_4",
-  "data": "2026-12-16T16:19:53-03:00",
-  "titulo": "BR-381 volta a ter pista duplicada em Antônio Dias, no Vale do Aço, depois de obras de contenção de encostas",
-  "linha_fina": "ANTT liberou 1 km no km 290, entre Antônio Dias e Jaguaraçu; trecho estava bloqueado por deslizamentos de terra.",
-  "categoria": "minas-gerais",
-  "texto": "<p>A Agência Nacional de Transportes Terrestres (ANTT) liberou nesta quarta-feira (16) um quilômetro de pista duplicada da BR-381 em Antônio Dias, no Colar Metropolitano do Vale do Aço. O trecho fica no km 290, na altura do Posto Veraneio, e liga Antônio Dias a Jaguaraçu.</p>\n<p>A segunda pista estava bloqueada por deslizamentos de terra e só pôde ser reaberta depois de obras de contenção nas encostas, feitas pela concessionária Nova 381. A liberação aconteceu durante uma vistoria da ANTT, comandada pelo diretor Guilherme Theo Sampaio, que avaliou o pavimento, a sinalização e o atendimento aos motoristas. A concessionária afirma que os investimentos na área vistoriada passam de R$ 1 bilhão.</p>\n<p>Com o novo trecho, a rodovia passa a ter mais de 8 quilômetros de segunda pista de volta ao uso, que antes estavam interditados por quedas de taludes. Desde o início dos trabalhos, em 2025, mais de 1,8 mil placas de concreto passaram por manutenção, em trechos de Antônio Dias, Caeté, Nova União, Bom Jesus do Amparo e São Gonçalo do Rio Abaixo.</p>\n<p>Segundo a concessionária, entre agosto e novembro de 2026 houve redução de 13% nas mortes e de 11% nos feridos em acidentes, em comparação com o mesmo período de 2025. Os atendimentos aos usuários cresceram 20%. A vistoria também aprovou a sinalização de solo e as placas, com mais de 270 km de tachas refletivas instaladas.</p>\n<p>A Nova 381 administra 303,4 km da rodovia, em 21 municípios, do entroncamento com a BR-262, em Belo Horizonte, até Governador Valadares. O trecho é um dos mais usados por quem sai da capital e do Vetor Norte em direção ao Vale do Aço.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/191748_4.jpg",
-  "credito_foto": "Foto: Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "BR-381",
-   "Antônio Dias",
-   "ANTT",
-   "Nova 381",
-   "Rodovias"
-  ]
- },
- {
   "id": "191752_50",
   "data": "2026-12-16T16:19:53-03:00",
   "titulo": "Em fim de mandato na ALMG, Tadeu Leite comemora acordo da dívida de Minas e se despede rumo ao TCE",
@@ -7455,6 +7436,25 @@
    "TRT-MG",
    "Sintram",
    "Transporte"
+  ]
+ },
+ {
+  "id": "261218_203330_ncas",
+  "data": "2026-12-18T17:33:44-03:00",
+  "titulo": "Ônibus de Contagem passam a rodar com horário de férias a partir de segunda (21); veja Natal e Ano Novo",
+  "linha_fina": "Quadro \"Dia Útil Férias\" vale até 29 de janeiro; em 24 e 31/12 linhas seguem horário de sábado e em 25/12 e 1º/1, de domingo.",
+  "categoria": "contagem",
+  "texto": "<p>As linhas municipais de ônibus de Contagem, na Grande BH, vão operar com o quadro de horários \"Dia Útil Férias\" a partir da próxima segunda-feira (21). A mudança vale até 29 de janeiro de 2027 e acompanha o período de férias escolares, quando o número de passageiros costuma cair.</p>\n<p>Na prática, durante esse período os ônibus circulam com uma programação diferente da usada nos dias úteis comuns, o que pode significar intervalos maiores entre as viagens em algumas linhas.</p>\n<p>Nos feriados de fim de ano, o transporte coletivo da cidade terá uma programação própria, seguindo as tabelas de fim de semana:</p>\n<p>Quinta-feira, 24 de dezembro: horários de sábado. Sexta-feira, 25 de dezembro (Natal): horários de domingo. Quinta-feira, 31 de dezembro: horários de sábado. Sexta-feira, 1º de janeiro (Ano Novo): horários de domingo.</p>\n<p>A Autarquia Municipal de Trânsito e Transportes de Contagem (TransCon) orienta os passageiros a consultar com antecedência os horários e itinerários das linhas que costumam usar, para evitar longas esperas nos pontos e imprevistos nos deslocamentos de fim de ano.</p>\n<p>A mudança vale para as linhas municipais de Contagem. As linhas metropolitanas, que ligam a cidade a Belo Horizonte e a outros municípios, seguem as regras do sistema metropolitano, que também costuma adotar quadro de férias nesta época. Quem depende do ônibus para trabalhar durante as festas deve se planejar e conferir os horários antes de sair de casa.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/203330_ncas.jpg",
+  "credito_foto": "Arquivo/TransCon",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Contagem",
+   "TransCon",
+   "Ônibus",
+   "Transporte",
+   "Férias"
   ]
  }
 ]
