@@ -1,24 +1,5 @@
 [
  {
-  "id": "191711_77",
-  "data": "2026-12-16T16:19:52-03:00",
-  "titulo": "Estatuto do Aprendiz é aprovado e vai à sanção: veja o que muda para lojistas e pequenas empresas",
-  "linha_fina": "Texto mantém cota de 5% a 15%, torna a contratação facultativa para empresas do Simples e cria exceções para agro, transporte e segurança.",
-  "categoria": "comercio",
-  "texto": "<p>A Câmara dos Deputados aprovou nesta quarta-feira (16) o Estatuto do Aprendiz, que reúne em uma única lei as regras para a contratação de adolescentes e jovens em cursos técnicos e profissionalizantes. Os deputados mantiveram as mudanças feitas pelo Senado, e o texto segue agora para a sanção presidencial.</p>\n<p>As cotas continuam as mesmas: as empresas devem ter de 5% a 15% de aprendizes entre os funcionários cujas funções exigem formação profissional. A novidade é que setores como transporte, segurança, asseio e conservação e agronegócio poderão tirar algumas funções da base de cálculo, por emenda da senadora Tereza Cristina (PP-MS). A mudança foi aprovada com 243 votos.</p>\n<p>Para o pequeno negócio, um ponto importante: a contratação de aprendizes passa a ser facultativa para microempresas e empresas de pequeno porte do Simples Nacional, empresas com menos de sete empregados, empregadores rurais pessoa física e empresas de telemarketing que tenham ao menos 40% de funcionários com até 24 anos.</p>\n<p>O estatuto também cria uma multa para quem não cumprir a cota, que ficou em R$ 1.500, metade do valor aprovado inicialmente pela Câmara. Empresas que comprovarem dificuldade para preencher as vagas poderão depositar metade da multa no Fundo de Amparo ao Trabalhador (FAT) por até 12 meses.</p>\n<p>O aprendiz tem carteira assinada, salário com base no mínimo nacional (R$ 1.621 em 2026; R$ 1.105,50 na jornada de seis horas), férias, 13º e FGTS de 2%. Auditores fiscais do trabalho estimam que as exceções podem cortar até 728 mil vagas. O lojista que já tem aprendizes deve acompanhar a sanção e conferir com o contador como ficam as regras na empresa.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/191711_77.jpg",
-  "credito_foto": "Foto: Thiago Cristino/Câmara dos Deputados",
-  "fonte": "Folha de S.Paulo",
-  "resumos": "",
-  "tags": [
-   "Estatuto do Aprendiz",
-   "Jovem Aprendiz",
-   "Câmara dos Deputados",
-   "Simples Nacional",
-   "Comércio"
-  ]
- },
- {
   "id": "191748_4",
   "data": "2026-12-16T16:19:53-03:00",
   "titulo": "BR-381 volta a ter pista duplicada em Antônio Dias, no Vale do Aço, depois de obras de contenção de encostas",
@@ -7455,6 +7436,25 @@
    "Cleitinho",
    "ALMG",
    "Política"
+  ]
+ },
+ {
+  "id": "261218_203229_juiz",
+  "data": "2026-12-18T17:32:59-03:00",
+  "titulo": "Greve: chefe das empresas de ônibus falta à audiência no TRT e irrita desembargador",
+  "linha_fina": "Rubens Lessa, do Sintram e da Fetram, mandou só advogados; desembargador José Marlon de Freitas disse que falas dele atrapalharam o acordo.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>O presidente do Sindicato das Empresas de Transporte de Passageiros Metropolitano (Sintram) e da Federação das Empresas de Transporte de Passageiros de Minas Gerais (Fetram), Rubens Lessa Carvalho, não compareceu à audiência de conciliação sobre a greve dos motoristas de ônibus realizada nesta sexta-feira (18) no Tribunal Regional do Trabalho de Minas Gerais (TRT-MG). As empresas foram representadas apenas por advogados.</p>\n<p>A ausência foi cobrada pelo desembargador José Marlon de Freitas, primeiro vice-presidente do tribunal, que conduz a mediação. \"A audiência é para todos comparecerem. O que justifica a ausência? Parece que é ele que fala, decide. E não está presente?\", questionou.</p>\n<p>O magistrado também classificou como \"infelizes\" declarações feitas por Lessa depois da audiência anterior e afirmou que elas prejudicaram o andamento da negociação. Segundo ele, o encontro de quarta-feira (16) tinha indicado um possível bom encaminhamento entre as partes, mas o cenário mudou.</p>\n<p>Na quarta, o presidente do Sintram questionou a reivindicação dos motoristas de incorporar ao salário o adicional de 20% conhecido como Mocob, pago pelo acúmulo das funções de dirigir e cobrar passagens. Ele argumentou que a maioria dos passageiros já não paga em dinheiro. A fala provocou reação da categoria: os motoristas dizem que continuam recebendo dinheiro, controlando embarque e desembarque e ajudando passageiros.</p>\n<p>A incorporação do Mocob é um dos principais pontos de divergência. Os rodoviários também pedem reajuste de 10%, vale-alimentação de R$ 1.300 e escala 5x2, com cinco dias de trabalho e dois de folga. Na quinta-feira (17), a categoria rejeitou por unanimidade a proposta das empresas, de 5,6% de reajuste e vale-alimentação de R$ 1.100.</p>\n<p>A greve começou em 11 de dezembro e afeta o transporte coletivo de Belo Horizonte. Na Região Metropolitana, os rodoviários já aceitaram um acordo, e o impasse se concentra na capital.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/203229_juiz.jpg",
+  "credito_foto": "Reprodução/TRT-MG",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Greve de Ônibus",
+   "TRT-MG",
+   "Sintram",
+   "Transporte"
   ]
  }
 ]
