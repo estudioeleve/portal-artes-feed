@@ -242,5 +242,23 @@
   "data_email": "2026-12-17",
   "tipo": "pergunta_respondida",
   "media_id": ""
+ },
+ {
+  "protocolo": "OC-2026-18665",
+  "data_email": "2026-12-17 resp. Meio Ambiente",
+  "tipo": "direito_de_resposta",
+  "media_id": "18029837327927872"
+ },
+ {
+  "protocolo": "OC-2026-18429",
+  "data_email": "2026-12-16 13:59",
+  "tipo": "direito_de_resposta",
+  "media_id": "17911988460671751"
+ },
+ {
+  "protocolo": "SAD-18/12",
+  "data_email": "2026-12-18 11:22",
+  "tipo": "acuse",
+  "media_id": ""
  }
 ]

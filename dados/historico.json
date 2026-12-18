@@ -132659,5 +132659,61 @@
   "fonte": "SBT News",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "11:40",
+  "id": "261218_resposta_18665",
+  "bloco": "resposta",
+  "portal": "luziense",
+  "ed": "Direito de resposta · Santa Luzia",
+  "titulo": "Prefeitura diz que já cortou e podou árvores na Rua Apodi e vai avaliar a do número 278",
+  "titulo_orig": "Prefeitura diz que já cortou e podou árvores na Rua Apodi e vai avaliar a do número 278",
+  "link": "",
+  "fonte": "Prefeitura de Santa Luzia",
+  "arte": "artes/respostas/2026-12-18/a18665.jpg",
+  "media_id": "18029837327927872"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "11:40",
+  "id": "261218_resposta_18429",
+  "bloco": "resposta",
+  "portal": "luziense",
+  "ed": "Direito de resposta · Santa Luzia",
+  "titulo": "Prefeitura diz que coleta de lixo segue normal e que atrasos são pontuais em dezembro",
+  "titulo_orig": "Prefeitura diz que coleta de lixo segue normal e que atrasos são pontuais em dezembro",
+  "link": "",
+  "fonte": "Prefeitura de Santa Luzia",
+  "arte": "artes/respostas/2026-12-18/a18429.jpg",
+  "media_id": "17911988460671751"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "11:27",
+  "id": "261218_den_19394",
+  "bloco": "denuncia",
+  "portal": "luziense",
+  "ed": "DENÚNCIA · SANTA LUZIA",
+  "titulo": "Funcionários da Prosperar, que presta serviço à Prefeitura, denunciam atraso na 2ª parcela do 13º",
+  "titulo_orig": "",
+  "link": "https://portalonenews.com.br/?p=19394",
+  "fonte": "denúncia OC-2026-19394",
+  "arte": "artes/2026-12-18/den_19394.jpg",
+  "media_id": "18150365995606618"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "11:35",
+  "id": "261218_sad",
+  "bloco": "pedido",
+  "portal": "luziense",
+  "ed": "SAÚDE",
+  "titulo": "Paciente em estado terminal está há 2 semanas sem visita do SAD em Santa Luzia; família ouviu que faltou gasolina",
+  "titulo_orig": "",
+  "link": "",
+  "fonte": "WhatsApp do Portal ONE News",
+  "arte": "videos/2026-12-18/1130_sad_santa_luzia.mp4",
+  "media_id": "18005875728047256"
  }
 ]
