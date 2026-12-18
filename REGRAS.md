@@ -1,3 +1,12 @@
+# 🔒🔒 NÃO SAIR DO PADRÃO DA MOLDURA — NUNCA (Israel, 18/12/2026, bronca: "tatua na sua testa")
+- Toda arte e todo Reels saem SÓ nas molduras que já existem, do jeito que estão: tamanho de letra, tamanho da moldura, degradê, aba, editoria, título, rodapé. **Nunca diminuir letra, nunca mudar tamanho, nunca misturar moldura, nunca inventar moldura nova.**
+- Qual moldura usar:
+  - Foto de notícia/feed: `robo/modelo/moldura.html` (via `robo/artes.js`).
+  - Vídeo/Reels de notícia, de relato recebido, de vídeo da Prefeitura etc.: `robo/modelo/reels.html` (moldura de Reels do Portal). O crédito/origem vai **na editoria, lá em cima do título** (ex.: domingo: "VÍDEO: PREFEITURA MUNICIPAL DE SANTA LUZIA"; relato do WhatsApp: "RECEBIDO PELO WHATSAPP DO PORTAL ONE NEWS").
+  - Moldura de denúncia (`robo/denuncia_arte/gerar.php`): **só para denúncia do sistema do site** (protocolo OC-...). Relato que chega pelo WhatsApp NÃO é denúncia do site → moldura de Reels.
+- Erro de 18/12: relato do SAD (paciente terminal) saiu na moldura de denúncia, com letra menor e selo "Recebido pelo WhatsApp..." — ERRADO. Ele deixou passar só desta vez.
+- Moldura nova só quando o Israel criar junto; aí ela vira padrão e entra aqui.
+
 # Robô de notícias do Portal ONE News: regras de cada rodada
 
 
