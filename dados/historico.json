@@ -132505,5 +132505,47 @@
   "fonte": "O GLOBO",
   "arte": "artes/2026-12-18/131800_84.jpg",
   "media_id": "18124086512324634"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "11:17",
+  "id": "141506_html",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Ônibus voltam aos poucos e passageiros correm para embarcar no Terminal São Benedito",
+  "titulo_orig": "Passageiros correm para embarcar em ônibus durante greve na Grande BH",
+  "link": "https://www.em.com.br/gerais/2026/12/7556609-passageiros-correm-para-embarcar-em-onibus-durante-greve-na-grande-bh.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-18/141506_html.jpg",
+  "media_id": "18135657190829210"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "11:17",
+  "id": "141504_unca",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Em greve, motoristas de ônibus da Grande BH marcam churrasco nas portas das garagens",
+  "titulo_orig": "Motoristas de ônibus em greve na Grande BH organizam churrasco: 'Fazer aquela bagunça'",
+  "link": "https://www.otempo.com.br/cidades/2026/12/18/motoristas-de-onibus-em-greve-na-grande-bh-organizam-churrasco-fazer-aquela-bagunca",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-18/141504_unca.jpg",
+  "media_id": "18109335476164324"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "11:18",
+  "id": "141511_reve",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Greve: 54 linhas de ônibus de BH estão totalmente paradas e outras 88 rodam só em parte",
+  "titulo_orig": "Vai pegar ônibus hoje em BH? Saiba se sua linha está rodando durante a greve",
+  "link": "https://www.otempo.com.br/cidades/2026/12/18/vai-pegar-onibus-hoje-em-bh-saiba-se-sua-linha-esta-rodando-durante-a-greve",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-18/141511_reve.jpg",
+  "media_id": "18660828112026981"
  }
 ]
