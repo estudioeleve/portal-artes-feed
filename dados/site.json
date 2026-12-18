@@ -1,23 +1,5 @@
 [
  {
-  "id": "091847_143",
-  "data": "2026-12-16T06:20:40-03:00",
-  "titulo": "Eucalipto cai sobre cabine de caminhão e motorista morre preso às ferragens em Campanha, no Sul de Minas",
-  "linha_fina": "Bombeiros de Três Corações foram acionados por volta das 15h30 desta terça; Samu constatou a morte no local.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Um motorista morreu na tarde desta terça-feira (15) depois que um eucalipto de grande porte caiu sobre a cabine do caminhão que ele dirigia, em Campanha, no Sul de Minas.</p>\n<p>Segundo o Corpo de Bombeiros, a equipe de Três Corações foi acionada por volta das 15h30. Ao chegar, os militares encontraram a árvore caída diretamente sobre a parte da frente do veículo, com o condutor preso às ferragens. Uma equipe do Samu esteve no local, mas a vítima já não tinha sinais vitais.</p>\n<p>A área foi isolada para a perícia da Polícia Civil. Só depois da liberação os bombeiros usaram equipamentos de salvamento veicular para retirar o corpo da cabine. A identidade do motorista não foi divulgada.</p>\n<p>Depois do resgate, os militares cortaram e retiraram os galhos e o tronco que bloqueavam a pista e ajudaram na remoção do caminhão. A ocorrência também mobilizou a Polícia Militar e a Polícia Rodoviária Estadual, que controlaram o trânsito. A via foi totalmente liberada após a limpeza.</p>\n<p>As circunstâncias da queda da árvore ainda não foram informadas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/091847_143.jpg",
-  "credito_foto": "Divulgação/CBMMG",
-  "fonte": "Corpo de Bombeiros de Minas Gerais",
-  "resumos": "",
-  "tags": [
-   "Campanha",
-   "Sul de Minas",
-   "Corpo de Bombeiros",
-   "Acidente"
-  ]
- },
- {
   "id": "091910_52",
   "data": "2026-12-16T06:20:40-03:00",
   "titulo": "Vila Galé conclui licenças e prevê começar obras do resort de Brumadinho no início de 2027",
@@ -7500,6 +7482,25 @@
    "Código de Edificações",
    "Ar-condicionado",
    "Condomínio"
+  ]
+ },
+ {
+  "id": "112919_html",
+  "data": "2026-12-18T08:29:41-03:00",
+  "titulo": "Greve de ônibus deixa trânsito lento na Pedro I, Antônio Carlos e Cristiano Machado nesta sexta",
+  "linha_fina": "Com menos coletivos nas ruas, avenidas têm retenção no sentido Centro; só 76,7% das viagens da madrugada foram cumpridas.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A nova paralisação dos motoristas de ônibus provoca reflexos no trânsito de Belo Horizonte na manhã desta sexta-feira (18/12). Com linhas paradas e menos coletivos em circulação, mais gente saiu de carro e de moto, e avenidas importantes registram lentidão no sentido Centro, principalmente nas regiões da Pampulha, de Venda Nova e Nordeste.</p>\n<p>Na Avenida Pedro I, o trânsito está lento no sentido bairro-Centro entre a Rua Eugênio Volpini e a Barragem da Pampulha. Na Antônio Carlos, há retenção entre a Avenida Abrahão Caram e o Anel Rodoviário, com reflexos até o Complexo da Lagoinha. O Elevado Dona Helena Greco também está carregado, com fila até a Avenida Carlos Luz.</p>\n<p>Na Cristiano Machado, os motoristas enfrentam lentidão entre a Estação Floramar e a altura da Estação São Gabriel, e entre a Avenida José Cândido da Silveira e o Túnel da Lagoinha. Há retenção ainda na Avenida dos Andradas, entre o Contorno e o Viaduto Santa Tereza; na Tereza Cristina, entre a Estação Calafate e o Contorno; e na Amazonas, entre o Cefet e o Contorno.</p>\n<p>A Secretaria Municipal de Mobilidade Urbana (SMMUR) informou que a operação foi prejudicada por uma paralisação iniciada sem aviso prévio. Entre meia-noite e 5h59, só 76,7% das viagens programadas foram cumpridas. A Polícia Militar e a Guarda Civil Municipal foram acionadas para garantir a liberação das garagens.</p>\n<p>Uma nova audiência de conciliação entre rodoviários e empresas está marcada para as 17h desta sexta, no TRT-MG. Quem precisa sair de casa deve se planejar com antecedência e evitar os corredores citados no horário de pico.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/112919_html.jpg",
+  "credito_foto": "Edésio Ferreira/EM/D.A Press (arquivo)",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Greve de Ônibus",
+   "Trânsito",
+   "Venda Nova",
+   "Pampulha"
   ]
  }
 ]
