@@ -685,3 +685,8 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 ## 🎉 PAUTAS DO GRUPO BALO (Heberton Lopes) NO E-MAIL DA REDAÇÃO (Israel, 17/12/2026)
 - Os releases do Grupo Balo (shows, corridas, blocos, festivais) viram matéria no padrão do Portal (ed EVENTOS ou ENTRETENIMENTO, moldura ONE News; Santa Luzia = Luziense). Só não fazer o que for publicidade pura.
 - As fotos em alta estão no próprio e-mail: liberar as imagens ("Permitir") e trocar o final "_medium.jpg"/"_small.jpg" do endereço files.pressmanager.net/... por ".jpg" — esse é o arquivo original em alta.
+
+## 🖤 TRANSPARÊNCIA NOS CARROSSÉIS DE FOTOS (Israel, 18/12/2026 — "volta e meia começa a dar uma transparência muito preta até o meio")
+- Capa (1ª imagem): moldura padrão de sempre (robo/modelo/moldura.html, degradê sem mudança).
+- Da 2ª imagem em diante, em carrossel de fotos (exclusivas ou mandadas por ele): **só a aba/logo do portal, SEM degradê e SEM texto** — `soaba: true` no lote.json (parâmetro `soaba=1` na moldura). Foi o padrão do carrossel de Natal de 05/12 (195700_israel). Não usar mais `semtitulo=1` com degradê nessas fotos.
+- 18/12 ~08h50: greve de ônibus, garagem do bairro Nossa Senhora das Graças (Santa Luzia), 5 fotos exclusivas de Gustavo Maciel | @gsm.clicks; id `084500_israel`; carrossel Luziense, collab @gsm.clicks + @portaluziense, marcado em todas as fotos. **Não repetir.**
