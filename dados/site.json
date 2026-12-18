@@ -1,24 +1,5 @@
 [
  {
-  "id": "201624_133",
-  "data": "2026-12-16T17:19:35-03:00",
-  "titulo": "Fux derruba decisão de Dino e manda TRE do Paraná diplomar Deltan Dallagnol como senador",
-  "linha_fina": "Cerimônia está marcada para quinta (17); André Mendonça pediu vista no julgamento virtual da Segunda Turma.",
-  "categoria": "politica",
-  "texto": "<p>O ministro Luiz Fux, do Supremo Tribunal Federal (STF), determinou nesta quarta-feira (16) a diplomação do ex-procurador Deltan Dallagnol (Novo) como senador eleito pelo Paraná. Na decisão, Fux derrubou uma liminar do ministro Flávio Dino, que mais cedo havia suspendido a diplomação, segundo a Agência Brasil.</p>\n<p>A disputa envolve um recurso ainda não julgado no Tribunal Superior Eleitoral (TSE) sobre o registro de candidatura de Dallagnol. Para Dino, ele não poderia ser diplomado antes desse julgamento. Para Fux, a indefinição permite a diplomação, já que a candidatura consta nos sistemas eleitorais como \"deferida com recurso\".</p>\n<p>Fux também entendeu que nem Dino nem o STF deveriam intervir no caso enquanto a Justiça Eleitoral não decidir em definitivo. Segundo ele, Dino não poderia ter decidido o tema dentro de uma reclamação sobre outro assunto, ao atender a um pedido paralelo de Marlon Alessandro, ex-candidato a deputado estadual pelo PT do Paraná.</p>\n<p>O ministro mandou intimar com urgência o Tribunal Regional Eleitoral do Paraná para realizar a cerimônia, marcada para quinta-feira (17). Fux ressaltou que a decisão \"nada decide sobre a elegibilidade\" de Dallagnol, que continua nas mãos do plenário do TSE.</p>\n<p>A decisão foi levada a julgamento virtual na Segunda Turma, mas o ministro André Mendonça pediu vista pouco depois do voto de Fux. Dallagnol foi eleito com 2.904.594 votos, 25,14% dos válidos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/201624_133.jpg",
-  "credito_foto": "Rosinei Coutinho/STF",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "STF",
-   "Luiz Fux",
-   "Flávio Dino",
-   "Deltan Dallagnol",
-   "Política"
-  ]
- },
- {
   "id": "201724_64",
   "data": "2026-12-16T17:19:35-03:00",
   "titulo": "Alunos de escola municipal de BH vão a olimpíada de matemática na Tailândia, mas ainda buscam apoio para a viagem",
@@ -7452,6 +7433,25 @@
    "Bruno Rodrigues",
    "Grêmio",
    "Mercado da bola"
+  ]
+ },
+ {
+  "id": "261218_221347_m-bh",
+  "data": "2026-12-18T19:14:19-03:00",
+  "titulo": "Greve: TRT dá 48 horas para motoristas de BH votarem de novo a proposta e exige 60% dos ônibus",
+  "linha_fina": "Justiça do Trabalho manda o sindicato fazer assembleias itinerantes; nova audiência será na segunda (21), às 16h.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>O Tribunal Regional do Trabalho de Minas Gerais (TRT-MG) deu prazo de 48 horas para que o Sindicato dos Trabalhadores em Transportes Rodoviários de Belo Horizonte e Região (STTRBH) faça novas assembleias e consulte outra vez os motoristas sobre a proposta de reajuste apresentada pelas empresas de ônibus. A decisão foi tomada na audiência de conciliação desta sexta-feira (18), um dia depois de a categoria rejeitar a oferta. Uma nova audiência ficou marcada para segunda-feira (21), às 16h.</p>\n<p>A nova consulta deve ser feita em assembleias itinerantes, organizadas pelo sindicato, para que mais trabalhadores participem. Segundo o desembargador José Marlon de Freitas, primeiro vice-presidente do TRT-MG, apenas cerca de 100 motoristas votaram na última assembleia, na Estação Barreiro. Ele disse que não está obrigando ninguém a aceitar a proposta, mas que quer uma deliberação legítima e livre de pressões.</p>\n<p>A oferta das empresas prevê reajuste salarial de 5,6% e aumento do vale-alimentação de R$ 900 para R$ 1.100. Os rodoviários pedem 10% de aumento, benefício de R$ 1.300 e a incorporação do adicional de 20% pago pelo acúmulo das funções de motorista e cobrador. Se a categoria mantiver a rejeição, o desembargador afirmou que pode instaurar um dissídio coletivo, processo em que a Justiça do Trabalho decide o conflito.</p>\n<p>O tribunal também cobrou o cumprimento da liminar de 11 de dezembro, que exige a circulação de pelo menos 60% dos ônibus durante as paralisações. As empresas deverão convocar trabalhadores para completar o efetivo quando a operação ficar abaixo desse percentual, e quem se recusar sem justificativa pode sofrer as penalidades previstas em lei. O Ministério Público do Trabalho vai fiscalizar a medida. A liminar proíbe ainda bloqueios de ônibus e garagens, com multa diária de R$ 35 mil em caso de descumprimento.</p>\n<p>Durante a audiência, o desembargador também questionou a atuação do presidente da Associação dos Motoristas Unidos do Brasil (AMUB), Edson Carlos Pinto, e disse que a entidade não representa oficialmente os trabalhadores nas negociações. Ele mencionou a possibilidade de multa diária de R$ 3 mil ao dirigente caso haja interferência nas assembleias do sindicato.</p>\n<p>Enquanto isso, passageiros de Belo Horizonte seguem enfrentando atrasos e ônibus lotados. O Portal ONE News continua acompanhando a greve e traz as atualizações assim que houver novidade.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/221347_m-bh.jpg",
+  "credito_foto": "Foto: Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Greve de Ônibus",
+   "TRT-MG",
+   "STTRBH",
+   "Transporte"
   ]
  }
 ]
