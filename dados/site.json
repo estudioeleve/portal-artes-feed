@@ -1,24 +1,5 @@
 [
  {
-  "id": "091910_52",
-  "data": "2026-12-16T06:20:40-03:00",
-  "titulo": "Vila Galé conclui licenças e prevê começar obras do resort de Brumadinho no início de 2027",
-  "linha_fina": "Rede portuguesa diz que terraplenagem começa em fevereiro ou março e que a obra deve ficar pronta entre junho e julho de 2028.",
-  "categoria": "comercio",
-  "texto": "<p>A rede hoteleira portuguesa Vila Galé concluiu todas as etapas de licenciamento do hotel que vai construir em Brumadinho, na Grande BH, e prevê iniciar a movimentação de terra em fevereiro ou março de 2027. A informação é do administrador da empresa, Gonçalo Rebelo de Almeida, em entrevista ao Diário do Comércio.</p>\n<p>Segundo ele, a empresa já tem alvará de construção e licença ambiental. Em dezembro e janeiro, estão sendo feitos estudos de geologia e de implantação dos edifícios. A conclusão da obra está prevista para junho ou julho de 2028.</p>\n<p>O projeto começou a ser formalizado em maio de 2025, quando a rede assinou um termo de compromisso com a Prefeitura de Brumadinho. Na época, o investimento anunciado passava de R$ 130 milhões e a previsão era abrir o hotel no fim de 2027. Em novembro de 2025, o município e a empresa assinaram o contrato de construção.</p>\n<p>A chegada de um resort de grande porte é vista como oportunidade para o comércio e os serviços da região, que vive em boa parte do turismo ligado ao Inhotim: hospedagem, restaurantes, transporte, fornecedores e mão de obra local tendem a ser procurados durante a obra e depois da inauguração.</p>\n<p>Pequenos empresários de Brumadinho e das cidades vizinhas podem acompanhar os anúncios de contratação e de compra de fornecedores pela própria rede e pela Prefeitura.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-16/091910_52.jpg",
-  "credito_foto": "Divulgação/Vila Galé",
-  "fonte": "Diário do Comércio",
-  "resumos": "",
-  "tags": [
-   "Brumadinho",
-   "Vila Galé",
-   "Turismo",
-   "Comércio",
-   "Investimentos"
-  ]
- },
- {
   "id": "091914_40",
   "data": "2026-12-16T06:20:40-03:00",
   "titulo": "Disputa na Justiça mantém Copasa em Andradas e trava entrada da nova concessionária de água e esgoto",
@@ -7501,6 +7482,25 @@
    "Trânsito",
    "Venda Nova",
    "Pampulha"
+  ]
+ },
+ {
+  "id": "121515_eira",
+  "data": "2026-12-18T09:15:55-03:00",
+  "titulo": "Greve de ônibus chega a uma semana e nova audiência no TRT às 17h tenta fechar acordo nesta sexta",
+  "linha_fina": "Rodoviários querem 10% de reajuste e vale-alimentação de R$ 1.300; empresas ofereceram 5,6% e R$ 1.100.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Uma nova audiência de conciliação marcada para as 17h desta sexta-feira (18/12), no Tribunal Regional do Trabalho de Minas Gerais (TRT-MG), tenta pôr fim à greve dos ônibus que afeta Belo Horizonte e a Região Metropolitana. A paralisação completa uma semana nesta sexta: o movimento começou no dia 11 e, desde então, os passageiros enfrentam estações fechadas, linhas paradas e longas esperas.</p>\n<p>Na mesa estarão o Sindicato dos Trabalhadores Rodoviários de Belo Horizonte e Região (STTRBH) e o sindicato das empresas de ônibus da capital (SetraBH). O encontro dá sequência às rodadas anteriores, que terminaram sem acordo.</p>\n<p>O impasse é o valor do reajuste. As empresas ofereceram aumento de 5,6% no salário, que passaria de R$ 3.184 para R$ 3.362,30, e vale-alimentação 22,22% maior, de R$ 900 para R$ 1.100. Os motoristas rejeitaram a proposta na tarde de quinta-feira (17) e mantêm o pedido de 10% de reajuste e vale-alimentação de R$ 1.300. Outro ponto em discussão é a incorporação do adicional de 20% pago pelo acúmulo das funções de dirigir e cobrar passagem.</p>\n<p>Mesmo sem decisão oficial do sindicato pela continuidade da greve, grupos de motoristas cruzaram os braços de novo na madrugada desta sexta. Garagens foram fechadas em Santa Luzia e em Justinópolis, em Ribeirão das Neves, e as estações São Benedito e Venda Nova amanheceram fechadas. Segundo a Secretaria Municipal de Mobilidade Urbana, só cerca de 70% das viagens programadas foram cumpridas entre a meia-noite e as 7h.</p>\n<p>Há insatisfação de parte da categoria com o próprio STTRBH, que conduz as negociações. Enquanto não houver acordo, a orientação para quem depende do transporte coletivo é sair mais cedo e buscar alternativas, como o metrô. O Portal ONE News acompanha a audiência e atualiza o resultado assim que sair.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/121515_eira.jpg",
+  "credito_foto": "Rodney Costa/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Greve de Ônibus",
+   "TRT-MG",
+   "STTRBH",
+   "Transporte"
   ]
  }
 ]
