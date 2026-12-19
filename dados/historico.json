@@ -134493,5 +134493,19 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-18/022321_320.jpg",
   "media_id": "18081930776736783"
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "23:52",
+  "id": "022202_11",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "STF aprova por unanimidade regra que barra 'pautas-bomba' sem cálculo de impacto nas contas",
+  "titulo_orig": "STF aprova regra que proíbe \"pautas-bomba\" sem previsão orçamentária",
+  "link": "https://www.gazetadopovo.com.br/republica/stf-aprova-regra-proibe-pautas-bomba-congresso-sem-previsao-orcamentaria/",
+  "fonte": "Gazeta do Povo",
+  "arte": "artes/2026-12-18/022202_11.jpg",
+  "media_id": "18054256850831412"
  }
 ]
