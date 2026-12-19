@@ -135613,5 +135613,19 @@
   "fonte": "G1",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "13:33",
+  "id": "162034_77",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Lojista, atenção: salário de dezembro tem que cair na conta do funcionário até 7 de janeiro",
+  "titulo_orig": "Salário de dezembro tem que cair até quinta-feira, 7 de janeiro de 2027; veja a conta do 5º dia útil - IMPRENSA 24h",
+  "link": "https://imprensa24h.com.br/salario-dezembro-2026-ate-7-janeiro-2027-quinto-dia-util/",
+  "fonte": "Imprensa 24h",
+  "arte": "artes/2026-12-19/162034_77.jpg",
+  "media_id": "18007633085806798"
  }
 ]
