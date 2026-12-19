@@ -134633,5 +134633,19 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "06:22",
+  "id": "091952_130",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Jovem investe R$ 15 mil e abre loja de roupas no Aglomerado da Serra, onde cresceu",
+  "titulo_orig": "De modelo a empresária: jovem investe R$ 15 mil e abre loja de roupas na comunidade onde cresceu",
+  "link": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/19/de-modelo-a-empresaria-jovem-investe-r-15-mil-e-abre-loja-de-roupas-na-comunidade-onde-cresceu.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-19/091952_130.jpg",
+  "media_id": "18082228934768717"
  }
 ]
