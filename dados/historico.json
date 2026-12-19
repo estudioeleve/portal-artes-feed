@@ -135921,5 +135921,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-19/221935_25.jpg",
   "media_id": "18134903008910683"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "20:17",
+  "id": "231540_oste",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Temporal derruba árvores sobre carros e poste encosta em ônibus no Padre Eustáquio, em BH",
+  "titulo_orig": "Chuva causa estragos na Grande BH; no Padre Eustáquio, árvores caem sobre carros e arrastam poste",
+  "link": "https://www.otempo.com.br/cidades/2026/12/19/chuva-causa-estragos-na-grande-bh-no-padre-eustaquio-arvores-caem-sobre-carros-e-arrastam-poste",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-19/231540_oste.jpg",
+  "media_id": "18381972865209559"
  }
 ]
