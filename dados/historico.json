@@ -134507,5 +134507,19 @@
   "fonte": "Gazeta do Povo",
   "arte": "artes/2026-12-18/022202_11.jpg",
   "media_id": "18054256850831412"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "00:05",
+  "id": "022254_42",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Lula diz que R$ 68 bilhões em emendas são 'quase um assalto' e promete briga com o Congresso",
+  "titulo_orig": "Lula diz que aumento de emendas é 'quase um assalto' e que essa será a 'primeira briga' do governo",
+  "link": "https://www.estadao.com.br/politica/lula-diz-que-aumento-de-emendas-e-quase-um-assalto-e-que-essa-sera-a-primeira-briga-do-governo/",
+  "fonte": "Estadão",
+  "arte": "artes/2026-12-18/022254_42.jpg",
+  "media_id": "18127646215948672"
  }
 ]
