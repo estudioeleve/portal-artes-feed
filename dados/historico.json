@@ -135585,5 +135585,19 @@
   "fonte": "O TEMPO Betim",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "13:23",
+  "id": "162019_0",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Belo Horizonte entra na lista das 100 melhores cidades gastronômicas do mundo",
+  "titulo_orig": "BH está entra as 100 melhores cidades gastronômicas do mundo, segundo ranking internacional",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/19/bh-esta-entra-as-100-melhores-cidades-gastronomicas-do-mundo-segundo-ranking.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-19/162019_0.jpg",
+  "media_id": "17978800401194337"
  }
 ]
