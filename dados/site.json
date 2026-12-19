@@ -1,24 +1,5 @@
 [
  {
-  "id": "163106_e-bh",
-  "data": "2026-12-17T13:31:29-03:00",
-  "titulo": "Vargem das Flores atinge a capacidade máxima e começa a verter após temporal na Grande BH",
-  "linha_fina": "Reservatório entre Betim e Contagem guarda 44 bilhões de litros; Copasa diz que vertimento é natural e não traz risco.",
-  "categoria": "regiao-metropolitana",
-  "texto": "<p>As chuvas fortes que atingiram a Região Metropolitana de Belo Horizonte na noite de quarta-feira (16) encheram a barragem Vargem das Flores, entre Betim e Contagem. O reservatório chegou à capacidade máxima e começou a verter na manhã desta quinta-feira (17), segundo a Copasa.</p>\n<p>O vertimento é um processo natural. A barragem tem um vertedouro, estrutura que deixa o excesso de água escoar por um canal até o leito do Ribeirão Betim. Assim, o nível fica dentro dos limites de operação e não há risco de rompimento. A Copasa afirma que monitora a barragem diariamente e faz análises periódicas no maciço, conforme a legislação de segurança de barragens.</p>\n<p>Vargem das Flores tem capacidade para 44 bilhões de litros. Junto com os reservatórios do Rio Manso e de Serra Azul, forma o Sistema Paraopeba, que abastece 55% da Grande BH. Para a companhia, o reservatório cheio amplia a reserva de água e dá mais segurança para os períodos de estiagem.</p>\n<p>Apesar disso, moradores de alguns bairros de Betim enfrentam interrupções pontuais no abastecimento. Segundo a Copasa, a falta d'água é causada por duas intervenções: uma manutenção programada, que parou o fornecimento em parte da região, e um reparo emergencial depois do rompimento de uma adutora no mesmo dia.</p>\n<p>A previsão é que a água volte gradativamente ao longo da noite desta quinta-feira. A Copasa informou que as equipes técnicas estão mobilizadas para concluir os serviços. A Grande BH segue sob alerta do Inmet para tempestade até a meia-noite.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/163106_e-bh.jpg",
-  "credito_foto": "Divulgação/Copasa (via O Tempo)",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Betim",
-   "Contagem",
-   "Vargem das Flores",
-   "Copasa",
-   "Chuva"
-  ]
- },
- {
   "id": "171657_40",
   "data": "2026-12-17T14:20:50-03:00",
   "titulo": "Escala 5x2 chega ao comércio de Pedro Leopoldo, e oficina e clínica deixam de abrir aos sábados",
@@ -7452,6 +7433,25 @@
    "Qualidade de Vida",
    "IPS Brasil",
    "Região Metropolitana"
+  ]
+ },
+ {
+  "id": "261219_223203_20",
+  "data": "2026-12-19T19:32:14-03:00",
+  "titulo": "Projeto na Câmara tira dinheiro da seguridade social para aumentar prêmios da Mega-Sena e de outras loterias",
+  "linha_fina": "Proposta de dois deputados do PL muda a divisão da arrecadação da Loteria Federal, das loterias numéricas e da Loteca",
+  "categoria": "politica",
+  "texto": "<p>Tramita na Câmara dos Deputados o projeto de lei 6.320/2026, que diminui a parte da arrecadação das loterias federais destinada à seguridade social e aumenta o dinheiro reservado ao pagamento de prêmios. A proposta é dos deputados Coronel Meira (PL-PE) e Mendonça Filho (PL-PE).</p>\n<p>O texto altera a Lei 13.756/2018, que define para onde vai o dinheiro arrecadado com as apostas. Pela proposta, os valores retirados da seguridade social, que financia saúde, previdência e assistência social, seriam transferidos integralmente para a parcela da premiação e da tributação dos prêmios.</p>\n<p>A mudança atinge três modalidades: a Loteria Federal, as loterias de números, como Mega-Sena, Quina e Lotofácil, e as loterias esportivas, como a Loteca.</p>\n<p>Na justificativa, os autores dizem que prêmios maiores são necessários para manter as loterias oficiais atraentes, estimular os apostadores e garantir a arrecadação. Segundo eles, manter prêmios competitivos ajuda a preservar o interesse do público pelas loterias oficiais.</p>\n<p>Os deputados também argumentam que manter a arrecadação em alta é importante para o financiamento das políticas públicas que recebem recursos das loterias. O projeto ainda precisa passar pelas comissões da Câmara antes de qualquer votação.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-19/223203_20.jpg",
+  "credito_foto": "Reprodução/Congresso em Foco",
+  "fonte": "Congresso em Foco",
+  "resumos": "",
+  "tags": [
+   "Câmara dos Deputados",
+   "Loterias",
+   "Mega-Sena",
+   "Seguridade Social",
+   "Política"
   ]
  }
 ]
