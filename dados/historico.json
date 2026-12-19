@@ -135053,5 +135053,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-19/121522_48.jpg",
   "media_id": "18113814713576521"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "09:20",
+  "id": "122032_114",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Deputada Jack Rocha (PT) aceita convite e será ministra da Igualdade Racial no novo governo Lula",
+  "titulo_orig": "Deputada Jack Rocha (PT) será ministra da Igualdade Racial no governo Lula 4",
+  "link": "https://cbn.globo.com/politica/noticia/2026/12/19/deputada-jack-rocha-pt-sera-ministra-da-igualdade-racial-no-governo-lula-4.ghtml",
+  "fonte": "CBN",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "09:20",
+  "id": "122037_72",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Sebrae Minas abre seleção com bolsa de R$ 5 mil para agente de inovação em Patos de Minas",
+  "titulo_orig": "Sebrae oferece bolsa de R$ 5 mil em Patos de Minas",
+  "link": "https://patosnoticias.com.br/sebrae-oferece-bolsa-de-r-5-mil-em-patos-de-minas/",
+  "fonte": "Patos Notícias",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
