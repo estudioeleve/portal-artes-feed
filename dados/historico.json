@@ -135753,5 +135753,47 @@
   "fonte": "BH 24 Horas",
   "arte": "artes/2026-12-19/171618_5.jpg",
   "media_id": "18185448811428363"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "19:18",
+  "id": "221418_html",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Chuva forte cai em BH após calor de 34,7°C; Venda Nova tem a maior intensidade neste sábado",
+  "titulo_orig": "BH registra chuva após calor de 34,7°C; Grande BH segue em alerta",
+  "link": "https://www.em.com.br/gerais/2026/12/7557337-bh-registra-chuva-apos-calor-de-347-c-grande-bh-segue-em-alerta.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-19/221418_html.jpg",
+  "media_id": "17948930811390003"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "19:19",
+  "id": "221548_29",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "PRUDENTE DE MORAIS",
+  "titulo": "Temporal derruba árvore grande e bloqueia pista da MG-424 em Prudente de Morais neste sábado",
+  "titulo_orig": "Árvore grande cai na MG-424 e bloqueia pista em Prudente de Morais",
+  "link": "https://pordentrodetudo.com.br/arvore-grande-cai-mg-424-bloqueia-pista-prudente-morais/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-12-19/221548_29.jpg",
+  "media_id": "17923885305537358"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "19:19",
+  "id": "221519_75",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Crianças sobem em letreiro de Natal com fiação exposta na Praça da Pedra Bonita, em Santa Luzia",
+  "titulo_orig": "Leitor alerta sobre crianças subindo em letreiro de Natal em Santa Luzia",
+  "link": "https://conexao424.com.br/leitor-alerta-para-criancas-e-adolescentes-subindo-em-letreiro-de-natal/",
+  "fonte": "Conexão 424",
+  "arte": "artes/2026-12-19/221519_75.jpg",
+  "media_id": "SITE"
  }
 ]
