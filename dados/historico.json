@@ -135193,5 +135193,19 @@
   "fonte": "BH 24 Horas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "10:21",
+  "id": "131709_mana",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "TRANSPORTE",
+  "titulo": "Ônibus rodam com 60% da frota em BH no fim de semana enquanto motoristas votam a proposta nas garagens",
+  "titulo_orig": "Ônibus circulam em BH, mas paralisações continuam durante o fim de semana\n",
+  "link": "https://www.otempo.com.br/cidades/2026/12/19/onibus-circulam-em-bh-mas-paralisacoes-continuam-durante-o-fim-de-semana",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-19/131709_mana.jpg",
+  "media_id": "17998857288077282"
  }
 ]
