@@ -1,23 +1,5 @@
 [
  {
-  "id": "221830_94",
-  "data": "2026-12-17T19:20:49-03:00",
-  "titulo": "Cleitinho promete reduzir o IPVA logo no início do governo e discute alíquota na próxima semana",
-  "linha_fina": "Governador eleito diz que Minas tem o IPVA mais caro do país; lei já permite corte de até 75%, de 4% para 1% nos carros.",
-  "categoria": "politica",
-  "texto": "<p>O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), afirmou nesta quinta-feira (17) que a redução da alíquota do IPVA será uma das primeiras ações do governo dele. A declaração foi feita durante a cerimônia de diplomação dos eleitos, no Minascentro, em Belo Horizonte.</p><p>“Durante a campanha eu prometi reduzir a alíquota do IPVA, mas eu queria mesmo era acabar com o IPVA”, disse. Segundo Cleitinho, Minas tem a maior alíquota do país, o que leva muitos motoristas a emplacar veículos em outros estados, e isso também faz o Estado perder arrecadação.</p><p>O tamanho do corte ainda não foi definido. O governador eleito começa a discutir a medida na quarta-feira (23), em reunião com o futuro secretário de Fazenda, Pedro Meneguetti, e com todo o secretariado.</p><p>Hoje o IPVA em Minas é de 4% para carros de passeio. Em outubro, o então governador Mateus Simões enviou à Assembleia um projeto que permite ao próximo governo reduzir a alíquota em até 75%. Se o corte máximo for aplicado, o imposto dos carros de passeio cairia de 4% para 1%.</p><p>A promessa esbarra num cenário fiscal difícil. O orçamento de 2027 aprovado pela Assembleia prevê déficit de R$ 9,7 bilhões no primeiro ano de mandato, e o Estado espera arrecadar R$ 13,22 bilhões com o IPVA no próximo ano. Para 2027, as alíquotas continuam as mesmas: 4% para carros, 3% para picapes de cabine simples e furgões e 2% para motos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/221830_94.jpg",
-  "credito_foto": "Reprodução/Diário do Comércio",
-  "fonte": "Conexão 424",
-  "resumos": "",
-  "tags": [
-   "Cleitinho",
-   "IPVA",
-   "Minas Gerais",
-   "Governo de Minas"
-  ]
- },
- {
   "id": "221835_126",
   "data": "2026-12-17T19:20:50-03:00",
   "titulo": "Nikolas nega saída do PL e diz que pode disputar a presidência da Câmara contra Hugo Motta",
@@ -7452,6 +7434,25 @@
    "Edson Fachin",
    "Aplicativos",
    "Trabalho"
+  ]
+ },
+ {
+  "id": "261220_111438_30",
+  "data": "2026-12-20T08:15:56-03:00",
+  "titulo": "Temporal gera 189 chamados por árvores caídas na Grande BH; Defesa Civil mantém alerta",
+  "linha_fina": "Bombeiros atenderam 94 chamados em BH e 95 na Região Metropolitana; cinco regionais da capital seguem em alerta de risco geológico forte.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Belo Horizonte e cidades da Grande BH amanheceram neste domingo (20) contando os estragos do temporal que caiu na noite de sábado (19), depois de uma tarde de calor forte. Árvores e postes foram ao chão, carros e casas foram atingidos e moradores ficaram sem energia elétrica em vários pontos.</p>\n<p>Segundo o balanço do Corpo de Bombeiros, entre as 18h e a meia-noite de sábado foram 94 chamados para corte de árvores caídas em vias públicas da capital. Em 14 casos a árvore atingiu veículos e em 15, imóveis. Na Região Metropolitana foram mais 95 chamados, com 18 veículos e 19 imóveis atingidos. Até a última atualização não havia registro de feridos.</p>\n<p>Um dos pontos mais castigados foi o bairro Padre Eustáquio, na Região Noroeste. Perto da Feira Coberta, uma árvore de grande porte caiu sobre pelo menos quatro carros e duas motos. Na Avenida Ressaca, outra árvore arrastou a fiação e derrubou um poste sobre um ônibus com passageiros: um vidro quebrou, o coletivo foi esvaziado e ninguém se feriu. Também houve quedas de árvores na Pampulha e no bairro Califórnia.</p>\n<p>Na Pampulha, o córrego da Avenida Heráclito Mourão de Miranda transbordou e motoristas precisaram dar meia-volta para não serem levados pela enxurrada. De acordo com a Defesa Civil, a regional registrou 44,4 milímetros de chuva em apenas uma hora.</p>\n<p>Com o solo encharcado e a previsão de mais chuva, a Defesa Civil colocou cinco regionais em alerta de risco geológico forte até segunda-feira (21): Pampulha, Nordeste, Oeste, Barreiro e Noroeste. O órgão pede atenção a rachaduras em paredes, fendas e afundamentos no terreno, água brotando do chão e risco de queda de muros e deslizamentos.</p>\n<p>Moradores relataram falta de luz, principalmente no Padre Eustáquio, onde a fiação foi atingida. A Cemig foi procurada para informar quantos clientes ficaram sem energia e a previsão de religação, mas não havia respondido até a publicação da matéria de origem.</p>\n<p>A orientação é evitar ruas alagadas e margens de córregos durante a chuva, não estacionar debaixo de árvores, não chegar perto de cabos caídos e acionar os Bombeiros pelo 193 ou a Defesa Civil pelo 199 em caso de emergência.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/111438_30.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Chuva",
+   "Corpo de Bombeiros",
+   "Defesa Civil",
+   "Cemig"
   ]
  }
 ]
