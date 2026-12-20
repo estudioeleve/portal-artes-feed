@@ -1,24 +1,5 @@
 [
  {
-  "id": "141506_html",
-  "data": "2026-12-18T11:16:26-03:00",
-  "titulo": "Ônibus voltam aos poucos e passageiros correm para embarcar no Terminal São Benedito",
-  "linha_fina": "Terminal de Santa Luzia ficou fechado de madrugada; só depois das 7h15 algumas linhas voltaram, e a 4111 atrasou e provocou correria na plataforma.",
-  "categoria": "santa-luzia",
-  "texto": "<p>Depois de uma madrugada com as portas fechadas por causa da greve dos rodoviários, o Terminal São Benedito, em Santa Luzia, na Grande BH, voltou a receber ônibus aos poucos na manhã desta sexta-feira (18/12). A espera, porém, provocou correria na plataforma.</p>\n<p>O ônibus da linha 4111, do Move Metropolitano, atrasou, e os passageiros que desembarcavam das linhas alimentadoras correram pela plataforma para conseguir lugar. A cena se repetiu em várias estações da Grande BH durante a manhã, com acúmulo de passageiros, estações fechadas e operação reduzida.</p>\n<p>Segundo relatos de passageiros, os ônibus só começaram a circular no terminal depois das 7h15, e apenas algumas linhas, como a 411 e a 412, voltaram a rodar no início. Uma diarista de 53 anos que saiu de casa a pé, ainda de madrugada, no Palmital, chegou ao terminal às 6h20 e encontrou tudo fechado. Mesmo com a volta parcial, ela soube que não haveria ônibus do Centro de BH até o bairro onde trabalha e, diante do preço das corridas de aplicativo, desistiu e perdeu o dia de serviço.</p>\n<p>A Prefeitura de Santa Luzia informou que os ônibus municipais e metropolitanos que atendem a cidade ficaram parados pela manhã por causa do movimento. A paralisação desta sexta atingiu garagens em Santa Luzia e em Justinópolis, em Ribeirão das Neves.</p>\n<p>A greve foi mantida depois que os rodoviários rejeitaram, em assembleia na quinta-feira (17/12), a proposta negociada no Tribunal Regional do Trabalho (TRT-MG). Uma nova audiência de conciliação está prevista para a tarde desta sexta.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/141506_html.jpg",
-  "credito_foto": "Foto: Leandro Couri/DA Press/EM",
-  "fonte": "Estado de Minas",
-  "resumos": "",
-  "tags": [
-   "Santa Luzia",
-   "São Benedito",
-   "Greve de ônibus",
-   "Transporte",
-   "Move Metropolitano"
-  ]
- },
- {
   "id": "141511_reve",
   "data": "2026-12-18T11:16:26-03:00",
   "titulo": "Greve: 54 linhas de ônibus de BH estão totalmente paradas e outras 88 rodam só em parte",
@@ -7461,6 +7442,25 @@
    "Paralimpíada",
    "Tênis de Mesa",
    "Guerra"
+  ]
+ },
+ {
+  "id": "261220_211452_html",
+  "data": "2026-12-20T18:15:23-03:00",
+  "titulo": "Temporal deixa pessoas ilhadas em carros, derruba árvores e interdita o Anel Rodoviário em BH",
+  "linha_fina": "Bombeiros resgataram ocupantes de veículos na Santa Efigênia, no Coração Eucarístico e no Camargos; seis árvores caíram na Avenida Tereza Cristina.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Um novo temporal atingiu Belo Horizonte e a região metropolitana na tarde deste domingo (20) e deixou motoristas ilhados dentro de carros, árvores caídas e vias importantes interditadas. Segundo o Corpo de Bombeiros, as rajadas de vento passaram dos 75 km/h.</p>\n<p>Na Região Centro-Sul, os militares resgataram cinco pessoas que ficaram presas em um carro na Rua Grão Pará, esquina com a Rua dos Otoni, no bairro Santa Efigênia. Na Avenida Presidente Juscelino Kubitschek, no Coração Eucarístico, perto do viaduto, duas pessoas ficaram dentro de um veículo com a água na altura das janelas e também foram retiradas pelos bombeiros.</p>\n<p>No bairro Camargos, na Região Oeste, três pessoas ficaram ilhadas na Avenida Governador Benedito Valadares, ao lado da Estação Gameleira, em uma via paralela à Via Expressa. Um dos carros ficou parcialmente submerso. A Via Expressa também teve pontos de alagamento.</p>\n<p>No trânsito, a Avenida Tereza Cristina, na divisa com Contagem, foi interditada depois que seis árvores caíram sobre a pista. O Anel Rodoviário foi fechado na altura do km 537, perto do viaduto da Tereza Cristina, no bairro Betânia, por causa do alagamento. Uma família ficou presa em um carro no local e saiu sem ferimentos.</p>\n<p>A chuva veio um dia depois da noite de sábado (19), quando os bombeiros receberam 94 chamados para cortar árvores caídas em vias públicas entre 18h e meia-noite, 14 delas sobre veículos e 15 sobre imóveis.</p>\n<p>A Defesa Civil orienta a não atravessar ruas alagadas, a ficar longe de córregos e a não se abrigar nem estacionar debaixo de árvores. Em caso de rachaduras ou minas d'água em encostas, o telefone é o 199. Se houver queda de fios elétricos, mantenha distância e ligue para a Cemig no 116. Os alertas podem ser recebidos por SMS, enviando o CEP para o número 40199.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/211452_html.jpg",
+  "credito_foto": "Gladyston Rodrigues/EM/D.A Press",
+  "fonte": "Estado de Minas e O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Chuva",
+   "Corpo de Bombeiros",
+   "Anel Rodoviário",
+   "Defesa Civil"
   ]
  }
 ]
