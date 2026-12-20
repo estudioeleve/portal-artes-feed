@@ -136817,5 +136817,33 @@
   "fonte": "Poder360",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-20",
+  "hora": "08:23",
+  "id": "112140_53",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Trump aperta o cerco a Cuba com bloqueio de petróleo e oferta de exílio; especialistas veem diferenças em relação à Venezuela",
+  "titulo_orig": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/20/a-estrategia-de-pressao-maxima-de-trump-contra-cuba-e-por-que-e-diferente-do-que-fez-com-a-venezuela.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-20",
+  "hora": "08:24",
+  "id": "112407_35",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "BRASIL",
+  "titulo": "Drones e helicópteros reforçam a segurança no litoral de São Paulo na Operação Verão, que vai até fevereiro",
+  "titulo_orig": "Drones e helicópteros reforçam monitoramento no litoral de SP durante Operação Verão",
+  "link": "https://plox.com.br/noticia/20/12/2026/operacao-verao-integrada-reforca-monitoramento-drones-helicopteros-litoral-sao-paulo",
+  "fonte": "Plox",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
