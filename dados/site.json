@@ -1,24 +1,5 @@
 [
  {
-  "id": "121854_90",
-  "data": "2026-12-18T09:20:49-03:00",
-  "titulo": "Amarelinhos de BH: Prefeitura cria regras para troca de ônibus e prioriza veículos menos poluentes",
-  "linha_fina": "Portaria da Sumob/BHTrans exige veículo com até cinco anos na substituição e libera a venda de ônibus usados entre permissionários.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A Prefeitura de Belo Horizonte publicou nesta sexta-feira (18/12) novas regras para a renovação da frota do transporte coletivo suplementar, os ônibus conhecidos como amarelinhos. A Portaria Conjunta Sumob/BHTrans nº 012/2026 muda o regulamento do serviço e dá prioridade a veículos de menor emissão de poluentes.</p>\n<p>Pela regra geral, quando o permissionário for trocar um ônibus, o substituto deve ter no máximo cinco anos de idade, contados a partir do ano de fabricação até o pedido de inclusão na frota. Se a troca acontecer porque o veículo chegou ao fim da vida útil, deverão ser seguidas as diretrizes da Prefeitura para modernizar o sistema, com preferência por tecnologias de baixa emissão.</p>\n<p>A portaria também autoriza a transferência de ônibus usados entre os próprios permissionários, desde que o veículo esteja em boas condições de segurança e conservação. A medida pode baratear a renovação para quem não consegue comprar um ônibus novo.</p>\n<p>As mudanças chegam em um momento difícil para a categoria, que relata redução da frota, endividamento e pede revisão dos valores pagos pela prestação do serviço. Em setembro, a Prefeitura já tinha permitido que os veículos rodassem por até 12 anos, com vistorias mais rigorosas.</p>\n<p>O transporte suplementar atende bairros e regiões de BH onde as linhas convencionais não chegam ou chegam com pouca frequência, e ganhou ainda mais importância nos dias de greve dos ônibus convencionais.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/121854_90.jpg",
-  "credito_foto": "Reprodução/Diário do Transporte",
-  "fonte": "Diário do Transporte",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "BHTrans",
-   "Transporte Suplementar",
-   "Ônibus",
-   "Transporte"
-  ]
- },
- {
   "id": "121857_10",
   "data": "2026-12-18T09:20:49-03:00",
   "titulo": "Vai viajar nas férias? Veja onde tomar a vacina contra o sarampo em BH",
@@ -7468,6 +7449,26 @@
    "Juliano Lopes",
    "Greve de Ônibus",
    "Política"
+  ]
+ },
+ {
+  "id": "261220_191217_ingo",
+  "data": "2026-12-20T16:14:02-03:00",
+  "titulo": "Furto de cabos e vazamento em adutora deixam mais de 100 bairros da Grande BH sem água",
+  "linha_fina": "Copasa promete normalizar o abastecimento até a manhã de segunda (21) em bairros de BH, Contagem, Betim, Esmeraldas e Ribeirão das Neves",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>Moradores de mais de 100 bairros da Grande BH enfrentam falta de água ou abastecimento fraco neste domingo (20/12). Dois problemas diferentes atingem a rede da Copasa ao mesmo tempo: o furto de cabos de energia que paralisou uma estação de bombeamento em Belo Horizonte e um vazamento em uma adutora na Via Expressa, em Contagem.</p>\n<p>Na capital, o furto aconteceu no sábado (19/12) e deixou sem bombeamento a unidade que abastece os bairros Estoril, Leonina, Santa Lúcia e São Bento, na região Oeste e Centro-Sul. Segundo a Copasa, a previsão é que o fornecimento volte até as 10h de segunda-feira (21/12).</p>\n<p>O segundo problema afeta o Sistema Várzea das Flores. Equipes fazem manutenção emergencial na adutora e a companhia prevê terminar o serviço ainda neste domingo, com abastecimento normalizado até as 6h de segunda. Há oscilações em bairros de Betim, Contagem, Esmeraldas e Ribeirão das Neves.</p>\n<p>A Copasa também alerta que o calor forte aumenta o consumo de água na região metropolitana, o que pode causar falhas pontuais mesmo em bairros que não foram atingidos diretamente pelas duas ocorrências.</p>\n<p>A orientação é usar a água só para o essencial até o sistema se estabilizar: beber, preparar alimentos e higiene básica. Lavar calçada, carro ou quintal deve ficar para depois. Em caso de dúvida, o morador pode consultar a Copasa pelo telefone 115 ou pelos canais digitais da empresa.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/191217_ingo.jpg",
+  "credito_foto": "Quality Stock Arts",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Copasa",
+   "Falta de Água",
+   "Belo Horizonte",
+   "Contagem",
+   "Ribeirão das Neves",
+   "Betim"
   ]
  }
 ]
