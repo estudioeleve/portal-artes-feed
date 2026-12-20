@@ -137419,5 +137419,19 @@
   "fonte": "Conexão 424",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-20",
+  "hora": "12:34",
+  "id": "151800_12",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "VIRALIZOU",
+  "titulo": "Fugindo de cães, capivara cai dentro de secadora de café e é resgatada por bombeiros em Minas",
+  "titulo_orig": "Bombeiros resgatam capivara presa dentro de secadora de café no Sul de Minas – ONDA POÇOS",
+  "link": "https://ondapocos.com.br/bombeiros-resgatam-capivara-presa-dentro-de-secadora-de-cafe-no-sul-de-minas/",
+  "fonte": "onda poços",
+  "arte": "artes/2026-12-20/151800_12.jpg",
+  "media_id": "17994817542118254"
  }
 ]
