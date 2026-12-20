@@ -1,23 +1,5 @@
 [
  {
-  "id": "151453_10",
-  "data": "2026-12-18T12:16:07-03:00",
-  "titulo": "Criança de 7 anos cai de 8 metros de altura e sobrevive em Pouso Alegre",
-  "linha_fina": "Menino caiu do segundo andar de um imóvel no bairro Vale das Andorinhas; estava consciente e foi levado ao hospital com suspeita de fraturas.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Uma criança de 7 anos ficou ferida depois de cair de uma altura de cerca de 8 metros na manhã desta sexta-feira (18), em Pouso Alegre, no Sul de Minas. O acidente aconteceu no bairro Vale das Andorinhas.</p>\n<p>Segundo o Corpo de Bombeiros, a criança caiu do segundo pavimento de uma edificação por volta das 8h40. Quando a equipe chegou, ela estava consciente, com escoriações pelo corpo e suspeita de fraturas no punho e no cotovelo do braço direito.</p>\n<p>Os militares imobilizaram a vítima e a levaram para o Hospital Samuel Libânio. Até a última atualização, não havia informações sobre o estado de saúde da criança.</p>\n<p>A mãe e a avó acompanharam o atendimento. Não foi informado o que provocou a queda.</p>\n<p>Com as férias escolares, os bombeiros costumam reforçar o alerta aos pais: janelas, sacadas e lajes devem ter telas ou grades de proteção, e móveis não devem ficar encostados nelas, para que as crianças não consigam subir. Em caso de queda, a orientação é não mexer na vítima e chamar o socorro pelo 193.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/151453_10.jpg",
-  "credito_foto": "CBMMG/Divulgação",
-  "fonte": "O Tempo / Corpo de Bombeiros",
-  "resumos": "",
-  "tags": [
-   "Pouso Alegre",
-   "Corpo de Bombeiros",
-   "Sul de Minas",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "151457_98",
   "data": "2026-12-18T12:16:07-03:00",
   "titulo": "PF prende em Sabará suspeito de aliciar brasileiras para exploração sexual na Bélgica",
@@ -7485,6 +7467,25 @@
    "Rogério Marinho",
    "Tereza Cristina",
    "Política"
+  ]
+ },
+ {
+  "id": "261220_231625_e-bh",
+  "data": "2026-12-20T20:17:20-03:00",
+  "titulo": "Temporais deixam 23 mil imóveis sem luz na Grande BH; Cemig prevê retorno até a madrugada",
+  "linha_fina": "Ocorrências se concentram em BH, Contagem e Vespasiano; quedas de árvores e objetos lançados pelo vento danificaram a rede.",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>Cerca de 23 mil imóveis estavam sem energia elétrica em Belo Horizonte e na Região Metropolitana na noite deste domingo (20/12), depois dos temporais que atingiram a Grande BH ao longo do fim de semana. Segundo a Cemig, as ocorrências se concentram principalmente na capital, em Contagem e em Vespasiano.</p>\n<p>De acordo com a companhia, as chuvas vieram acompanhadas de raios e rajadas de vento que derrubaram árvores de grande porte e arremessaram objetos contra a rede elétrica. Pedaços de telhado e galhos atingiram as estruturas, o que provocou quebra de postes, curtos-circuitos e rompimento de cabos.</p>\n<p>As equipes da Cemig trabalham sem parar desde sábado (19/12) nos reparos. A empresa informou que dá prioridade aos serviços que representam maior risco para a população, como cabos caídos nas ruas. A previsão é que o fornecimento seja restabelecido aos poucos ao longo da noite deste domingo e da madrugada de segunda-feira (21/12).</p>\n<p>Mais cedo, a chuva também deixou pessoas ilhadas em carros em diferentes pontos de BH, derrubou árvores e alagou avenidas. A Defesa Civil mantém alerta de risco geológico forte para as regionais Pampulha, Nordeste, Noroeste, Oeste e Barreiro até segunda-feira.</p>\n<p>Quem estiver sem luz deve registrar o problema nos canais da Cemig: o aplicativo Cemig Atende, o WhatsApp (31) 3506-1160 ou o telefone 116. A orientação é nunca se aproximar de fios caídos e acionar a companhia ou o Corpo de Bombeiros (193).</p>\n<p>Os moradores de BH podem receber alertas da Defesa Civil por SMS, enviando o CEP para o número 40199, sem custo, e também pelo canal da Defesa Civil no WhatsApp.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/231625_e-bh.jpg",
+  "credito_foto": "Cemig/Divulgação",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Contagem",
+   "Vespasiano",
+   "Cemig",
+   "Chuva"
   ]
  }
 ]
