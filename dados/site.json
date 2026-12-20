@@ -1,18 +1,5 @@
 [
  {
-  "id": "113600_israel",
-  "data": "2026-12-18T11:35:21-03:00",
-  "titulo": "Greve de ônibus chega ao sexto dia na Grande BH; veja o que se sabe e o que pode acontecer hoje",
-  "linha_fina": "Motoristas querem incorporar adicional de 20% ao salário; nova audiência no TRT é às 17h desta sexta",
-  "categoria": "grande-bh",
-  "texto": "A paralisação dos motoristas de ônibus de Belo Horizonte e da Região Metropolitana chegou ao sexto dia nesta sexta-feira (18/12). O movimento começou na sexta (11), sem aviso prévio.\n\nO que os motoristas pedem: a incorporação ao salário do adicional de 20% pago pelo acúmulo das funções de dirigir e cobrar passagem. Hoje esse valor não entra no 13º nem no FGTS.\n\nA proposta recusada: na quinta (17), a assembleia rejeitou reajuste de 5,6% e vale-alimentação de R$ 1.100.\n\nAs audiências: na segunda (14), as partes chegaram a formalizar uma proposta e suspender a greve até a votação, mas os motoristas pararam de novo duas horas depois. A audiência desta sexta, às 17h no TRT, é a terceira da semana.\n\nOs números: segundo a SMMUR, entre meia-noite e 5h59 foram cumpridas 76,7% das viagens programadas. Uma liminar exige pelo menos 60% da frota em circulação, e o SetraBH diz que a decisão está sendo descumprida. Nesta sexta, estações de Ribeirão das Neves e Santa Luzia ficaram paradas.\n\nQuem lidera: a paralisação é puxada pela AMUB, grupo independente sem legitimidade legal para representar a categoria, o que explica por que acordos firmados pelos sindicatos não foram seguidos. O presidente do Sintram, Rubens Lessa Carvalho, rejeita a incorporação do adicional.\n\nCom informações da Rádio Itatiaia.",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/113600_israel.jpg",
-  "credito_foto": "Foto: Geraldo Júnior / Drone da Itatiaia",
-  "fonte": "",
-  "resumos": "",
-  "tags": []
- },
- {
   "id": "113700_israel",
   "data": "2026-12-18T11:35:21-03:00",
   "titulo": "Greve: veja como estão as estações de ônibus de BH e da Grande BH nesta sexta",
@@ -7461,6 +7448,25 @@
    "Violência Doméstica",
    "São Paulo",
    "Justiça"
+  ]
+ },
+ {
+  "id": "261220_221400_onde",
+  "data": "2026-12-20T19:17:07-03:00",
+  "titulo": "Árvores caem sobre carros, deixam moradores sem luz e fecham avenida no Vista Alegre, em BH",
+  "linha_fina": "Queda na Avenida Padre José Maurício, na Região Oeste, atingiu três carros e a rede elétrica durante o temporal deste domingo.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Duas árvores de grande porte caíram sobre carros estacionados na Avenida Padre José Maurício, no bairro Vista Alegre, na Região Oeste de Belo Horizonte, durante o temporal da tarde deste domingo (20). A via precisou ser interditada nos dois sentidos.</p>\n<p>A queda das árvores também atingiu a rede elétrica, e moradores da região ficaram sem energia. Três veículos foram atingidos. De acordo com um morador do bairro, que não quis se identificar, dois desses carros não têm seguro, o que aumenta o prejuízo das famílias.</p>\n<p>O temporal deste domingo trouxe chuva de moderada a extremamente forte em vários pontos da capital. Na Região Oeste houve registro de granizo. Em outras regiões da cidade, motoristas ficaram ilhados em carros e o Anel Rodoviário chegou a ser fechado por causa de alagamento.</p>\n<p>A Cemig foi procurada para informar quantos clientes ficaram sem luz por causa dos danos na rede, mas ainda não havia divulgado o número até a última atualização.</p>\n<p>A Defesa Civil de Belo Horizonte orienta a população a não estacionar nem se abrigar debaixo de árvores durante a chuva, a evitar áreas próximas a córregos e ruas sujeitas a inundações e a não atravessar vias alagadas. Em caso de rachaduras, trincas ou minas d'água em encostas, o telefone é o 199. Se houver fios elétricos caídos, a orientação é manter distância e ligar para a Cemig, no 116.</p>\n<p>Os alertas da Defesa Civil podem ser recebidos por SMS: basta enviar o CEP da rua para o número 40199. O serviço é gratuito.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/221400_onde.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Vista Alegre",
+   "Chuva",
+   "Defesa Civil",
+   "Cemig"
   ]
  }
 ]
