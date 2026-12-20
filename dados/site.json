@@ -1,24 +1,5 @@
 [
  {
-  "id": "012148_9",
-  "data": "2026-12-17T22:23:30-03:00",
-  "titulo": "Congresso apresenta Orçamento de 2027 com recorde de R$ 57,4 bilhões em emendas parlamentares",
-  "linha_fina": "Com indicações extras a ministérios e ao PAC, o Legislativo pode controlar até R$ 68,7 bilhões; proposta ainda vai ao plenário.",
-  "categoria": "politica",
-  "texto": "<p>O Congresso Nacional apresentou nesta quinta-feira (17) a proposta de Orçamento de 2027 com R$ 57,4 bilhões em emendas parlamentares, o maior valor já registrado. Além disso, deputados e senadores poderão indicar outros R$ 11,3 bilhões em negociação com o governo, o que pode deixar até R$ 68,7 bilhões sob controle do Legislativo.</p>\n<p>Em 2026, as emendas autorizadas somaram R$ 49,9 bilhões, o equivalente a R$ 52,1 bilhões corrigidos pela inflação. O novo valor representa, portanto, um aumento de cerca de 10% em relação a este ano.</p>\n<p>O relator do Orçamento, senador Eduardo Braga (MDB-AM), elevou as emendas individuais para R$ 28,4 bilhões. As emendas de bancadas estaduais passaram de R$ 11,7 bilhões para R$ 16,2 bilhões, e as de comissões ficaram em R$ 12,6 bilhões. Segundo o relator, o aumento segue a regra de reajuste ligada à Receita Corrente Líquida.</p>\n<p>O valor ainda deve sofrer um corte de 10% previsto na emenda constitucional de ajuste fiscal aprovada neste mês, que manda reduzir despesas quando a dívida pública cresce em relação ao PIB. Com isso, a soma das emendas individuais, de bancada e de comissão pode cair para R$ 51,7 bilhões. Ainda não está definido se as indicações extras a ministérios e ao PAC também serão afetadas.</p>\n<p>A proposta foi aprovada na Comissão Mista de Orçamento e agora precisa ser votada em plenário, onde ainda pode mudar. O governo é obrigado a pagar as emendas individuais e de bancada, mas pode controlar o ritmo dos pagamentos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/012148_9.jpg",
-  "credito_foto": "Foto: Waldemir Barreto/Agência Senado",
-  "fonte": "Folha de S.Paulo",
-  "resumos": "",
-  "tags": [
-   "Congresso Nacional",
-   "Orçamento 2027",
-   "Emendas parlamentares",
-   "Eduardo Braga",
-   "Política"
-  ]
- },
- {
   "id": "012155_47",
   "data": "2026-12-17T22:23:30-03:00",
   "titulo": "Sinisterra mostra recuperação na Finlândia e diz estar confiante na volta ao Cruzeiro",
@@ -7444,6 +7425,25 @@
    "Rússia",
    "Guerra",
    "Telegram"
+  ]
+ },
+ {
+  "id": "261220_132051_html",
+  "data": "2026-12-20T10:21:16-03:00",
+  "titulo": "Mais de 3,3 mil imóveis seguem sem energia em BH após temporal; Cemig tem 28 equipes nas ruas",
+  "linha_fina": "Interrupções atingem bairros como Barreiro, Padre Eustáquio, Floresta, Serra e São Gabriel na manhã deste domingo (20).",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Mais de 3,3 mil imóveis continuavam sem energia elétrica em Belo Horizonte na manhã deste domingo (20), depois do temporal com ventania que atingiu a capital na noite de sábado (19). Segundo a Cemig, eram 3.320 unidades consumidoras afetadas e 18 ocorrências abertas na cidade.</p>\n<p>A companhia informou que 28 equipes trabalham para restabelecer o fornecimento. As interrupções foram registradas em bairros de diferentes regiões, entre eles Alípio de Melo, Barreiro, Floresta, Havaí, Nova Gameleira, Padre Eustáquio, Sagrada Família, São Gabriel, Serra e Vista Alegre. Moradores também relataram falta de luz no Sion, no Belvedere e no São Pedro, bairros que não apareciam na lista divulgada pela Cemig.</p>\n<p>No interior de Minas, Inimutaba e Presidente Juscelino tinham mais da metade dos consumidores sem energia. Em Santo Hipólito e Chiador, o índice ficava entre 31% e 40%, e em Gouveia, entre 11% e 20%.</p>\n<p>O temporal deixou estragos em vários pontos da capital. No Padre Eustáquio, na Região Noroeste, uma árvore caiu na Avenida Ressaca, arrastou a fiação e deixou cabos e um poste encostados em um ônibus; ninguém se feriu. Em frente à Feira Coberta do bairro, uma árvore de grande porte caiu sobre pelo menos quatro carros e duas motos, e outra atingiu veículos na Avenida Pará de Minas. A ventania ainda destelhou casas e comércios na Rua Padre Eustáquio.</p>\n<p>Quem estiver sem energia deve registrar a ocorrência na Cemig pelo telefone 116, pelo aplicativo ou pelo site da companhia. A orientação é nunca se aproximar de fios caídos e acionar o Corpo de Bombeiros pelo 193 em caso de risco.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/132051_html.jpg",
+  "credito_foto": "Gladyston Rodrigues/EM/D.A Press",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Cemig",
+   "Chuva",
+   "Falta de Energia",
+   "Temporal"
   ]
  }
 ]
