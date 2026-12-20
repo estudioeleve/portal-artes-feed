@@ -137391,5 +137391,33 @@
   "fonte": "InvestNews",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-20",
+  "hora": "12:25",
+  "id": "152431_124",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "BRASIL",
+  "titulo": "Repórter tem o celular arrancado por motociclista durante entrada ao vivo no Centro do Rio",
+  "titulo_orig": "Repórter tem celular furtado ao vivo durante transmissão de telejornal",
+  "link": "https://regiaonoroeste.com/reporter-tem-celular-furtado-ao-vivo-durante-transmissao-de-telejornal/",
+  "fonte": "Região Noroeste",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-20",
+  "hora": "12:25",
+  "id": "152437_8",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Seplag-MG visita Bento Rodrigues e Paracatu de Baixo e faz 7ª reunião com atingidos pela tragédia de Mariana",
+  "titulo_orig": "Seplag-MG realiza 7ª reunião sobre reparação do Rio Doce",
+  "link": "https://conexao424.com.br/seplag-mg-se-reune-com-atingidos-em-7a-reuniao-da-instancia-mineira-de-participacao-social-do-acordo-de-reparacao-do-rio-doce/",
+  "fonte": "Conexão 424",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
