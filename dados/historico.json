@@ -136439,5 +136439,33 @@
   "fonte": "CNN Brasil",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "23:34",
+  "id": "021603_66",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Lei do primeiro emprego corta INSS e FGTS de quem contratar jovens de 18 a 29 anos",
+  "titulo_orig": "Lei reduz FGTS e INSS de empresas para ampliar emprego entre jovens - TV Pampa",
+  "link": "https://www.tvpampa.com.br/lei-reduz-fgts-e-inss-de-empresas-para-ampliar-emprego-entre-jovens/",
+  "fonte": "TV Pampa",
+  "arte": "artes/2026-12-19/021603_66.jpg",
+  "media_id": "17923178955494852"
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "23:34",
+  "id": "021607_401",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Pix MEI de até R$ 5 mil deve começar em 2027, sem juros e sem devolução, com pedido pelo celular",
+  "titulo_orig": "Pix de até R$ 5 mil para MEIs está previsto para começar em 2027 e poderá ter solicitação por aplicativo",
+  "link": "https://agenciagbc.com/2026/12/19/pix-de-ate-r-5-mil-para-meis-esta-previsto-para-comecar-em-2027-e-podera-ter-solicitacao-por-aplicativo/",
+  "fonte": "Agência GBC",
+  "arte": "artes/2026-12-19/021607_401.jpg",
+  "media_id": "SITE"
  }
 ]
