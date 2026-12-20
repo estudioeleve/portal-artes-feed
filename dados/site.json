@@ -1,24 +1,5 @@
 [
  {
-  "id": "201821_115",
-  "data": "2026-12-17T17:23:00-03:00",
-  "titulo": "Comissão do Congresso aprova Orçamento de 2027 com salário mínimo previsto de R$ 1.741",
-  "linha_fina": "Relatório prevê despesas de R$ 7,5 trilhões e superávit de R$ 108,5 bilhões; texto segue para votação no plenário.",
-  "categoria": "politica",
-  "texto": "<p>A Comissão Mista de Orçamento (CMO) do Congresso Nacional aprovou nesta quinta-feira (17) o relatório do Orçamento de 2027 (PLN 24/26), que prevê despesas totais de R$ 7,5 trilhões. O texto foi aprovado no começo da tarde e segue para votação em sessão do Congresso.</p>\n<p>O relatório estabelece o salário mínimo em R$ 1.741 para o próximo ano, mas o valor definitivo ainda será fixado por decreto presidencial. A previsão é que as contas públicas fechem com receitas maiores que as despesas em R$ 108,5 bilhões, resultado de medidas de ajuste aprovadas recentemente e da revisão de parâmetros econômicos.</p>\n<p>A Lei de Diretrizes Orçamentárias definiu meta fiscal de R$ 73,2 bilhões para 2027, o equivalente a 0,5% do Produto Interno Bruto, com margem de tolerância de R$ 36,61 bilhões. Do total de despesas, R$ 2,2 trilhões correspondem à emissão de títulos para refinanciar a dívida pública, e o limite de gastos do governo foi fixado em R$ 2,56 trilhões.</p>\n<p>Na educação, o piso constitucional foi calculado em R$ 138,4 bilhões, mas o projeto destina R$ 213,6 bilhões à área. Na saúde, o piso era de R$ 275,8 bilhões, e o relatório prevê R$ 282,7 bilhões. O relator, senador Eduardo Braga (MDB-AM), informou que foram incluídos R$ 14,6 bilhões a serem alocados no Bolsa Família.</p>\n<p>Por causa da Emenda Constitucional 143, que trata do ajuste fiscal, o limite de crescimento das despesas acima da inflação cai de 2,5% para 1,8% em 2027, e todos os órgãos terão de se adaptar a esse teto.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/201821_115.jpg",
-  "credito_foto": "Bruno Spada/Câmara dos Deputados",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "Orçamento 2027",
-   "Congresso Nacional",
-   "Salário mínimo",
-   "Eduardo Braga",
-   "Política"
-  ]
- },
- {
   "id": "201826_123",
   "data": "2026-12-17T17:23:00-03:00",
   "titulo": "Ministério da Saúde começa a distribuir 25 mil novas doses da vacina contra a mpox nesta sexta",
@@ -7454,6 +7435,24 @@
    "Alexandre de Moraes",
    "Uberlândia",
    "Política"
+  ]
+ },
+ {
+  "id": "261220_091753_210",
+  "data": "2026-12-20T06:20:17-03:00",
+  "titulo": "Inadimplência atinge 9,5 milhões de empresas, e comércio é o 2º setor com mais negócios no vermelho",
+  "linha_fina": "Levantamento da Serasa Experian mostra que 9 milhões das empresas inadimplentes são micro e pequenas; dívidas somam R$ 254,2 bilhões",
+  "categoria": "comercio",
+  "texto": "<p>O número de empresas inadimplentes no Brasil chegou a 9,5 milhões em outubro, segundo levantamento da Serasa Experian. O total é 1% maior que o de setembro, quando 9,4 milhões de CNPJs estavam com contas em atraso.</p>\n<p>A grande maioria é de pequenos negócios: 9 milhões são micro e pequenas empresas, enquanto 38 mil são médias e 26 mil, grandes companhias. As dívidas somam R$ 254,2 bilhões, contra R$ 247,8 bilhões no mês anterior, e o número de contas atrasadas passou de 68,9 milhões para 70,2 milhões.</p>\n<p>Em média, cada empresa inadimplente acumula 7,4 dívidas, que somam R$ 26,8 mil. O setor de serviços concentra 56,2% das empresas no vermelho. O comércio aparece em segundo lugar, com 31,8%, seguido pela indústria (8%) e pelo setor primário (0,9%).</p>\n<p>As pendências com prestadores de serviços estão na origem de 31,5% das dívidas. Bancos e cartões respondem por 19,4% das contas em atraso. Depois vêm cooperativas (8,8%), contas de consumo como água e luz (6,7%), telefonia (6,1%), financeiras (5,1%), varejo (3,2%) e securitizadoras (1%).</p>\n<p>Para o lojista e o pequeno empreendedor, o fim de ano é o momento de organizar o caixa. O dinheiro que entra com as vendas de Natal precisa cobrir impostos, fornecedores, salários e o 13º dos funcionários. A orientação de especialistas em finanças é priorizar a renegociação das dívidas com juros mais altos, como cartão e cheque especial, e procurar o Sebrae e as entidades do comércio, que oferecem orientação gratuita sobre gestão financeira e crédito.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/091753_210.jpg",
+  "credito_foto": "Arquivo TNH1",
+  "fonte": "Serasa Experian",
+  "resumos": "",
+  "tags": [
+   "Comércio",
+   "Serasa Experian",
+   "Inadimplência",
+   "Pequenas empresas"
   ]
  }
 ]
