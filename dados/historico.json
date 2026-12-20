@@ -137125,5 +137125,19 @@
   "fonte": "Diário do Transporte",
   "arte": "artes/2026-12-20/131546_29.jpg",
   "media_id": "18119288912332873"
+ },
+ {
+  "data": "2026-12-20",
+  "hora": "10:21",
+  "id": "132051_html",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "URGENTE",
+  "titulo": "Mais de 3,3 mil imóveis seguem sem energia em BH após temporal; Cemig tem 28 equipes nas ruas",
+  "titulo_orig": "Falta de energia atinge 3,3 mil imóveis em BH após temporal",
+  "link": "https://www.em.com.br/gerais/2026/12/7557414-falta-de-energia-atinge-33-mil-imoveis-em-bh-apos-temporal.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-20/132051_html.jpg",
+  "media_id": "18348935770272523"
  }
 ]
