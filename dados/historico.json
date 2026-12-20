@@ -136719,5 +136719,19 @@
   "fonte": "TV Sim Brasil",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-20",
+  "hora": "07:29",
+  "id": "102512_1",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "PoderData: 64% desaprovam o Senado e 65% desaprovam a Câmara dos Deputados",
+  "titulo_orig": "Pesquisa aponta rejeição de 64% ao Senado e 65% à Câmara dos Deputados - De Olho na Cidade",
+  "link": "https://www.deolhonacidade.net/pesquisa-aponta-rejeicao-de-64-ao-senado-e-65-a-camara-dos-deputados",
+  "fonte": "www.deolhonacidade.net",
+  "arte": "artes/2026-12-20/102512_1.jpg",
+  "media_id": "18491511649186821"
  }
 ]
