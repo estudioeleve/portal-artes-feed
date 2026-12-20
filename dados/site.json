@@ -1,25 +1,5 @@
 [
  {
-  "id": "131800_84",
-  "data": "2026-12-18T10:19:29-03:00",
-  "titulo": "STF manda bloquear contas e bens de Ibaneis Rocha e Antonio Rueda na investigação do Banco Master",
-  "linha_fina": "Decisão do ministro André Mendonça atinge o ex-governador do DF e o presidente do União Brasil no caso da venda frustrada do Master ao BRB.",
-  "categoria": "politica",
-  "texto": "<p>O ministro André Mendonça, do Supremo Tribunal Federal (STF), determinou o bloqueio de contas bancárias, aplicações financeiras e bens de Ibaneis Rocha e de Antonio Rueda, presidente nacional do União Brasil. A informação foi publicada nesta sexta-feira (18) pela coluna de Lauro Jardim, no jornal O Globo.</p>\n<p>A medida faz parte da investigação que apura suspeitas de fraudes financeiras, corrupção, lavagem de dinheiro e organização criminosa ligadas à negociação, que acabou frustrada, para a venda do Banco Master ao BRB, o banco público do Distrito Federal.</p>\n<p>Segundo a apuração, Ibaneis, que foi alvo de uma operação de busca e apreensão nesta semana, é suspeito de ter recebido propina paga pelo banqueiro Daniel Vorcaro, dono do Master.</p>\n<p>No caso de Rueda, a Polícia Federal aponta que ele teria atuado como intermediário para aproximar Vorcaro do então presidente do BRB, Paulo Henrique Costa, que está preso. A PF investiga pagamentos que somam R$ 15,4 milhões feitos pelo Master ao escritório de advocacia de Rueda.</p>\n<p>Rueda foi eleito deputado federal com 155 mil votos e comanda um dos maiores partidos do país, que negocia espaço no governo federal. Com a decisão, ele fica impedido de movimentar os recursos atingidos pelo bloqueio.</p>\n<p>Até a publicação desta matéria, as defesas dos investigados não haviam se manifestado sobre a decisão. O espaço segue aberto. A investigação continua sob a relatoria de Mendonça no STF.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/131800_84.jpg",
-  "credito_foto": "Foto: Cristiano Mariz/Agência O Globo",
-  "fonte": "O Globo",
-  "resumos": "",
-  "tags": [
-   "STF",
-   "André Mendonça",
-   "Ibaneis Rocha",
-   "Antonio Rueda",
-   "Banco Master",
-   "Política"
-  ]
- },
- {
   "id": "131359_m-bh",
   "data": "2026-12-18T10:20:59-03:00",
   "titulo": "Greve de ônibus: só 76,7% das viagens rodaram na madrugada, e motoristas que trabalham dizem não ver saída",
@@ -7465,6 +7445,24 @@
    "BR-352",
    "Acidente",
    "Corpo de Bombeiros"
+  ]
+ },
+ {
+  "id": "261220_191712_14",
+  "data": "2026-12-20T16:17:26-03:00",
+  "titulo": "Coronel Edirlei Viana, do 6º COB de Poços de Caldas, será o chefe do Estado-Maior dos Bombeiros de Minas",
+  "linha_fina": "Vice-governador eleito Luís Eduardo Falcão anunciou também o coronel Peron Laignier para o comando-geral da corporação a partir de 2027",
+  "categoria": "minas-gerais",
+  "texto": "<p>O coronel Edirlei Viana da Silva, comandante do 6º Comando Operacional de Bombeiros (6º COB), com sede em Poços de Caldas, será o novo chefe do Estado-Maior do Corpo de Bombeiros Militar de Minas Gerais. O nome foi anunciado no sábado (19/12) pelo vice-governador eleito, Luís Eduardo Falcão (Republicanos).</p>\n<p>Edirlei está à frente do 6º COB desde 2023, unidade que atende Poços de Caldas e outras cidades do Sul de Minas. Antes, ele foi diretor de Assuntos Institucionais da corporação.</p>\n<p>O chefe do Estado-Maior faz parte da cúpula de direção dos Bombeiros e cuida do planejamento estratégico da instituição, ao lado do comandante-geral.</p>\n<p>Para o comando-geral foi escolhido o coronel Peron Batista da Silva Laignier, que hoje chefia a Assessoria de Assistência à Saúde (AAS) e já foi diretor de Finanças e Logística da corporação.</p>\n<p>As nomeações fazem parte da montagem da equipe do governador eleito Cleitinho Azevedo (Republicanos), que assume o Governo de Minas em janeiro de 2027.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/191712_14.jpg",
+  "credito_foto": "Reprodução/Onda Poços",
+  "fonte": "Onda Poços",
+  "resumos": "",
+  "tags": [
+   "Corpo de Bombeiros",
+   "Minas Gerais",
+   "Poços de Caldas",
+   "Luís Eduardo Falcão"
   ]
  }
 ]
