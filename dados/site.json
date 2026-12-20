@@ -1,23 +1,5 @@
 [
  {
-  "id": "112141_78",
-  "data": "2026-12-18T08:22:54-03:00",
-  "titulo": "Contagem cobra mais dinheiro do Ministério da Saúde para manter hospital, maternidade e UPAs",
-  "linha_fina": "Secretário-adjunto do ministério visitou o Complexo Hospitalar de Contagem; prefeitura apresentou números e gargalos da rede.",
-  "categoria": "contagem",
-  "texto": "<p>A Prefeitura de Contagem aproveitou a visita de um representante do Ministério da Saúde para pedir mais recursos federais para a rede municipal. O secretário-adjunto de Atenção Especializada à Saúde do ministério esteve na tarde de quarta-feira (16/12) no Complexo Hospitalar de Contagem.</p>\n<p>O complexo reúne o Centro Materno Infantil e o Hospital Municipal. Acompanhado do prefeito e da secretária municipal de Saúde, o representante do ministério percorreu a estrutura e discutiu o financiamento do SUS e o aumento dos repasses para a cidade. Segundo ele, conhecer de perto o trabalho feito no município ajuda a defender o pedido em Brasília.</p>\n<p>O prefeito ressaltou que o custo da saúde vai além do hospital e da maternidade: inclui as UPAs da rede de urgência, a atenção básica e todos os atendimentos especializados oferecidos à população.</p>\n<p>A equipe técnica apresentou números de atendimentos na atenção primária, nas especialidades e na urgência e emergência, além dos avanços e dos pontos que ainda precisam melhorar. Entre os gargalos estão atendimentos que ainda geram fila de espera.</p>\n<p>A secretaria lembrou ações usadas para reduzir as filas, como as carretas de oftalmologia e de saúde da mulher, e afirmou que a meta é que a própria rede consiga absorver a demanda, tornando esses mutirões cada vez menos necessários.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/112141_78.jpg",
-  "credito_foto": "João Pedro Alcântara/PMC",
-  "fonte": "Prefeitura de Contagem",
-  "resumos": "",
-  "tags": [
-   "Contagem",
-   "Saúde",
-   "Ministério da Saúde",
-   "SUS"
-  ]
- },
- {
   "id": "112145_66",
   "data": "2026-12-18T08:22:54-03:00",
   "titulo": "Thiago Toscano, ex-presidente da Codemig, deve assumir a Casa Civil no governo Cleitinho",
@@ -7469,6 +7451,25 @@
    "Loteria",
    "Caixa",
    "Bolão"
+  ]
+ },
+ {
+  "id": "261220_181445_ento",
+  "data": "2026-12-20T15:15:46-03:00",
+  "titulo": "Depois da noite de estragos, BH entra em novo alerta de chuva com raios e ventos de até 50 km/h",
+  "linha_fina": "Aviso da Defesa Civil vale até as 8h de segunda (21/12); alerta de risco geológico forte segue para cinco regionais",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Belo Horizonte voltou a ficar sob alerta de chuva neste domingo (20/12). Segundo a Defesa Civil, podem cair pancadas acompanhadas de raios e rajadas de vento de cerca de 50 km/h até as 8h desta segunda-feira (21/12). O aviso chega depois do temporal que atingiu a capital na noite de sábado (19/12), derrubou árvores em várias regiões e danificou carros e imóveis.</p>\n<p>De acordo com o Corpo de Bombeiros, entre por volta das 18h e a meia-noite de sábado foram 94 chamados para corte de árvores caídas em vias públicas de BH. Desse total, 14 árvores caíram sobre veículos e outras 15 atingiram imóveis.</p>\n<p>A chuva forte também levou a Defesa Civil a emitir alerta de risco geológico forte para cinco regionais: Pampulha, Nordeste, Noroeste, Oeste e Barreiro. Esse aviso também vale até segunda-feira e pede atenção dos moradores a possíveis sinais de movimentação do solo.</p>\n<p>A recomendação é não se abrigar nem estacionar veículos debaixo de árvores. Quem mora em encostas e morros deve observar o surgimento de rachaduras nas paredes, trincas, fendas, afundamentos ou minas d'água no terreno. Ao notar esses sinais, a orientação é ligar imediatamente para a Defesa Civil, no 199. Em caso de queda de cabos elétricos, a pessoa deve manter distância e avisar a Cemig pelo 116.</p>\n<p>Durante as chuvas intensas, também é preciso evitar ruas sujeitas a alagamento e áreas próximas a córregos e ribeirões, não atravessar vias inundadas e não deixar crianças brincarem em enxurradas.</p>\n<p>Os moradores podem receber os avisos de chuva forte, granizo, vendaval, alagamento e risco de deslizamento pelo canal público da Defesa Civil de BH no WhatsApp e por SMS: basta enviar o CEP da rua para o número 40199, sem custo. Os alertas também são publicados nas redes sociais do órgão.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/181445_ento.jpg",
+  "credito_foto": "Foto: Arquivo/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Chuva",
+   "Defesa Civil",
+   "Corpo de Bombeiros",
+   "Cemig"
   ]
  }
 ]
