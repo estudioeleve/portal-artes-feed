@@ -137433,5 +137433,19 @@
   "fonte": "onda poços",
   "arte": "artes/2026-12-20/151800_12.jpg",
   "media_id": "17994817542118254"
+ },
+ {
+  "data": "2026-12-20",
+  "hora": "12:46",
+  "id": "151849_74",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Caminhão carregado de sal desce 800 metros desgovernado e invade casa em Elói Mendes",
+  "titulo_orig": "Caminhão carregado de sal desce 800 metros desgovernado e atinge casa em Elói Mendes, MG",
+  "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/20/caminhao-carregado-de-sal-desce-800-metros-desgovernado-e-atinge-casa-em-eloi-mendes-mg.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-20/151849_74.jpg",
+  "media_id": "18115681268618505"
  }
 ]
