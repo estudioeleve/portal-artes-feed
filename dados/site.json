@@ -1,23 +1,5 @@
 [
  {
-  "id": "151457_98",
-  "data": "2026-12-18T12:16:07-03:00",
-  "titulo": "PF prende em Sabará suspeito de aliciar brasileiras para exploração sexual na Bélgica",
-  "linha_fina": "Operação Teia do Medo aponta que o suspeito pagava passagem e moradia das mulheres e transformava os gastos em dívidas; ao menos quatro vítimas.",
-  "categoria": "sabara",
-  "texto": "<p>A Polícia Federal prendeu em Sabará, na Região Metropolitana de Belo Horizonte, um homem suspeito de aliciar mulheres brasileiras para exploração sexual na Bélgica. A prisão faz parte da Operação Teia do Medo, contra o tráfico de pessoas.</p>\n<p>Foram cumpridos um mandado de prisão preventiva e um de busca e apreensão, expedidos pela 1ª Vara Federal de Campinas (SP).</p>\n<p>Segundo as investigações, o suspeito pagava passagens aéreas, moradia e alimentação das mulheres recrutadas e depois transformava esses gastos em dívidas, criando um mecanismo de controle e dependência financeira. Pelo menos quatro vítimas foram identificadas.</p>\n<p>Uma delas contou à PF que tinha jornadas exaustivas, sem folga, e que viu fotos de armas e sofreu ameaças de morte. A Justiça determinou o sequestro de bens e o bloqueio de valores do investigado até o limite de R$ 8,23 milhões.</p>\n<p>O suspeito pode responder por tráfico de pessoas para fins de exploração sexual. A PF lembra que denúncias de tráfico de pessoas podem ser feitas pelo Disque 100 e pelo Ligue 180, que são gratuitos, funcionam 24 horas e aceitam denúncia anônima.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/151457_98.jpg",
-  "credito_foto": "Reprodução/N3 News",
-  "fonte": "Polícia Federal",
-  "resumos": "",
-  "tags": [
-   "Sabará",
-   "Polícia Federal",
-   "Tráfico de pessoas",
-   "Segurança"
-  ]
- },
- {
   "id": "151646_88",
   "data": "2026-12-18T12:17:04-03:00",
   "titulo": "Minas paga nesta sexta o 13º integral a 689 mil servidores e injeta R$ 5 bilhões na economia",
@@ -7486,6 +7468,24 @@
    "Vespasiano",
    "Cemig",
    "Chuva"
+  ]
+ },
+ {
+  "id": "261220_231858_48",
+  "data": "2026-12-20T20:20:51-03:00",
+  "titulo": "Casa de três andares desaba em Juiz de Fora, e bombeiros buscam três desaparecidos nos escombros",
+  "linha_fina": "Imóvel no bairro Granbery veio abaixo no fim da tarde deste domingo (20/12); buscas contam com cão farejador.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Uma casa de três andares desabou no fim da tarde deste domingo (20/12) no bairro Granbery, em Juiz de Fora, na Zona da Mata mineira. Segundo o Corpo de Bombeiros, três pessoas estão desaparecidas, e equipes fazem buscas nos escombros.</p>\n<p>O chamado chegou aos bombeiros por volta das 17h40, para a Rua José Romão Guedes. Três equipes trabalham no local, com apoio de um cão farejador. O Núcleo de Atenção às Chuvas (NAC) da cidade também foi acionado para acompanhar a ocorrência.</p>\n<p>Imagens feitas por moradores mostram o imóvel completamente destruído em uma encosta, com entulho espalhado e um carro no meio dos escombros. Até a última atualização, não havia informação sobre a identidade dos desaparecidos nem sobre a causa do desabamento.</p>\n<p>Juiz de Fora vive em alerta neste período chuvoso. Em fevereiro deste ano, a cidade enfrentou a maior tragédia climática da sua história, quando temporais provocaram deslizamentos e inundações e deixaram 66 mortos. No fim de novembro, o município chegou ao nível 5, o mais alto, do seu Plano de Contingência para chuvas.</p>\n<p>A Prefeitura mantém uma força-tarefa de monitoramento das áreas de risco, com aplicação de lonas em encostas em parceria com os bombeiros. Em caso de rachaduras, estalos ou portas e janelas emperrando, a orientação é deixar o imóvel e ligar para a Defesa Civil (199) ou para os Bombeiros (193).</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/231858_48.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Juiz de Fora",
+   "Corpo de Bombeiros",
+   "Chuva",
+   "Defesa Civil"
   ]
  }
 ]
