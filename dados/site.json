@@ -1,25 +1,5 @@
 [
  {
-  "id": "022736_109",
-  "data": "2026-12-17T23:30:09-03:00",
-  "titulo": "Lula define novos comandantes da Marinha e da Aeronáutica; general Montenegro é favorito no Exército",
-  "linha_fina": "Almirante Arthur Bettega deve assumir a Marinha e o tenente-brigadeiro Walcyr Josué de Castilho Araújo, a FAB, segundo auxiliares do presidente.",
-  "categoria": "politica",
-  "texto": "<p>O presidente Luiz Inácio Lula da Silva (PT) já definiu os novos comandantes da Marinha e da Aeronáutica para o próximo mandato, segundo relatos de auxiliares próximos à CNN Brasil. A escolha vem depois do anúncio de Márcio Elias Rosa como futuro ministro da Defesa.</p>\n<p>O almirante de esquadra Arthur Fernando Bettega Corrêa, que já chefiou o Estado-Maior da Marinha, deve substituir o atual comandante, Marcos Sampaio Olsen. Na Força Aérea Brasileira (FAB), o escolhido é o tenente-brigadeiro Walcyr Josué de Castilho Araújo, atual chefe do Estado-Maior da Aeronáutica, que ficará no lugar de Marcelo Damasceno.</p>\n<p>Walcyr é oficial das Asas Rotativas da FAB, divisão dos esquadrões de helicópteros usados em busca e salvamento, transporte logístico e apoio humanitário.</p>\n<p>A dúvida ainda é o Exército. O general Tomás Paiva não deve continuar no comando e é cotado para o Gabinete de Segurança Institucional (GSI) da Presidência. O nome mais forte para a sucessão é o do chefe do Estado-Maior do Exército, general Francisco Humberto Montenegro Júnior, ligado aos principais projetos de modernização da força.</p>\n<p>Montenegro, porém, não é o oficial mais antigo do Alto Comando, critério que costuma pesar na escolha. A confirmação oficial dos nomes ainda depende de anúncio do Palácio do Planalto.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/022736_109.jpg",
-  "credito_foto": "Foto: Reprodução/CNN Brasil",
-  "fonte": "CNN Brasil",
-  "resumos": "",
-  "tags": [
-   "Lula",
-   "Forças Armadas",
-   "Marinha",
-   "FAB",
-   "Exército",
-   "Política"
-  ]
- },
- {
   "id": "022741_98",
   "data": "2026-12-17T23:30:09-03:00",
   "titulo": "Projeto quer obrigar semáforos com radar a mostrar contagem regressiva e proibir multa quando o aparelho faltar",
@@ -7477,6 +7457,25 @@
    "PMMG",
    "Polícia Civil",
    "Segurança"
+  ]
+ },
+ {
+  "id": "261220_151800_12",
+  "data": "2026-12-20T12:23:09-03:00",
+  "titulo": "Fugindo de cães, capivara cai dentro de secadora de café e é resgatada por bombeiros em Minas",
+  "linha_fina": "O animal ficou preso a cerca de três metros de profundidade numa propriedade rural de Muzambinho, no Sul de Minas, e foi solto sem ferimentos.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Uma capivara precisou ser resgatada pelo Corpo de Bombeiros depois de ficar presa dentro de uma secadora de café em uma propriedade rural de Muzambinho, no Sul de Minas. O chamado foi feito por volta das 22h deste sábado (19) e mobilizou uma equipe do quartel de Guaxupé.</p>\n<p>Segundo os bombeiros, o animal entrou na estrutura do equipamento ao tentar fugir de cães que estavam na propriedade. A capivara acabou presa a cerca de três metros de profundidade, com as patas dianteiras apoiadas na parte interna da secadora, sem conseguir sair sozinha.</p>\n<p>Para chegar até ela, os militares usaram técnicas e equipamentos de salvamento e conseguiram entrar na estrutura e retirar o animal com segurança.</p>\n<p>Depois do resgate, a equipe verificou que a capivara não tinha ferimentos aparentes. Ela foi levada e solta em uma área de vegetação, longe do perímetro urbano.</p>\n<p>O Corpo de Bombeiros orienta que, ao encontrar animais silvestres em situação de risco, a população não tente fazer o resgate por conta própria e acione a corporação pelo telefone 193.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/151800_12.jpg",
+  "credito_foto": "Divulgação/CBMMG",
+  "fonte": "Corpo de Bombeiros",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "Muzambinho",
+   "Corpo de Bombeiros",
+   "Animais",
+   "Resgate"
   ]
  }
 ]
