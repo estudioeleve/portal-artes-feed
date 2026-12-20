@@ -1,24 +1,5 @@
 [
  {
-  "id": "022732_91",
-  "data": "2026-12-17T23:30:09-03:00",
-  "titulo": "Mortes de bebês por vírus sincicial respiratório caem 38% no país após vacina para grávidas no SUS",
-  "linha_fina": "Ministério da Saúde registrou 113 mortes de bebês menores de seis meses em 2026, contra 184 no mesmo período de 2025.",
-  "categoria": "saude",
-  "texto": "<p>As mortes de bebês com menos de seis meses causadas pelo vírus sincicial respiratório (VSR) caíram 38,6% no Brasil entre 2025 e 2026, segundo o Ministério da Saúde. Até a semana epidemiológica 47 deste ano, o SUS registrou 113 mortes de bebês pelo vírus. No mesmo período do ano passado, foram 184.</p>\n<p>Os casos graves também diminuíram: passaram de 21.068 em 2025 para 11.766 em 2026, uma queda de 44,2%.</p>\n<p>De acordo com o ministério, a redução está ligada à vacinação de gestantes, que começou no SUS em dezembro de 2025. Desde então, mais de 2,1 milhões de doses foram aplicadas em grávidas de todo o país, com o objetivo de proteger os bebês nos primeiros seis meses de vida, quando o risco é maior.</p>\n<p>Entre as crianças de até 4 anos, também houve queda: 29,6% a menos de mortes e 19,3% a menos de casos graves na comparação entre os dois anos.</p>\n<p>O VSR é uma das principais causas de bronquiolite e pneumonia em bebês e crianças pequenas. Em idosos, pode causar pneumonia grave, insuficiência respiratória e piora de problemas do coração e dos pulmões. A vacina para gestantes está disponível nas unidades básicas de saúde; a orientação é procurar o posto durante o pré-natal.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/022732_91.jpg",
-  "credito_foto": "Foto: Fernando Frazão/Agência Brasil",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "Saúde",
-   "Vírus sincicial respiratório",
-   "Vacinação",
-   "SUS",
-   "Ministério da Saúde"
-  ]
- },
- {
   "id": "022736_109",
   "data": "2026-12-17T23:30:09-03:00",
   "titulo": "Lula define novos comandantes da Marinha e da Aeronáutica; general Montenegro é favorito no Exército",
@@ -7477,6 +7458,25 @@
    "o",
    "s",
    "U"
+  ]
+ },
+ {
+  "id": "261220_151656_orre",
+  "data": "2026-12-20T12:21:17-03:00",
+  "titulo": "Ataque a tiros em bar no Morro das Pedras deixa dois mortos e uma mulher ferida em BH",
+  "linha_fina": "Quatro homens chegaram por uma escadaria e atiraram contra o bar na Vila Antena; dono do estabelecimento e outro homem morreram.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Um ataque a tiros dentro de um bar deixou dois homens mortos e uma mulher ferida na noite deste sábado (19), na Vila Antena, região do Morro das Pedras, na Região Oeste de Belo Horizonte. Entre os mortos está o dono do estabelecimento, de 35 anos.</p>\n<p>Segundo o boletim de ocorrência, quatro homens chegaram ao local por uma escadaria que dá acesso à Rua Brás e começaram a disparar. Havia sete pessoas no bar no momento do ataque. Depois dos tiros, os suspeitos fugiram e duas motocicletas foram vistas deixando a região pela Avenida Raja Gabaglia, no sentido do BH Shopping.</p>\n<p>Militares do 22º Batalhão da Polícia Militar foram chamados para atender a ocorrência e encontraram os dois homens já sem vida. A segunda vítima, de 32 anos, foi apontada pela polícia como ajudante de uma liderança do tráfico de drogas na região. Uma mulher, também de 32 anos, foi atingida por um disparo no pé esquerdo, recebeu os primeiros socorros dos policiais e foi levada para a UPA Oeste.</p>\n<p>De acordo com uma testemunha ouvida pela PM, o dono do bar vinha recebendo ameaças pelas redes sociais depois de comentar a morte de outro homem. Ainda segundo a Polícia Militar, o crime aconteceu em uma área de atuação do Terceiro Comando Puro (TCP) e pode ter relação com ameaças envolvendo integrantes do Comando Vermelho (CV), facção rival.</p>\n<p>A perícia da Polícia Civil recolheu 16 cápsulas de munição calibre 9 milímetros e os celulares das vítimas. Os corpos foram levados para o Instituto Médico Legal. A PM fez buscas na região, mas ninguém havia sido preso até a última atualização. O caso está com a 5ª Delegacia de Polícia Civil Sul, que vai investigar a autoria e a motivação do crime.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/151656_orre.jpg",
+  "credito_foto": "Imagem ilustrativa/PMMG",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Morro das Pedras",
+   "PMMG",
+   "Polícia Civil",
+   "Segurança"
   ]
  }
 ]
