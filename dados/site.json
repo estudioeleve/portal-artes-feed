@@ -1,24 +1,5 @@
 [
  {
-  "id": "192135_210",
-  "data": "2026-12-17T16:22:59-03:00",
-  "titulo": "Minas e União fecham acordo no STF que dá mais liberdade ao Estado para usar recursos do Propag",
-  "linha_fina": "Entendimento flexibiliza o uso do dinheiro antes amarrado ao ensino profissionalizante; Educação diz que Minas já cumpre a meta do MEC.",
-  "categoria": "politica",
-  "texto": "<p>O Governo de Minas e a União fecharam nesta quinta-feira (17), no Supremo Tribunal Federal (STF), um acordo que destrava investimentos ligados à renegociação da dívida do Estado com o governo federal, dentro do Programa de Pleno Pagamento de Dívidas dos Estados (Propag).</p>\n<p>Pelo entendimento, Minas ganha mais flexibilidade para aplicar recursos que, até agora, estavam vinculados à expansão do ensino profissionalizante. O acordo saiu de uma reunião em Brasília entre o secretário de Estado de Educação, Daniel Medrado, a assessoria do ministro Gilmar Mendes e representantes do Ministério da Educação (MEC) e da Advocacia-Geral da União (AGU).</p>\n<p>Em entrevista à Rádio Itatiaia, Medrado disse que Minas está em situação diferente dos outros estados que aderiram à renegociação. Segundo ele, o Estado seria o único com condições de comprovar o cumprimento da meta do MEC para a educação profissional, enquanto os demais seguem mais presos à exigência de aplicar 60% nessa área.</p>\n<p>Na avaliação do secretário, esse \"respiro adicional\" é resultado de o Estado ter feito o dever de casa. Com o acordo, parte do dinheiro que ficaria travado pode ser direcionada a outras ações da própria educação.</p>\n<p>O Propag foi criado para permitir que os estados endividados renegociem os débitos com a União em troca de contrapartidas, entre elas investimentos em educação. A dívida de Minas é uma das maiores do país e voltou a crescer em 2026, mesmo com as parcelas em dia.</p>\n<p>O texto do acordo ainda precisa ser formalizado no processo que tramita no STF.</p>\n",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-17/192135_210.jpg",
-  "credito_foto": "Fellipe Sampaio/STF",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "STF",
-   "Propag",
-   "Dívida de Minas",
-   "Educação"
-  ]
- },
- {
   "id": "192149_113",
   "data": "2026-12-17T16:23:00-03:00",
   "titulo": "Feira Raízes da Gente reúne artesanato e produtos da agricultura familiar nesta sexta em Betim",
@@ -7458,6 +7439,25 @@
    "São Gonçalo do Rio Abaixo",
    "Acidente",
    "Vale do Aço"
+  ]
+ },
+ {
+  "id": "261219_012240_13",
+  "data": "2026-12-19T22:22:52-03:00",
+  "titulo": "Gol de Dadá Maravilha que deu ao Atlético o título brasileiro de 1971 completa 55 anos",
+  "linha_fina": "Vitória por 1 a 0 sobre o Botafogo no Maracanã, em 19 de dezembro de 1971, fechou o triangular final do time de Telê Santana.",
+  "categoria": "atletico",
+  "texto": "<p>Neste sábado (19) completam-se 55 anos de um dos gols mais lembrados da história do Atlético. Em 19 de dezembro de 1971, Dadá Maravilha marcou de cabeça, aos 16 minutos do segundo tempo, o gol da vitória por 1 a 0 sobre o Botafogo, no Maracanã, que deu ao Galo o título do primeiro Campeonato Brasileiro.</p><p>O jogo fechou o triangular final da competição. O Atlético já tinha vencido o São Paulo por 1 a 0 no Mineirão, com gol de falta do lateral e capitão Oldair, aos 30 minutos da etapa final. O São Paulo reagiu ao golear o Botafogo por 4 a 1 no Morumbi, mas a vitória atleticana no Rio garantiu duas vitórias em dois jogos e a taça.</p><p>Segundo os registros do clube, 46.458 pagantes estiveram no Maracanã naquele domingo. Oldair, decisivo na estreia do triangular, foi quem ergueu a Taça de Prata no fim da partida.</p><p>Dario, o Dadá Maravilha, saiu do campeonato com mais do que o gol do título: terminou a competição como artilheiro, com 15 gols. Ele, o goleiro Renato, o zagueiro Vantuir e o meio-campista Vanderlei estiveram em campo nos 27 jogos da campanha.</p><p>O time era comandado por Telê Santana, que anos depois faria história também na Seleção Brasileira e no São Paulo. O título de 1971 foi o primeiro Brasileirão do Atlético, que voltaria a ser campeão nacional exatamente 50 anos depois, em 2021.</p><p>A data é lembrada todo ano pela torcida alvinegra como um marco do clube, e o gol de cabeça de Dadá segue entre as imagens mais conhecidas do futebol mineiro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-19/012240_13.jpg",
+  "credito_foto": "Arquivo/Wikimedia Commons (domínio público)",
+  "fonte": "Site GLP4",
+  "resumos": "",
+  "tags": [
+   "Atlético",
+   "Dadá Maravilha",
+   "Telê Santana",
+   "Brasileirão 1971",
+   "Esporte"
   ]
  }
 ]
