@@ -140649,5 +140649,33 @@
   "fonte": "www.agenciaminas.mg.gov.br",
   "arte": "artes/2026-12-21/191823_113.jpg",
   "media_id": "18122619743606698"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "17:22",
+  "id": "201833_88",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Incêndio em lote assusta moradores perto de prédios no Sagrada Família, em BH",
+  "titulo_orig": "Vídeo: Bombeiros combatem incêndio em lote próximo a prédios na região Leste de BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/21/video-bombeiros-combatem-incendio-em-lote-proximo-a-predios-na-regiao-leste-de-bh",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-21/201833_88.jpg",
+  "media_id": "17999950959114571"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "17:22",
+  "id": "201841_68",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Vento arranca telhado, que cai em casa vizinha e deixa moradores sem luz em BH",
+  "titulo_orig": "Telhado se solta e atinge casa em Belo Horizonte após forte vento",
+  "link": "https://noticias.r7.com/minas-gerais/balanco-geral-mg/video/telhado-se-solta-e-atinge-casa-em-belo-horizonte-apos-forte-vento-21122026/",
+  "fonte": "R7",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
