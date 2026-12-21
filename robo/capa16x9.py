@@ -6,25 +6,42 @@ Sempre olhe a saída (Read) antes de usar: a cabeça e o assunto não podem fica
 import sys
 from PIL import Image
 
+def _rostos(im):
+    """Acha rostos (OpenCV) e devolve o centro do maior e o topo de todos, em fração da foto."""
+    try:
+        import cv2, numpy as np, os
+        xml = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'modelo', 'haarcascade_frontalface_default.xml')
+        cas = cv2.CascadeClassifier(xml)
+        g = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2GRAY)
+        f = cas.detectMultiScale(g, 1.1, 6, minSize=(max(30, im.width // 25), max(30, im.width // 25)))
+        if len(f) == 0: return None
+        x, y, w, h = max(f, key=lambda r: r[2] * r[3])
+        topo = min(r[1] for r in f)
+        return ((x + w / 2) / im.width, (y + h / 2) / im.height, max(0, topo - h * 0.6) / im.height, h / im.height)
+    except Exception:
+        return None
+
 def cortar(im, fx=None, fy=None, W=1280, H=720):
-    """Israel, 21/12/2026: "está cortando cabeça, cortando o personagem principal". Agora a foto NUNCA é cortada
-    quando não é horizontal: foto em pé, quadrada ou 4:3 entra INTEIRA no meio, com a mesma foto desfocada atrás
-    preenchendo as laterais. Só a foto já quase 16:9 (proporção 1,6 ou mais) é recortada, e bem pouco."""
-    from PIL import ImageFilter, ImageEnhance
+    """Israel, 21/12/2026: a foto OCUPA O QUADRO INTEIRO (sem margem, sem fundo desfocado) e NUNCA corta cabeça.
+    O corte 16:9 é posicionado no rosto principal (detecção automática) com a cabeça inteira dentro;
+    sem rosto: no "foco" do item ou no centro (foto em pé: terço de cima)."""
     im = im.convert('RGB'); w, h = im.size
-    if w / h < 1.6:
-        k = max(W / w, H / h); fundo = im.resize((max(W, round(w * k)), max(H, round(h * k))), Image.LANCZOS)
-        fx0 = (fundo.width - W) // 2; fy0 = (fundo.height - H) // 2
-        fundo = fundo.crop((fx0, fy0, fx0 + W, fy0 + H)).filter(ImageFilter.GaussianBlur(28))
-        fundo = ImageEnhance.Brightness(fundo).enhance(0.6)
-        k2 = min(W / w, H / h); fg = im.resize((round(w * k2), round(h * k2)), Image.LANCZOS)
-        fundo.paste(fg, ((W - fg.width) // 2, (H - fg.height) // 2)); return fundo
-    if fx is None: fx = 0.5
-    if fy is None: fy = 0.5
     if w / h > W / H: cw, ch = round(h * W / H), h
     else: cw, ch = w, round(w * H / W)
-    x = min(max(round(fx * w - cw / 2), 0), w - cw)
-    y = min(max(round(fy * h - ch / 2), 0), h - ch)
+    r = _rostos(im) if fx is None else None
+    if r:
+        cx, cy, topo, fh = r
+        x = round(cx * w - cw / 2)
+        if fh * h > ch * 0.45:                   # rosto grande (close): rosto inteiro no meio do quadro
+            y = round(cy * h - ch / 2)
+        else:
+            y = round(topo * h - ch * 0.08)      # cabeça inteira, com um respiro em cima
+            y = min(y, round(cy * h - ch * 0.30))  # rosto no terço de cima do quadro
+    else:
+        if fx is None: fx = 0.5
+        if fy is None: fy = 0.30 if h > w else 0.5
+        x = round(fx * w - cw / 2); y = round(fy * h - ch / 2)
+    x = min(max(x, 0), w - cw); y = min(max(y, 0), h - ch)
     return im.crop((x, y, x + cw, y + ch)).resize((W, H), Image.LANCZOS)
 
 if __name__ == '__main__':
