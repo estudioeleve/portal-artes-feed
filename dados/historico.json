@@ -140159,5 +140159,47 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-21/171857_58.jpg",
   "media_id": "18024895985737263"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "14:23",
+  "id": "171926_125",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Pesquisa mostra que 73% dos empreendedores esperam vender mais no Natal de 2026",
+  "titulo_orig": "Vendas no Natal 2026: 73% dos empreendedores esperam crescer",
+  "link": "https://surgiu.com.br/2026/12/21/pesquisa-aponta-que-73-dos-empreendedores-esperam-vender-mais-no-natal-de-2026/",
+  "fonte": "Surgiu",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "14:23",
+  "id": "171939_189",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Dívida de Minas mais que dobra em dez anos, e Cleitinho quer decretar calamidade financeira",
+  "titulo_orig": "Dívida de Minas com a União mais que dobra em dez anos e leva Cleitinho a recorrer à mesma medida adotada pelo PT",
+  "link": "https://ncnews.com.br/2026/12/21/divida-de-minas-com-a-uniao-mais-que-dobra-em-dez-anos-e-leva-cleitinho-a-recorrer-a-mesma-medida-adotada-pelo-pt/",
+  "fonte": "NCNews",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "14:23",
+  "id": "172248_18",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Turismo em Minas chega a 33 milhões de visitantes e passa de 453 mil empregos",
+  "titulo_orig": "Balanço 2023-2026: Turismo em Minas cresce 87,5% durante a gestão e chega a 33 milhões de visitantes",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/balanco-2023-2026-turismo-em-minas-cresce-875-durante-a-gestao-e-chega-a-33-milhoes-de-visitantes",
+  "fonte": "www.agenciaminas.mg.gov.br",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
