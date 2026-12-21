@@ -1,4 +1,4 @@
-# 🆕🔒 PADRÃO DE MOLDURAS 2026 — VALE A PARTIR DE 21/12/2026 07h (Israel, 20/12/2026 21h45–22h03). SUBSTITUI TODAS AS MOLDURAS ANTERIORES.
+# 🆕🔒 PADRÃO DE MOLDURAS 2026 — VALE A PARTIR DE 21/12/2026 07h (Israel, 20/12/2026 21h45–22h03). SUBSTITUI TODAS AS MOLDURAS ANTERIORES. (Troca automática: até 21/12 06h os arquivos ainda desenham o padrão antigo; a partir das 06h, só o novo.)
 - Molduras = Canvas do Israel: "Portal One News | Feed 4x5 | 16 editorias", "… | Reels 9x16 | 16 editorias", "… | Canal do leitor | Reels" e "… | Canal do leitor | Feed". PNGs em `robo/molduras2026/` (feed/, reels/, leitor_feed/, leitor_reels/).
 - **TEXTO SEMPRE ALINHADO À ESQUERDA** ("linhas direcionadas à esquerda vindo para a direita"), NUNCA centralizado — em TODAS: notícia, denúncia, sugestão, direito de resposta, feed e Reels.
 - Fonte Montserrat Bold 48,6 px, entrelinha 52,5 px (igual ao modelo do Papai Noel "Natal da Poliprene…"). Nunca reduzir a fonte.

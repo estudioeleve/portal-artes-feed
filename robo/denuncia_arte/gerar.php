@@ -5,6 +5,7 @@
  * Mesma chamada de antes (o robô não muda nada):
  *   php gerar.php <feed|reels> <luz|one> "<editoria>" "<título>" "<selo>" "<protocolo>" "<foto ou ''>" <saida> ["<bairro>"]
  * O antigo está em gerar_2025.php. */
+if ( time() < 1797843600 ) { passthru( 'php ' . implode( ' ', array_map( 'escapeshellarg', array_merge( array( __DIR__ . '/gerar_2025.php' ), array_slice( $argv, 1, 8 ) ) ) ), $rc ); exit( $rc ); } // até 21/12/2026 06h: padrão antigo
 list( , $fmt, $portal, $cat, $tit, $selo, $prot, $foto, $saida ) = $argv;
 $bairro = isset( $argv[9] ) && trim( $argv[9] ) !== '' ? $argv[9] : '';
 $s = mb_strtolower( $selo ); $c = mb_strtolower( $cat );
