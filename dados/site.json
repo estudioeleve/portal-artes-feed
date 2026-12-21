@@ -1,24 +1,5 @@
 [
  {
-  "id": "261219_121537_15",
-  "data": "2026-12-19T09:19:37-03:00",
-  "titulo": "Corrida, projeto Orla é Nossa e exposição de carros antigos fecham vias na Pampulha e no Belvedere neste fim de semana",
-  "linha_fina": "Avenida Otacílio Negrão de Lima terá bloqueios das 5h às 13h, e a José Maria Alkimim fica interditada das 8h às 17h no Belvedere.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Quem for passar pela Pampulha e pelo Belvedere neste fim de semana vai encontrar o trânsito alterado por três eventos: a Corrida do Bob Esponja, as atividades do projeto Orla é Nossa e uma exposição de carros antigos. Agentes da BHTrans, da Guarda Municipal e da Polícia Militar vão acompanhar as interdições e orientar os motoristas.</p>\n<p>A Corrida do Bob Esponja provoca bloqueios das 5h às 13h na Avenida Otacílio Negrão de Lima, nos dois sentidos, entre as rotatórias da Avenida Alfredo Camarate e da Avenida Sicília. Trechos das ruas Mondovi, Livorno e Ferrara também serão fechados. Quem segue no sentido Mineirão/Zoológico deve desviar pelas avenidas Dom Orione e Cremona e pelas ruas Calábria, Palermo e Sardenha; no sentido contrário, o desvio usa Sardenha, Palermo, Cremona, Rovigo, Siena, Calábria e Dom Orione.</p>\n<p>Das 7h às 13h, o projeto Orla é Nossa fecha a Avenida Otacílio Negrão de Lima nos dois sentidos entre as rotatórias da Avenida Cremona e da Rua Sardenha. No sentido Parque Ecológico, o motorista segue até a Cremona, entra à esquerda na Rua Palermo e continua pela Sardenha. No sentido Mineirão, o caminho é pela Sardenha e Palermo, com conversão à direita na rotatória para a Cremona.</p>\n<p>No Belvedere, a exposição de carros antigos interdita a Avenida José Maria Alkimim das 8h às 17h, no trecho entre as ruas Adauto Lúcio Cardoso e José Negrão de Lima.</p>\n<p>A orientação é evitar os trechos nos horários dos eventos e seguir as rotas alternativas sinalizadas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-19/121537_15.jpg",
-  "credito_foto": "Foto: Reprodução/BH 24 Horas",
-  "fonte": "BHTrans",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Pampulha",
-   "Belvedere",
-   "Trânsito",
-   "BHTrans"
-  ]
- },
- {
   "id": "261219_121545_167",
   "data": "2026-12-19T09:19:37-03:00",
   "titulo": "Inscrições para a Trilha ao Luar na Serra do Curral abrem neste sábado; passeio gratuito é na quarta (23)",
@@ -7488,6 +7469,24 @@
    "Carolina Ferraz",
    "Famosos",
    "Entretenimento"
+  ]
+ },
+ {
+  "id": "261221_192515_28",
+  "data": "2026-12-21T16:25:26-03:00",
+  "titulo": "INSS nega que a fila tenha voltado a crescer e diz que tempo de decisão caiu para 21 dias",
+  "linha_fina": "Instituto tinha 1,18 milhão de pedidos em análise em 13 de dezembro, o menor número em quatro anos, e recebe 1,3 milhão de novos requerimentos por mês.",
+  "categoria": "brasil",
+  "texto": "<p>O Ministério da Previdência Social e o Instituto Nacional do Seguro Social (INSS) divulgaram nesta segunda-feira (21) uma nota para negar que a fila de pedidos de benefícios tenha voltado a crescer. Segundo os órgãos, a meta de atendimento sem fila, alcançada no fim de agosto e anunciada em 3 de setembro, continua sendo cumprida.</p>\n<p>O INSS explica que é preciso separar fila de espera do fluxo normal de atendimento. O instituto recebe, em média, 1,3 milhão de novos pedidos por mês. Zerar a fila, de acordo com a nota, não significa ter zero requerimentos no sistema, e sim conseguir analisar o volume que chega a cada mês.</p>\n<p>Em 13 de dezembro havia 1,18 milhão de requerimentos em análise, o menor número dos últimos quatro anos, segundo o órgão. Nos primeiros 13 dias do mês, o INSS recebeu 550 mil novos pedidos e concluiu 578 mil processos, ou seja, mais do que entrou.</p>\n<p>O tempo médio para decidir um pedido também caiu: era de 59 dias em fevereiro, passou para 34 dias em agosto e chegou a 21 dias em dezembro, sem contar o período em que o instituto espera o cidadão apresentar documentos.</p>\n<p>O governo atribui o resultado a mutirões, à ampliação da teleperícia e do Atestmed (análise de atestados sem perícia presencial), ao reforço de servidores e ao programa de gerenciamento de benefícios. Desde 2023, o número de pedidos cresceu mais de 40%, de 897 mil para cerca de 1,3 milhão por mês.</p>\n<p>Quem tem pedido em andamento pode acompanhar pelo aplicativo ou site Meu INSS ou pela Central 135.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/192515_28.jpg",
+  "credito_foto": "Divulgação/INSS",
+  "fonte": "Ministério da Previdência Social e INSS",
+  "resumos": "",
+  "tags": [
+   "INSS",
+   "Previdência Social",
+   "Aposentadoria",
+   "Brasil"
   ]
  }
 ]

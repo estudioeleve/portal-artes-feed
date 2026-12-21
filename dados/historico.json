@@ -140579,5 +140579,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "16:25",
+  "id": "192515_28",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "INSS nega que a fila tenha voltado a crescer e diz que tempo de decisão caiu para 21 dias",
+  "titulo_orig": "Nota de esclarecimento – É falsa a informação de que o INSS voltou a ter fila",
+  "link": "https://www.gov.br/inss/pt-br/assuntos/noticias/nota-de-esclarecimento-2013-e-falsa-a-informacao-de-que-o-inss-voltou-a-ter-fila",
+  "fonte": "GOV.BR",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
