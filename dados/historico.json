@@ -140593,5 +140593,19 @@
   "fonte": "GOV.BR",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "16:34",
+  "id": "fim-greve-onibus-2026-12-21",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Greve chega ao fim: motoristas de BH aceitam reajuste de 5,6% e vale de R$ 1.100",
+  "titulo_orig": "Motoristas de ônibus de BH aprovam acordo com empresas e encerram impasse no TRT",
+  "link": "https://www.otempo.com.br/cidades/2026/12/21/motoristas-de-onibus-de-bh-aprovam-acordo-com-empresas-e-encerram-impasse-no-trt",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-21/163244_-trt.jpg",
+  "media_id": "17969338293250232"
  }
 ]
