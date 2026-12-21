@@ -19,7 +19,7 @@ import argparse, base64, os, sys, html
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
-EDITORIAS = "santa_luzia belo_horizonte regiao_metropolitana brasil comercio economia educacao entretenimento esporte gastro minas_gerais mundo na_estrada policia politica publicidade saude urgente".split()
+EDITORIAS = "santa_luzia belo_horizonte regiao_metropolitana coluna_eva brasil comercio economia educacao entretenimento esporte gastro minas_gerais mundo na_estrada policia politica publicidade saude urgente".split()
 LEITOR = {
     'sugestao_leitor': ('SUGESTÃO DO LEITOR', 'SUGESTÃO DE', '#62e8ff'),
     'sugestao_pauta': ('SUGESTÃO DE PAUTA', 'PAUTA ENVIADA POR', '#c5afff'),
