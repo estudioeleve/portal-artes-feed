@@ -139921,5 +139921,33 @@
   "fonte": "Mais Minas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "12:22",
+  "id": "151506_2",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Piso de R$ 405 mil do ginásio de Matozinhos é retirado para formatura do Proerd",
+  "titulo_orig": "Piso de R$ 405 mil do ginásio de Matozinhos é retirado para formatura e levanta questionamento de esportistas locais",
+  "link": "https://conexao424.com.br/piso-de-r-405-mil-do-ginasio-de-matozinhos-e-retirado-para-formatura-e-levanta-questionamento-de-esportistas-locais/",
+  "fonte": "Conexão 424",
+  "arte": "artes/2026-12-21/151506_2.jpg",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "12:23",
+  "id": "151842_292",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "ANPD abre 1º concurso da história, com salário de R$ 17,7 mil e prova em BH",
+  "titulo_orig": "Agência Nacional de Proteção de Dados abre primeiro processo seletivo",
+  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-nacional-de-protecao-de-dados-abre-concurso-com-50-vagas",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2026-12-21/151842_292.jpg",
+  "media_id": "17988765644903908"
  }
 ]
