@@ -1,24 +1,5 @@
 [
  {
-  "id": "261219_101717_94",
-  "data": "2026-12-19T07:21:38-03:00",
-  "titulo": "Empresa de Carlinhos Brown pede anulação da marca Mano Brown, e cantor diz que 'alguém errou feio'",
-  "linha_fina": "Pedido ao INPI foi feito pela produtora do artista baiano, que diz não saber da ação e elogia o rapper dos Racionais MC's.",
-  "categoria": "entretenimento",
-  "texto": "<p>Uma disputa envolvendo os nomes artísticos de Carlinhos Brown e Mano Brown chegou ao Instituto Nacional da Propriedade Industrial (INPI) e levou o cantor baiano a se manifestar publicamente. A produtora responsável pela carreira de Carlinhos pediu a anulação do registro da marca Mano Brown, que pertence à empresa do rapper dos Racionais MC's.</p>\n<p>O pedido foi apresentado em março pela Pilar das Produções e Eventos contra a Boogie Naipe Estilos Ltda., dona do registro de Mano Brown desde setembro de 2025. No documento, os representantes de Carlinhos argumentam que o sobrenome Brown já tem reconhecimento próprio no mercado da música e está ligado à trajetória do artista baiano. A defesa listou nove registros anteriores, entre eles Camarote Brown e Sarau du Brown, e sustentou que a palavra \"Mano\" não bastaria para evitar a associação.</p>\n<p>A equipe de Mano Brown contestou o pedido em maio. Os advogados do rapper afirmam que a marca deve ser analisada como um todo e que a expressão Mano Brown identifica diretamente o integrante dos Racionais, cuja carreira e imagem pública são amplamente conhecidas.</p>\n<p>Com a repercussão do caso, Carlinhos Brown publicou uma mensagem nas redes sociais dizendo que não sabia da iniciativa, destacou a admiração que tem pelo colega e classificou o episódio como um equívoco: \"alguém errou feio\". O cantor disse que vai tomar as providências necessárias depois de esclarecer como o processo foi aberto.</p>\n<p>O INPI ainda não decidiu sobre o pedido de nulidade. O episódio relembrou um desentendimento antigo entre Carlinhos Brown e integrantes dos Racionais no prêmio VMB, da MTV, em 1998, quando uma intervenção do baiano interrompeu o discurso do DJ KL Jay.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-19/101717_94.jpg",
-  "credito_foto": "Divulgação",
-  "fonte": "Brasil Fora da Caverna",
-  "resumos": "",
-  "tags": [
-   "Carlinhos Brown",
-   "Mano Brown",
-   "Racionais MC's",
-   "INPI",
-   "Música"
-  ]
- },
- {
   "id": "261219_111647_66",
   "data": "2026-12-19T08:20:49-03:00",
   "titulo": "Justiça de Minas suspende prazos de 20 de dezembro a 20 de janeiro; veja como fica o plantão",
@@ -7484,6 +7465,25 @@
    "Empreendedorismo",
    "Startups",
    "Sede-MG"
+  ]
+ },
+ {
+  "id": "261221_191746_idas",
+  "data": "2026-12-21T16:19:28-03:00",
+  "titulo": "Inmet alerta para tempestade com granizo e ventos fortes na Grande BH até as 23h59",
+  "linha_fina": "Aviso de perigo vale até 23h59 desta segunda (21) e prevê até 100 mm de chuva no dia, ventos fortes e granizo em várias regiões de Minas.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>O Instituto Nacional de Meteorologia (Inmet) emitiu nesta segunda-feira (21) um alerta de tempestade de nível \"perigo\", a faixa laranja do sistema de avisos, para a Grande Belo Horizonte e outras seis regiões de Minas Gerais. O aviso vale até as 23h59.</p>\n<p>A previsão é de chuva entre 30 e 60 milímetros por hora, ou de 50 a 100 milímetros ao longo do dia, com ventos que podem ficar entre 60 e 100 km/h e queda de granizo. Além da região metropolitana, estão no alerta o Alto Paranaíba, o Campo das Vertentes, o Oeste, o Sul/Sudoeste, o Triângulo Mineiro e a Zona da Mata.</p>\n<p>Segundo o Inmet, há risco de corte de energia elétrica, queda de árvores, alagamentos e estragos em plantações. O alerta chega no mesmo dia em que um temporal pela manhã provocou dezenas de ocorrências em BH, com ruas alagadas e trânsito complicado no Anel Rodoviário.</p>\n<p>A orientação é evitar áreas de inundação e não passar por ruas alagadas nem perto de córregos durante a chuva forte. Não se abrigue nem estacione o carro debaixo de árvores, e quem mora em encostas e morros deve ficar atento: rachaduras nas paredes, fendas no terreno ou minas d'água devem ser comunicadas na hora à Defesa Civil.</p>\n<p>Em caso de raios, a recomendação é não ficar em áreas abertas e não usar aparelhos ligados na tomada. Nunca se aproxime de fios elétricos caídos.</p>\n<p>Os telefones de emergência são o 199, da Defesa Civil, e o 116, da Cemig. Em Santa Luzia, a Defesa Civil atende também pelo (31) 99187-6157.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/191746_idas.jpg",
+  "credito_foto": "Arquivo/O Tempo",
+  "fonte": "O Tempo e Inmet",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Chuva",
+   "Inmet",
+   "Defesa Civil",
+   "Minas Gerais"
   ]
  }
 ]
