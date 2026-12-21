@@ -1,24 +1,5 @@
 [
  {
-  "id": "261218_201704_56",
-  "data": "2026-12-18T17:20:36-03:00",
-  "titulo": "'Gangue da maçã': PM faz cerco com helicóptero em mata do Estoril e prende dois suspeitos de assalto",
-  "linha_fina": "Ação nos arredores da Avenida Raja Gabaglia buscava autores de assalto; adolescente apontado como o mais procurado de BH não foi encontrado.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A Polícia Militar fez, na tarde desta sexta-feira (18), um cerco em uma área de mata no bairro Estoril, na Região Oeste de Belo Horizonte, para capturar os autores de um assalto. Dois suspeitos foram presos.</p>\n<p>A operação aconteceu nos arredores da Avenida Raja Gabaglia e mobilizou várias viaturas, além do helicóptero Pegasus, que sobrevoou a região para ajudar nas buscas. A movimentação chamou a atenção de moradores e motoristas que passavam pela área.</p>\n<p>Os suspeitos procurados seriam ligados à chamada \"gangue da maçã\", nome usado para identificar criminosos especializados em furtos e roubos de celulares da Apple, principalmente iPhones, na capital. O apelido faz referência ao símbolo da marca.</p>\n<p>Segundo informações preliminares, um dos alvos da ação era um adolescente conhecido pelas forças de segurança como o assaltante mais procurado de BH no momento. Ele, no entanto, não foi localizado durante o cerco.</p>\n<p>A identidade dos dois presos não foi divulgada. Eles devem ser levados à delegacia, onde a Polícia Civil vai apurar a participação de cada um no crime.</p>\n<p>Os roubos de celulares de alto valor estão entre as principais preocupações da segurança pública na capital, principalmente em regiões de grande movimento. A PM orienta que vítimas registrem boletim de ocorrência e informem o número de série (IMEI) do aparelho, o que ajuda na recuperação.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/201704_56.jpg",
-  "credito_foto": "Renato Rios Neto/Itatiaia",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Estoril",
-   "PMMG",
-   "Gangue da Maçã",
-   "Segurança"
-  ]
- },
- {
   "id": "261218_201711_52",
   "data": "2026-12-18T17:20:36-03:00",
   "titulo": "Lojistas de BH podem cadastrar ofertas de graça no Zap de Natal da CDL até 31 de dezembro",
@@ -7483,6 +7464,25 @@
    "Música",
    "Luto",
    "Entretenimento"
+  ]
+ },
+ {
+  "id": "261221_111201_html",
+  "data": "2026-12-21T08:12:39-03:00",
+  "titulo": "Ônibus rodam normalmente em BH, mas greve não acabou; TRT tem audiência às 16h",
+  "linha_fina": "Coletivos operam desde cedo, mas motoristas ainda avaliam proposta; nova audiência de conciliação no TRT-MG está marcada para as 16h.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Os ônibus de Belo Horizonte começaram esta segunda-feira (21/12) circulando normalmente, mas quem depende do transporte coletivo ainda precisa ficar atento: a greve dos motoristas não foi encerrada oficialmente e a categoria continua avaliando a proposta apresentada nas negociações.</p><p>Uma nova audiência de conciliação está marcada para as 16h de hoje no Tribunal Regional do Trabalho de Minas Gerais (TRT-MG). O encontro deve definir os próximos passos do impasse, a poucos dias do Natal. Se a proposta for rejeitada de novo, o desembargador José Marlon de Freitas já informou que o caso pode seguir para julgamento na Seção de Dissídios Coletivos.</p><p>Na sexta-feira (18/12), o tribunal mandou o Sindicato dos Trabalhadores em Transportes Rodoviários de Belo Horizonte e Região (STTRBH) fazer uma nova consulta aos motoristas em até 48 horas e reforçou que pelo menos 60% da frota precisa rodar durante a paralisação. Até a noite de domingo (20/12), o resultado dessa consulta ainda não tinha sido divulgado. A votação acontece em assembleias nas garagens, estações e pontos de trabalho.</p><p>A proposta em discussão prevê reajuste de 5,6%, vale-alimentação de R$ 900 para R$ 1.100 e comissões para tratar da incorporação da gratificação de 20% paga aos motoristas que acumulam a função de cobrador, além da escala 5x2. Ela foi rejeitada em assembleia na Estação Barreiro na quinta-feira (17/12).</p><p>Os motoristas pedem reajuste de 10%, vale-alimentação de R$ 1.300, a incorporação da gratificação de 20% ao salário-base e a escala 5x2. O sindicato afirma que as paralisações dos últimos dias foram espontâneas, sem orientação da entidade.</p><p>A orientação para o passageiro é conferir a situação da linha antes de sair de casa, porque a operação pode variar entre as regiões, com menos veículos e intervalos maiores. O Portal ONE News acompanha a audiência e atualiza as informações ao longo do dia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/111201_html.jpg",
+  "credito_foto": "Foto: Edésio Ferreira/EM/DA Press",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Greve de Ônibus",
+   "Transporte Público",
+   "TRT-MG",
+   "STTRBH"
   ]
  }
 ]
