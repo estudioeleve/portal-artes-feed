@@ -15,9 +15,9 @@ if sys.argv[1]=='--cota':
     except Exception: return 0
   ig=[h for h in H if h.get('media_id') and h['media_id'] not in ('NAO_PUBLICADO_leva_teste','SITE')]
   d24=sum(1 for h in ig if agora-ts(h)<24*3600); d1=sum(1 for h in ig if agora-ts(h)<3600 and not str(h.get('id','')).endswith('_israel') and not str(h.get('id','')).isdigit() and not str(h.get('id','')).startswith('denuncia'))  # Israel, 06/12/2026: pedidos dele e denúncias não ocupam o teto de 4 notícias por hora
-  livre=max(0,100-d24); noticias=max(0,min(4-d1,livre-10)); reserva=min(10,livre)
+  livre=max(0,100-d24); noticias=max(0,min(4,livre-10)); reserva=min(10,livre)  # Israel, 21/12/2026: toda rodada posta (até 4, espaçadas 12-15 min); nada de rodada parada pela contagem da hora anterior
   print(f'Ultimas 24h: {d24} posts no Instagram | ultima hora: {d1} | vagas livres: {livre}')
-  print(f'PODE POSTAR NESTA RODADA: {noticias} noticia(s) (teto 4 por hora) | reserva para denuncias e pedidos do Israel: {reserva}')
+  print(f'PODE POSTAR NESTA RODADA: {noticias} noticia(s) (até 4 por rodada) | reserva para denuncias e pedidos do Israel: {reserva}')
   sys.exit()
 if sys.argv[1]=='--resumo':
   d=[h for h in H if h['data']==hoje and h['media_id'] not in ('NAO_PUBLICADO_leva_teste','SITE')];from collections import Counter

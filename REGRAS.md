@@ -445,7 +445,7 @@ Tudo o que o Israel vê é em português.
 - Passando de 100 posts no dia: **não publicar nada**. Encerrar a rodada. O contador zera à meia-noite (America/Sao_Paulo).
 
 ## Meta e ritmo
-- Meta: perto de **90 posts em 24h** + 10 de reserva (ver CARGA TOTAL no topo e `historico.py --cota`), espaçados. Nunca vários de uma vez: **um post a cada 12 a 15 minutos** dentro da rodada, no máximo 4 notícias por hora.
+- Meta: perto de **90 posts em 24h** + 10 de reserva (ver CARGA TOTAL no topo e `historico.py --cota`), espaçados. Nunca vários de uma vez: **um post a cada 12 a 15 minutos** dentro da rodada, até 4 notícias por rodada. **Toda rodada posta** (Israel, 21/12/2026: "não quero que o robô fique 1 hora sem postar"): nunca deixar uma rodada sem post por causa da rodada anterior.
 - Horários: a grande maioria entre **6h e meia-noite** (5 posts por rodada; se o dia estiver atrasado, até 6).
   Madrugada (0h às 5h59): volume menor, **2 posts por rodada**, com intervalo maior (12 a 20 minutos) e legendas mais curtas.
 - Distribuição das 100 do dia:
