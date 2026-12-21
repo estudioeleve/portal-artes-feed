@@ -1,3 +1,14 @@
+# 🆕🔒 PADRÃO DE MOLDURAS 2026 — VALE A PARTIR DE 21/12/2026 07h (Israel, 20/12/2026 21h45–22h03). SUBSTITUI TODAS AS MOLDURAS ANTERIORES.
+- Molduras = Canvas do Israel: "Portal One News | Feed 4x5 | 16 editorias", "… | Reels 9x16 | 16 editorias", "… | Canal do leitor | Reels" e "… | Canal do leitor | Feed". PNGs em `robo/molduras2026/` (feed/, reels/, leitor_feed/, leitor_reels/).
+- **TEXTO SEMPRE ALINHADO À ESQUERDA** ("linhas direcionadas à esquerda vindo para a direita"), NUNCA centralizado — em TODAS: notícia, denúncia, sugestão, direito de resposta, feed e Reels.
+- Fonte Montserrat Bold 48,6 px, entrelinha 52,5 px (igual ao modelo do Papai Noel "Natal da Poliprene…"). Nunca reduzir a fonte.
+- Mesma margem (42 px) na esquerda e na direita dentro do quadro; cada linha vai até a margem direita e só desce a palavra que não cabe. Texto no meio da altura do quadro.
+- Título: até 82 caracteres (com espaços e pontuação) e até 3 linhas. Não coube: reescreva, nunca diminua a letra.
+- Editoria = uma das 16 do Canva: santa_luzia, brasil, comercio, economia, educacao, entretenimento, esporte, gastro, minas_gerais, mundo, na_estrada, policia, politica, publicidade, saude, urgente. Pode mandar no `ed` o nome exato (ex.: `ed=policia`); se mandar outro texto, `robo/molduras2026/editoria.js` escolhe pela palavra (e pelo título).
+- Os comandos continuam os mesmos: `robo/artes.js` / `robo/modelo/moldura.html` (feed), `robo/modelo/reels.html` (Reels, PNG transparente por cima do vídeo/foto), `robo/denuncia_arte/gerar.php` (denúncia/sugestão/direito de resposta; 9º parâmetro opcional = bairro). Todos já desenham o padrão 2026. As versões antigas ficaram em *_2025.* — NÃO usar.
+- Gerador direto: `python3 robo/molduras2026/gerar.py noticia|leitor feed|reels <editoria|tipo> "<título>" foto saida [--bairro --nome --protocolo --foco x,y --sem-foto]`.
+- As regras antigas abaixo sobre aparência de moldura (degradê, editoria escrita no alto, selo branco, título centralizado/equilibrado) estão SUPERADAS por este bloco. O resto (quando postar, o que postar, legendas, collabs) continua valendo.
+
 # 🔒🔒 NÃO SAIR DO PADRÃO DA MOLDURA — NUNCA (Israel, 18/12/2026, bronca: "tatua na sua testa")
 - Toda arte e todo Reels saem SÓ nas molduras que já existem, do jeito que estão: tamanho de letra, tamanho da moldura, degradê, aba, editoria, título, rodapé. **Nunca diminuir letra, nunca mudar tamanho, nunca misturar moldura, nunca inventar moldura nova.**
 - Qual moldura usar:

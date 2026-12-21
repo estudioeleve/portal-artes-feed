@@ -128,7 +128,7 @@ def arte_padrao(fmt,d,saida,foto=None):
   anon={'denuncia':'Denúncia anônima','pauta':'Sugestão de leitor','materia':'Enviada por leitor'}.get(str(d.get('tipo') or 'denuncia'),'Denúncia anônima')
   selo=anon if d.get('anonima',True) or not d.get('assinatura') else str(d.get('assinatura'))
   prot=str(d.get('protocolo') or '')
-  cmd=['php',f'{B}/denuncia_arte/gerar.php',fmt,portal,cat,ti,selo,prot,(foto or '') if fmt=='feed' else '',saida]
+  cmd=['php',f'{B}/denuncia_arte/gerar.php',fmt,portal,cat,ti,selo,prot,(foto or '') if fmt=='feed' else '',saida,str(d.get('bairro') or d.get('cidade') or '')]
   r=subprocess.run(cmd,capture_output=True,text=True);print(d.get('id'),fmt,r.stdout.strip() or r.stderr.strip()[-300:])
   if r.returncode!=0 or not os.path.exists(saida): raise RuntimeError('gerar.php falhou: '+r.stderr[-300:])
   return saida

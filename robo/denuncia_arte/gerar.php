@@ -1,19 +1,41 @@
 <?php
-/* Arte da denúncia no PRIMEIRO PADRÃO (o original do site: foto cheia, aba do portal, editoria,
- * título, selo branco "Denúncia anônima" + Protocolo, rodapé do site). Israel, 10/12/2026: "volta o primeiro padrão".
- * É o MESMO código do tema (inc/denuncia-arte.php, cópia sem mudança), rodado aqui pelo robô.
- * uso: php gerar.php <feed|reels> <luz|one> "<editoria>" "<título>" "<selo>" "<protocolo>" "<foto ou ''>" <saida>
- *   feed  -> saida .jpg (fundo azul do Portal por baixo, como o site fazia)
- *   reels -> saida .png transparente (sem foto: vai por cima do vídeo) */
-require __DIR__ . '/inc/denuncia-arte.php';
+/* ARTE DE DENÚNCIA / SUGESTÃO / DIREITO DE RESPOSTA — PADRÃO 2026 (Israel, 20-21/12/2026).
+ * Moldura = Canva "Portal One News | Canal do leitor" (feed e Reels). Texto no padrão do modelo do Papai Noel:
+ * Montserrat Bold, ALINHADO À ESQUERDA, mesma margem dos dois lados, até 3 linhas / 82 caracteres.
+ * Mesma chamada de antes (o robô não muda nada):
+ *   php gerar.php <feed|reels> <luz|one> "<editoria>" "<título>" "<selo>" "<protocolo>" "<foto ou ''>" <saida> ["<bairro>"]
+ * O antigo está em gerar_2025.php. */
 list( , $fmt, $portal, $cat, $tit, $selo, $prot, $foto, $saida ) = $argv;
-$png = preg_replace( '/\.jpe?g$/i', '', $saida ) . '.tmp.png';
-$ok = po_arte_denuncia( array( 'formato' => $fmt, 'portal' => $portal, 'foto' => $foto, 'cat' => $cat, 'titulo' => $tit,
-	'anonima' => true, 'nome' => '', 'protocolo' => $prot, 'selo' => $selo ), $png );
-if ( ! $ok ) { fwrite( STDERR, "ERRO ao gerar a arte\n" ); exit( 1 ); }
-if ( preg_match( '/\.jpe?g$/i', $saida ) ) {
+$bairro = isset( $argv[9] ) && trim( $argv[9] ) !== '' ? $argv[9] : '';
+$s = mb_strtolower( $selo ); $c = mb_strtolower( $cat );
+if ( strpos( $s, 'resposta' ) !== false || strpos( $c, 'resposta' ) !== false ) {
+	$tipo = 'direito_resposta';
+	$nome = trim( preg_replace( '/^resposta\s+d[aoe]s?\s+/iu', '', $selo ) );
+	if ( $nome === '' || mb_strtolower( $nome ) === 'prefeitura' ) $nome = 'Prefeitura de Santa Luzia';
+} elseif ( strpos( $s, 'anônima' ) !== false || strpos( $s, 'anonima' ) !== false ) {
+	$tipo = 'denuncia_anonima'; $nome = 'Denúncia anônima';
+} elseif ( strpos( $s, 'sugest' ) !== false ) {
+	$tipo = 'sugestao_leitor'; $nome = 'Leitor do portal';
+} elseif ( strpos( $s, 'enviada por leitor' ) !== false || strpos( $s, 'pauta' ) !== false ) {
+	$tipo = 'sugestao_pauta'; $nome = 'Leitor do portal';
+} else {
+	$tipo = 'denuncia'; $nome = trim( preg_replace( '/^den[úu]ncia\s+feita\s+por\s+/iu', '', $selo ) );
+}
+if ( $bairro === '' ) {
+	$p = preg_split( '/\s*[·|]\s*/u', $cat );
+	$bairro = count( $p ) > 1 ? end( $p ) : 'Santa Luzia';
+	if ( preg_match( '/^(den[úu]ncia|direito de resposta|sugest)/iu', $bairro ) ) $bairro = 'Santa Luzia';
+}
+$png = preg_match( '/\.jpe?g$/i', $saida ) ? preg_replace( '/\.jpe?g$/i', '', $saida ) . '.tmp.png' : $saida;
+$cmd = array( 'python3', __DIR__ . '/../molduras2026/gerar.py', 'leitor', $fmt, $tipo, $tit, ( $foto !== '' ? $foto : 'nada' ), $png,
+	'--bairro', $bairro, '--nome', $nome, '--protocolo', $prot );
+if ( $fmt === 'reels' || $foto === '' ) $cmd[] = '--sem-foto';
+exec( implode( ' ', array_map( 'escapeshellarg', $cmd ) ) . ' 2>&1', $out, $rc );
+echo implode( "\n", $out ) . "\n";
+if ( $rc !== 0 || ! file_exists( $png ) ) { fwrite( STDERR, "ERRO ao gerar a arte\n" ); exit( 1 ); }
+if ( $png !== $saida ) {
 	$p = imagecreatefrompng( $png ); $f = imagecreatetruecolor( imagesx( $p ), imagesy( $p ) );
-	imagefill( $f, 0, 0, imagecolorallocate( $f, 12, 30, 74 ) ); imagecopy( $f, $p, 0, 0, 0, 0, imagesx( $p ), imagesy( $p ) );
+	imagefill( $f, 0, 0, imagecolorallocate( $f, 36, 57, 90 ) ); imagecopy( $f, $p, 0, 0, 0, 0, imagesx( $p ), imagesy( $p ) );
 	imagejpeg( $f, $saida, 92 ); unlink( $png );
-} else { rename( $png, $saida ); }
+}
 echo "OK $saida\n";
