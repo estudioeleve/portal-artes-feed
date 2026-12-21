@@ -1,24 +1,5 @@
 [
  {
-  "id": "261218_001656_6",
-  "data": "2026-12-18T21:19:33-03:00",
-  "titulo": "Empresas ganham mais 90 dias sem multa da NR-1 sobre riscos psicossociais no trabalho, decide STF",
-  "linha_fina": "André Mendonça prorrogou a suspensão das penalidades a partir de 23 de dezembro, enquanto governo e empresários buscam acordo.",
-  "categoria": "comercio",
-  "texto": "<p>As empresas ganharam mais 90 dias sem risco de multa pelas novas exigências da Norma Regulamentadora 1 (NR-1) sobre riscos psicossociais no trabalho. O ministro André Mendonça, do Supremo Tribunal Federal (STF), prorrogou a suspensão das penalidades a partir de 23 de dezembro, o que empurra o prazo para março de 2027.</p>\n<p>As regras, do Ministério do Trabalho e Emprego, obrigam as empresas a identificar, avaliar e gerenciar fatores que afetam a saúde mental dos funcionários, como excesso de cobrança, assédio e jornadas desgastantes. Confederações empresariais foram ao STF alegando que faltam critérios claros tanto para fazer essa avaliação quanto para aplicar as multas.</p>\n<p>A suspensão foi dada pela primeira vez em junho e confirmada por unanimidade pelo plenário em agosto. Em outubro, o relator parou o andamento das três ações por 60 dias para que a Advocacia-Geral da União (AGU) recolhesse contribuições técnicas e da sociedade. Como o resultado desse trabalho ainda não chegou ao Supremo, Mendonça decidiu dar mais tempo para que as partes cheguem a um acordo.</p>\n<p>Para o pequeno empresário e o lojista, a decisão significa que as multas ligadas a esses cinco pontos da NR-1 não podem ser aplicadas por enquanto. A orientação de especialistas, porém, é não deixar o assunto de lado: as regras continuam valendo como diretriz, e quem já começar a mapear os riscos no ambiente de trabalho, ouvir os funcionários e registrar as medidas tomadas sai na frente quando a cobrança voltar.</p>\n<p>O tema é discutido nas ADPFs 1316, 1333 e 1340. Ainda não há data para o julgamento final.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/001656_6.jpg",
-  "credito_foto": "Rosinei Coutinho/STF",
-  "fonte": "Jurinews",
-  "resumos": "",
-  "tags": [
-   "STF",
-   "André Mendonça",
-   "NR-1",
-   "Comércio",
-   "Empreendedorismo"
-  ]
- },
- {
   "id": "261218_001716_76",
   "data": "2026-12-18T21:19:33-03:00",
   "titulo": "Pix e transferências recebidos à noite e no fim de semana terão limite de R$ 7 mil a partir de março",
@@ -7471,6 +7452,24 @@
    "Barreiro",
    "Chuva",
    "Prefeitura de Belo Horizonte"
+  ]
+ },
+ {
+  "id": "261221_142409_46",
+  "data": "2026-12-21T11:25:03-03:00",
+  "titulo": "Marco legal da inteligência artificial chega ao plenário da Câmara com 75 emendas e pedido de mais prazo de 52 entidades",
+  "linha_fina": "Texto do relator Aguinaldo Ribeiro lista 16 usos de alto risco, prevê multa de até 2% do faturamento e remuneração por direitos autorais.",
+  "categoria": "politica",
+  "texto": "<p>O projeto que cria o marco legal da inteligência artificial no Brasil, o PL 2.338 de 2023, está na pauta do plenário da Câmara dos Deputados nesta segunda-feira (21). A proposta recebeu 75 emendas de plenário, duas delas apresentadas no próprio dia.</p>\n<p>Em carta aberta ao Congresso, 52 organizações, entre elas a FecomercioSP, a Abag e a Firjan, pediram pelo menos 15 dias entre a divulgação do texto do relator, deputado Aguinaldo Ribeiro (PP-PB), e a votação. As entidades também querem uma audiência pública sobre a versão final e questionam mudanças nas competências dos órgãos reguladores, nas punições e nos prazos de adaptação.</p>\n<p>O substitutivo lista 16 usos considerados de alto risco, como o aconselhamento psicológico e a recomendação automatizada de conteúdo quando houver risco ao processo eleitoral. O texto cria o Conselho Brasileiro para Inteligência Artificial (CBIA), presidido pela Casa Civil, com poder para atualizar essa lista. A multa prevista é de até 2% do faturamento bruto global do grupo econômico por infração, com as sanções valendo 12 meses depois da publicação da lei.</p>\n<p>O relatório mantém a remuneração dos titulares de direitos autorais pelo uso de obras protegidas no treinamento de modelos de IA generativa, com exceções para pesquisa sem fins comerciais. Entidades do setor criativo defendem licenciamento prévio, transparência e pagamento pelo uso das obras.</p>\n<p>A Câmara aprovou a urgência do projeto na quarta-feira (16), por 298 votos a 154. O Senado aprovou a proposta em dezembro de 2024; se os deputados mudarem o texto, ele volta para os senadores.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/142409_46.jpg",
+  "credito_foto": "Arte/Poder360",
+  "fonte": "Poder360",
+  "resumos": "",
+  "tags": [
+   "Inteligência Artificial",
+   "Câmara dos Deputados",
+   "PL 2.338",
+   "Política"
   ]
  }
 ]
