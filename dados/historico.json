@@ -140257,5 +140257,33 @@
   "fonte": "Diário do Comércio",
   "arte": "artes/2026-12-21/171907_62.jpg",
   "media_id": "18122697064815165"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "14:36",
+  "id": "173552_33",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Câmara de Montes Claros deve eleger a primeira mulher presidente em 195 anos",
+  "titulo_orig": "Câmara de Montes Claros se prepara para eleger a primeira mulher presidente em 195 anos de história",
+  "link": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-de-montes-claros-se-prepara-para-eleger-a-primeira-mulher-presidente-em-195-anos-de-historia",
+  "fonte": "Câmara Municipal de Montes Claros",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "14:36",
+  "id": "173558_449",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Árvore cai no Camargos, atinge imóvel e micro-ônibus e deixa quarteirão sem luz em BH",
+  "titulo_orig": "Queda de árvore no Camargos deixa rua sem energia; 5,3 mil consumidores estão no escuro em BH",
+  "link": "https://www.hojeemdia.com.br/minas/queda-de-arvore-no-camargos-deixa-rua-sem-energia-5-3-mil-consumidores-est-o-no-escuro-em-bh-1.1145363",
+  "fonte": "Hoje em Dia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
