@@ -7,9 +7,20 @@ import sys
 from PIL import Image
 
 def cortar(im, fx=None, fy=None, W=1280, H=720):
+    """Israel, 21/12/2026: "está cortando cabeça, cortando o personagem principal". Agora a foto NUNCA é cortada
+    quando não é horizontal: foto em pé, quadrada ou 4:3 entra INTEIRA no meio, com a mesma foto desfocada atrás
+    preenchendo as laterais. Só a foto já quase 16:9 (proporção 1,6 ou mais) é recortada, e bem pouco."""
+    from PIL import ImageFilter, ImageEnhance
     im = im.convert('RGB'); w, h = im.size
+    if w / h < 1.6:
+        k = max(W / w, H / h); fundo = im.resize((max(W, round(w * k)), max(H, round(h * k))), Image.LANCZOS)
+        fx0 = (fundo.width - W) // 2; fy0 = (fundo.height - H) // 2
+        fundo = fundo.crop((fx0, fy0, fx0 + W, fy0 + H)).filter(ImageFilter.GaussianBlur(28))
+        fundo = ImageEnhance.Brightness(fundo).enhance(0.6)
+        k2 = min(W / w, H / h); fg = im.resize((round(w * k2), round(h * k2)), Image.LANCZOS)
+        fundo.paste(fg, ((W - fg.width) // 2, (H - fg.height) // 2)); return fundo
     if fx is None: fx = 0.5
-    if fy is None: fy = 0.22 if h > w else 0.5
+    if fy is None: fy = 0.5
     if w / h > W / H: cw, ch = round(h * W / H), h
     else: cw, ch = w, round(w * H / W)
     x = min(max(round(fx * w - cw / 2), 0), w - cw)

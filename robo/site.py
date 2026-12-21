@@ -30,8 +30,7 @@ for i in sys.argv[1:]:
     _fc=o.get('foco');_fc=_fc if isinstance(_fc,(list,tuple)) else None  # foco em texto ('35% 30%') é da arte do Instagram
     fx,fy=(_fc or [None,None])[:2]
     _w,_h=Image.open(f"{R}/{o['foto']}").size
-    if _h>_w and not _fc:
-      print(i,'FALTA "foco": foto/print EM PÉ. Olhe a foto (Read), ache a cabeça/assunto e ponha "foco": [X, Y] no item (ver REGRAS: FOTO DO SITE SEMPRE NA HORIZONTAL)');continue
+    # 21/12/2026: foto em pé/quadrada entra inteira com fundo desfocado (capa16x9.cortar), nunca corta cabeça
     im=cortar(Image.open(f"{R}/{o['foto']}"),fx,fy)
     fn=f'site/{dia}/{i}.jpg';im.save(f'{R}/{fn}',quality=84);foto='https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/'+fn
   cred=o.get('credito_site') or ''
