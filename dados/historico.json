@@ -139501,5 +139501,33 @@
   "fonte": "LANCE!",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "10:17",
+  "id": "131518_html",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "urgente",
+  "titulo": "Motociclista morre e garupa fica em estado grave após batida na MG-010, em BH",
+  "titulo_orig": "Motociclista morre e garupa fica ferida em acidente na MG-010, em BH",
+  "link": "https://www.em.com.br/gerais/2026/12/7557618-motociclista-morre-e-garupa-fica-ferida-em-acidente-na-mg-010-em-bh.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-21/131518_html.jpg",
+  "media_id": "18109474022383851"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "10:17",
+  "id": "131521_a-21",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "urgente",
+  "titulo": "BH, Santa Luzia e mais 730 cidades sob alerta de chuva; risco de deslizamento",
+  "titulo_orig": "BH e outras 731 cidades de Minas estão sob alerta de chuva nesta segunda-feira (21)",
+  "link": "https://www.otempo.com.br/cidades/2026/12/21/bh-e-outras-731-cidades-de-minas-estao-sob-alerta-de-chuva-nesta-segunda-feira-21",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-21/131521_a-21.jpg",
+  "media_id": "17964217149013548"
  }
 ]
