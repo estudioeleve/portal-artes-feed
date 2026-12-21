@@ -1,24 +1,5 @@
 [
  {
-  "id": "261218_182131_370",
-  "data": "2026-12-18T15:22:21-03:00",
-  "titulo": "Chuva forte em Patos de Minas deixa pessoas ilhadas, derruba oficina e causa acidente com morte",
-  "linha_fina": "Bombeiros atenderam dez ocorrências entre quinta e sexta, com quatro resgates; motorista morreu em batida de caminhões na BR-365",
-  "categoria": "minas-gerais",
-  "texto": "<p>As chuvas fortes entre a noite de quinta-feira (17) e a manhã desta sexta-feira (18) provocaram dez ocorrências em Patos de Minas, no Alto Paranaíba, segundo o Corpo de Bombeiros. Entre os chamados estão quatro resgates de pessoas ilhadas, um desabamento, quedas de árvores e um acidente com morte na BR-365.</p>\n<p>Os resgates foram feitos na Rua Urânio, na Avenida Fátima Porto e na Avenida Juscelino Kubitschek, onde houve dois atendimentos. As equipes também monitoraram pontos que costumam alagar, como a Avenida Barão do Rio Branco, perto da Lagoa Grande, e a Rua Ana de Oliveira.</p>\n<p>Na BR-365, perto de Moreiras, no sentido Varjão de Minas, dois caminhões bateram. Um dos motoristas ficou preso às ferragens e morreu; a morte foi confirmada depois do trabalho de desencarceramento. Segundo relatos, chovia forte no momento do acidente. A perícia da Polícia Civil esteve no local.</p>\n<p>Por volta das 5h30 desta sexta, um desabamento atingiu uma oficina e uma casa nos fundos, no bairro Jardim Paulistano. Na via de acesso ao Cetras, uma árvore caiu sobre a rede elétrica de alta tensão, e a área continua isolada. Os bombeiros seguem com vistorias em áreas de risco.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/182131_370.jpg",
-  "credito_foto": "Foto: CBMMG/Divulgação",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Patos de Minas",
-   "Chuva",
-   "Corpo de Bombeiros",
-   "BR-365",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "261218_182133_103",
   "data": "2026-12-18T15:22:21-03:00",
   "titulo": "José Sarney, de 96 anos, é transferido para o Sírio-Libanês, em São Paulo, para tratar pneumonia",
@@ -7476,6 +7457,24 @@
    "Carnaval 2027",
    "Majestade Leopoldense",
    "Cultura"
+  ]
+ },
+ {
+  "id": "261220_022032_174",
+  "data": "2026-12-20T23:20:51-03:00",
+  "titulo": "MEI faz 18 anos com 17,9 milhões de negócios ativos e alta de 21% nos registros desde 2022",
+  "linha_fina": "Número de microempreendedores de 18 a 20 anos mais que dobrou; formalização dá acesso a aposentadoria, nota fiscal e crédito.",
+  "categoria": "comercio",
+  "texto": "<p>A lei que criou o Microempreendedor Individual (MEI) completou 18 anos neste sábado (19) com 17,9 milhões de negócios ativos registrados na Receita Federal. Sancionado em 2008, o modelo simplificou a formalização de trabalhadores por conta própria e se tornou a principal porta de entrada para quem quer abrir o próprio negócio no país.</p>\n<p>Nos últimos quatro anos, o número de cadastros cresceu 21,3%: eram 14,8 milhões em novembro de 2022 e passaram a 17,9 milhões em novembro de 2026. O destaque é a turma mais jovem. Entre 18 e 20 anos, o total de MEIs mais que dobrou, de 141,8 mil em julho de 2022 para 348,6 mil.</p>\n<p>Para o ministro do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte, Paulo Henrique Pereira, o MEI é uma forma de inclusão produtiva, e o desafio agora é ajudar esses negócios a crescer e gerar empregos.</p>\n<p>Ao se formalizar, o microempreendedor passa a ter direito a benefícios da Previdência, como aposentadoria por idade, auxílio por incapacidade e salário-maternidade. O CNPJ também permite emitir nota fiscal, vender para órgãos públicos e conseguir crédito com mais facilidade nos bancos.</p>\n<p>Para o pequeno comerciante, a virada do ano pede atenção: o valor mensal do DAS sobe com o novo salário mínimo, e a reforma tributária traz mudanças a partir de 2027. Quem tem dúvidas pode buscar orientação gratuita no Sebrae e nas salas do empreendedor das prefeituras.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/022032_174.jpg",
+  "credito_foto": "Foto: Reprodução/Agência Gov",
+  "fonte": "Agência Gov",
+  "resumos": "",
+  "tags": [
+   "MEI",
+   "Empreendedorismo",
+   "Comércio",
+   "Pequenos Negócios"
   ]
  }
 ]
