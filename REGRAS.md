@@ -726,3 +726,8 @@ vídeo de leitor) e tiver **mais de 3 min** passa por `robo/video_longo.py` ante
 ## 🌐 TUDO QUE VAI PRO INSTAGRAM VAI PRO SITE (Israel, 18/12/2026 14h19: "por que as matérias não estão saindo todas no site?")
 - Causa 1: posts feitos à mão na conversa (pedido do Israel, Reels, carrossel, alerta) iam só pro Instagram. AGORA: todo post publicado também entra no site com `robo/site.py <id>` (título, linha_fina, categoria, texto_site, tags, foto com foco).
 - Causa 2: id repetido. Ids como `113500_israel` já tinham sido usados em outro dia e o site ignorava a matéria nova. `site.py` agora grava o id com a data na frente (ex.: `261218_113500_israel`).
+
+## 🗞️ COLUNA DA EVA REIS (Israel, 21/12/2026)
+- Toda vez que o Israel mandar um vídeo da Eva Reis para a coluna: ouvir o vídeo inteiro, escrever o título (até 82 caracteres, 3 linhas) e postar no @portalonenews.
+- Moldura: a do Canva do Israel "Coluna Eva Reis" (DAHeYYfpEa8), guardada em `robo/colunas/eva/reels.png`. Não trocar pela moldura de editoria.
+- Título no padrão de fonte do Portal (Montserrat Bold 48,6 px, alinhado à esquerda), gerado por `python3 robo/coluna_eva.py <video> "<título>" <saida>`; depois o encerramento do ONE (`robo/encerramento.py --portal one`). Mandar a prévia ao Israel antes de postar.
