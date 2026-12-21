@@ -140607,5 +140607,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-21/163244_-trt.jpg",
   "media_id": "17969338293250232"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "16:35",
+  "id": "191820_77",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Copasa vai abrir plano de demissão voluntária em janeiro, e sindicato reage",
+  "titulo_orig": "Copasa prepara plano de desligamento voluntário para início de 2027 | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/politica/copasa-prepara-plano-de-desligamento-voluntario-para-inicio-de-2027/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-21/191820_77.jpg",
+  "media_id": "18168633391439009"
  }
 ]
