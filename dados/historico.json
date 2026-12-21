@@ -139795,5 +139795,19 @@
   "fonte": "Agência Brasil",
   "arte": "artes/2026-12-21/141927_8.jpg",
   "media_id": "18167590339438457"
+ },
+ {
+  "id": "denuncia_19985",
+  "data": "2026-12-21",
+  "hora": "12:08",
+  "media_id": "18393563986227648",
+  "titulo": "Denúncia do leitor OC-2026-19985",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:19985",
+  "arte": "dados/reels/den-19985.mp4"
  }
 ]
