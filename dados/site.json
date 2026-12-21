@@ -1,24 +1,5 @@
 [
  {
-  "id": "261218_211744_16",
-  "data": "2026-12-18T18:19:41-03:00",
-  "titulo": "PM prende quatro suspeitos de vender atestados médicos falsos por R$ 25 na Praça Sete, em BH",
-  "linha_fina": "Grupo usava restaurante na Avenida Afonso Pena para fabricar RG, CPF, diplomas e atestados com carimbos de médicos e talões da PBH.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A Polícia Militar prendeu nesta sexta-feira (18) quatro pessoas suspeitas de integrar um grupo de falsificação de documentos e agiotagem que atuava na Praça Sete, no Hipercentro de Belo Horizonte. Entre os documentos vendidos estavam atestados médicos, que saíam por R$ 25.</p>\n<p>Foram detidos três homens e uma mulher, com idades entre 29 e 41 anos. Segundo a PM, os três homens já tinham passagens pela polícia por crimes parecidos.</p>\n<p>De acordo com os militares, os documentos eram feitos e vendidos em um restaurante no segundo andar de um prédio da Avenida Afonso Pena. O dono do estabelecimento confessou aos policiais que vendia os atestados.</p>\n<p>Na ação, a PM encontrou uma mochila com RGs, CPFs, certidões de nascimento e diplomas de faculdade falsificados, além de carimbos de médicos com números de registro no Conselho Regional de Medicina e talões de atestado da Prefeitura de Belo Horizonte.</p>\n<p>A polícia alerta que as pessoas cujos dados aparecem nos documentos podem nem saber que foram usadas no esquema. Os compradores ainda não foram identificados.</p>\n<p>Os celulares dos suspeitos foram apreendidos, e todo o material foi levado para a Polícia Civil, que vai investigar quem comprava os documentos, se há outros envolvidos e o tamanho do esquema.</p>\n",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/211744_16.jpg",
-  "credito_foto": "Adão de Souza/PBH",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Praça Sete",
-   "Polícia Militar",
-   "Falsificação",
-   "Atestado médico"
-  ]
- },
- {
   "id": "261218_211755_6",
   "data": "2026-12-18T18:19:42-03:00",
   "titulo": "Minas pode perder 5 mil vagas gratuitas do Sesi e do Senai em 2027 com corte no Sistema S, alerta Fiemg",
@@ -7480,6 +7461,25 @@
    "Educação",
    "Caixa Tem",
    "Ensino Médio"
+  ]
+ },
+ {
+  "id": "261221_111915_186",
+  "data": "2026-12-21T08:19:44-03:00",
+  "titulo": "50 mil crianças e adolescentes de BH ainda não tomaram a 1ª dose contra a dengue",
+  "linha_fina": "Qdenga é gratuita para quem tem de 10 a 14 anos e está nos 154 centros de saúde; PBH faz apelo aos pais.",
+  "categoria": "saude",
+  "texto": "<p>Cerca de 50 mil crianças e adolescentes de Belo Horizonte ainda não receberam nem a primeira dose da vacina contra a dengue. A Qdenga é gratuita na rede pública para quem tem de 10 a 14 anos, e a Prefeitura fez um apelo para que pais e responsáveis levem os filhos aos postos.</p><p>O esquema completo tem duas doses, com intervalo de três meses entre elas. A meta do Ministério da Saúde é vacinar 90% desse público com as duas aplicações. \"Não podemos esperar o aumento dos casos para agir. A prevenção precisa começar antes\", afirmou o secretário municipal de Saúde, Miguel Duarte.</p><p>A vacina está disponível nos 154 centros de saúde da capital, no Serviço de Atenção à Saúde do Viajante e em postos extras. Desde fevereiro de 2024 até 13 de dezembro deste ano, BH aplicou mais de 180 mil doses: cerca de 120 mil primeiras doses e pouco mais de 60 mil segundas doses.</p><p>Em 2026, até 11 de dezembro, Belo Horizonte confirmou 2.030 casos de dengue e tinha outras 1.470 notificações em investigação. Quatro pessoas morreram na capital por complicações da doença.</p><p>O calor e as chuvas fortes desta época aumentam o risco de proliferação do Aedes aegypti. O último levantamento de infestação mostrou que cerca de 83% dos focos estão dentro das casas. A orientação é fazer uma vistoria semanal em quintais e ambientes internos, eliminando recipientes que acumulam água e conferindo calhas e caixas-d'água.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/111915_186.jpg",
+  "credito_foto": "Foto: Rovena Rosa/Agência Brasil",
+  "fonte": "Hoje em Dia / Prefeitura de Belo Horizonte",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Dengue",
+   "Vacinação",
+   "Qdenga",
+   "Saúde"
   ]
  }
 ]
