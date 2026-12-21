@@ -1,5 +1,5 @@
 // Gera as artes de dados/lote.json (itens com 'titulo', 'portal', 'ed', 'foto').
-// uso: node robo/artes.js   -> artes/AAAA-MM-DD/<id>.jpg e grava 'linhas' (tem que ser 3)
+// uso: node robo/artes.js   -> artes/AAAA-MM-DD/<id>.jpg e grava 'linhas' (até 3)
 const {chromium}=require('playwright');const path=require('path');const fs=require('fs');
 const R=path.resolve(__dirname,'..');
 (async()=>{const L=JSON.parse(fs.readFileSync(R+'/dados/lote.json'));
@@ -18,5 +18,5 @@ for(const n of L){ if(!n.titulo||!n.portal||!n.ed) continue;
  n.arte='artes/'+dia+'/'+n.id+'.jpg';
  await p.locator('#arte').screenshot({path:R+'/'+n.arte,type:'jpeg',quality:90});
  n.url_arte='https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/'+n.arte;
- console.log(n.id,'linhas:',n.linhas,n.linhas==3?'OK':'<<< REESCREVER O TÍTULO',n.arte)}
+ console.log(n.id,'linhas:',n.linhas,(n.linhas>=1&&n.linhas<=3)?'OK':'<<< REESCREVER O TÍTULO (máx. 3 linhas, 82 caracteres)',n.arte)}
 fs.writeFileSync(R+'/dados/lote.json',JSON.stringify(L,null,1));await b.close()})();
