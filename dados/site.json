@@ -1,24 +1,5 @@
 [
  {
-  "id": "261218_022358_286",
-  "data": "2026-12-18T23:26:51-03:00",
-  "titulo": "Cemig tem o menor índice de processos na Justiça entre as grandes distribuidoras de energia do país, aponta CNJ",
-  "linha_fina": "Empresa soma cerca de 77 ações para cada 100 mil clientes; outras concessionárias passam de mil no mesmo cálculo",
-  "categoria": "minas-gerais",
-  "texto": "<p>A Cemig Distribuição registrou o menor índice proporcional de novos processos judiciais entre as distribuidoras de energia elétrica do Brasil, segundo levantamento do Painel de Grandes Litigantes do Conselho Nacional de Justiça (CNJ).</p>\n<p>Nos últimos 12 meses contabilizados pela ferramenta, a companhia mineira recebeu 7.293 novos processos como ré, o que equivale a cerca de 77 ações para cada 100 mil unidades consumidoras. Com mais de 9,5 milhões de clientes em Minas Gerais, a Cemig ocupa a 16ª posição em números absolutos no ranking de litígios do setor de eletricidade e gás.</p>\n<p>Na comparação proporcional, outras grandes concessionárias do país passam de mil processos para cada 100 mil clientes, patamar até 17 vezes maior que o da empresa mineira.</p>\n<p>Segundo o vice-presidente jurídico da Cemig, Sérgio Pessoa, o resultado reflete o foco na prevenção de conflitos e em soluções por acordo. De acordo com ele, o setor jurídico atua de forma preventiva para identificar falhas em processos internos, reduzir a judicialização e dar mais segurança aos consumidores, além de aliviar o Judiciário.</p>\n<p>Entre as iniciativas está a Cemig Consenso, uma câmara interna de mediação que busca resolver divergências com acordos voluntários e diálogo direto com o cliente. A empresa também firmou, em abril, um acordo de cooperação técnica com o Tribunal de Justiça de Minas Gerais (TJMG) para ampliar as alternativas de solução sem processo judicial.</p>\n<p>O consumidor que tiver problema com a conta de luz ou com o serviço pode procurar primeiro os canais de atendimento da companhia e, se não resolver, a ouvidoria e os órgãos de defesa do consumidor.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/022358_286.jpg",
-  "credito_foto": "Foto: Divulgação/Cemig",
-  "fonte": "RCWTV",
-  "resumos": "",
-  "tags": [
-   "Cemig",
-   "Energia",
-   "CNJ",
-   "Justiça",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "261218_022429_341",
   "data": "2026-12-18T23:26:51-03:00",
   "titulo": "Quase 2 mil salas de aula de 33 cidades mineiras vão ganhar ar-condicionado; Valadares e Mariana lideram",
@@ -7479,6 +7460,25 @@
    "Violência Doméstica",
    "Vale do Aço",
    "Segurança"
+  ]
+ },
+ {
+  "id": "261221_162102_54",
+  "data": "2026-12-21T13:21:14-03:00",
+  "titulo": "Ex-presidentes da AMM, Falcão e Dr. Marcos Vinícius levam a pauta dos municípios ao governo e à Câmara",
+  "linha_fina": "Vice-governador eleito e deputado federal eleito foram diplomados pelo TRE-MG; AMM cobra que demandas das cidades entrem nas decisões.",
+  "categoria": "politica",
+  "texto": "<p>Dois ex-presidentes da Associação Mineira de Municípios (AMM) vão ocupar cargos de peso a partir de 2027. Luís Eduardo Falcão (Republicanos), que comandou a entidade entre 2025 e 2026, foi diplomado vice-governador de Minas Gerais. Dr. Marcos Vinícius (PL), presidente da AMM de 2022 a 2025, recebeu o diploma de deputado federal.</p><p>A diplomação foi feita pelo Tribunal Regional Eleitoral de Minas Gerais (TRE-MG) na quinta-feira (17), em cerimônia no Minascentro, em Belo Horizonte. Ao todo, 138 eleitos foram diplomados: o governador Cleitinho Azevedo (Republicanos) e o vice, os dois senadores e seus suplentes, 53 deputados federais e 77 deputados estaduais.</p><p>Os dois são ex-prefeitos e, segundo a AMM, levam ao Executivo estadual e ao Congresso a experiência da gestão municipal. Para a entidade, a presença de ex-dirigentes nesses cargos mostra o peso da associação na formação de lideranças em Minas.</p><p>O atual presidente da AMM e prefeito de Iguatama, Lucas Vieira, acompanhou a solenidade. \"A AMM é uma entidade apartidária e a prioridade é defender o municipalismo. Esperamos que os eleitos ao Governo de Minas Gerais incluam as demandas dos municípios em todas as decisões, planejamentos e ações\", afirmou.</p><p>Os eleitos tomam posse no início de 2027. A cerimônia de posse do governador Cleitinho Azevedo e do vice Falcão está marcada para 6 de janeiro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/162102_54.jpg",
+  "credito_foto": "Divulgação/AMM",
+  "fonte": "Associação Mineira de Municípios",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "AMM",
+   "Luís Eduardo Falcão",
+   "TRE-MG",
+   "Política"
   ]
  }
 ]
