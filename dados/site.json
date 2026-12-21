@@ -1,23 +1,5 @@
 [
  {
-  "id": "261219_121545_167",
-  "data": "2026-12-19T09:19:37-03:00",
-  "titulo": "Inscrições para a Trilha ao Luar na Serra do Curral abrem neste sábado; passeio gratuito é na quarta (23)",
-  "linha_fina": "Caminhada noturna de 3 km até o mirante tem vagas limitadas, que costumam acabar em poucas horas no portal da Prefeitura de BH.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>As inscrições para mais uma edição da Trilha ao Luar no Parque da Serra do Curral abrem neste sábado (19), pelo portal de serviços da Prefeitura de Belo Horizonte. O passeio acontece na quarta-feira (23), às 18h30, e as vagas costumam se esgotar em poucas horas.</p>\n<p>A atividade é gratuita e tem três quilômetros de extensão, ida e volta, até o mirante 3 do parque, com duração estimada de duas horas e meia. O ponto de encontro é a portaria do parque, na Avenida José do Patrocínio Pontes, 1.951, no Mangabeiras.</p>\n<p>Podem participar pessoas de todas as idades, e menores precisam estar com os responsáveis legais. O trajeto tem dificuldade moderada, com piso irregular, subidas e descidas, e não é recomendado para pessoas com mobilidade reduzida. No caminho, os participantes observam animais de hábitos noturnos e a vista da cidade iluminada, numa experiência de educação ambiental.</p>\n<p>A recomendação é ir de sapato fechado e roupa confortável, levar agasalho, repelente, boné e garrafinha de água. As lanternas de luz vermelha, que incomodam menos os animais, são fornecidas pela equipe do parque.</p>\n<p>Não haverá inscrição no local. Quem desistir deve cancelar pelo portal até 60 minutos antes do início, para liberar a vaga. Em caso de tempo ruim, a trilha pode ser alterada ou cancelada, com aviso por e-mail.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-19/121545_167.jpg",
-  "credito_foto": "Foto: FPMZB/Arquivo",
-  "fonte": "Prefeitura de Belo Horizonte",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Serra do Curral",
-   "Trilha ao Luar",
-   "Lazer"
-  ]
- },
- {
   "id": "261219_121721_61",
   "data": "2026-12-19T09:19:38-03:00",
   "titulo": "TRE-MG recontabiliza votos e Ruy Muniz passa a 1º suplente de deputado federal pela federação do PT",
@@ -7487,6 +7469,26 @@
    "Previdência Social",
    "Aposentadoria",
    "Brasil"
+  ]
+ },
+ {
+  "id": "261221_163244_-trt",
+  "data": "2026-12-21T16:33:17-03:00",
+  "titulo": "Greve chega ao fim: motoristas de BH aceitam reajuste de 5,6% e vale de R$ 1.100",
+  "linha_fina": "Categoria aprovou a proposta por 1.133 votos a 7, segundo o sindicato; TRT-MG vai homologar o acordo",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A greve dos motoristas de ônibus de Belo Horizonte chegou ao fim nesta segunda-feira (21). A categoria aprovou a proposta negociada com as empresas na Justiça do Trabalho, e o resultado foi apresentado em audiência no Tribunal Regional do Trabalho de Minas Gerais (TRT-MG).</p>\n<p>De acordo com o STTRBH, sindicato que representa os rodoviários da capital, 1.140 trabalhadores votaram: 1.133 foram a favor e 7 contra. As assembleias passaram pelas garagens da cidade a partir de sábado e terminaram por volta das 13h de hoje.</p>\n<p>Pelo acordo, os salários sobem 5,6%. O salário-base do motorista passa de R$ 3.184 para R$ 3.362,30. Já o vale-alimentação vai de R$ 900 para R$ 1.100.</p>\n<p>O resultado ficou abaixo do que a categoria pedia. Os motoristas queriam 10% de reajuste, vale de R$ 1.300 e a incorporação ao salário do adicional de 20% ligado ao acúmulo das funções de dirigir e cobrar a passagem. As empresas, por sua vez, tinham começado a negociação oferecendo 2%.</p>\n<p>O desembargador José Marlon de Freitas anunciou que vai homologar o acordo. Com isso, o caso não precisará ser resolvido em um julgamento de dissídio coletivo. O presidente do STTRBH, Paulo César Silva, disse estar satisfeito com o desfecho e avaliou que o dissídio seria prejudicial ao trabalhador.</p>\n<p>As paralisações começaram em 11 de dezembro. No dia 17, os motoristas de BH rejeitaram a proposta. Na sexta-feira (18), o TRT-MG deu 48 horas para uma nova consulta aos trabalhadores e exigiu que pelo menos 60% da operação fosse mantida.</p>\n<p>Também na sexta, passageiros de Santa Luzia encontraram garagem fechada e a Estação São Benedito lotada e sem ônibus no começo da manhã. No mesmo dia, segundo o sindicato das empresas metropolitanas (Sintram), os trabalhadores das outras cidades da Grande BH já tinham aceitado os termos, e o impasse seguia apenas na capital.</p>\n<p>Nesta segunda-feira, os ônibus já circulavam normalmente em BH desde o início da manhã, à espera da audiência.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/163244_-trt.jpg",
+  "credito_foto": "Foto: Fred Magno/O Tempo",
+  "fonte": "O Tempo e BHAZ",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Greve de ônibus",
+   "Transporte",
+   "TRT-MG",
+   "STTRBH",
+   "Santa Luzia"
   ]
  }
 ]
