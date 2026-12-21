@@ -1,23 +1,5 @@
 [
  {
-  "id": "261218_001716_76",
-  "data": "2026-12-18T21:19:33-03:00",
-  "titulo": "Pix e transferências recebidos à noite e no fim de semana terão limite de R$ 7 mil a partir de março",
-  "linha_fina": "Regra do Banco Central vale para dinheiro que entra entre 20h e 6h, sábados, domingos e feriados; empresas terão teto de R$ 30 mil.",
-  "categoria": "brasil",
-  "texto": "<p>O Banco Central aprovou uma resolução que limita a movimentação de dinheiro recebido à noite, nos fins de semana e nos feriados. A partir de março de 2027, quem receber valores entre 20h e 6h, ou aos sábados, domingos e feriados, só vai poder repassar até R$ 7 mil desse dinheiro no mesmo período. O objetivo é dificultar a vida de golpistas, que costumam espalhar rapidamente o dinheiro das vítimas por várias contas.</p>\n<p>O limite de R$ 7 mil vale para pessoas físicas e empresários individuais. Empresas que não são instituições financeiras terão teto de R$ 30 mil. O que passar disso fica liberado a partir das 6h do primeiro dia útil seguinte.</p>\n<p>A regra não é um teto geral para todas as transferências do cliente: ela considera apenas o dinheiro que entrou na conta nesses horários. Para evitar que o limite seja driblado com várias operações pequenas, o cálculo soma tudo, inclusive transações agendadas. Limite de cheque especial e conta garantida não conta como saldo.</p>\n<p>Quem precisar movimentar mais poderá pedir ampliação ao banco, mas a liberação não será automática. A instituição terá de avaliar o perfil e o histórico do cliente, a atividade econômica e o padrão de movimentação, e registrar o motivo da liberação. Os bancos também terão de reforçar o monitoramento nas duas horas antes e depois desses períodos.</p>\n<p>A implantação será em duas etapas: de janeiro a fevereiro de 2027 os bancos devem preparar e avisar os clientes, e as restrições passam a valer em março. Se encontrar falhas nos controles, o Banco Central poderá exigir correções e suspender a concessão de limites maiores.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/001716_76.jpg",
-  "credito_foto": "Marcello Casal Jr./Agência Brasil",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "Banco Central",
-   "Pix",
-   "Golpes",
-   "Economia"
-  ]
- },
- {
   "id": "261218_001717_59",
   "data": "2026-12-18T21:19:34-03:00",
   "titulo": "Sisu 2027 abre inscrições de 19 a 23 de janeiro, com notas do Enem de 2024, 2025 e 2026",
@@ -7469,6 +7451,24 @@
    "Inteligência Artificial",
    "Câmara dos Deputados",
    "PL 2.338",
+   "Política"
+  ]
+ },
+ {
+  "id": "261221_143701_3",
+  "data": "2026-12-21T11:37:15-03:00",
+  "titulo": "Lula confirma Luiz Marinho no Ministério do Trabalho no novo mandato, que começa em janeiro",
+  "linha_fina": "Anúncio foi feito em live com André Janones; ex-sindicalista negociou a implantação da escala 5x2, que substitui a 6x1.",
+  "categoria": "politica",
+  "texto": "<p>O presidente Luiz Inácio Lula da Silva (PT) confirmou que Luiz Marinho (PT) continuará à frente do Ministério do Trabalho e Emprego no novo mandato, que começa em janeiro de 2027. O anúncio foi feito no domingo (20), durante transmissão ao vivo com o deputado federal André Janones (Rede).</p>\n<p>Marinho é um dos principais interlocutores do governo com as centrais sindicais e esteve à frente das negociações para a implantação da nova jornada de trabalho, a escala 5x2, que substituiu a escala 6x1 e começou a valer nesta semana.</p>\n<p>Nascido em Cosmorama, no interior de São Paulo, em 1959, Marinho começou a carreira no chão de fábrica da indústria automobilística. Em 1996, chegou à presidência do Sindicato dos Metalúrgicos do ABC, o mesmo que projetou Lula duas décadas antes, e em 2003 assumiu a presidência da Central Única dos Trabalhadores (CUT).</p>\n<p>No primeiro governo Lula, comandou o Ministério do Trabalho e depois o da Previdência Social. Foi prefeito de São Bernardo do Campo por dois mandatos, de 2009 a 2016, e em 2022 foi eleito deputado federal, com 156.202 votos. Está licenciado do mandato desde janeiro de 2023, quando voltou ao ministério.</p>\n<p>Na mesma transmissão, Lula criticou as ações de entidades empresariais no Supremo Tribunal Federal contra o fim da escala 6x1 e disse que o Ministério do Trabalho está pronto para negociar com empresários e sindicatos as dificuldades de cada categoria na adaptação.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/143701_3.jpg",
+  "credito_foto": "Arte/Ranking dos Políticos",
+  "fonte": "Ranking dos Políticos",
+  "resumos": "",
+  "tags": [
+   "Lula",
+   "Luiz Marinho",
+   "Ministério do Trabalho",
    "Política"
   ]
  }
