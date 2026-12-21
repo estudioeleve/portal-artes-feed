@@ -139963,5 +139963,19 @@
   "fonte": "Faça sua denúncia",
   "link": "denuncia:20410",
   "arte": "dados/reels/den-20410.mp4"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "13:17",
+  "id": "161516_62",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Supermercados de BH e região ficam fechados no Natal e no dia 1º de janeiro",
+  "titulo_orig": "Supermercados de BH e região não poderão abrir no Natal e em 1º de janeiro; entenda por quê",
+  "link": "https://www.otempo.com.br/economia/2026/12/21/supermercados-de-bh-e-regiao-nao-poderao-abrir-no-natal-e-em-1-de-janeiro-entenda-por-que",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-21/161516_62.jpg",
+  "media_id": "17999921034100111"
  }
 ]
