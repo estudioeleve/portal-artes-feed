@@ -1,23 +1,5 @@
 [
  {
-  "id": "261219_111647_66",
-  "data": "2026-12-19T08:20:49-03:00",
-  "titulo": "Justiça de Minas suspende prazos de 20 de dezembro a 20 de janeiro; veja como fica o plantão",
-  "linha_fina": "Recesso forense vai até 6 de janeiro; plantão do TJMG atende só urgências, como réu preso, Maria da Penha e habeas corpus.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Os prazos processuais da Justiça de Minas Gerais ficam suspensos de 20 de dezembro a 20 de janeiro, e a contagem volta a correr em 21 de janeiro de 2027. A medida está na Portaria Conjunta nº 1.891/PR/2026 do Tribunal de Justiça de Minas Gerais (TJMG), alterada depois pelas Portarias Conjuntas nº 1.892 e nº 1.893, assinadas pelo presidente do tribunal, desembargador Vicente de Oliveira Silva.</p>\n<p>O recesso forense vai de 20 de dezembro a 6 de janeiro. Nesse intervalo, o expediente forense fica suspenso, assim como a publicação de sentenças e decisões e a intimação de partes e advogados. A suspensão dos prazos no fim do ano está prevista no artigo 220 do Código de Processo Civil.</p>\n<p>Quem precisar da Justiça com urgência continua sendo atendido pelo plantão, que funciona das 18h de 18 de dezembro às 8h de 7 de janeiro. Entram no plantão os casos de réus presos, medidas protetivas, ocorrências ligadas à Lei Maria da Penha, habeas corpus e mandados de segurança.</p>\n<p>Na 1ª instância, os pedidos urgentes devem ser feitos apenas pelo módulo plantão dos sistemas PJe e eproc. No interior do estado, o atendimento fica concentrado nas comarcas-sede de plantão regional. Em Belo Horizonte, a Central de Plantão Judicial funciona no Fórum Lafayette.</p>\n<p>Os cartórios também terão mudanças. Não haverá expediente em 19, 20, 24, 25, 26, 27 e 31 de dezembro e em 1º, 2 e 3 de janeiro, ressalvadas as situações previstas nas normas dos serviços extrajudiciais. Nos dias 28, 29 e 30 de dezembro, as portas abrem das 9h às 12h, e o funcionamento é facultativo até as 18h.</p>\n<p>Quem tem processo em andamento deve ficar atento às datas e conversar com o advogado ou a Defensoria Pública para não perder prazos quando a contagem voltar, em 21 de janeiro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-19/111647_66.jpg",
-  "credito_foto": "Foto: Gláucia Rodrigues/TJMG",
-  "fonte": "TJMG",
-  "resumos": "",
-  "tags": [
-   "TJMG",
-   "Justiça",
-   "Minas Gerais",
-   "Recesso Forense"
-  ]
- },
- {
   "id": "261219_111656_0",
   "data": "2026-12-19T08:20:49-03:00",
   "titulo": "Lula chama governadores de \"plagiadores de projetos\" e manda indireta a Tarcísio em entrega de casas no ABC",
@@ -7484,6 +7466,25 @@
    "Inmet",
    "Defesa Civil",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "261221_191801_225",
+  "data": "2026-12-21T16:21:39-03:00",
+  "titulo": "Reforma Tributária é adiada para 1º de março; janeiro segue com os impostos de hoje",
+  "linha_fina": "Toffoli homologou acordo entre governo e empresários; CBS, IBS e Imposto Seletivo só começam em março, e plenário do STF analisa até terça (22).",
+  "categoria": "comercio",
+  "texto": "<p>O começo da cobrança dos novos tributos da Reforma Tributária sobre o consumo foi adiado de 1º de janeiro para 1º de março de 2027. A nova data foi definida nesta segunda-feira (21) pelo ministro Dias Toffoli, do Supremo Tribunal Federal (STF), ao homologar um acordo entre o governo federal e entidades empresariais.</p>\n<p>Na decisão, Toffoli afirma que a data é \"excepcional, única e improrrogável\". A medida vale de imediato, mas ainda precisa ser confirmada pelo plenário. O presidente do STF, Edson Fachin, convocou uma sessão virtual extraordinária que começa às 18h desta segunda e termina às 18h de terça-feira (22).</p>\n<p>Com o adiamento, ficam para março o início da Contribuição sobre Bens e Serviços (CBS), que substitui PIS e Cofins, do Imposto Seletivo e das novas alíquotas do Imposto sobre Bens e Serviços (IBS), que vai substituir aos poucos o ICMS e o ISS. Em janeiro e fevereiro continuam valendo as regras de 31 de dezembro de 2026.</p>\n<p>Segundo o Ministério da Fazenda, os dois meses extras servem para concluir a regulamentação e para que empresas, Receita Federal, estados e municípios terminem de adaptar seus sistemas. O acordo foi anunciado um dia depois de o STF manter, em plenário, o início em janeiro.</p>\n<p>Para o lojista e o pequeno empresário, a mudança dá fôlego: notas fiscais, sistemas e preços podem seguir como estão no começo do ano. A recomendação de contadores é usar esse prazo para revisar o cadastro de produtos, conversar com o fornecedor do sistema de emissão de notas e fazer as contas do impacto da CBS no preço final antes de março.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/191801_225.jpg",
+  "credito_foto": "Reprodução/TV Justiça",
+  "fonte": "O Globo e STF",
+  "resumos": "",
+  "tags": [
+   "Reforma Tributária",
+   "STF",
+   "Dias Toffoli",
+   "Comércio",
+   "Impostos"
   ]
  }
 ]
