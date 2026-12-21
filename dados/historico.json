@@ -140733,5 +140733,47 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "17:25",
+  "id": "202425_82",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "Câmara aprova regras para academias: educador físico obrigatório e desfibrilador nas grandes",
+  "titulo_orig": "Câmara aprova exigência de educador físico em academias; veja regras",
+  "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "17:25",
+  "id": "202430_79",
+  "bloco": "comercio",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Comissão do Senado aprova fim da \"taxa rosa\", preço maior em produto feito para mulher",
+  "titulo_orig": "Aprovada proibição da taxa rosa",
+  "link": "https://www12.senado.leg.br/radio/1/noticia/2026/12/21/aprovada-proibicao-da-taxa-rosa",
+  "fonte": "Senado Federal",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "17:25",
+  "id": "202434_120",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "saude",
+  "titulo": "Minas recebe raio-X portátil com inteligência artificial para rastrear tuberculose",
+  "titulo_orig": "Minas Gerais recebe equipamento de raio-X portátil com tecnologia para ampliar rastreamento da tuberculose ",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/minas-gerais-recebe-equipamento-de-raio-x-portatil-com-tecnologia-para-ampliar-rastreamento-da-tuberculose",
+  "fonte": "www.agenciaminas.mg.gov.br",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
