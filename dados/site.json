@@ -1,24 +1,5 @@
 [
  {
-  "id": "261218_022337_340",
-  "data": "2026-12-18T23:26:51-03:00",
-  "titulo": "Lula decide trocar Mauro Vieira e escolhe o diplomata Audo Faleiro para comandar o Itamaraty em 2027",
-  "linha_fina": "Assessor da Presidência e braço direito de Celso Amorim, Faleiro deve assumir as Relações Exteriores no novo mandato",
-  "categoria": "politica",
-  "texto": "<p>O presidente Luiz Inácio Lula da Silva (PT) decidiu substituir o ministro das Relações Exteriores, Mauro Vieira. A partir de 2027, o comando do Itamaraty deve ficar com o diplomata Audo Faleiro, de 61 anos, um dos principais formuladores da política externa do Palácio do Planalto. A informação foi publicada pelo site Poder360 e confirmada pela Folha de S.Paulo.</p>\n<p>Faleiro é o número 2 da Assessoria Especial da Presidência, comandada pelo ex-chanceler Celso Amorim, que apoiou a indicação. Nos últimos meses, ele vinha assumindo mais funções de Amorim e despachando quase diariamente com Lula.</p>\n<p>Formado em agronomia pela Universidade Federal do Paraná, o diplomata participa do planejamento e da execução dos encontros internacionais do presidente e ajuda a preparar discursos e negociações em eventos como as cúpulas do G20 e do Mercosul e a Assembleia Geral da ONU.</p>\n<p>Na carreira, Faleiro foi ministro-conselheiro na embaixada do Brasil em Paris, serviu em Caracas e Quito e atuou na missão brasileira junto aos organismos internacionais em Genebra. Esta é a segunda passagem dele pela Assessoria Especial, onde já trabalhou de 2009 a 2015.</p>\n<p>Antes, havia a expectativa de que o Itamaraty ficasse com o embaixador Maurício Lyrio, atual secretário de Clima, Energia e Meio Ambiente do ministério, nome que tinha o apoio de Mauro Vieira. Segundo a reportagem, a decisão de o Brasil não participar do texto final do G20 teve influência de Faleiro, mas não teria sido o fator principal para a escolha.</p>\n<p>A troca faz parte da montagem do ministério para o novo mandato de Lula, que começa em janeiro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/022337_340.jpg",
-  "credito_foto": "Foto: Divulgação/Ministério das Relações Exteriores da China",
-  "fonte": "Folha de S.Paulo",
-  "resumos": "",
-  "tags": [
-   "Lula",
-   "Itamaraty",
-   "Mauro Vieira",
-   "Audo Faleiro",
-   "Política"
-  ]
- },
- {
   "id": "261218_022358_286",
   "data": "2026-12-18T23:26:51-03:00",
   "titulo": "Cemig tem o menor índice de processos na Justiça entre as grandes distribuidoras de energia do país, aponta CNJ",
@@ -7479,6 +7460,25 @@
    "STF",
    "Samarco",
    "Edson Fachin"
+  ]
+ },
+ {
+  "id": "261221_162016_240",
+  "data": "2026-12-21T13:20:39-03:00",
+  "titulo": "Idoso de 73 anos foge após agredir esposa e enteada em Timóteo; PM acha arsenal na casa",
+  "linha_fina": "Polícia apreendeu sete armas, 76 munições e pólvora; suspeito escapou por uma área de mata e segue foragido.",
+  "categoria": "minas-gerais",
+  "texto": "<p>A Polícia Militar procura um homem de 73 anos suspeito de agredir a esposa, de 57, e a enteada, de 24, na noite de sexta-feira (18), em Timóteo, no Vale do Aço. Na casa dele, os militares encontraram um arsenal com armas e munições.</p><p>Segundo a PM, a corporação foi chamada depois de denúncias de ameaças e agressões contra as duas mulheres. De acordo com os relatos, o suspeito teria ameaçado a companheira de morte e dado um soco na enteada. A esposa também se feriu ao tentar intervir.</p><p>Quando a viatura chegou, o idoso fugiu pelos fundos da casa em direção a uma área de mata. Houve buscas na região, mas ele não foi localizado.</p><p>Na vistoria da casa, os policiais apreenderam sete armas de fogo: duas espingardas calibre .22, uma garrucha de fabricação artesanal e quatro armas conhecidas como \"tocos\". Também foram recolhidas 76 munições dos calibres .22 e .32, pólvora, esferas metálicas, espoletas e uma mira óptica.</p><p>O material foi levado para a Polícia Civil, que vai investigar o caso. O suspeito continua foragido. Em casos de violência contra a mulher, a denúncia pode ser feita pelo 190, em emergência, ou pelo Ligue 180, que funciona 24 horas e é gratuito.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/162016_240.jpg",
+  "credito_foto": "Divulgação/PMMG",
+  "fonte": "Polícia Militar de Minas Gerais",
+  "resumos": "",
+  "tags": [
+   "Timóteo",
+   "PMMG",
+   "Violência Doméstica",
+   "Vale do Aço",
+   "Segurança"
   ]
  }
 ]
