@@ -22,14 +22,6 @@
 # Robô de notícias do Portal ONE News: regras de cada rodada
 
 
-## 🚨 PEDIDO URGENTE DO ISRAEL — FAZER ANTES DE TUDO, ATÉ DAR CERTO (21/12/2026 18h53)
-Reels da Brygadier Gourmet no @portalonenews, COM collab @brygadiergourmet e @portallgastro. Já falhou 3 vezes (as tarefas avulsas não tinham a chave da Meta e o painel está em "too many actions"). Esta rodada TEM a chave da Meta: poste primeiro, antes do plantão.
-1. `python3 /home/claude/portal-artes-feed/robo/trava.py pegar reels-brygadier-2026-12-21 --minutos 600` (só siga se PEGUEI; se disser que está pego e o post já está em dados/historico.json como brygadier_israel, apague este bloco e siga a rodada).
-2. Numa cópia local SEM commit, em robo/publicar.py troque `(300 if a.video else 90)` por `(1200 if a.video else 90)`.
-3. `ROBO_CHAVE=<chave do prompt> python3 /home/claude/portal-artes-feed/robo/publicar.py --portal one --legenda-arquivo /home/claude/portal-artes-feed/dados/agendados/brygadier-gourmet-2026-12-21.txt --video https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/23c0b4e6/dados/reels/brygadier-gourmet-2026-12-21.mp4 --collab brygadiergourmet --collab portallgastro`
-   Vídeo já editado: SEM moldura, SEM encerramento, qualidade original (1080x1920). Nunca reduzir qualidade. Nunca pelo Windsor (não põe collab em vídeo).
-4. Depois: `git -C /home/claude/portal-artes-feed checkout robo/publicar.py`. Se deu OK: `python3 robo/historico.py brygadier_israel <media_id>`, APAGUE este bloco do REGRAS.md, commit + push. Se deu erro: solte a trava, grave o erro exato em dados/erros.txt, mantenha este bloco, commit + push.
-
 ## ⛔ LISTA NEGRA DE FOTOS (Israel, 14/12/2026: o Instagram removeu nossa foto e restringiu a página)
 - Post removido: show de Henrique & Juliano no Maracanã (13/12), com foto de **Marcelo Sá Barretto/AgNews**. O Israel acredita que é a 2ª denúncia dessa agência.
 - **Gshow também está banido** (Israel, 14/12/2026 19h45: a matéria removida veio do Gshow): nenhuma matéria nem foto tirada do Gshow.
