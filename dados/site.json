@@ -1,24 +1,5 @@
 [
  {
-  "id": "261218_022429_341",
-  "data": "2026-12-18T23:26:51-03:00",
-  "titulo": "Quase 2 mil salas de aula de 33 cidades mineiras vão ganhar ar-condicionado; Valadares e Mariana lideram",
-  "linha_fina": "Projeto Escolas Resilientes do Rio Doce prevê climatizar 1.995 salas em 241 escolas municipais; metade está nas duas cidades",
-  "categoria": "educacao",
-  "texto": "<p>Governador Valadares, no Vale do Rio Doce, e Mariana, na região Central de Minas Gerais, concentram mais da metade das salas de aula que vão receber sistemas de climatização pelo Projeto Escolas Resilientes do Rio Doce (Perridoce). Das 1.995 salas previstas em todo o estado, 1.009 estão nas duas cidades, o equivalente a cerca de 50,6% do total.</p>\n<p>A lista consta de um anexo do edital publicado pelo Ministério de Minas e Energia (MME) e pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), que relaciona as escolas municipais incluídas na iniciativa. Ao todo, são 241 escolas em 33 municípios.</p>\n<p>Governador Valadares lidera, com 52 escolas e 628 salas. Mariana vem em seguida, com 25 unidades e 381 salas. Depois aparecem Ipatinga, com 16 escolas e 164 salas, Caratinga, com 13 escolas e 101 salas, e Ouro Preto, com 12 escolas e 69 salas.</p>\n<p>Também estão na relação cidades como Aimorés, Conselheiro Pena, Raul Soares, Rio Casca, Barra Longa, Santana do Paraíso, Ponte Nova, Timóteo e Belo Oriente, entre outras da bacia do Rio Doce.</p>\n<p>O projeto busca deixar as escolas mais preparadas para os efeitos das mudanças do clima, como as ondas de calor, que prejudicam o rendimento dos alunos e as condições de trabalho dos professores nas salas de aula.</p>\n<p>Os próximos passos dependem do andamento do edital, que vai definir as empresas responsáveis pela instalação dos equipamentos nas escolas contempladas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-18/022429_341.jpg",
-  "credito_foto": "Foto: Reprodução/Diário do Comércio",
-  "fonte": "Diário do Comércio",
-  "resumos": "",
-  "tags": [
-   "Educação",
-   "Governador Valadares",
-   "Mariana",
-   "Rio Doce",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "261218_022438_56",
   "data": "2026-12-18T23:26:52-03:00",
   "titulo": "PBH e UFMG fazem parceria de R$ 250 mil para mapear dificuldades de emprego de pessoas trans em BH",
@@ -7479,6 +7460,25 @@
    "Luís Eduardo Falcão",
    "TRE-MG",
    "Política"
+  ]
+ },
+ {
+  "id": "261221_171625_huva",
+  "data": "2026-12-21T14:17:18-03:00",
+  "titulo": "Anel Rodoviário tem mais de 10 km de lentidão por limpeza após temporal em BH",
+  "linha_fina": "Máquinas retiram lama e entulho na altura do bairro das Indústrias; trânsito anda a menos de 10 km/h no sentido Rio de Janeiro.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Motoristas que passam pelo Anel Rodoviário de Belo Horizonte enfrentam mais de 10 quilômetros de congestionamento no sentido Rio de Janeiro nesta segunda-feira (21). A lentidão é causada pelo trabalho de limpeza da pista na altura do bairro das Indústrias, na região do Barreiro, trecho que ficou alagado durante o temporal de domingo (20).</p>\n<p>De acordo com o aplicativo Waze, que acompanha o trânsito em tempo real, a velocidade média no trecho fica abaixo de 10 km/h. A fila se estende da avenida Presidente Carlos Luz, no bairro Engenho Nogueira, na região da Pampulha, até a avenida Tereza Cristina, no bairro das Indústrias.</p>\n<p>Máquinas retiram a lama e o entulho deixados pela água na lateral da pista. Por causa do serviço, parte das faixas fica estreitada, o que reduz a capacidade da via em um dos trechos mais movimentados da capital.</p>\n<p>O temporal que atingiu Belo Horizonte e a Região Metropolitana na tarde de domingo provocou pontos de alagamento e interdições no Anel. Segundo a Defesa Civil, a chuva chegou a ser classificada como extremamente forte, quando o volume passa de cinco milímetros a cada cinco minutos. A água acumulada sob o viaduto da avenida Tereza Cristina levou ao fechamento dos dois sentidos da rodovia.</p>\n<p>Durante a ocorrência, motoristas desrespeitaram o bloqueio e tentaram passar pelo trecho alagado. Um carro com uma família e uma caminhonete com duas pessoas ficaram presos na água. Todos foram retirados sem ferimentos. Um motociclista de aplicativo, que tinha parado sob o viaduto com uma passageira para se proteger do granizo, ficou ferido quando a moto caiu sobre a perna dele ao tentar tirá-la da água.</p>\n<p>A orientação para quem precisa cruzar a região é buscar rotas alternativas ou sair com antecedência. Ainda há alerta de chuva para a capital nesta segunda-feira, e a recomendação da Defesa Civil é nunca atravessar ruas e viadutos alagados.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/171625_huva.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Anel Rodoviário",
+   "Trânsito",
+   "Chuva",
+   "Barreiro"
   ]
  }
 ]
