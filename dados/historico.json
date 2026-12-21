@@ -138903,5 +138903,19 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-20",
+  "hora": "23:20",
+  "id": "021727_html",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Dois desabamentos em Juiz de Fora deixam um morto e feridos após temporal",
+  "titulo_orig": "Juiz de Fora registra dois desabamentos após forte chuva neste domingo; uma morte é confirmada",
+  "link": "https://tribunademinas.com.br/noticias/cidade/20-12-2026/juiz-de-fora-registra-dois-desabamentos.html",
+  "fonte": "tribunademinas.com.br",
+  "arte": "artes/2026-12-20/021727_html.jpg",
+  "media_id": "18099368585174250"
  }
 ]
