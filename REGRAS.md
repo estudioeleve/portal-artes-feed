@@ -66,7 +66,7 @@
 
 ## ⛔ FOTO DO SITE: NUNCA CORTAR CABEÇA NEM O PERSONAGEM PRINCIPAL (Israel, 21/12/2026: "cortou a cabeça do prefeito Paulo Bigodinho, cortou a cara de outra pessoa, mostrou só o peito")
 - Vale para TODA capa do site (notícia, pedido do Israel, print de vídeo, denúncia). Manda mais que a seção de baixo.
-- Foto/print EM PÉ, quadrado ou 4:3: entra INTEIRO no meio da capa 16:9, com a mesma foto desfocada nas laterais (o `robo/site.py` e o `robo/capa16x9.py` já fazem isso sozinhos). Só foto já quase 16:9 é recortada, e pouco.
+- A foto OCUPA A CAPA INTEIRA (Israel, 21/12/2026: "eu gosto que a foto ocupe todo o espaço"): NUNCA margem, NUNCA fundo desfocado nas laterais. O `robo/capa16x9.py` acha o rosto principal sozinho e posiciona o corte 16:9 com a cabeça inteira dentro; sem rosto, use o campo "foco".
 - Proibido: capa só com boca e peito, só com pernas, rosto cortado no meio, personagem principal fora do quadro.
 - Antes de mandar para o site, ABRA a capa (Read) e confira: o rosto e a cabeça do personagem principal aparecem inteiros. Se não aparecerem, refaça (foto inteira com fundo desfocado) ou troque a foto.
 - Print de vídeo: escolha o quadro em que o rosto aparece inteiro.
