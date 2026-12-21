@@ -140089,5 +140089,19 @@
   "fonte": "Associação Mineira de Municípios",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "13:31",
+  "id": "161520_18",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Juiz de Fora: bombeiros acham corpos de criança e homem soterrados em desabamento",
+  "titulo_orig": "Encontrados corpos das duas vítimas desaparecidas após desabamento em Juiz de Fora | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/juizdefora/encontrados-corpos-das-duas-vitimas-desaparecidas-apos-desabamento-em-juiz-de-fora/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-21/161520_18.jpg",
+  "media_id": "18071411357518203"
  }
 ]
