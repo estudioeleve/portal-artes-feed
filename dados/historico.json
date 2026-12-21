@@ -140201,5 +140201,47 @@
   "fonte": "www.agenciaminas.mg.gov.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "14:25",
+  "id": "172406_133",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Presidente da Câmara de Governador Valadares registra ameaça e aponta secretário de Governo",
+  "titulo_orig": "\"Ele vai ter uma vida infernal\": presidente de Câmara em Minas Gerais denuncia ameaças e teme pela própria segurança",
+  "link": "https://ncnews.com.br/2026/12/21/ele-vai-ter-uma-vida-infernal-presidente-de-camara-em-minas-gerais-denuncia-ameacas-e-teme-pela-propria-seguranca/",
+  "fonte": "NCNews",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "14:25",
+  "id": "172433_63",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "entretenimento",
+  "titulo": "Camila Pitanga é a mais cotada para protagonizar a próxima novela das 21h da Globo",
+  "titulo_orig": "Camila Pitanga é a atriz mais cotada para protagonizar primeira novela da autora Rosane Svartman às 21h - Jornal O Sul",
+  "link": "https://www.osul.com.br/camila-pitanga-e-a-atriz-mais-cotada-para-protagonizar-primeira-novela-da-autora-rosane-svartman-as-21h/",
+  "fonte": "Jornal O Sul",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "14:25",
+  "id": "172514_13",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "entretenimento",
+  "titulo": "Filha de Bruce Willis lembra Natais da infância e conta como família mantém tradições",
+  "titulo_orig": "Bruce Willis: família celebra Natal em meio à batalha contra a demência - Jornal O Sul",
+  "link": "https://www.osul.com.br/bruce-willis-familia-celebra-natal-em-meio-a-batalha-contra-a-demencia/",
+  "fonte": "Jornal O Sul",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
