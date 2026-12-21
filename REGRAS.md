@@ -64,6 +64,13 @@
 - **Reels nunca levam o convite** (nem de notícia, nem de denúncia): `create_video_post` normal.
 - Fecho da legenda das denúncias: "Viu algo errado no seu bairro? Faça sua denúncia pelo link na bio ou em portalonenews.com.br/denuncia".
 
+## ⛔ FOTO DO SITE: NUNCA CORTAR CABEÇA NEM O PERSONAGEM PRINCIPAL (Israel, 21/12/2026: "cortou a cabeça do prefeito Paulo Bigodinho, cortou a cara de outra pessoa, mostrou só o peito")
+- Vale para TODA capa do site (notícia, pedido do Israel, print de vídeo, denúncia). Manda mais que a seção de baixo.
+- Foto/print EM PÉ, quadrado ou 4:3: entra INTEIRO no meio da capa 16:9, com a mesma foto desfocada nas laterais (o `robo/site.py` e o `robo/capa16x9.py` já fazem isso sozinhos). Só foto já quase 16:9 é recortada, e pouco.
+- Proibido: capa só com boca e peito, só com pernas, rosto cortado no meio, personagem principal fora do quadro.
+- Antes de mandar para o site, ABRA a capa (Read) e confira: o rosto e a cabeça do personagem principal aparecem inteiros. Se não aparecerem, refaça (foto inteira com fundo desfocado) ou troque a foto.
+- Print de vídeo: escolha o quadro em que o rosto aparece inteiro.
+
 ## 🖼️ FOTO DO SITE SEMPRE NA HORIZONTAL, CORTADA NO ASSUNTO (Israel, 17/11/2026 10h27)
 - No **site**, toda foto de capa é **horizontal 16:9 (1280x720)**: notícias do robô, pedidos do Israel e denúncias. Nada de print/foto em pé "grandão".
 - Corte no **assunto principal**: pessoa com a **cabeça inteira e um pouco do tronco**; lixão, buraco, alagamento, carro, prédio: a melhor parte do problema no meio. Nunca cortar cabeça nem o assunto.
