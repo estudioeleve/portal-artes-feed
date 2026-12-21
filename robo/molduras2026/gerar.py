@@ -5,7 +5,7 @@ Uso:
   python3 gerar.py noticia feed|reels <editoria> "<titulo>" foto.jpg saida.png [--foco x,y]
   python3 gerar.py leitor  feed|reels <tipo> "<titulo>" foto.jpg saida.png --bairro "X" --nome "Y" --protocolo OC-2026-00000 [--foco x,y]
 
-editorias: santa_luzia brasil comercio economia educacao entretenimento esporte gastro
+editorias: santa_luzia belo_horizonte regiao_metropolitana brasil comercio economia educacao entretenimento esporte gastro
            minas_gerais mundo na_estrada policia politica publicidade saude urgente
 tipos (leitor): sugestao_leitor sugestao_pauta denuncia_anonima denuncia direito_resposta
 
@@ -19,7 +19,7 @@ import argparse, base64, os, sys, html
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
-EDITORIAS = "santa_luzia brasil comercio economia educacao entretenimento esporte gastro minas_gerais mundo na_estrada policia politica publicidade saude urgente".split()
+EDITORIAS = "santa_luzia belo_horizonte regiao_metropolitana brasil comercio economia educacao entretenimento esporte gastro minas_gerais mundo na_estrada policia politica publicidade saude urgente".split()
 LEITOR = {
     'sugestao_leitor': ('SUGESTÃO DO LEITOR', 'SUGESTÃO DE', '#62e8ff'),
     'sugestao_pauta': ('SUGESTÃO DE PAUTA', 'PAUTA ENVIADA POR', '#c5afff'),
