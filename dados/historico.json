@@ -139323,5 +139323,33 @@
   "fonte": "Portal MPA",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "08:18",
+  "id": "111729_26",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Serra da Saudade, a menor cidade do Brasil, tem médico todo dia e não registra homicídio desde 1963",
+  "titulo_orig": "Serra da Saudade: a menor cidade do Brasil surpreende pelo tamanho da tranquilidade | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/turismo/itatiaia-por-ai/serra-da-saudade-a-menor-cidade-do-brasil-surpreende-pelo-tamanho-da-tranquilidade/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "08:18",
+  "id": "111734_74",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "educacao",
+  "titulo": "Pé-de-Meia: estudantes começam a receber parcela de R$ 200 nesta segunda; veja quem tem direito",
+  "titulo_orig": "Governo deposita dinheiro extra para milhões de estudantes antes do Natal - Diário do Pará",
+  "link": "https://diariodopara.com.br/seu-bolso/governo-deposita-dinheiro-extra-para-milhoes-de-estudantes-antes-do-natal/",
+  "fonte": "Diário do Pará",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
