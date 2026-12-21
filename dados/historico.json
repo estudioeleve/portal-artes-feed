@@ -140243,5 +140243,19 @@
   "fonte": "Jornal O Sul",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "14:35",
+  "id": "171907_62",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "economia",
+  "titulo": "Salário mínimo de R$ 1.743 vai injetar quase R$ 11 bilhões no comércio de Minas",
+  "titulo_orig": "Reajuste do salário mínimo vai acrescentar quase R$ 11 bilhões à renda dos mineiros em 2027 - Diário do Comércio",
+  "link": "https://diariodocomercio.com.br/economia/salario-minimo-minas-2027/",
+  "fonte": "Diário do Comércio",
+  "arte": "artes/2026-12-21/171907_62.jpg",
+  "media_id": "18122697064815165"
  }
 ]
