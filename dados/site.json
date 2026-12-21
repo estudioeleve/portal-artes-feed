@@ -1,24 +1,5 @@
 [
  {
-  "id": "261219_162034_77",
-  "data": "2026-12-19T13:22:41-03:00",
-  "titulo": "Lojista, atenção: salário de dezembro tem que cair na conta do funcionário até 7 de janeiro",
-  "linha_fina": "Quinto dia útil de janeiro de 2027 cai na quinta-feira (7); sábado conta como dia útil e o dinheiro precisa estar disponível até essa data.",
-  "categoria": "comercio",
-  "texto": "<p>Empresários, lojistas e pequenos empreendedores que têm funcionários com carteira assinada já podem marcar na agenda: o salário de dezembro de 2026 precisa estar disponível para o trabalhador até quinta-feira, 7 de janeiro de 2027. A data é o quinto dia útil de janeiro, prazo máximo previsto na Consolidação das Leis do Trabalho (CLT) para pagar o salário do mês anterior.</p><p>A conta leva em consideração o feriado de 1º de janeiro, que cai numa sexta-feira e fica fora da contagem. O sábado, 2 de janeiro, é o primeiro dia útil, porque, para o pagamento de salário, o sábado conta mesmo para quem trabalha só de segunda a sexta. O domingo (3) não entra. Depois vêm segunda (4), terça (5), quarta (6) e quinta-feira (7), o quinto dia útil.</p><p>Essa forma de contar está na Instrução Normativa MTP nº 2/2021, que orienta a fiscalização do trabalho: inclui o sábado e exclui domingos e feriados, inclusive os municipais. A mesma norma diz que, quando o pagamento é feito por banco, o dinheiro tem que estar à disposição do empregado até o quinto dia útil. Ou seja, não adianta agendar a transferência para o dia 7 se o valor só cair depois.</p><p>Para o salário de janeiro de 2027, já com o novo salário mínimo de R$ 1.743, o prazo vai até sexta-feira, 5 de fevereiro.</p><p>A dica para o comerciante é se organizar com antecedência, já que dezembro concentra outros gastos com a folha, como a segunda parcela do 13º salário, e o caixa de janeiro costuma ser mais apertado depois das vendas de fim de ano.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-19/162034_77.jpg",
-  "credito_foto": "Reprodução/Imprensa 24h",
-  "fonte": "Imprensa 24h",
-  "resumos": "",
-  "tags": [
-   "Comércio",
-   "Salário",
-   "CLT",
-   "Empreendedor",
-   "Quinto Dia Útil"
-  ]
- },
- {
   "id": "261219_162024_5",
   "data": "2026-12-19T13:22:41-03:00",
   "titulo": "Vereadores de BH articulam terceiro pedido de CPI em quatro dias, agora para investigar contratos da Saúde",
@@ -7490,6 +7471,25 @@
    "PMMG",
    "Furto de Veículo",
    "Segurança"
+  ]
+ },
+ {
+  "id": "261221_224008_59",
+  "data": "2026-12-21T19:53:09-03:00",
+  "titulo": "UFJF abre 500 vagas em pós gratuita e a distância em Gestão Pública em Proteção e Defesa Civil",
+  "linha_fina": "Curso aceita graduados de qualquer área; inscrições vão até 28 de janeiro de 2027, sem taxa, pelo sistema SIGA-X da universidade.",
+  "categoria": "educacao",
+  "texto": "<p>A Universidade Federal de Juiz de Fora (UFJF) está com inscrições abertas para 500 vagas no curso de pós-graduação lato sensu em Gestão Pública em Proteção e Defesa Civil, na modalidade de aperfeiçoamento. O curso é gratuito, a distância e aceita candidatos com graduação em qualquer área. O ingresso será em 2027.</p>\n<p>As vagas serão divididas em duas turmas, A e B, com cerca de metade cada. A carga horária total é de 1.020 horas, com duração prevista de até 12 meses.</p>\n<p>As inscrições vão de 14 de dezembro de 2026 a 28 de janeiro de 2027, até as 23h59 (horário de Brasília), pelo Sistema Integrado de Gestão Acadêmica da UFJF (SIGA-X), na página de seleção do curso. Não há taxa. Quem já se inscreveu pode corrigir os dados de 29 de janeiro a 2 de fevereiro.</p>\n<p>A seleção terá etapa única, com análise de documentos, eliminatória, e avaliação de uma carta de intenção, classificatória. A carta é opcional, tem até 4.000 caracteres e deve ser colocada no campo Observações do SIGA-X.</p>\n<p>O resultado preliminar está previsto para 16 de fevereiro de 2027, com prazo de recursos de 17 a 26 de fevereiro. A confirmação de matrícula dos convocados será de 3 a 5 de março, de forma digital. O edital completo está no site da UFJF.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/224008_59.jpg",
+  "credito_foto": "Foto: Reprodução/PCI Concursos",
+  "fonte": "PCI Concursos",
+  "resumos": "",
+  "tags": [
+   "UFJF",
+   "Juiz de Fora",
+   "Defesa Civil",
+   "Educação",
+   "Pós-graduação"
   ]
  }
 ]
