@@ -142113,5 +142113,33 @@
   "fonte": "Diário do Comércio",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "07:38",
+  "id": "102152_19",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Com Minas no vermelho, ALMG garante terço de férias de R$ 11,5 mil a deputados",
+  "titulo_orig": "Com déficit bilionário, ALMG cria terço de férias de R$ 11,5 mil",
+  "link": "https://www.ocafezinho.com/2026-12-22/com-deficit-bilionario-almg-cria-terco-de-ferias-de-r-115-mil/",
+  "fonte": "O Cafezinho",
+  "arte": "artes/2026-12-22/102152_19.jpg",
+  "media_id": "18075286523792747"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "07:38",
+  "id": "102152_19",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Com Minas no vermelho, ALMG garante terço de férias de R$ 11,5 mil a deputados",
+  "titulo_orig": "Com déficit bilionário, ALMG cria terço de férias de R$ 11,5 mil",
+  "link": "https://www.ocafezinho.com/2026-12-22/com-deficit-bilionario-almg-cria-terco-de-ferias-de-r-115-mil/",
+  "fonte": "O Cafezinho",
+  "arte": "artes/2026-12-22/102152_19.jpg",
+  "media_id": "SITE"
  }
 ]
