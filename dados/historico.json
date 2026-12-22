@@ -142421,5 +142421,33 @@
   "fonte": "g1.globo.com",
   "arte": "artes/2026-12-22/112250_0.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "09:18",
+  "id": "121519_74",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Homem suspeito de estuprar três meninos é preso em Ribeirão das Neves",
+  "titulo_orig": "Homem é detido em Ribeirão das Neves sob suspeita de estuprar três meninos - BH 24 Horas",
+  "link": "https://bh24horas.com.br/minas-gerais/homem-e-detido-em-ribeirao-das-neves-sob-suspeita-de-estuprar-tres-meninos/",
+  "fonte": "BH 24 Horas",
+  "arte": "artes/2026-12-22/121519_74.jpg",
+  "media_id": "18122134945805152"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "09:18",
+  "id": "121519_74",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Homem suspeito de estuprar três meninos é preso em Ribeirão das Neves",
+  "titulo_orig": "Homem é detido em Ribeirão das Neves sob suspeita de estuprar três meninos - BH 24 Horas",
+  "link": "https://bh24horas.com.br/minas-gerais/homem-e-detido-em-ribeirao-das-neves-sob-suspeita-de-estuprar-tres-meninos/",
+  "fonte": "BH 24 Horas",
+  "arte": "artes/2026-12-22/121519_74.jpg",
+  "media_id": "SITE"
  }
 ]

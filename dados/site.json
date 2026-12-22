@@ -1,24 +1,5 @@
 [
  {
-  "id": "261220_092210_17",
-  "data": "2026-12-20T06:23:09-03:00",
-  "titulo": "Câmara e Senado votam o marco legal da inteligência artificial nesta segunda-feira (21)",
-  "linha_fina": "Projeto de Lei 2338/23 será analisado em sessões separadas nas duas Casas; oposição critica votar tema complexo com plenário esvaziado",
-  "categoria": "politica",
-  "texto": "<p>A Câmara dos Deputados e o Senado devem votar nesta segunda-feira (21), em sessões separadas, o Projeto de Lei 2338/23, que cria o marco legal da inteligência artificial no Brasil. A data foi definida pelo presidente do Congresso, senador Davi Alcolumbre (União Brasil-AP), depois que a sessão conjunta de quinta-feira (17) se arrastou e travou a pauta de vetos e de projetos do Orçamento.</p>\n<p>Alcolumbre chegou a sugerir a votação na sexta-feira (18), mas recuou diante da resistência dos parlamentares. Naquele dia, muitos deputados e senadores estavam nos seus estados para a diplomação, cerimônia em que a Justiça Eleitoral certifica os eleitos e os autoriza a tomar posse. A solução foi transferir a análise da IA para segunda-feira nas duas Casas.</p>\n<p>A deputada Adriana Ventura (Novo-SP) lembrou que havia um acordo no colégio de líderes para encerrar as votações até quinta, justamente para liberar os parlamentares. Partidos chegaram a ameaçar obstruir a pauta caso o impasse não fosse resolvido.</p>\n<p>A oposição critica a votação de um tema tão complexo no fim do ano. A vice-líder Bia Kicis (PL-DF) disse que votar a IA com plenário esvaziado seria \"um escândalo\". O deputado Julio Lopes (PP-RJ) afirmou que a inteligência artificial é hoje o tema mais relevante da economia mundial e reclamou da dificuldade de acompanhar as mudanças no texto.</p>\n<p>Entre os pontos em discussão estão a proteção dos direitos de quem cria conteúdo, a identificação de imagens e textos gerados por IA e o tamanho das multas e das obrigações impostas às empresas de tecnologia. Se aprovado nas duas Casas, o texto segue para sanção do presidente Lula.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/092210_17.jpg",
-  "credito_foto": "Vinicius Loures/Câmara dos Deputados",
-  "fonte": "Agência Câmara e TMC",
-  "resumos": "",
-  "tags": [
-   "Inteligência Artificial",
-   "Câmara dos Deputados",
-   "Senado",
-   "Davi Alcolumbre",
-   "Política"
-  ]
- },
- {
   "id": "261220_092217_6",
   "data": "2026-12-20T06:23:10-03:00",
   "titulo": "Um em cada dez eleitores que reelegeram Lula desaprova o governo, aponta PoderData",
@@ -7493,6 +7474,26 @@
    "Polícia Militar",
    "estupro de vulnerável",
    "prisão"
+  ]
+ },
+ {
+  "id": "261222_121449_html",
+  "data": "2026-12-22T09:18:29-03:00",
+  "titulo": "Chuva de até 50 mm e granizo: BH e mais 541 cidades em alerta nesta terça (22)",
+  "linha_fina": "Inmet prevê até 50 mm de chuva, ventos de até 60 km/h e risco de granizo; veja como se proteger.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Belo Horizonte e outras 541 cidades de Minas Gerais estão sob alerta para tempestade com risco de queda de granizo nesta terça-feira (22). O aviso é do Instituto Nacional de Meteorologia (Inmet), que classificou o alerta como amarelo, de perigo potencial.</p>\n<p>De acordo com o instituto, as cidades incluídas no aviso podem registrar até 50 milímetros de chuva ao longo do dia, volume considerado forte. Cada milímetro corresponde a um litro de água por metro quadrado. Os ventos podem chegar a 60 quilômetros por hora.</p>\n<p>O principal risco extra é o granizo. As pedras de gelo podem ferir pessoas e animais, deixar o chão escorregadio e danificar telhados, veículos e a rede elétrica. O Inmet também aponta possibilidade de queda de árvores, alagamentos, corte de energia e prejuízos em plantações.</p>\n<p>A Defesa Civil reforça as orientações para o período chuvoso: não enfrentar ruas e avenidas alagadas, nem mesmo de carro, porque a enxurrada pode esconder bueiros abertos e buracos; evitar o contato com a água das inundações, pelo risco de contaminação e de choque elétrico; e não se abrigar debaixo de árvores, perto de postes, torres de transmissão ou placas de propaganda durante as rajadas de vento.</p>\n<p>Em casa, a recomendação é manter calhas e ralos limpos e não jogar lixo em locais que possam entupir bueiros. Durante as trovoadas, o ideal é desligar os aparelhos elétricos da tomada para evitar danos causados pelos raios.</p>\n<p>Em situações de emergência, como risco de deslizamento ou desabamento, a orientação é acionar imediatamente a Defesa Civil, pelo telefone 199, ou o Corpo de Bombeiros, pelo 193.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/121449_html.jpg",
+  "credito_foto": "Alexandre Guzanshe/EM/D.A Press",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "chuva",
+   "granizo",
+   "alerta",
+   "Inmet",
+   "Defesa Civil",
+   "Belo Horizonte"
   ]
  }
 ]
