@@ -143617,5 +143617,19 @@
   "fonte": "www.em.com.br",
   "arte": "artes/2026-12-22/171856_html.jpg",
   "media_id": "17921383755580978"
+ },
+ {
+  "id": "denuncia_20268",
+  "data": "2026-12-22",
+  "hora": "14:39",
+  "media_id": "18133350935300076",
+  "titulo": "Denúncia do leitor 20268",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:20268",
+  "arte": ""
  }
 ]
