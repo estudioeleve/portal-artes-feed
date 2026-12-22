@@ -1,12 +1,1 @@
-[
- {
-  "id": "221222_catira_vivo",
-  "data": "2026-12-22",
-  "portal": "one",
-  "tipo": "reels",
-  "titulo": "Felipe Catira está vivo: influenciador segue internado e notícia de morte é falsa",
-  "url_video": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/b393dd5ad1a966895f7e9e213534bee27828c471/dados/reels-israel/221222_catira_vivo.mp4",
-  "legenda": "🙏 ATUALIZAÇÃO | Felipe Catira está vivo\n\nÉ FALSA a informação que circula nas redes sociais e nos comentários de que o influenciador luziense Felipe Catira morreu.\n\nO Portal ONE News acompanha o caso de perto, em contato com pessoas de dentro do hospital, e até o momento a informação é de que Felipe está vivo e segue recebendo atendimento médico.\n\nAntes de compartilhar qualquer notícia, confira se a fonte é confiável. Boato machuca a família e os amigos. Agora é momento de respeito e de oração pela vida dele.\n\nSeguimos acompanhando e traremos novas informações assim que forem confirmadas.\n\nSe você está passando por um momento difícil, procure ajuda: o CVV atende 24 horas, de graça, pelo telefone 188 ou em cvv.org.br.\n\n#PortalONENews #SantaLuzia #FelipeCatira",
-  "instrucao": "URGENTE, aprovado pelo Israel 20h10. Reels pronto (moldura + encerramento): NÃO editar, NÃO rodar encerramento. Publicar com publicar.py --portal one --video <url_video> --collab portaluziense. Se a collab der erro, publique sem collab."
- }
-]
+[]
