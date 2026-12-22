@@ -63,6 +63,7 @@ Como fazer:
 
 PARTE A — escrever o título
 A1. Abra https://portalonenews.com.br/wp-json/portalone/v1/denuncias/para-titular?chave=CHAVE&x=NUMERO_ALEATORIO.
+A2-0. TÍTULO DO ISRAEL MANDA (22/12/2026: ele escreveu no painel "Servidores terceirizados da Prefeitura ameaçam fazer greve geral" e o robô trocou por outro título, que afirmava a greve como certa). Se o item vier com qualquer título já preenchido (campos titulo, titulo_pub ou titulo_arte), NÃO escreva outro: mande esse mesmo texto no A3. E quando o relato for anúncio de greve, protesto ou ameaça, o título diz que "ameaçam"/"anunciam", nunca que vai acontecer, e a legenda também.
 A2. Para cada uma, leia "relato", "local" e "nome" e escreva:
    - titulo: resumo jornalístico curto do relato (de 60 a 90 caracteres, 3 linhas equilibradas na arte), neutro, sem erro de português, sem acusar ninguém pelo nome e sem afirmar como fato o que é só relato, seguindo a regra QUEM ENVIA.
    - editoria: "Denúncia · " + bairro ou cidade.
