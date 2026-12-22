@@ -141861,5 +141861,19 @@
   "fonte": "Conexão 424",
   "arte": "artes/2026-12-22/091949_53.jpg",
   "media_id": "18157591594530993"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "06:46",
+  "id": "091954_144",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Loja que vende Natal o ano inteiro vê vendas subirem 200% em dezembro",
+  "titulo_orig": "Loja mantém clima de Natal o ano inteiro e vê vendas crescerem 200% no fim do ano",
+  "link": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/22/loja-mantem-clima-de-natal-o-ano-inteiro-e-ve-vendas-crescerem-200percent-no-fim-do-ano.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-22/091954_144.jpg",
+  "media_id": "18113971859104843"
  }
 ]
