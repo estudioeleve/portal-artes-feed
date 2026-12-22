@@ -143373,5 +143373,19 @@
   "fonte": "Gazeta do Paraná",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_20456",
+  "data": "2026-12-22",
+  "hora": "13:28",
+  "media_id": "18134877235844352",
+  "titulo": "Denúncia do leitor OC-2026-20456",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:20456",
+  "arte": "artes/denuncias/2026-12-22/denuncia_20456.jpg"
  }
 ]
