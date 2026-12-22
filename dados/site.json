@@ -1,23 +1,5 @@
 [
  {
-  "id": "261220_111637_37",
-  "data": "2026-12-20T08:20:13-03:00",
-  "titulo": "Dupla que se passava por entregadores para furtar com moto roubada é presa em Contagem",
-  "linha_fina": "Suspeitos usavam bags térmicas de entrega para despistar a polícia; PM apreendeu três celulares e um simulacro de pistola.",
-  "categoria": "contagem",
-  "texto": "<p>Dois homens foram presos pela Polícia Militar na Via Expressa, em Contagem, na Região Metropolitana de Belo Horizonte, na noite de sábado (19). Segundo a PM, a dupla se passava por entregadores de aplicativo e usava bags térmicas de delivery para não chamar a atenção enquanto praticava furtos com uma moto roubada.</p>\n<p>De acordo com a polícia, os militares montaram um cerco na rodovia para abordar os suspeitos. Ao perceberem a presença das viaturas, os dois tentaram fugir na motocicleta, mas caíram e foram alcançados logo em seguida.</p>\n<p>Com a dupla, a PM apreendeu três aparelhos celulares, um simulacro de arma de fogo (réplica de pistola), dois capacetes e a bag com a marca de um aplicativo de entregas. A moto, uma Honda preta, tinha registro de roubo.</p>\n<p>Segundo a Polícia Militar, os suspeitos admitiram que sabiam que a motocicleta era roubada e disseram que pretendiam usá-la para cometer outros crimes. A origem dos celulares apreendidos também será investigada.</p>\n<p>Os dois foram levados para a delegacia, onde a ocorrência foi registrada. O caso agora fica com a Polícia Civil, que vai apurar se a dupla tem participação em outros furtos e roubos na região.</p>\n<p>A PM orienta que vítimas de furto ou roubo registrem boletim de ocorrência e informem o número de série (IMEI) do celular, o que ajuda na identificação e na devolução dos aparelhos recuperados.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/111637_37.jpg",
-  "credito_foto": "Divulgação/PMMG",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Contagem",
-   "Via Expressa",
-   "PMMG",
-   "Segurança"
-  ]
- },
- {
   "id": "261220_111658_55",
   "data": "2026-12-20T08:21:20-03:00",
   "titulo": "Domingo tem calor de até 34°C e chance de novas pancadas fortes em BH depois do temporal de sábado",
@@ -7491,6 +7473,25 @@
    "ônibus",
    "Belo Horizonte",
    "greve de ônibus"
+  ]
+ },
+ {
+  "id": "261222_131916_e-bh",
+  "data": "2026-12-22T10:22:09-03:00",
+  "titulo": "Motoristas cruzam os braços e 18 linhas de ônibus param em Brumadinho",
+  "linha_fina": "Motoristas cobram a última parcela do 13º, que venceu em 18/12, e o reajuste da data-base; categoria diz que só volta a rodar com pagamento.",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>Os moradores de Brumadinho, na Região Metropolitana de Belo Horizonte, amanheceram sem ônibus nesta terça-feira (22). Os motoristas do transporte coletivo da cidade entraram em greve, e pelo menos 18 linhas deixaram de circular. Cerca de 55 trabalhadores participam da paralisação.</p>\n<p>De acordo com o presidente do Sindicato dos Trabalhadores em Transportes Rodoviários de Brumadinho e Região (STTRBRUM), Renato Campos Maia, o estopim foi o atraso no pagamento da última parcela do 13º salário. O valor deveria ter sido quitado pela empresa até 18 de dezembro, o que não aconteceu.</p>\n<p>Além do 13º, a categoria cobra uma definição sobre o reajuste salarial. A data-base dos motoristas é 1º de novembro e, segundo o sindicato, até agora não houve proposta concreta da empresa. O sindicalista afirmou que a empresa alegou não ter dinheiro para fazer o pagamento e que, por isso, os trabalhadores decidiram não voltar a rodar enquanto a situação não for resolvida.</p>\n<p>Ainda segundo o sindicato, a concessionária atribui as dificuldades financeiras à falta de reajuste, desde 2023, dos valores repassados pelo município para o serviço. Os motoristas, porém, dizem que não podem arcar com a crise e prometem manter a paralisação até que as reivindicações sejam atendidas.</p>\n<p>A empresa responsável pelo transporte e a Prefeitura de Brumadinho foram procuradas pela imprensa, mas ainda não haviam se manifestado até a publicação desta matéria.</p>\n<p>A greve em Brumadinho é um movimento separado da paralisação dos motoristas de Belo Horizonte. Na capital, as interrupções começaram em 11 de dezembro, depois que a proposta inicial das empresas previa reajuste de 2%, abaixo da inflação de 4,5% citada nas negociações. O impasse provocou viagens interrompidas, bloqueio de estações e ônibus retidos em garagens. O movimento terminou nesta segunda-feira (21), quando os motoristas aprovaram o acordo apresentado no Tribunal Regional do Trabalho de Minas Gerais (TRT-MG), homologado pelo desembargador José Marlon de Freitas.</p>\n<p>O Portal ONE News acompanha a situação em Brumadinho e volta a informar assim que houver acordo ou retomada das linhas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/131916_e-bh.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "greve de ônibus",
+   "Brumadinho",
+   "transporte coletivo",
+   "13º salário",
+   "Grande BH"
   ]
  }
 ]
