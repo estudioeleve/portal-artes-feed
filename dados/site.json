@@ -1,23 +1,5 @@
 [
  {
-  "id": "261220_091830_118",
-  "data": "2026-12-20T06:23:09-03:00",
-  "titulo": "Governo federal gastou R$ 2 bilhões com viagens a trabalho em 2026",
-  "linha_fina": "Valor inclui passagens e diárias de servidores e autoridades do Executivo federal ao longo do ano",
-  "categoria": "politica",
-  "texto": "<p>O governo federal gastou R$ 2,03 bilhões com viagens de servidores e comissionados em 2026, segundo dados do Portal da Transparência levantados pelo R7. Ao todo, foram 714.230 viagens a trabalho de integrantes do Poder Executivo ao longo do ano.</p>\n<p>A maior parte do dinheiro foi para deslocamentos dentro do país: 88% do valor pagou viagens nacionais, e 12% foram gastos com viagens internacionais. A conta inclui passagens e diárias.</p>\n<p>O valor deste ano é menor que o de 2025, quando o Executivo federal gastou R$ 2,5 bilhões com 808.563 viagens. Em 2024, foram R$ 2,38 bilhões e 790.005 viagens. Em 2023, primeiro ano do atual mandato, o gasto foi de R$ 2,28 bilhões, com 816.819 deslocamentos.</p>\n<p>Na comparação com 2025, a queda é de cerca de 19% no valor e de 12% no número de viagens. Os dados ficam disponíveis no Portal da Transparência, onde qualquer cidadão pode consultar quem viajou, para onde e quanto custou cada deslocamento.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/091830_118.jpg",
-  "credito_foto": "Força Aérea Brasileira/Flickr",
-  "fonte": "R7",
-  "resumos": "",
-  "tags": [
-   "Governo Federal",
-   "Gastos públicos",
-   "Brasília",
-   "Política"
-  ]
- },
- {
   "id": "261220_092200_138",
   "data": "2026-12-20T06:23:09-03:00",
   "titulo": "Esposa de Matheus Pereira, do Cruzeiro, fala sobre perda de bebê e diz que ficou entre a vida e a morte",
@@ -7492,6 +7474,25 @@
    "ministérios",
    "governo federal",
    "Congresso"
+  ]
+ },
+ {
+  "id": "261222_112707_57",
+  "data": "2026-12-22T08:27:19-03:00",
+  "titulo": "Fim da 6x1 dá folga extra, mas dia mais longo leva motoristas de Florianópolis à greve",
+  "linha_fina": "Empresas dividiram em cinco dias as horas antes feitas em seis; caso pode servir de alerta para outras categorias com jornada menor que o teto.",
+  "categoria": "brasil",
+  "texto": "<p>A Grande Florianópolis ficou sem ônibus na segunda-feira (21), a partir das 9h, por causa da forma como as empresas aplicaram a escala 5x2, que substituiu a 6x1 no dia 16. Motoristas e cobradores ganharam o segundo dia de folga, mas rejeitam o que veio junto: cada um dos cinco dias de trabalho ficou mais longo.</p><p>Os ônibus voltaram a circular na noite de segunda, mas o sindicato da categoria, o Sintraturb, anunciou nova paralisação a partir das 9h desta terça-feira (22). Antes disso, o Tribunal Regional do Trabalho de Santa Catarina mandou manter pelo menos 80% da frota e confirmou multa de R$ 100 mil por dia contra o sindicato.</p><p>Uma liminar do tribunal autorizou as empresas a dividir em cinco dias as mesmas horas que antes eram cumpridas em seis, sem mudar o salário. Quem tem contrato de 38 horas semanais passou de 6h20 para 7h36 por dia. Quem tem 36 horas passou de 6h para 7h12. Segundo o relator, a emenda constitucional prevê que jornadas já fixadas em 40 horas ou menos não diminuem proporcionalmente.</p><p>Outra preocupação é a renda: os trabalhadores temem perder horas extras, já que as empresas vão contratar mais gente para cobrir a segunda folga. A prefeitura informou que já autorizou a contratação de 150 motoristas. As empresas propuseram um grupo de estudos até 31 de janeiro e um abono, mas não houve acordo.</p><p>A decisão vale só para o transporte coletivo da Grande Florianópolis e é provisória, mas pode servir de alerta para outras categorias com jornada abaixo do teto, inclusive em Minas. O trabalhador deve conferir quantas horas semanais estão no contrato e o que diz a convenção coletiva da sua categoria, que pode definir outra forma de dividir a jornada.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/112707_57.jpg",
+  "credito_foto": "Foto: Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "escala 5x2",
+   "fim da 6x1",
+   "greve de ônibus",
+   "jornada de trabalho",
+   "Florianópolis"
   ]
  }
 ]
