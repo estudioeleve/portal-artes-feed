@@ -1,23 +1,5 @@
 [
  {
-  "id": "261220_152431_124",
-  "data": "2026-12-20T12:25:04-03:00",
-  "titulo": "Repórter tem o celular arrancado por motociclista durante entrada ao vivo no Centro do Rio",
-  "linha_fina": "O aparelho estava preso a um tripé e continuou transmitindo durante a fuga; a PM reforçou o patrulhamento na região central.",
-  "categoria": "brasil",
-  "texto": "<p>A jornalista Bruna Carvalho teve o celular levado por um motociclista neste sábado (19) enquanto se preparava para entrar ao vivo no telejornal SBT Notícias, no Centro do Rio de Janeiro. O momento do furto foi registrado pela própria câmera e exibido em tempo real.</p>\n<p>A repórter estava na rua para falar sobre uma investigação envolvendo uma facção criminosa suspeita de pagar 13º salário aos integrantes. Logo no início da entrada ao vivo, um homem de moto se aproximou e arrancou o telefone, que estava preso a um tripé. Surpresa, Bruna reagiu no ar ao perceber o furto.</p>\n<p>Do estúdio, o apresentador Darlisson Dutra acompanhou a cena e lamentou o ocorrido. Mesmo depois de levado, o celular continuou transmitindo imagens por alguns instantes durante a fuga e chegou a mostrar o rosto do motociclista, antes de o aparelho ser desligado. Na reprise, a emissora borrou o rosto porque o suspeito pode ser menor de idade.</p>\n<p>Em nota, a Polícia Militar do Rio informou que o 5º Batalhão reforçou o patrulhamento na região central assim que soube do crime, com o objetivo de localizar e prender o suspeito.</p>\n<p>O caso repercutiu nas redes sociais e reacendeu o debate sobre a segurança de profissionais de imprensa que trabalham nas ruas das grandes cidades.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/152431_124.jpg",
-  "credito_foto": "Reprodução/SBT",
-  "fonte": "SBT",
-  "resumos": "",
-  "tags": [
-   "Rio de Janeiro",
-   "SBT",
-   "Furto",
-   "Segurança"
-  ]
- },
- {
   "id": "261220_152437_8",
   "data": "2026-12-20T12:25:05-03:00",
   "titulo": "Seplag-MG visita Bento Rodrigues e Paracatu de Baixo e faz 7ª reunião com atingidos pela tragédia de Mariana",
@@ -7471,6 +7453,25 @@
    "energia",
    "Sul de Minas",
    "Campanha"
+  ]
+ },
+ {
+  "id": "261222_162332_21",
+  "data": "2026-12-22T13:23:43-03:00",
+  "titulo": "Morre Paçoca, o galo que era companheiro inseparável de jovem autista no Paraná",
+  "linha_fina": "Animal acompanhou Aymee, de Cascavel, por cinco anos, ajudou na rotina dela e ficou conhecido no país inteiro como exemplo de inclusão.",
+  "categoria": "brasil",
+  "texto": "<p>Morreu no último dia 15 o galo Paçoca, que durante cinco anos foi o companheiro inseparável de Aymee Soares de Almeida, jovem autista de Cascavel, no Paraná. A história de amizade dos dois ganhou repercussão em todo o país e virou exemplo de inclusão.</p><p>Paçoca ficou conhecido em 2022, quando uma reportagem mostrou Aymee levando o galo numa mochila adaptada de acrílico. Segundo a mãe, Janete Soares de Almeida, o animal teve papel importante no apoio emocional da filha.</p><p>Tudo começou numa visita da família a um sítio no interior do Paraná. Aymee encontrou um pintinho que era rejeitado e bicado pelos outros animais e pediu para ficar com ele. A jovem, que também enfrentava dificuldades na escola por ser diferente, se identificou com o filhote. O nome Paçoca veio da cor das penas.</p><p>Com o galo ao lado, Aymee passou a frequentar lugares que antes eram um desafio, como mercados, shoppings, cinemas e restaurantes. Paçoca também a acompanhava nas atividades do Instituto Federal do Paraná (IFPR).</p><p>De acordo com a família, o galo tinha comportamento protetor, respondia a comandos e fazia sinais sonoros quando percebia algum risco. Em um dos relatos, a mãe contou que, durante uma crise cardíaca da filha, Paçoca subiu no peito da jovem e ficou ali, e os batimentos dela diminuíram.</p><p>Com apoio da Justiça e da Defensoria Pública, a família chegou a garantir o direito de Aymee viajar de ônibus com o animal. A história ajudou a ampliar o debate sobre o papel dos animais de apoio emocional na vida de pessoas com autismo.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/162332_21.jpg",
+  "credito_foto": "Reprodução/Gazeta do Paraná",
+  "fonte": "Gazeta do Paraná",
+  "resumos": "",
+  "tags": [
+   "Paçoca",
+   "autismo",
+   "inclusão",
+   "animais",
+   "Cascavel"
   ]
  }
 ]

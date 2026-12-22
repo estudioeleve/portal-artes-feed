@@ -143359,5 +143359,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-22/161757_165.jpg",
   "media_id": "18116632424570836"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "13:23",
+  "id": "162332_21",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "Morre Paçoca, o galo que era companheiro inseparável de jovem autista no Paraná",
+  "titulo_orig": "Morre Paçoca, galo que se tornou companheiro inseparável de menina autista em Cascavel",
+  "link": "https://gazetadoparana.com.br/mais/morre-pacoca-galo-que-se-tornou-companheiro-inseparavel-de-menina-autista-em-cascavel",
+  "fonte": "Gazeta do Paraná",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
