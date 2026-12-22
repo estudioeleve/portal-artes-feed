@@ -142057,5 +142057,33 @@
   "fonte": "Diário do Comércio",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "07:26",
+  "id": "102148_26",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "BH dá mais R$ 11 milhões a empresas de ônibus, que já falam em passagem de R$ 7,50",
+  "titulo_orig": "Belo Horizonte (MG) remaneja mais R$ 11 milhões para subsídios aos ônibus após acordo salarial dos motoristas; empresários estimam que tarifa pode chegar a R$ 7,50",
+  "link": "https://diariodotransporte.com.br/2026/12/22/belo-horizonte-mg-remaneja-mais-r-11-milhoes-para-subsidios-aos-onibus-apos-acordo-salarial-dos-motoristas-empresarios-estimam-que-tarifa-pode-chegar-a-r-750/",
+  "fonte": "Diário do Transporte",
+  "arte": "artes/2026-12-22/102148_26.jpg",
+  "media_id": "18194464060412969"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "07:26",
+  "id": "102148_26",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "BH dá mais R$ 11 milhões a empresas de ônibus, que já falam em passagem de R$ 7,50",
+  "titulo_orig": "Belo Horizonte (MG) remaneja mais R$ 11 milhões para subsídios aos ônibus após acordo salarial dos motoristas; empresários estimam que tarifa pode chegar a R$ 7,50",
+  "link": "https://diariodotransporte.com.br/2026/12/22/belo-horizonte-mg-remaneja-mais-r-11-milhoes-para-subsidios-aos-onibus-apos-acordo-salarial-dos-motoristas-empresarios-estimam-que-tarifa-pode-chegar-a-r-750/",
+  "fonte": "Diário do Transporte",
+  "arte": "artes/2026-12-22/102148_26.jpg",
+  "media_id": "SITE"
  }
 ]
