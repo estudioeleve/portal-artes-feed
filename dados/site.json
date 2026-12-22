@@ -1,24 +1,5 @@
 [
  {
-  "id": "261220_161746_96",
-  "data": "2026-12-20T13:19:51-03:00",
-  "titulo": "Bancos abrem só das 9h às 11h na véspera de Natal e fecham no dia 25; veja o calendário de fim de ano",
-  "linha_fina": "Regra da Febraban vale para as agências de todo o país, inclusive em BH e na Grande BH; Pix funciona normalmente nos feriados.",
-  "categoria": "comercio",
-  "texto": "<p>Quem precisa resolver alguma coisa na agência bancária antes do Natal deve se programar. Segundo a Federação Brasileira de Bancos (Febraban), as agências vão funcionar em horário especial na quinta-feira (24), véspera de Natal: das 9h às 11h, no horário de Brasília. A regra vale para todo o país, inclusive Belo Horizonte, Santa Luzia e as demais cidades da Grande BH.</p>\n<p>Na sexta-feira (25), feriado de Natal, não haverá atendimento presencial. O mesmo acontece na quinta-feira (31), véspera de Ano-Novo, e no dia 1º de janeiro. O último dia de atendimento normal de 2026 será a quarta-feira (30), e o expediente volta ao normal na segunda-feira, 4 de janeiro de 2027.</p>\n<p>O Pix funciona normalmente durante os feriados. Já as transferências por TED não serão compensadas nos dias 25 e 31 de dezembro e 1º de janeiro. Aplicativos e internet banking continuam disponíveis para consultas, pagamentos e agendamentos.</p>\n<p>Contas de consumo, como água, luz e telefone, que vencerem em dias sem compensação bancária podem ser pagas no dia útil seguinte sem multa. Para impostos e tributos, a orientação é consultar o calendário do órgão responsável e, se for preciso, antecipar o pagamento.</p>\n<p>Para o lojista, vale a dica: quem depende de depósito em agência ou de pagamento a fornecedores por boleto deve antecipar as operações para a quarta-feira (23) ou para o horário reduzido de quinta, e reforçar o Pix e a maquininha no caixa nos dias de maior movimento.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/161746_96.jpg",
-  "credito_foto": "Foto: Reprodução/Prefeitura de Sete Lagoas",
-  "fonte": "Conexão 424 / Febraban",
-  "resumos": "",
-  "tags": [
-   "Bancos",
-   "Febraban",
-   "Natal",
-   "Comércio",
-   "Pix"
-  ]
- },
- {
   "id": "261220_161808_132",
   "data": "2026-12-20T13:19:51-03:00",
   "titulo": "Atriz Juliana Gerais denuncia racismo após ser seguida por segurança em loja da Sephora em São Paulo",
@@ -7476,6 +7457,25 @@
    "Palmeiras",
    "mercado da bola",
    "Galo"
+  ]
+ },
+ {
+  "id": "261222_172200_41",
+  "data": "2026-12-22T14:22:11-03:00",
+  "titulo": "Cesta nas Férias: prazo para retirar o benefício em BH acaba na segunda (28), sem prorrogação",
+  "linha_fina": "Famílias de alunos da rede municipal com CadÚnico atualizado e renda de até R$ 218 por pessoa têm direito; 19,4 mil cestas já saíram",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Termina na próxima segunda-feira (28) o prazo para as famílias de alunos da rede municipal de Belo Horizonte e de creches parceiras retirarem as cestas do programa Cesta nas Férias. Desta vez, segundo a Prefeitura, não haverá prorrogação, como aconteceu em julho. Até agora, pouco mais de 19,4 mil cestas foram entregues.</p>\n<p>Têm direito ao benefício as famílias que moram em BH, estão com o CadÚnico atualizado até 7 de agosto de 2026 e têm renda de até R$ 218 por pessoa. O responsável pela matrícula do aluno deve entrar no site da Prefeitura e informar o primeiro nome e o CPF para conferir o voucher e saber onde retirar a cesta.</p>\n<p>Na hora da retirada, é obrigatório levar documento de identidade com foto e o número do voucher. Se outra pessoa for buscar, ela precisa apresentar procuração assinada pelo titular, além dos documentos dos dois. O modelo da procuração está no Portal da Prefeitura, na área do Cesta nas Férias, e não precisa ser impresso: basta copiar e preencher.</p>\n<p>Para tirar dúvidas, a Prefeitura atende pelo telefone (31) 3277-8870. Nesta semana, o atendimento vai até quarta-feira (23). Na semana que vem, o telefone funciona na segunda (28), das 8h às 12h e das 13h às 17h.</p>\n<p>O programa busca garantir que os estudantes em situação de pobreza continuem com alimentação equilibrada durante o recesso escolar, parecida com a que recebem nas escolas. A cesta tem 14 itens definidos por nutricionistas da Secretaria Municipal de Segurança Alimentar e Nutricional, entre eles arroz, açúcar, café e extrato de tomate.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/172200_41.jpg",
+  "credito_foto": "Foto: Reprodução/SMSAN",
+  "fonte": "Rádio Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Cesta nas Férias",
+   "PBH",
+   "CadÚnico",
+   "rede municipal",
+   "Belo Horizonte"
   ]
  }
 ]
