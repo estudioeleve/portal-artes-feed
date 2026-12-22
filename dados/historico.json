@@ -144191,5 +144191,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-22/201738_3.jpg",
   "media_id": "18055103570824893"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "18:00",
+  "id": "201545_102",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Desastres naturais causam R$ 3,7 bilhões de prejuízo em Minas em cinco meses",
+  "titulo_orig": "Desastres naturais causam R$ 3,7 bilhões em prejuízos em Minas Gerais - Diário do Comércio",
+  "link": "https://diariodocomercio.com.br/economia/desastres-naturais-prejuizos-minas/",
+  "fonte": "Diário do Comércio",
+  "arte": "artes/2026-12-22/201545_102.jpg",
+  "media_id": "18660052447025549"
  }
 ]
