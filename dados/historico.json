@@ -143331,5 +143331,19 @@
   "fonte": "Gazeta De Varginha",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "13:22",
+  "id": "161919_html",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "BH vai comprar 600 ônibus novos em 2027 para tentar trazer passageiro de volta",
+  "titulo_orig": "BH anuncia 600 ônibus novos e aposta em recuperar passageiros",
+  "link": "https://www.em.com.br/gerais/2026/12/7558332-bh-anuncia-600-onibus-novos-e-aposta-em-recuperar-passageiros.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-22/161919_html.jpg",
+  "media_id": "18122147432043443"
  }
 ]
