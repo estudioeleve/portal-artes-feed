@@ -142617,5 +142617,33 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-22/121523_117.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "09:44",
+  "id": "122051_251",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "MEI terá limite de R$ 7 mil para usar dinheiro recebido à noite e no fim de semana",
+  "titulo_orig": "Economia - Nova regra do BC dá ao MEI teto de R$ 7 mil; empresa terá R$ 30 mil",
+  "link": "https://portalguaira.com/economia-nova-regra-do-bc-da-ao-mei-teto-de-r-7-mil-empresa-tera-r-30-mil",
+  "fonte": "Portal Guaíra",
+  "arte": "artes/2026-12-22/122051_251.jpg",
+  "media_id": "18133679092874478"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "09:44",
+  "id": "122051_251",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "MEI terá limite de R$ 7 mil para usar dinheiro recebido à noite e no fim de semana",
+  "titulo_orig": "Economia - Nova regra do BC dá ao MEI teto de R$ 7 mil; empresa terá R$ 30 mil",
+  "link": "https://portalguaira.com/economia-nova-regra-do-bc-da-ao-mei-teto-de-r-7-mil-empresa-tera-r-30-mil",
+  "fonte": "Portal Guaíra",
+  "arte": "artes/2026-12-22/122051_251.jpg",
+  "media_id": "SITE"
  }
 ]
