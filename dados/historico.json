@@ -143435,5 +143435,19 @@
   "fonte": "SouBH",
   "arte": "artes/2026-12-22/161853_118.jpg",
   "media_id": "18083280644742950"
+ },
+ {
+  "id": "denuncia_19630",
+  "data": "2026-12-22",
+  "hora": "14:16",
+  "media_id": "17902433991613763",
+  "titulo": "Denúncia do leitor OC-2026-19630",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:19630",
+  "arte": "videos/2026-12-22/denuncia_19630.mp4"
  }
 ]
