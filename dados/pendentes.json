@@ -1,6 +1,18 @@
 [
  {
   "pedido_israel": true,
+  "id": "261222_itapecerica",
+  "data": "2026-12-22",
+  "portal": "one",
+  "tipo": "reels",
+  "titulo": "Mulher levanta a blusa em revista da Guarda Municipal na Rua Itapecerica, em BH",
+  "video": "dados/reels-israel/261222_itapecerica.mp4",
+  "url_video": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/dados/reels-israel/261222_itapecerica.mp4",
+  "legenda": "🚨 Vídeo enviado ao Portal ONE News mostra uma abordagem da Guarda Municipal de Belo Horizonte na Rua Itapecerica, na manhã do último sábado (19).\n\nNas imagens, dois guardas revistam uma mulher e os pertences dela debaixo de uma árvore. Durante a revista, ela chega a levantar a blusa e fica quase sem roupa na rua, à vista de quem passa.\n\nQuem mandou o vídeo chamou a cena de \"abordagem inusitada\". O Portal ONE News procurou a Prefeitura de Belo Horizonte para saber o que motivou a abordagem e como deve ser feita a revista de mulheres. O espaço está aberto.\n\nViu algo errado no seu bairro? Faça sua denúncia pelo link na bio ou em portalonenews.com.br/denuncia\n\n#PortalONENews #BH #GuardaMunicipal #Denuncia",
+  "instrucao": "APROVADO PELO ISRAEL (22/12 13h03). Reels PRONTO: rostos embaçados, faixa preta na nudez, moldura ONE e encerramento JÁ aplicados — NÃO rodar encerramento.py de novo, NÃO editar. Publicar com publicar.py --portal one --video <url_video> --legenda-arquivo. Sem collab. Denúncia OC-2026-20408 do painel: NÃO aprovar/postar de novo (este Reels já é ela)."
+ },
+ {
+  "pedido_israel": true,
   "id": "261222_resposta_pbh_onibus",
   "portal": "one",
   "ed": "Direito de resposta · Belo Horizonte",
