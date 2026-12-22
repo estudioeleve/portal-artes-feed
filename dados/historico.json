@@ -143387,5 +143387,25 @@
   "fonte": "Faça sua denúncia",
   "link": "denuncia:20456",
   "arte": "artes/denuncias/2026-12-22/denuncia_20456.jpg"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "13:27",
+  "id": "261222_resposta_pbh_onibus",
+  "bloco": "pedido",
+  "portal": "one",
+  "ed": "Direito de resposta · Belo Horizonte",
+  "titulo": "PBH diz que 97% das viagens de ônibus programadas rodaram no sábado em BH",
+  "media_id": "18135805786867051"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "13:28",
+  "id": "261222_itapecerica",
+  "bloco": "pedido",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Mulher levanta a blusa em revista da Guarda Municipal na Rua Itapecerica, em BH",
+  "media_id": "reel DhQe1qxBoQd (denúncia OC-2026-20408) — não repetir"
  }
 ]
