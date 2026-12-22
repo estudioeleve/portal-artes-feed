@@ -141665,5 +141665,33 @@
   "fonte": "Lavras 24 Horas",
   "arte": "artes/2026-12-21/021526_19.jpg",
   "media_id": "18124622572996385"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "23:23",
+  "id": "022300_86",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Vídeo mostra policiais chutando jovem caído durante abordagem em Igarapé, na Grande BH",
+  "titulo_orig": "Vídeo de abordagem policial expõe agressões contra jovem em Minas Gerais",
+  "link": "https://www.dm.com.br/cotidiano/video-de-abordagem-policial-expoe-agressoes-contra-jovem-em-minas-gerais/",
+  "fonte": "Diário da Manhã",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "23:23",
+  "id": "022314_78",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "EUA anunciam sanções contra políticos e empresários acusados de agir a favor da China no Caribe",
+  "titulo_orig": "EUA anunciam sanções para combater influência chinesa no Caribe e na América Central",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/21/eua-anunciam-sancoes-para-combater-influencia-chinesa-no-caribe-e-na-america-central.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
