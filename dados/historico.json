@@ -143205,5 +143205,33 @@
   "fonte": "Metrópoles",
   "arte": "artes/2026-12-22/151946_93.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "12:47",
+  "id": "151958_38",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Moraes reduz pena de mais 50 condenados pelo 8 de janeiro; total chega a 220",
+  "titulo_orig": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
+  "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
+  "fonte": "Agência Brasil",
+  "arte": "artes/2026-12-22/151958_38.jpg",
+  "media_id": "18149620012599670"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "12:47",
+  "id": "151958_38",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Moraes reduz pena de mais 50 condenados pelo 8 de janeiro; total chega a 220",
+  "titulo_orig": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
+  "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
+  "fonte": "Agência Brasil",
+  "arte": "artes/2026-12-22/151958_38.jpg",
+  "media_id": "SITE"
  }
 ]
