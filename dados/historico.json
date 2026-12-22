@@ -144753,5 +144753,19 @@
   "fonte": "Real Publicação",
   "arte": "artes/2026-12-22/231723_195.jpg",
   "media_id": "18116506184525036"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "20:34",
+  "id": "231606_266",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Starship pousa na torre e vira o 1º foguete orbital recuperado por inteiro",
+  "titulo_orig": "Starship, da Space X, pousa no Texas em 1ª recuperação completa de um foguete orbital",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/22/starship-space-x-texas-1a-recuperacao-completa-foguete-orbital.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-22/231606_266.jpg",
+  "media_id": "18659333503010205"
  }
 ]
