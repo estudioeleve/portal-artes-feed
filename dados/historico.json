@@ -142449,5 +142449,33 @@
   "fonte": "BH 24 Horas",
   "arte": "artes/2026-12-22/121519_74.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "09:19",
+  "id": "121449_html",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "urgente",
+  "titulo": "Chuva de até 50 mm e granizo: BH e mais 541 cidades em alerta nesta terça (22)",
+  "titulo_orig": "Tempestade em MG: BH e 541 cidades estão sob alerta para queda de granizo",
+  "link": "https://www.em.com.br/gerais/2026/12/7558184-tempestade-em-mg-bh-e-541-cidades-estao-sob-alerta-para-queda-de-granizo.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-22/121449_html.jpg",
+  "media_id": "18029895770938263"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "09:19",
+  "id": "121449_html",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "urgente",
+  "titulo": "Chuva de até 50 mm e granizo: BH e mais 541 cidades em alerta nesta terça (22)",
+  "titulo_orig": "Tempestade em MG: BH e 541 cidades estão sob alerta para queda de granizo",
+  "link": "https://www.em.com.br/gerais/2026/12/7558184-tempestade-em-mg-bh-e-541-cidades-estao-sob-alerta-para-queda-de-granizo.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-22/121449_html.jpg",
+  "media_id": "SITE"
  }
 ]
