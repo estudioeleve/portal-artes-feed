@@ -1,23 +1,5 @@
 [
  {
-  "id": "261220_121852_70",
-  "data": "2026-12-20T09:21:41-03:00",
-  "titulo": "Irã proíbe a venda de GTA VI por violência e nudez; Iraque já tinha banido o jogo",
-  "linha_fina": "Órgão regulador de jogos do Irã declarou proibida a publicação do game em sites e lojas; Jordânia também avalia a medida.",
-  "categoria": "mundo",
-  "texto": "<p>As autoridades do Irã proibiram a venda e a distribuição do jogo \"Grand Theft Auto VI\", o GTA VI. Segundo o órgão regulador de jogos do país, a decisão foi tomada por causa do conteúdo do game, que inclui violência e nudez. A informação foi divulgada pela agência AFP.</p><p>O anúncio foi feito no sábado (19) por Reza Ahmadi, vice-diretor de supervisão da Fundação Nacional de Jogos de Computador do Irã. Segundo ele, o Comitê para Determinação de Instâncias de Conteúdo Criminoso declarou proibida a liberação e a publicação do jogo em sites e em lojas.</p><p>De acordo com Ahmadi, o GTA VI apresenta repetidamente violência intensa e realista, piadas e linguagem adulta, cenas de nudez, conteúdo sexual, uso de drogas e álcool e a representação de atividades criminosas.</p><p>Não é a primeira vez que o país barra um game. Edições anteriores da própria franquia GTA também foram proibidas pelo mesmo motivo. Em 2011, segundo a BBC, o Irã baniu Battlefield 3, jogo de tiro que mostrava soldados americanos em combates em Teerã, a capital iraniana.</p><p>O Irã não é o único. O Iraque proibiu o GTA VI no começo de dezembro, e a Jordânia avalia tomar a mesma decisão. Na prática, porém, fazer valer a proibição pode ser difícil, já que muitos jogadores compram os games por lojas digitais estrangeiras ou cópias que circulam fora do comércio oficial.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/121852_70.jpg",
-  "credito_foto": "Reuters",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "GTA VI",
-   "Irã",
-   "Games",
-   "Rockstar"
-  ]
- },
- {
   "id": "261220_121802_80",
   "data": "2026-12-20T09:21:41-03:00",
   "titulo": "Corpo em avançado estado de decomposição é encontrado em matagal no bairro Cardoso, no Barreiro",
@@ -7497,6 +7479,25 @@
    "Ambev",
    "Heineken",
    "patrocínio"
+  ]
+ },
+ {
+  "id": "261222_141640_eito",
+  "data": "2026-12-22T11:17:13-03:00",
+  "titulo": "Passagem segue em R$ 6,25 em BH, e tarifa das linhas alimentadoras cai para R$ 3",
+  "linha_fina": "Prefeito Álvaro Damião descartou aumento no fim de ano e anunciou corte de 50% no preço das alimentadoras, que custavam R$ 6.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A passagem de ônibus em Belo Horizonte não vai subir no fim de ano. A garantia foi dada pelo prefeito Álvaro Damião (União Brasil) em pronunciamento na sede da Prefeitura, na manhã desta terça-feira (22). A tarifa das linhas comuns continua em R$ 6,25.</p>\n<p>Na mesma fala, o prefeito anunciou uma mudança que mexe no bolso de quem depende dos ônibus de bairro: as linhas alimentadoras, que hoje custam R$ 6, passam a custar R$ 3, uma redução de 50%. Segundo Damião, a nova tarifa vale \"a partir de agora\".</p>\n<p>O anúncio vem depois de dias de especulação sobre um possível reajuste. Representantes das empresas de ônibus chegaram a falar em passagem de R$ 7,50. \"Muito se especulou sobre aumento de passagem no fim de ano. Chegaram a falar até em valores de R$ 7,50. Não existe isso. A política da Prefeitura de Belo Horizonte é oposta\", afirmou o prefeito.</p>\n<p>Damião justificou a redução nas alimentadoras dizendo que a Prefeitura quer fazer \"o inverso do que vinha sendo feito\". Para ele, quanto mais a passagem sobe no fim de ano, mais cresce o valor dos subsídios pagos pelo município às empresas.</p>\n<p>A declaração acontece num momento de tensão no transporte coletivo da capital. Os motoristas encerraram recentemente uma greve, e a Prefeitura liberou mais R$ 11 milhões às empresas de ônibus um dia depois do fim da paralisação. Na Grande BH, motoristas de outras cidades também cruzaram os braços nesta semana.</p>\n<p>A Prefeitura ainda não detalhou quais linhas alimentadoras entram na redução nem como fica a integração com as linhas troncais. A matéria será atualizada com novas informações.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/141640_eito.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Álvaro Damião",
+   "Ônibus",
+   "Passagem",
+   "Transporte"
   ]
  }
 ]
