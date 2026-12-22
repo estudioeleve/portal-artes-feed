@@ -1,24 +1,5 @@
 [
  {
-  "id": "261219_221953_26",
-  "data": "2026-12-19T19:22:10-03:00",
-  "titulo": "Justiça manda governo detalhar até 28 de dezembro o show de Roger Waters na posse de Lula",
-  "linha_fina": "Ação popular pede proibição de símbolos que associem judeus a imagens depreciativas; juiz ainda não decidiu sobre restrições",
-  "categoria": "politica",
-  "texto": "<p>A Justiça Federal do Rio de Janeiro determinou na sexta-feira (18) que o governo federal apresente, até 28 de dezembro, informações sobre a estrutura visual do show de Roger Waters nas festividades da posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro de 2027.</p>\n<p>A organização do evento terá de detalhar cenários, figurinos, imagens, adereços, alegorias e projeções previstos para a apresentação do músico britânico. Os documentos com detalhes inéditos do espetáculo ficarão sob sigilo até o fim do show.</p>\n<p>A decisão foi tomada em uma ação popular do vereador Flávio Valle (PSD-RJ), que pede a proibição de elementos que associem símbolos judaicos a imagens depreciativas ou que reproduzam vestimentas e insígnias do regime nazista. O vereador também pede que sejam proibidas afirmações que atribuam aos judeus, como coletividade, o controle de governos, da economia ou da imprensa.</p>\n<p>O juiz federal Flávio Barbosa Kamache ainda não decidiu sobre os pedidos de restrição. Segundo a decisão, ele quer analisar primeiro as informações do governo antes de avaliar se há necessidade de intervenção judicial.</p>\n<p>O magistrado também pediu esclarecimentos sobre itens que ainda dependam de decisão exclusiva do artista. Nesse caso, o governo poderá informar essa situação e apresentar o que já sabe. A União também deverá comunicar Waters sobre a ação.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-19/221953_26.jpg",
-  "credito_foto": "Reprodução/Poder360",
-  "fonte": "Poder360",
-  "resumos": "",
-  "tags": [
-   "Lula",
-   "Roger Waters",
-   "Posse",
-   "Justiça Federal",
-   "Política"
-  ]
- },
- {
   "id": "261219_221957_343",
   "data": "2026-12-19T19:22:10-03:00",
   "titulo": "Detenta que trabalha na rodoviária de Timóteo acha R$ 700 e devolve o dinheiro a motorista de ônibus",
@@ -7493,6 +7474,25 @@
    "Carne",
    "Agronegócio",
    "Exportações"
+  ]
+ },
+ {
+  "id": "261221_013540_70",
+  "data": "2026-12-21T22:35:59-03:00",
+  "titulo": "Santos renova com Neymar até o fim de 2027; futuro de Gabigol, emprestado pelo Cruzeiro, segue indefinido",
+  "linha_fina": "Camisa 10 tem 162 gols em 291 jogos pelo Peixe; diretoria agora discute situação de Arthur, Coutinho e Gabigol.",
+  "categoria": "esporte",
+  "texto": "<p>O Santos anunciou nesta segunda-feira (21) a renovação do contrato do atacante Neymar. O novo vínculo vale até 31 de dezembro de 2027. \"A história continua\", escreveu o clube nas redes sociais, ao destacar a participação do camisa 10 no retorno do time à Copa Libertadores.</p>\n<p>Neymar soma 291 partidas e 162 gols pelo Santos e é o nono maior artilheiro da história do clube. Em 2026, ele disputou 31 jogos e marcou 12 gols.</p>\n<p>Com o pai do jogador, Neymar da Silva, como CEO do Santos, a permanência do atacante já era dada como praticamente certa para a próxima temporada, mas a oficialização só saiu nesta segunda.</p>\n<p>Agora, a diretoria santista tenta resolver a situação de outros nomes do elenco com contrato até dezembro: o volante Arthur, o meia Philippe Coutinho e o atacante Gabigol. Arthur e Coutinho negociam diretamente com o clube a permanência.</p>\n<p>O caso de Gabigol é o mais complexo, porque envolve o Cruzeiro, dono dos direitos do atacante, que foi emprestado ao Santos nesta temporada. O torcedor celeste acompanha a definição, já que o destino do jogador para 2027 depende de um acerto entre os dois clubes.</p>\n<p>Dos reforços que chegaram ao Santos por influência de Neymar na última janela, só Everton Cebolinha já tem a situação definida: ele renovou até dezembro de 2029.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/013540_70.jpg",
+  "credito_foto": "Foto: Marcos Ribolli/ge",
+  "fonte": "ge",
+  "resumos": "",
+  "tags": [
+   "Neymar",
+   "Santos",
+   "Gabigol",
+   "Cruzeiro",
+   "Futebol"
   ]
  }
 ]
