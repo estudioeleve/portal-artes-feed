@@ -1,23 +1,5 @@
 [
  {
-  "id": "261219_001741_172",
-  "data": "2026-12-19T21:19:55-03:00",
-  "titulo": "Avião de propaganda cai no mar perto do Forte de Copacabana, e piloto sai nadando sem ferimentos",
-  "linha_fina": "Monomotor puxava anúncios para os banhistas; piloto de 28 anos estava sozinho e foi liberado pelos bombeiros no local",
-  "categoria": "brasil",
-  "texto": "<p>Um avião monomotor que fazia propaganda para os banhistas caiu no mar no início da tarde deste sábado (19), perto do Forte de Copacabana, na Zona Sul do Rio de Janeiro. O piloto, de 28 anos, estava sozinho, pulou da aeronave e saiu nadando, sem ferimentos.</p>\n<p>O Corpo de Bombeiros informou que foi chamado pouco depois das 12h. A queda aconteceu nas proximidades da Praia do Diabo, no Arpoador, área muito movimentada no fim de semana de calor.</p>\n<p>Equipes do 3º Grupamento Marítimo e do 17º Grupamento de Bombeiros Militar, ambos de Copacabana, atuaram com equipes por terra e pelo mar. Depois de nadar até as proximidades do Forte, o piloto foi atendido pelos bombeiros e liberado no próprio local.</p>\n<p>A aeronave, que exibia anúncios publicitários para quem estava nas praias da orla, foi retirada da água pelos bombeiros e levada para a areia da Praia de Copacabana, onde chamou a atenção de quem passava.</p>\n<p>As causas da queda ainda não foram informadas. Casos como esse costumam ser investigados pelo Centro de Investigação e Prevenção de Acidentes Aeronáuticos (Cenipa), da Força Aérea Brasileira, que apura os fatores que levaram ao acidente.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-19/001741_172.jpg",
-  "credito_foto": "Henrique Foca/Agência Brasil",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "Rio de Janeiro",
-   "Copacabana",
-   "Corpo de Bombeiros",
-   "Acidente Aéreo"
-  ]
- },
- {
   "id": "261219_001751_030",
   "data": "2026-12-19T21:19:55-03:00",
   "titulo": "TSE aprova federação entre PSB e PDT, que vai valer até as eleições de 2030",
@@ -7492,6 +7474,25 @@
    "Estefanía Villarreal",
    "Violência Contra a Mulher",
    "Entretenimento"
+  ]
+ },
+ {
+  "id": "261222_092403_37",
+  "data": "2026-12-22T06:24:15-03:00",
+  "titulo": "Empresa de RH planeja filial em Sete Lagoas em 2027, com cerca de 100 vagas, e mira o Triângulo Mineiro",
+  "linha_fina": "EDC Group quer que Minas responda por 20% do faturamento em 2028; indústrias de Matozinhos e Santa Luzia estão no radar.",
+  "categoria": "comercio",
+  "texto": "<p>A EDC Group, empresa brasileira de consultoria de recursos humanos (RH) e terceirização de serviços, planeja abrir mais duas filiais em Minas Gerais nos próximos dois anos. Uma deve ficar em Sete Lagoas, na Região Central, e outra no Triângulo Mineiro, onde Uberaba e Uberlândia estão em avaliação. As informações foram dadas ao Diário do Comércio pelo CEO e fundador, Daniel Campos Neto.</p>\n<p>A meta da companhia é que Minas responda por 20% do faturamento em 2028, o equivalente a cerca de R$ 14 milhões de uma receita total projetada em R$ 70 milhões. Hoje a empresa tem seis filiais, entre elas a de Pouso Alegre, no Sul de Minas, aberta em outubro, e quer chegar a oito escritórios até 2028.</p>\n<p>O projeto mais adiantado é o de Sete Lagoas, com início previsto para o primeiro semestre de 2027 e estimativa de contratar aproximadamente 100 pessoas. Segundo o executivo, a escolha leva em conta clientes que já são atendidos na região, como a fabricante de caminhões Iveco, e o potencial de negócios com indústrias e mineradoras do entorno, incluindo Matozinhos e Santa Luzia, na Região Metropolitana de Belo Horizonte.</p>\n<p>No Triângulo, a previsão é ter um escritório até 2028, com geração de 100 a 150 empregos. A empresa já atende a Valmont, fabricante de equipamentos para o agronegócio instalada em Uberaba. O investimento estimado é de cerca de R$ 200 mil para cada nova unidade, R$ 400 mil no total.</p>\n<p>Em Pouso Alegre, a expectativa é gerar de 150 a 200 empregos diretos e alcançar faturamento de aproximadamente R$ 10 milhões, atendendo também o eixo industrial de Itajubá e Poços de Caldas.</p>\n<p>Para empresas e prestadores de serviço do Vetor Norte, a chegada de novas operações ligadas à indústria pode significar mais demanda por mão de obra, fornecedores e serviços na região. Quem busca emprego deve acompanhar os canais oficiais da empresa para as futuras seleções.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/092403_37.jpg",
+  "credito_foto": "Foto: Reprodução/Diário do Comércio",
+  "fonte": "Diário do Comércio",
+  "resumos": "",
+  "tags": [
+   "Sete Lagoas",
+   "Comércio",
+   "Emprego",
+   "Minas Gerais",
+   "Empreendedorismo"
   ]
  }
 ]
