@@ -143023,5 +143023,33 @@
   "fonte": "BH 24 Horas",
   "arte": "artes/2026-12-22/141940_178.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "11:47",
+  "id": "141920_81",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Mina de Águas Claras, entre BH e Nova Lima, pode ganhar teleférico panorâmico",
+  "titulo_orig": "Mina de Águas Claras, na Grande BH, pode ganhar teleférico com cabines panorâmicas",
+  "link": "https://ofator.com.br/informacao/mina-de-aguas-claras-na-grande-bh-pode-ganhar-teleferico-com-cabines-panoramicas/",
+  "fonte": "O Fator",
+  "arte": "artes/2026-12-22/141920_81.jpg",
+  "media_id": "18114463373458532"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "11:47",
+  "id": "141920_81",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Mina de Águas Claras, entre BH e Nova Lima, pode ganhar teleférico panorâmico",
+  "titulo_orig": "Mina de Águas Claras, na Grande BH, pode ganhar teleférico com cabines panorâmicas",
+  "link": "https://ofator.com.br/informacao/mina-de-aguas-claras-na-grande-bh-pode-ganhar-teleferico-com-cabines-panoramicas/",
+  "fonte": "O Fator",
+  "arte": "artes/2026-12-22/141920_81.jpg",
+  "media_id": "SITE"
  }
 ]
