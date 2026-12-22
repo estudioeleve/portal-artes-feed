@@ -1,23 +1,5 @@
 [
  {
-  "id": "261220_211815_23",
-  "data": "2026-12-20T18:20:23-03:00",
-  "titulo": "Bombeiros fazem buscas por homem de 28 anos desaparecido no encontro dos rios Mandu e Sapucaí-Mirim, em Pouso Alegre",
-  "linha_fina": "Vítima de possível afogamento sumiu na sexta-feira; buscas foram retomadas neste domingo.",
-  "categoria": "minas-gerais",
-  "texto": "<p>O Corpo de Bombeiros faz buscas por um homem de 28 anos que desapareceu em um possível afogamento no encontro dos rios Mandu e Sapucaí-Mirim, em Pouso Alegre, no Sul de Minas.</p>\n<p>Os militares foram acionados às 12h24 da sexta-feira (19) e passaram o dia fazendo varreduras ao longo dos rios, até o anoitecer, sem encontrar a vítima.</p>\n<p>As buscas foram retomadas por volta das 7h30 deste domingo (20). Até a última atualização, o homem ainda não tinha sido localizado. As equipes seguem no local.</p>\n<p>Com as chuvas dos últimos dias, os rios estão mais cheios e com correnteza forte. Os bombeiros pedem que a população evite nadar em rios e lagoas, principalmente em locais desconhecidos, e não entre na água depois de consumir bebida alcoólica.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/211815_23.jpg",
-  "credito_foto": "Divulgação/CBMMG",
-  "fonte": "Corpo de Bombeiros de Minas Gerais",
-  "resumos": "",
-  "tags": [
-   "Pouso Alegre",
-   "Corpo de Bombeiros",
-   "Afogamento",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "261220_211723_66",
   "data": "2026-12-20T18:20:24-03:00",
   "titulo": "Chuva forte atinge a Várzea do Açude, em Capim Branco, e enxurrada toma quintais",
@@ -7488,6 +7470,25 @@
    "Inmet",
    "Previsão do tempo",
    "Defesa Civil"
+  ]
+ },
+ {
+  "id": "261222_221709_m-bh",
+  "data": "2026-12-22T19:17:53-03:00",
+  "titulo": "Taxistas fazem carreata em BH nesta quarta para homenagear colega morto a tiros",
+  "linha_fina": "Saída é às 8h30 da Praça da Estação, rumo ao Cemitério Bosque da Esperança, onde Wifriker Carvalho Alvarenga, de 69 anos, será sepultado.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>O Sindicato dos Taxistas de Minas Gerais (Sincavir) vai fazer uma carreata nesta quarta-feira (23) em homenagem ao taxista Wifriker Carvalho Alvarenga, de 69 anos, morto a tiros na noite de segunda-feira (21) na Vila Senhor dos Passos, área conhecida como Buraco Quente, na Região Noroeste de Belo Horizonte. Segundo a Polícia Militar, ele foi assassinado depois de se recusar a trabalhar para o tráfico.</p><p>A concentração está marcada para as 8h30, na Praça da Estação, no Centro da capital. De lá, os carros seguem até o Cemitério Bosque da Esperança, no bairro Jaqueline, na Região Norte, onde o corpo será sepultado. Motoristas que passam pelo Centro e pelo caminho até a Região Norte devem ficar atentos a possível lentidão no trânsito durante a manhã.</p><p>O mote da mobilização resume o clima entre os colegas: \"Hoje é um colega que parte. Amanhã pode ser qualquer um de nós\". Em comunicado, o sindicato afirmou que será \"a despedida de um homem que deu sua vida à profissão de taxista\" e que a categoria vai cobrar justiça das autoridades.</p><p>A entidade também pediu que o poder público e a Câmara Municipal homenageiem o taxista, que chamou de profissional \"da velha guarda\", que \"arriscou-se e pagou com a própria vida para preservar seus valores éticos e morais\".</p><p>De acordo com o registro da PM, moradores contaram que o suspeito, que tem várias passagens pela polícia e seria ligado a uma facção criminosa, pressionava Alvarenga para fazer o transporte de drogas na região. Depois de mais uma recusa, houve uma discussão na Rua Machado de Assis. O homem teria ido em casa, voltado armado e atirado na cabeça do taxista antes de fugir por um beco.</p><p>A vítima foi socorrida por uma testemunha e levada ao Hospital Odilon Behrens, mas não resistiu. A Polícia Civil investiga o caso, e o corpo já foi liberado à família pelo Instituto Médico Legal (IML). Até a última atualização, o suspeito não tinha sido preso.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/221709_m-bh.jpg",
+  "credito_foto": "Divulgação/Sincavir",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Taxistas",
+   "Sincavir",
+   "Segurança",
+   "Vila Senhor dos Passos"
   ]
  }
 ]
