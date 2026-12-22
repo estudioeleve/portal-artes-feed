@@ -143575,5 +143575,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_19688",
+  "data": "2026-12-22",
+  "hora": "14:30",
+  "media_id": "18093265442322445",
+  "titulo": "Denúncia do leitor OC-2026-19688",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:19688",
+  "arte": "videos/2026-12-22/denuncia_19688.mp4"
  }
 ]
