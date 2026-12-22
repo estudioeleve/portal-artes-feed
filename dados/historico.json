@@ -142169,5 +142169,33 @@
   "fonte": "iG Esportes",
   "arte": "artes/2026-12-22/102204_59.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "08:05",
+  "id": "102228_86",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Turismo cresce 87,5% em Minas e abre portas para o comércio e o pequeno negócio",
+  "titulo_orig": "Turismo: fluxo de visitantes no Estado cresce 87,5% - Diário do Comércio",
+  "link": "https://diariodocomercio.com.br/negocios/turismo-fluxo-de-visitantes-no-estado-cresce-875/",
+  "fonte": "Diário do Comércio",
+  "arte": "artes/2026-12-22/102228_86.jpg",
+  "media_id": "17919534831282102"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "08:05",
+  "id": "102228_86",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Turismo cresce 87,5% em Minas e abre portas para o comércio e o pequeno negócio",
+  "titulo_orig": "Turismo: fluxo de visitantes no Estado cresce 87,5% - Diário do Comércio",
+  "link": "https://diariodocomercio.com.br/negocios/turismo-fluxo-de-visitantes-no-estado-cresce-875/",
+  "fonte": "Diário do Comércio",
+  "arte": "artes/2026-12-22/102228_86.jpg",
+  "media_id": "SITE"
  }
 ]
