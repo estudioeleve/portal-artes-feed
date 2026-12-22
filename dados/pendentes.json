@@ -146,5 +146,31 @@
   "arte": "artes/2026-12-22/122220_plrs.jpg",
   "url_arte": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/artes/2026-12-22/122220_plrs.jpg",
   "data": "2026-12-22"
+ },
+ {
+  "pedido_israel": true,
+  "id": "132400_fenomenal",
+  "portal": "one",
+  "ed": "entretenimento",
+  "categoria": "entretenimento",
+  "titulo": "Fenomenal Festival estreia no Mineirão em maio com Thiaguinho e Menos é Mais",
+  "linha_fina": "Festival terá dez horas seguidas de música em 15 de maio de 2027; resto da programação e ingressos ainda serão divulgados",
+  "foto": "fotos/fenomenal_thiaguinho.jpg",
+  "credito_site": "Foto: Divulgação",
+  "fonte_site": "Grupo Balo",
+  "tags": [
+   "Fenomenal Festival",
+   "Thiaguinho",
+   "Menos é Mais",
+   "Mineirão",
+   "shows em BH"
+  ],
+  "texto_site": "O Fenomenal Festival vai estrear em Belo Horizonte no dia 15 de maio de 2027, um sábado, no Mineirão. As duas primeiras atrações confirmadas são Thiaguinho e o grupo Menos é Mais.\n\nO evento terá dez horas seguidas de música, sem intervalo entre os shows, começando durante o dia e seguindo pela noite. Segundo a produção, outros nomes, inclusive do sertanejo, serão anunciados nas próximas semanas.\n\nThiaguinho, revelado como vocalista do Exaltasamba, segue carreira solo desde 2012. O Menos é Mais, formado em Brasília, terminou 2026 como o único grupo de pagode entre os dez artistas mais ouvidos do Brasil na retrospectiva do Spotify.\n\nIngressos, setores, preços e horários ainda não foram divulgados.",
+  "legenda": "🎶 Tem festival novo chegando ao Mineirão!\n\nO Fenomenal Festival estreia em 15 de maio de 2027, com dez horas seguidas de música. Thiaguinho e Menos é Mais são as duas primeiras atrações confirmadas.\n\nO resto da programação, inclusive nomes do sertanejo, sai nas próximas semanas. Ingressos e preços ainda não foram divulgados.\n\nQuem você quer ver nesse line-up? 👇\n\n#PortalONENews #Thiaguinho #MenosEMais #Mineirao #BH\n\nFonte da foto: Divulgação\nFonte da matéria: Grupo Balo\nMatéria completa no nosso portal: www.portalonenews.com.br",
+  "linhas": 3,
+  "url_arte": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/artes/2026-12-22/132400_fenomenal.jpg",
+  "foco": "38% 30%",
+  "arte": "artes/2026-12-22/132400_fenomenal.jpg",
+  "data": "2026-12-22"
  }
 ]
