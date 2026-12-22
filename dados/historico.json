@@ -142827,5 +142827,33 @@
   "fonte": "Rede 98",
   "arte": "artes/2026-12-22/133851_242.jpg",
   "media_id": "17919530571476964"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "11:17",
+  "id": "141640_eito",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Passagem segue em R$ 6,25 em BH, e tarifa das linhas alimentadoras cai para R$ 3",
+  "titulo_orig": "Passagens de ônibus em BH não terão aumento, e linhas alimentadoras caem pela metade, diz prefeito",
+  "link": "https://www.otempo.com.br/cidades/2026/12/22/passagens-de-onibus-em-bh-nao-terao-aumento-e-linhas-alimentadoras-caem-pela-metade-diz-prefeito",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-22/141640_eito.jpg",
+  "media_id": "17918532276287415"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "11:17",
+  "id": "141640_eito",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Passagem segue em R$ 6,25 em BH, e tarifa das linhas alimentadoras cai para R$ 3",
+  "titulo_orig": "Passagens de ônibus em BH não terão aumento, e linhas alimentadoras caem pela metade, diz prefeito",
+  "link": "https://www.otempo.com.br/cidades/2026/12/22/passagens-de-onibus-em-bh-nao-terao-aumento-e-linhas-alimentadoras-caem-pela-metade-diz-prefeito",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-22/141640_eito.jpg",
+  "media_id": "SITE"
  }
 ]
