@@ -1,24 +1,5 @@
 [
  {
-  "id": "261219_181357_html",
-  "data": "2026-12-19T15:15:50-03:00",
-  "titulo": "Inmet põe 452 cidades de Minas em alerta para granizo; BH tem calor de 32°C e chuva à tarde",
-  "linha_fina": "Previsão é de 20 a 30 mm por hora, ventania e granizo; na capital, máxima de 32°C com pancadas à tarde e à noite",
-  "categoria": "minas-gerais",
-  "texto": "<p>O Instituto Nacional de Meteorologia (Inmet) emitiu neste sábado (19) um alerta de chuvas intensas, ventos fortes e granizo para 452 cidades de Minas Gerais. Segundo o órgão, a previsão é de 20 a 30 milímetros de chuva por hora, ou até 50 milímetros ao longo do dia, nas áreas incluídas no aviso.</p>\n<p>A maior parte dos municípios listados fica no Sul de Minas, no Triângulo, no Centro-Oeste e na Zona da Mata. O Inmet classifica como baixo o risco de estragos, como queda de galhos de árvores, alagamentos e cortes de energia elétrica, mas pede atenção da população durante as pancadas.</p>\n<p>Em Belo Horizonte, o sábado é de calor. A máxima prevista é de 32°C e a mínima, de 18°C, com umidade relativa do ar chegando a 50% nas horas mais quentes. O céu fica parcialmente nublado e há risco de pancadas de chuva acompanhadas de rajadas de vento à tarde e à noite.</p>\n<p>Entre as orientações do Inmet estão não se abrigar debaixo de árvores durante as rajadas de vento, não estacionar veículos perto de torres de transmissão e placas de propaganda e evitar o uso de aparelhos ligados na tomada durante as tempestades.</p>\n<p>Em caso de emergência, a população pode acionar a Defesa Civil pelo telefone 199 ou o Corpo de Bombeiros pelo 193. O fim de semana que antecede o Natal deve seguir com calor forte e possibilidade de temporais isolados em várias regiões do estado.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-19/181357_html.jpg",
-  "credito_foto": "Marcos Vieira/EM/D.A Press",
-  "fonte": "Estado de Minas e Inmet",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "Belo Horizonte",
-   "Chuva",
-   "Inmet",
-   "Defesa Civil"
-  ]
- },
- {
   "id": "261219_181508_93",
   "data": "2026-12-19T15:15:50-03:00",
   "titulo": "Cliente é morto a tiros enquanto esperava lanche com a família em trailer de Ribeirão das Neves",
@@ -7490,6 +7471,25 @@
    "Obesidade",
    "Diabetes",
    "Saúde"
+  ]
+ },
+ {
+  "id": "261221_003013_104",
+  "data": "2026-12-21T21:30:27-03:00",
+  "titulo": "Nikolas Ferreira passa mal e é atendido em maca na enfermaria no último dia de votações da Câmara",
+  "linha_fina": "Deputado mineiro suspeita de virose ou de algo que comeu; esposa e filhas também passaram mal. Congresso entra em recesso até fevereiro.",
+  "categoria": "politica",
+  "texto": "<p>O deputado federal Nikolas Ferreira (PL-MG) passou mal nesta segunda-feira (21), último dia de sessões deliberativas da Câmara dos Deputados em 2026, e precisou ser atendido na enfermaria da Casa.</p>\n<p>Em vídeo publicado nas redes sociais, o parlamentar aparece deitado em uma maca enquanto recebe atendimento. Ele disse suspeitar de uma virose ou de algum alimento que tenha feito mal e tranquilizou os seguidores: \"Para os haters, já estou melhorando, graças a Deus\".</p>\n<p>Segundo o deputado, a esposa também passou mal e as filhas do casal vomitaram, o que reforça a suspeita de virose ou de intoxicação alimentar na família.</p>\n<p>Mesmo debilitado, Nikolas comentou a pauta do dia e comemorou o adiamento de duas propostas que chamou de projetos ruins, que ficaram para o ano que vem. Ele não disse quais eram, mas a fala foi associada aos textos que regulamentam a inteligência artificial e tratam da misoginia, previstos para votação nesta segunda e adiados.</p>\n<p>O deputado lamentou não ter conseguido fazer o último discurso do ano no plenário, mas disse que vai encontrar outra forma de falar com quem o acompanha. Com o fim das sessões deliberativas, o Congresso entra em recesso e só retoma os trabalhos em fevereiro de 2027.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/003013_104.jpg",
+  "credito_foto": "Vinicius Loures/Câmara dos Deputados",
+  "fonte": "Câmara dos Deputados",
+  "resumos": "",
+  "tags": [
+   "Nikolas Ferreira",
+   "Câmara dos Deputados",
+   "Minas Gerais",
+   "Congresso",
+   "Política"
   ]
  }
 ]
