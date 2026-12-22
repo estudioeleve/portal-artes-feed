@@ -142337,5 +142337,33 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "08:40",
+  "id": "112239_5",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Sem luz desde domingo, moradores de condomínio em Lagoa Santa cobram a Cemig",
+  "titulo_orig": "Sem luz desde ontem e sem resposta: moradores de Lagoa Santa cobram a Cemig",
+  "link": "https://pordentrodetudo.com.br/sem-luz-desde-ontem-e-sem-resposta-moradores-de-lagoa-santa-cobram-a-cemig/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-12-22/112239_5.jpg",
+  "media_id": "18128309788944475"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "08:40",
+  "id": "112239_5",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Sem luz desde domingo, moradores de condomínio em Lagoa Santa cobram a Cemig",
+  "titulo_orig": "Sem luz desde ontem e sem resposta: moradores de Lagoa Santa cobram a Cemig",
+  "link": "https://pordentrodetudo.com.br/sem-luz-desde-ontem-e-sem-resposta-moradores-de-lagoa-santa-cobram-a-cemig/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-12-22/112239_5.jpg",
+  "media_id": "SITE"
  }
 ]
