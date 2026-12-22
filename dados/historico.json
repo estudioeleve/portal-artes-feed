@@ -142365,5 +142365,33 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-22/112239_5.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "08:52",
+  "id": "112255_42",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Idoso de 69 anos é morto a tiros após recusar levar drogas para traficante em BH",
+  "titulo_orig": "Idoso é assassinado após negar entrar para o tráfico de drogas de facção em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/idoso-e-assassinado-apos-negar-entrar-para-o-trafico-de-drogas-de-faccao-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-22/112255_42.jpg",
+  "media_id": "18136063324697896"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "08:52",
+  "id": "112255_42",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Idoso de 69 anos é morto a tiros após recusar levar drogas para traficante em BH",
+  "titulo_orig": "Idoso é assassinado após negar entrar para o tráfico de drogas de facção em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/idoso-e-assassinado-apos-negar-entrar-para-o-trafico-de-drogas-de-faccao-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-22/112255_42.jpg",
+  "media_id": "SITE"
  }
 ]
