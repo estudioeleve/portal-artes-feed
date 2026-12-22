@@ -143855,5 +143855,33 @@
   "fonte": "Portal Diário do Aço",
   "arte": "artes/2026-12-22/181650_11.jpg",
   "media_id": "18355342588282773"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "16:16",
+  "id": "191448_e-13",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Acaba a greve de ônibus em Brumadinho após acordo para pagar o 13º dos motoristas",
+  "titulo_orig": "Greve de motoristas de ônibus na Grande BH é encerrada após acordo para pagamento de 13º",
+  "link": "https://www.otempo.com.br/cidades/2026/12/22/greve-de-motoristas-de-onibus-na-grande-bh-e-encerrada-apos-acordo-para-pagamento-de-13",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-22/191448_e-13.jpg",
+  "media_id": "17924068902503433"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "16:16",
+  "id": "191450_html",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Dois jovens são mortos a tiros no Barreiro; um tinha saído da prisão há uma semana",
+  "titulo_orig": "Jovem que deixou prisão há uma semana é morto com comparsa no Barreiro",
+  "link": "https://www.em.com.br/gerais/2026/12/7558423-jovem-que-deixou-prisao-ha-uma-semana-e-morto-com-comparsa-no-barreiro.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-22/191450_html.jpg",
+  "media_id": "SITE"
  }
 ]
