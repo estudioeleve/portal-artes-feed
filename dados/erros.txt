@@ -1182,3 +1182,4 @@
 22/12/2026 14:31 denúncia 20438: painel bloqueado (too many actions); carrossel publicado pelo Windsor, SEM COLLAB @portaluziense.
 22/12/2026 14:39 rodada denúncias 14h37: nada postado; 20268/20311 travadas por outro robô (trava há 75 min; reels 20268 commitado às 14h38 por ele) e lista B reservada a outro código.
 22/12/2026 14:39 denúncia 20268: painel bloqueado (too many actions); Reels publicado pelo Windsor, SEM COLLAB @portaluziense. Título da arte encurtado para caber em 3 linhas ('Leitor relata água parada na Av. das Indústrias, perto de supermercado').
+22/12/2026 14:58 rodada denúncias 14h52: nada postado; 20311 (reels, 2 vídeos) segue travada por outro robô (trava há 95 min, vale 180). Fila do Israel, títulos e capas vazios.
