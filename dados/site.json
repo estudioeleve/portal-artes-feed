@@ -1,24 +1,5 @@
 [
  {
-  "id": "261219_181508_93",
-  "data": "2026-12-19T15:15:50-03:00",
-  "titulo": "Cliente é morto a tiros enquanto esperava lanche com a família em trailer de Ribeirão das Neves",
-  "linha_fina": "Atirador de rosto coberto entrou no Trailer Sol Nascente, fez cinco disparos e fugiu a pé; Polícia Civil investiga",
-  "categoria": "ribeirao-das-neves",
-  "texto": "<p>Um homem identificado como Edimar Pereira Júnior Inácio foi morto a tiros enquanto esperava um lanche com a companheira e o filho em uma hamburgueria de Ribeirão das Neves, na Grande BH. O crime aconteceu no Trailer Sol Nascente, pouco depois de a família fazer o pedido.</p>\n<p>Segundo o boletim de ocorrência da Polícia Militar, o atirador chegou ao local vestido de preto e com o rosto coberto, já com a arma na mão. Ele foi direto até Edimar e, sem dizer nada, disparou contra a vítima. Em seguida, fugiu a pé pela Rua Minas Novas.</p>\n<p>Uma câmera de segurança do estabelecimento registrou a ação. Nas imagens, de acordo com a PM, é possível ver o suspeito fazendo cinco disparos e carregando o que parece ser uma sacola verde na outra mão. A perícia da Polícia Civil identificou quatro perfurações na cabeça da vítima.</p>\n<p>A companheira de Edimar presenciou o crime, mas só conseguiu informar aos policiais que o homem usava roupas pretas e escondia o rosto. O responsável pelo trailer contou que preparava os pedidos de costas para a rua e se abrigou no interior do estabelecimento ao ouvir os tiros.</p>\n<p>O Samu foi chamado, mas apenas constatou a morte. Depois da perícia, o corpo foi levado ao Instituto Médico Legal (IML). Até o registro da ocorrência, ninguém havia sido preso. A Polícia Civil vai investigar a motivação e a autoria do crime.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-19/181508_93.jpg",
-  "credito_foto": "Reprodução/BH 24 Horas",
-  "fonte": "BH 24 Horas, com informações da PMMG",
-  "resumos": "",
-  "tags": [
-   "Ribeirão das Neves",
-   "Homicídio",
-   "Polícia Civil",
-   "PMMG",
-   "Segurança"
-  ]
- },
- {
   "id": "261219_221418_html",
   "data": "2026-12-19T19:17:22-03:00",
   "titulo": "Chuva forte cai em BH após calor de 34,7°C; Venda Nova tem a maior intensidade neste sábado",
@@ -7490,6 +7471,26 @@
    "Minas Gerais",
    "Congresso",
    "Política"
+  ]
+ },
+ {
+  "id": "261221_011828_90",
+  "data": "2026-12-21T22:22:47-03:00",
+  "titulo": "Obras avançam na Cristiano Machado, e nova faixa deve ser liberada no início de 2027",
+  "linha_fina": "PBH mostra escavadeira em canteiro da avenida; trincheira entre a Vilarinho e a MG-010 tem conclusão prevista para 2028.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>As obras de mobilidade na Avenida Cristiano Machado, um dos principais corredores viários da Região Norte de Belo Horizonte, seguem avançando. Nesta segunda-feira (21), a Prefeitura de Belo Horizonte divulgou nas redes sociais a imagem de uma escavadeira trabalhando em um canteiro com estrutura de contenção na avenida, com a mensagem \"Seguimos a todo vapor!\".</p>\n<p>A publicação não especifica qual frente de obra aparece na imagem. A Cristiano Machado concentra, ao mesmo tempo, mais de uma intervenção executada pela prefeitura.</p>\n<p>Uma delas é a criação de uma nova faixa de rolamento, com cerca de um quilômetro, entre as avenidas Sebastião de Brito e Waldomiro Lobo, no sentido Centro/bairro. Segundo a PBH, os trabalhos nesse trecho estão concentrados na execução das contenções, e a nova faixa deve ser liberada para o trânsito no primeiro trimestre de 2027.</p>\n<p>A outra frente é a nova trincheira entre a Avenida Vilarinho e a MG-010, na região de Venda Nova. A estrutura terá até 780 metros de extensão, com trecho coberto e um boulevard em frente à Catedral Cristo Rei. A obra começou em setembro de 2025, tem investimento de R$ 161,6 milhões, com recursos do Fundo de Mobilidade Urbana, e conclusão prevista para o segundo semestre de 2028.</p>\n<p>A expectativa da prefeitura é que as intervenções reduzam os gargalos em um dos trechos mais carregados da capital, usado diariamente por quem segue para a Região Norte, Venda Nova e para cidades do Vetor Norte, como Santa Luzia, Vespasiano e Lagoa Santa.</p>\n<p>Enquanto as obras seguem, motoristas devem ficar atentos à sinalização e às mudanças de tráfego nos trechos em intervenção.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/011828_90.jpg",
+  "credito_foto": "Foto: Prefeitura de Belo Horizonte",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Avenida Cristiano Machado",
+   "Venda Nova",
+   "Trânsito",
+   "Obras",
+   "PBH"
   ]
  }
 ]
