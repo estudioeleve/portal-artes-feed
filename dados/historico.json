@@ -143149,5 +143149,33 @@
   "fonte": "Hoje em Dia",
   "arte": "artes/2026-12-22/151929_306.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "12:25",
+  "id": "152429_0",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "POLÍCIA",
+  "titulo": "Brasileira e colombiano são presos em Confins quando tentavam embarcar para a Colômbia em operação contra agiotagem",
+  "titulo_orig": "Brasileira e colombiano são presos no Aeroporto de Confins durante operação de combate a agiotagem",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/22/brasileira-e-colombiano-sao-presos-no-aeroporto-de-confins-durante-operacao-da-policia-civil.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "12:25",
+  "id": "152410_186",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "ENTRETENIMENTO",
+  "titulo": "\"Palco Aberto – Cena ao Vivo\" tem apresentações gratuitas nesta terça em BH",
+  "titulo_orig": "\"Palco Aberto – Cena ao Vivo\" reúne artistas em duas noites de apresentações gratuitas em Belo Horizonte",
+  "link": "https://culturalizabh.com.br/index.php/2026/12/22/palco-aberto-cena-ao-vivo-reune-artistas-em-duas-noites-de-apresentacoes-gratuitas-em-belo-horizonte/",
+  "fonte": "Culturaliza BH",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
