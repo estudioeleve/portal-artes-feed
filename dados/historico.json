@@ -144149,5 +144149,19 @@
   "fonte": "R7",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "17:22",
+  "id": "201541_38",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Cascavel invade comércio em Lagoa da Prata e é capturada pelos Bombeiros",
+  "titulo_orig": "Cascavel invade estabelecimento comercial e é capturada pelos bombeiros em Lagoa da Prata",
+  "link": "https://www.otempo.com.br/cidades/2026/12/22/cascavel-invade-estabelecimento-comercial-e-e-capturada-pelos-bombeiros-em-lagoa-da-prata",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-22/201541_38.jpg",
+  "media_id": "18121521710163158"
  }
 ]
