@@ -1,23 +1,5 @@
 [
  {
-  "id": "261220_211812_80",
-  "data": "2026-12-20T18:20:23-03:00",
-  "titulo": "Lucélia Santos diz que perdeu cerca de R$ 60 mil em golpe e acusa banco de negar devolução",
-  "linha_fina": "Atriz conta que criminosos sabiam detalhes da vida financeira dela e que entregou as chaves de acesso da conta no dia 1º de dezembro.",
-  "categoria": "entretenimento",
-  "texto": "<p>A atriz Lucélia Santos gravou um vídeo para contar que caiu em um golpe financeiro no começo de dezembro e acusou o Bradesco de se negar a devolver o dinheiro. Segundo ela, cerca de R$ 60 mil foram retirados das contas.</p>\n<p>De acordo com o relato, a fraude aconteceu no dia 1º de dezembro, quando ela recebeu telefonemas de criminosos que conheciam todos os detalhes da vida financeira dela. Convencida pela quantidade de informações, a atriz entregou as chaves de acesso da conta. “Eu não sou assim tão bobinha, mas eu caí que nem uma pata e dei todas as chaves”, disse.</p>\n<p>Lucélia contou que, antes do golpe, passou um período em Portugal com uma peça de teatro e um filme e ficou sem gerente na conta. Nesse intervalo, houve uma tentativa de invasão, e ela trocou a senha antes de viajar.</p>\n<p>Ela afirma que procurou uma agência para pedir o ressarcimento, sem sucesso. Até a publicação desta matéria, o banco não havia se manifestado publicamente sobre o caso.</p>\n<p>Especialistas lembram que bancos não pedem senhas nem códigos por telefone. Ao receber ligação desse tipo, desligue e procure o banco pelos canais oficiais.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/211812_80.jpg",
-  "credito_foto": "Reprodução/Diário da Guanabara",
-  "fonte": "Diário da Guanabara",
-  "resumos": "",
-  "tags": [
-   "Lucélia Santos",
-   "Golpe",
-   "Bradesco",
-   "Entretenimento"
-  ]
- },
- {
   "id": "261220_211815_23",
   "data": "2026-12-20T18:20:23-03:00",
   "titulo": "Bombeiros fazem buscas por homem de 28 anos desaparecido no encontro dos rios Mandu e Sapucaí-Mirim, em Pouso Alegre",
@@ -7486,6 +7468,26 @@
    "Palmeiras",
    "CBF",
    "Futebol"
+  ]
+ },
+ {
+  "id": "261222_213932_html",
+  "data": "2026-12-22T18:39:58-03:00",
+  "titulo": "Onda de calor: BH terá até 35 °C até sábado, e a chuva só deve voltar em janeiro",
+  "linha_fina": "Massa de ar quente e seca bloqueia as nuvens; Inmet prevê cerca de 10 dias sem chuva e até 40 °C no interior de Minas.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Belo Horizonte e grande parte de Minas Gerais devem fechar 2026 sob calor intenso e sem chuva. A Defesa Civil da capital emitiu alerta de onda de calor válido até o próximo sábado (26), e a previsão do Instituto Nacional de Meteorologia (Inmet) é de cerca de dez dias de tempo seco na maior parte do estado.</p>\n<p>Segundo o meteorologista Lizandro Gemiacki, do Inmet, a região está sob uma massa de ar quente e seca que impede a formação de nuvens. Sem nebulosidade, a radiação do sol chega direto à superfície e aquece muito. Em BH, as máximas devem ficar na casa dos 35 °C pelo menos até sábado. No interior, os termômetros podem chegar perto dos 40 °C, com exceção do Leste de Minas.</p>\n<p>O especialista descartou, por enquanto, as pancadas de chuva de fim de tarde típicas do verão, que começou na segunda-feira (21). Pelos modelos de previsão, a volta das chuvas mais espalhadas deve acontecer na primeira semana de janeiro, por volta dos dias 5 e 6. Ele ressaltou, porém, que nesta época a atmosfera muda rápido e a previsão pode ser revista.</p>\n<p>A exceção fica com o Sul de Minas e a Zona da Mata, onde o Inmet prevê para esta quarta-feira (23) chuva de 20 a 30 milímetros por hora, ou até 50 milímetros no dia, com rajadas de vento de 40 a 60 km/h.</p>\n<p>Com o calor, a recomendação é beber água ao longo do dia, mesmo sem sede, evitar exposição ao sol entre 10h e 16h, usar protetor solar e roupas leves e ter atenção redobrada com idosos, crianças e animais de estimação.</p>\n<p>O uso consciente da água também é importante: o aumento do consumo provocado pelo calor tem deixado mais lenta a recuperação do abastecimento em bairros da Grande BH, segundo a Copasa.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/213932_html.jpg",
+  "credito_foto": "Gladyston Rodrigues/EM/D.A Press",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Calor",
+   "Onda de calor",
+   "Belo Horizonte",
+   "Inmet",
+   "Previsão do tempo",
+   "Defesa Civil"
   ]
  }
 ]
