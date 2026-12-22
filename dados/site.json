@@ -1,23 +1,5 @@
 [
  {
-  "id": "261220_201704_112",
-  "data": "2026-12-20T17:19:52-03:00",
-  "titulo": "Líder do governo muda de posição e pede votação do PL da Misoginia na Câmara nesta segunda",
-  "linha_fina": "Paulo Pimenta atendeu a bancada feminina do PT; projeto inclui a discriminação contra mulheres na Lei do Racismo e ainda divide deputados.",
-  "categoria": "politica",
-  "texto": "<p>O líder do governo na Câmara dos Deputados, Paulo Pimenta (PT-RS), disse neste domingo (20) que pediu ao presidente da Casa, Hugo Motta (Republicanos-PB), a inclusão do PL 896 de 2023 na pauta de votações desta segunda-feira (21). Conhecido como PL da Misoginia, o projeto inclui a discriminação contra mulheres na Lei do Racismo.</p>\n<p>A posição é diferente da que Pimenta tinha apresentado na reunião de líderes da última quarta-feira (16), quando se manifestou contra a votação por discordar de mudanças feitas pela relatora, a deputada Tabata Amaral (PSB-SP).</p>\n<p>Segundo o Poder360, a mudança atende a integrantes da bancada feminina do PT, que defendem levar o texto ao plenário mesmo sem consenso sobre o relatório. A ideia é pautar o projeto e discutir as divergências na votação.</p>\n<p>Até agora, a expectativa na Câmara era de que a análise ficasse para 2027, por falta de acordo entre as lideranças. A proposta ainda não aparece na pauta oficial, e a assessoria de Motta não respondeu se ela será incluída.</p>\n<p>Um dos principais pontos de resistência é a definição do limite entre o crime de misoginia e as garantias de liberdade religiosa e de expressão, tema que divide parlamentares de diferentes partidos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/201704_112.jpg",
-  "credito_foto": "Reprodução/Poder360",
-  "fonte": "Poder360",
-  "resumos": "",
-  "tags": [
-   "Câmara dos Deputados",
-   "Paulo Pimenta",
-   "Hugo Motta",
-   "Política"
-  ]
- },
- {
   "id": "261220_201707_37",
   "data": "2026-12-20T17:19:52-03:00",
   "titulo": "Cruzeiro abre 2027 com maratona: estreia em 6 de janeiro e até oito jogos no primeiro mês",
@@ -7478,6 +7460,25 @@
    "Zoológico de BH",
    "Girafa",
    "Férias"
+  ]
+ },
+ {
+  "id": "261222_211420_uais",
+  "data": "2026-12-22T18:15:38-03:00",
+  "titulo": "Estação Rio Nilo, em Contagem, fecha nesta quarta e muda trajeto de 7 linhas",
+  "linha_fina": "Obra da Copasa na Avenida Rio Nilo interdita o terminal a partir das 8h de quarta (23) por cerca de dez dias; embarque passa para a Rua Rio Mantiqueira.",
+  "categoria": "contagem",
+  "texto": "<p>A Estação Rio Nilo, no bairro Riacho das Pedras, em Contagem, na Região Metropolitana de Belo Horizonte, será totalmente interditada a partir das 8h desta quarta-feira (23). O fechamento do terminal muda o itinerário de sete linhas municipais de ônibus.</p>\n<p>A interdição é necessária para uma obra da Companhia de Saneamento de Minas Gerais (Copasa) na Avenida Rio Nilo, no trecho entre as ruas Mantiqueira e Pium-I. A previsão é que as intervenções durem cerca de dez dias, mas o prazo pode ser alterado por causa das condições do tempo e dos feriados de Natal e Ano-Novo.</p>\n<p>Segundo a Prefeitura de Contagem, as linhas afetadas são a 001B, 002A, 002B, 102, 305A, 402A e 810. Enquanto o terminal estiver fechado, os ônibus vão circular pela rodovia Fernão Dias, pela Rua Rio Pium-I, pela rotatória da Rua Rio Paranaguá e pelas ruas Rio Paranaguá e Rio Mantiqueira. Depois desse desvio, os veículos retomam o percurso habitual.</p>\n<p>O embarque e o desembarque dos passageiros também mudam de lugar. Durante todo o período da obra, os pontos ficam provisoriamente na Rua Rio Mantiqueira, sem número, ao lado da Estação Rio Nilo.</p>\n<p>A recomendação para quem depende dessas linhas é sair de casa com antecedência nos primeiros dias, já que a mudança coincide com a semana de maior movimento do fim de ano, quando o comércio funciona em horário estendido e muitas pessoas viajam ou visitam parentes.</p>\n<p>A administração municipal informou que vai avisar caso o prazo de interdição seja alterado. Informações sobre as linhas podem ser obtidas nos canais de atendimento da Prefeitura de Contagem.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/211420_uais.jpg",
+  "credito_foto": "Reprodução/Google Street View",
+  "fonte": "Prefeitura de Contagem e O Tempo",
+  "resumos": "",
+  "tags": [
+   "Contagem",
+   "Ônibus",
+   "Estação Rio Nilo",
+   "Copasa",
+   "Transporte"
   ]
  }
 ]
