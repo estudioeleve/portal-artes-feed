@@ -142085,5 +142085,33 @@
   "fonte": "Diário do Transporte",
   "arte": "artes/2026-12-22/102148_26.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "07:27",
+  "id": "102634_0",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "De candidatura barrada pelo partido a governador eleito: como foi o 2026 de Cleitinho",
+  "titulo_orig": "De pré-candidato de direita barrado pelo partido a governador eleito de MG tachado de 'socialista': como foi o 2026 de Cleitinho",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/22/de-pre-candidato-de-direita-barrado-pelo-partido-a-governador-eleito-de-mg-tachado-de-socialista-como-foi-o-2026-de-cleitinho.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "07:27",
+  "id": "102638_106",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Mercado vê obstáculos para o Minha Casa, Minha Vida crescer em BH mesmo com juros menores",
+  "titulo_orig": "Setor imobiliário vê obstáculos à expansão do Minha Casa, Minha Vida em Belo Horizonte - Diário do Comércio",
+  "link": "https://diariodocomercio.com.br/economia/novo-teto-mcmv-lancamentos-bh/",
+  "fonte": "Diário do Comércio",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
