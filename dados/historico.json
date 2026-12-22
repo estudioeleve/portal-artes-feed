@@ -142393,5 +142393,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-22/112255_42.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "09:06",
+  "id": "112250_0",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Quaest: governo de Mateus Simões tem 36% de aprovação e fica em 25º no país",
+  "titulo_orig": "Quaest: governo de Mateus Simões é aprovado por 36% e desaprovado por 26% em MG",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/22/quaest-governo-de-mateus-simoes-e-aprovado-por-36percent-e-desaprovado-por-26percent-em-mg.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-22/112250_0.jpg",
+  "media_id": "18395138407229540"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "09:06",
+  "id": "112250_0",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Quaest: governo de Mateus Simões tem 36% de aprovação e fica em 25º no país",
+  "titulo_orig": "Quaest: governo de Mateus Simões é aprovado por 36% e desaprovado por 26% em MG",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/22/quaest-governo-de-mateus-simoes-e-aprovado-por-36percent-e-desaprovado-por-26percent-em-mg.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-22/112250_0.jpg",
+  "media_id": "SITE"
  }
 ]
