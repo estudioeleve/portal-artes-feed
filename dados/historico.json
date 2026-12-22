@@ -143715,5 +143715,61 @@
   "fonte": "Portal Diário do Aço",
   "arte": "artes/2026-12-22/181650_11.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "15:23",
+  "id": "182026_12",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Passageiros comemoram passagem de R$ 3 nas alimentadoras de BH, mas pedem desconto em mais linhas",
+  "titulo_orig": "Passageiros pedem desconto para mais linhas de ônibus de BH após redução de tarifa das alimentadoras",
+  "link": "https://www.otempo.com.br/cidades/2026/12/22/passageiros-pedem-desconto-para-mais-linhas-de-onibus-de-bh-apos-reducao-de-tarifa-das-alimentadoras",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "15:23",
+  "id": "182036_79",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Comércio cheio no fim de ano: TransPL dá três dicas para evitar acidentes em Pedro Leopoldo",
+  "titulo_orig": "Comércio cheio e pressa no volante: TransPL dá 3 dicas para o trânsito de fim de ano em Pedro Leopoldo",
+  "link": "https://pordentrodetudo.com.br/transpl-dicas-transito-fim-de-ano-pedro-leopoldo/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "15:23",
+  "id": "182047_24",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Empreendedor do Ano: EY abre inscrições da 30ª edição para donos de negócios de todo o Brasil",
+  "titulo_orig": "EY abre inscrições para a 30ª edição do Empreendedor do Ano e busca líderes que estão transformando o Brasil",
+  "link": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/ey-abre-inscricoes-para-a-30-edicao-do-empreendedor-do-ano-e-busca-lideres-que-estao-transformando-o-brasil-302973653.html",
+  "fonte": "PR Newswire",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "15:23",
+  "id": "182103_484",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "BR-381 entre BH e Valadares ganha de volta mais de 8 km de pista dupla após obras em encostas",
+  "titulo_orig": "Obras devolvem aos motoristas mais de 8 km de pista dupla na BR-381/MG",
+  "link": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/obras-devolvem-aos-motoristas-mais-de-8-km-de-pista-dupla-na-br-381-mg",
+  "fonte": "www.gov.br",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
