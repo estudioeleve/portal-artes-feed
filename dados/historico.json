@@ -141833,5 +141833,33 @@
   "fonte": "Diário do Comércio",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "06:34",
+  "id": "091943_154",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Imóvel alagado no temporal em BH pode ter IPTU perdoado e até devolvido",
+  "titulo_orig": "Alagamentos em BH: IPTU já pago pode ser restituído até junho",
+  "link": "https://conexao424.com.br/depois-da-agua-dentro-do-imovel-em-bh-o-iptu-ja-pago-pode-nao-ser-caso-encerrado-mas-a-prefeitura-exige-um-papel/",
+  "fonte": "Conexão 424",
+  "arte": "artes/2026-12-22/091943_154.jpg",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "06:34",
+  "id": "091949_53",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "na_estrada",
+  "titulo": "PRF proíbe carga pesada nas rodovias federais de Minas no Natal e no Ano-Novo",
+  "titulo_orig": "PRF restringe tráfego de veículos de carga em MG durante festas",
+  "link": "https://conexao424.com.br/circulacao-de-veiculos-de-carga-em-rodovias-de-mg-e-restringida-pela-prf-veja-detalhes/",
+  "fonte": "Conexão 424",
+  "arte": "artes/2026-12-22/091949_53.jpg",
+  "media_id": "18157591594530993"
  }
 ]
