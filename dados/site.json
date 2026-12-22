@@ -1,24 +1,5 @@
 [
  {
-  "id": "261220_131550_66",
-  "data": "2026-12-20T10:19:25-03:00",
-  "titulo": "Último domingo antes do Natal tem lojas abertas no Centro de Pedro Leopoldo, mas movimento fraco",
-  "linha_fina": "Lojistas esperam aumento do fluxo ao longo do dia; pesquisa da Fecomércio MG mostra que 43,4% das empresas esperam vender mais neste Natal.",
-  "categoria": "pedro-leopoldo",
-  "texto": "<p>O comércio do Centro de Pedro Leopoldo abriu as portas neste domingo (20), o último antes do Natal, para atender quem deixou a compra dos presentes para a reta final. Na manhã de hoje, a rua principal da cidade tinha muitas lojas funcionando, mas o movimento ainda era pequeno.</p>\n<p>A expectativa dos lojistas é que o fluxo de clientes aumente ao longo do dia, como costuma acontecer no último domingo antes da data, quando muita gente aproveita a folga do trabalho para garantir as compras sem a correria dos dias úteis.</p>\n<p>Em Minas Gerais, o comércio aposta em um Natal positivo, mas com cautela. Pesquisa da Fecomércio MG mostra que 90,5% das empresas sentem o impacto da data nos negócios e que 43,4% esperam vender mais do que no ano passado. Já o levantamento da Federação das Câmaras de Dirigentes Lojistas de Minas Gerais indica que 77,8% dos consumidores pretendem comprar presentes, com gasto médio previsto de R$ 262,63, alta de 13,2% em relação a 2025.</p>\n<p>Roupas, perfumes e cosméticos, calçados e brinquedos lideram a lista dos itens mais procurados. O cartão de crédito parcelado deve ser a forma de pagamento mais usada, seguido pelo Pix.</p>\n<p>Para o pequeno lojista, a dica é aproveitar estes últimos dias: reforçar o estoque dos itens mais procurados, deixar claras as condições de parcelamento e pagamento por Pix e, se possível, ampliar o horário de atendimento até a véspera do Natal, quando a procura costuma ser maior.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/131550_66.jpg",
-  "credito_foto": "Reprodução/Por Dentro de Tudo",
-  "fonte": "Por Dentro de Tudo",
-  "resumos": "",
-  "tags": [
-   "Pedro Leopoldo",
-   "Comércio",
-   "Natal",
-   "Fecomércio MG",
-   "Lojistas"
-  ]
- },
- {
   "id": "261220_131558_19",
   "data": "2026-12-20T10:19:25-03:00",
   "titulo": "Idosa de 68 anos morta com cerca de 30 perfurações em casa é sepultada neste domingo em Ribeirão das Neves",
@@ -7499,6 +7480,25 @@
    "Minas Gerais",
    "Animais",
    "Adoção"
+  ]
+ },
+ {
+  "id": "261222_142341_181",
+  "data": "2026-12-22T11:24:00-03:00",
+  "titulo": "Rodoviária de BH espera quase 500 mil passageiros nas festas; 23 de dezembro será o dia mais cheio",
+  "linha_fina": "Terminal prevê 493,4 mil embarques e desembarques entre 18/12 e 4/1, com cerca de 2.500 partidas extras de ônibus.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Quem vai viajar de ônibus para as festas de fim de ano deve encontrar a Rodoviária de Belo Horizonte cheia. A concessionária que administra o terminal estima cerca de 493,4 mil movimentações de passageiros entre 18 de dezembro e 4 de janeiro de 2027, somando embarques e desembarques.</p>\n<p>O dia de maior movimento antes do Natal deve ser esta quarta-feira, 23 de dezembro, com previsão de 36.065 passageiros, dos quais 20.911 embarcando. Na volta das festas, o pico fica para 3 de janeiro, com 18.981 desembarques, e 4 de janeiro, com outros 19.669.</p>\n<p>Para atender à procura, as empresas de ônibus programaram aproximadamente 2.500 partidas extras no período de Natal e Ano-Novo. A administração do terminal também reforçou temporariamente as equipes de atendimento, limpeza, segurança e operação de tráfego.</p>\n<p>O movimento intenso não é só na capital mineira. Nos três terminais de São Paulo (Tietê, Barra Funda e Jabaquara), a previsão é de mais de 1 milhão de passageiros entre 18 e 26 de dezembro, alta de cerca de 5%, com Belo Horizonte entre os destinos mais procurados. No Rio, a rodoviária espera mais de 865 mil pessoas até 4 de janeiro.</p>\n<p>A recomendação para quem vai viajar é comprar a passagem com antecedência, chegar ao terminal pelo menos uma hora antes do horário de partida e levar documento oficial com foto. Crianças e adolescentes que viajam sem os pais precisam de autorização, conforme as regras do Estatuto da Criança e do Adolescente.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/142341_181.jpg",
+  "credito_foto": "Imagem ilustrativa/Estadão Conteúdo",
+  "fonte": "Estadão Conteúdo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Rodoviária",
+   "Natal",
+   "Réveillon",
+   "Transporte"
   ]
  }
 ]
