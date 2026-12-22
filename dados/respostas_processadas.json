@@ -260,5 +260,29 @@
   "data_email": "2026-12-18 11:22",
   "tipo": "acuse",
   "media_id": ""
+ },
+ {
+  "protocolo": "OC-2026-20410",
+  "data_email": "2026-12-22 09:05",
+  "tipo": "acuse",
+  "media_id": ""
+ },
+ {
+  "protocolo": "OC-2026-19692",
+  "data_email": "2026-12-19",
+  "tipo": "acuse",
+  "media_id": ""
+ },
+ {
+  "protocolo": "OC-2026-19690",
+  "data_email": "2026-12-19",
+  "tipo": "acuse",
+  "media_id": ""
+ },
+ {
+  "protocolo": "PBH nota horário de ônibus 19/12 (post 131546_29)",
+  "data_email": "2026-12-20",
+  "tipo": "direito_de_resposta",
+  "media_id": "pendente"
  }
 ]
