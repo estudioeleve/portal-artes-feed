@@ -1,23 +1,5 @@
 [
  {
-  "id": "261220_112407_35",
-  "data": "2026-12-20T08:24:24-03:00",
-  "titulo": "Drones e helicópteros reforçam a segurança no litoral de São Paulo na Operação Verão, que vai até fevereiro",
-  "linha_fina": "Esquema reúne mais de 4 mil policiais e bombeiros em 16 cidades, de Ubatuba a Cananéia; 103 viaturas ganham câmeras que leem placas.",
-  "categoria": "brasil",
-  "texto": "<p>Quem vai passar as férias no litoral de São Paulo vai encontrar um reforço no policiamento. Drones e helicópteros passaram a apoiar o monitoramento das praias durante a Operação Verão Integrada 2026/2027, que começou em 14 de dezembro e vai até 15 de fevereiro de 2027, segundo o Governo de São Paulo. O litoral paulista é um dos destinos preferidos dos turistas mineiros nesta época do ano.</p>\n<p>De acordo com a Agência SP, as imagens feitas pelas aeronaves vão ajudar as equipes em solo e poderão ser integradas ao Muralha Paulista, programa estadual que usa leitura automática de placas e reconhecimento facial para localizar veículos irregulares e pessoas procuradas pela Justiça.</p>\n<p>Na Baixada Santista, a Polícia Civil terá dez drones para apoio aéreo. No Litoral Norte, o Grupo de Operações Especiais do Deic de São José dos Campos vai dar suporte às investigações.</p>\n<p>O esquema reúne mais de 4 mil policiais e bombeiros em 16 cidades do litoral, de Ubatuba a Cananéia, com 563 viaturas, além de aeronaves, drones e 442 viaturas da Polícia Civil destinadas a atendimento e investigação. Uma das novidades é a instalação de câmeras de leitura de placas em 103 viaturas, que apontam na hora possíveis irregularidades nos veículos.</p>\n<p>O patrulhamento também vai atuar nas rodovias e em áreas de proteção ambiental, com bicicletas, quadriciclos, motos e viaturas circulando por praias, áreas comerciais e pontos turísticos. Segundo o secretário da Segurança Pública, Osvaldo Nico Gonçalves, o aumento do fluxo de pessoas exige planejamento integrado para prevenir ocorrências e responder mais rápido à população.</p>\n<p>Para quem vai viajar, a recomendação é não deixar objetos à vista dentro do carro, ficar atento às bandeiras de alerta dos guarda-vidas e procurar os postos de atendimento em caso de emergência.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/112407_35.jpg",
-  "credito_foto": "Governo de São Paulo",
-  "fonte": "Agência SP",
-  "resumos": "",
-  "tags": [
-   "São Paulo",
-   "Operação Verão",
-   "Segurança",
-   "Litoral"
-  ]
- },
- {
   "id": "261220_121829_42",
   "data": "2026-12-20T09:21:41-03:00",
   "titulo": "Lula critica R$ 68,7 bilhões em emendas e prevê a 1ª briga do novo mandato",
@@ -7495,6 +7477,25 @@
    "Bom Despacho",
    "carga furtada",
    "leite em pó"
+  ]
+ },
+ {
+  "id": "261222_132736_361",
+  "data": "2026-12-22T10:28:18-03:00",
+  "titulo": "BR-381 até Valadares espera 1 milhão de carros nas festas; veja os dias de pico",
+  "linha_fina": "Operação especial vai até 1º de janeiro no trecho entre BH e Governador Valadares, com obras restritas nos dias de maior movimento.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Quem vai viajar pela BR-381 nas festas de fim de ano vai encontrar a rodovia cheia. A concessionária Nova 381 estima que cerca de 1 milhão de veículos vão passar pelo trecho entre Belo Horizonte e Governador Valadares durante os 13 dias da Operação Especial de Natal e Réveillon, que começou no domingo (20) e vai até 1º de janeiro de 2027.</p>\n<p>A operação cobre os 303,4 quilômetros do trecho concedido, que corta 21 municípios, do entroncamento com a BR-262, na capital, até o entroncamento com a BR-116, em Governador Valadares. Ao todo, são 32 recursos operacionais distribuídos em sete bases, com atendimento 24 horas: 14 viaturas de inspeção, nove ambulâncias, três motocicletas, viaturas de apoio e caminhões-pipa e rebocadores.</p>\n<p>Os dias de maior movimento na saída devem ser a quarta-feira (23), a quinta-feira (24), a quarta-feira (30) e a quinta-feira (31), com maior concentração entre 7h e 13h e novos picos no fim da tarde. Na volta, o fluxo deve apertar no domingo (27) e na segunda-feira (28) de dezembro e na sexta-feira (1º) e no sábado (2) de janeiro, principalmente entre 16h e 17h.</p>\n<p>Para evitar congestionamentos, as obras com interdição de faixa ficam restritas. Nos dias 23 e 30, elas só podem ocorrer até o meio-dia. Nos dias 24, 25 e 31 de dezembro e 1º de janeiro, qualquer interdição está proibida durante todo o dia. Já em 26 de dezembro e 2 de janeiro, os serviços só podem começar a partir das 10h.</p>\n<p>A recomendação para quem vai pegar a estrada é revisar o veículo, evitar os horários de pico, respeitar os limites de velocidade e não dirigir cansado.</p>\n<p>Em caso de emergência, pane ou dúvidas sobre as condições da rodovia, o atendimento gratuito da Nova 381 funciona 24 horas pelo telefone 0800 0 381 381 e também pelo WhatsApp da concessionária.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/132736_361.jpg",
+  "credito_foto": "Nova 381/Divulgação",
+  "fonte": "Itatiaia",
+  "resumos": "",
+  "tags": [
+   "BR-381",
+   "Nova 381",
+   "viagem de fim de ano",
+   "trânsito",
+   "Governador Valadares"
   ]
  }
 ]
