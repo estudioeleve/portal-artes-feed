@@ -1179,3 +1179,4 @@
 22/12/2026 14:16 denúncia 19630: painel 'too many actions' (API da Meta sem chave neste ambiente); Reels publicado pelo Windsor, SEM COLLAB @portaluziense (usado o vídeo já tratado pela rodada 12h52).
 22/12/2026 17:27 rodada denúncias 13h37: nada postado; 19688/20268/20311 travadas por outro robô (há 60 min) e 20438 reservada a outro código. Deixei dados/reels/den-19688.mp4 pronto (17 MB, placas tratadas). Aviso: no vídeo da 19630, a faixa de placa do censura.py tapou o caminhão de lixo e os trabalhadores rezando (o assunto); conferir o Reels postado.
 22/12/2026 14:30 denúncia 19688: painel bloqueado (too many actions); Reels publicado pelo Windsor, SEM COLLAB @portaluziense (vídeo da rodada 13h37).
+22/12/2026 14:31 denúncia 20438: painel bloqueado (too many actions); carrossel publicado pelo Windsor, SEM COLLAB @portaluziense.
