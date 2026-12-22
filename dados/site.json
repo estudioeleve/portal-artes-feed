@@ -1,24 +1,5 @@
 [
  {
-  "id": "261219_171622_58",
-  "data": "2026-12-19T14:19:05-03:00",
-  "titulo": "Pai, mãe, criança de 2 anos e avó morrem em batida com carreta na BR-116, no Vale do Rio Doce",
-  "linha_fina": "Acidente foi às 6h deste sábado (19), na Reta da Taboquinha, entre Campanário e Jampruca; família estava em um Fiat Punto",
-  "categoria": "minas-gerais",
-  "texto": "<p>Quatro pessoas da mesma família morreram em um acidente envolvendo dois carros e uma carreta na manhã deste sábado (19), na BR-116, no Vale do Rio Doce. A batida aconteceu por volta das 6h, no km 349, no trecho conhecido como Reta da Taboquinha, entre Campanário e Jampruca, no sentido Governador Valadares.</p>\n<p>Segundo informações preliminares da Polícia Rodoviária Federal (PRF), um dos carros tentava ultrapassar uma carreta quando atingiu a lateral de um Fiat Punto vermelho, que seguia no sentido contrário. Com o impacto, o Punto perdeu o controle, rodou na pista e acabou atingido pela carreta.</p>\n<p>Os quatro ocupantes do Fiat morreram ainda no local. As vítimas são Pedro Henrique dos Santos, de 28 anos, natural de Inhapim; a companheira dele, Mislane Conceição Rodrigues, de 30 anos, natural de Poté; o filho do casal, João Pedro Rodrigues dos Santos, de 2 anos, natural de Nova Serrana; e a mãe de Pedro, Maria Aparecida da Silva Santos, de 46 anos, também de Inhapim.</p>\n<p>Equipes da PRF e do serviço de atendimento ao usuário da concessionária foram ao local, que precisou ser sinalizado para a retirada dos veículos. A perícia da Polícia Civil de Minas Gerais e o Instituto Médico-Legal (IML) também foram acionados.</p>\n<p>As causas do acidente ainda serão apuradas. A BR-116 é uma das rodovias mais movimentadas do Leste de Minas, e o trecho de pista simples entre Governador Valadares e Teófilo Otoni concentra ultrapassagens arriscadas, principalmente no fim de ano, quando o fluxo aumenta.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-19/171622_58.jpg",
-  "credito_foto": "Reprodução/Por Dentro de Minas",
-  "fonte": "Por Dentro de Minas e PRF",
-  "resumos": "",
-  "tags": [
-   "BR-116",
-   "Jampruca",
-   "Acidente",
-   "PRF",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "261219_171541_4",
   "data": "2026-12-19T14:19:05-03:00",
   "titulo": "Presos do semiaberto apagam pichações de facções em ruas de Pará de Minas, em ação da PM e da Polícia Penal",
@@ -7486,6 +7467,25 @@
    "Atlético",
    "Matheus Pereira",
    "Futebol Mineiro"
+  ]
+ },
+ {
+  "id": "261221_001421_m-bh",
+  "data": "2026-12-21T21:16:02-03:00",
+  "titulo": "Jovem que saiu da prisão no domingo e comparsa são mortos a tiros no Barreiro",
+  "linha_fina": "Vítimas, de 24 e 22 anos, estavam numa esquina do bairro Araguaia quando dupla em moto chegou atirando; PM suspeita de briga ligada ao tráfico.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Dois jovens, de 24 e 22 anos, foram mortos a tiros na noite desta segunda-feira (21) no bairro Araguaia, na região do Barreiro, em Belo Horizonte. O mais velho deles tinha deixado a prisão no domingo (20), um dia antes do crime.</p>\n<p>Segundo a Polícia Militar, os dois estavam parados na esquina da Rua Campo Grande quando foram surpreendidos por dois homens em uma motocicleta. A dupla chegou atirando e fugiu logo depois dos disparos. As vítimas morreram no local.</p>\n<p>De acordo com a PM, o jovem de 24 anos tinha passagens por porte ilegal de arma de fogo e tráfico de drogas e faria aniversário nos próximos dias. O de 22 anos tinha registros por furto, tráfico e roubo.</p>\n<p>A principal linha de investigação é de que o duplo homicídio tenha sido motivado por um desentendimento ligado ao tráfico. Ainda segundo a corporação, o ponto onde os dois foram atacados é conhecido como local de venda de drogas.</p>\n<p>A área foi isolada para o trabalho da perícia da Polícia Civil, que vai investigar o caso. Até a última atualização, ninguém tinha sido preso. Informações que ajudem a identificar os autores podem ser repassadas de forma anônima pelo Disque-Denúncia Unificado, no 181.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/001421_m-bh.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Barreiro",
+   "Araguaia",
+   "PMMG",
+   "Segurança"
   ]
  }
 ]
