@@ -1,23 +1,5 @@
 [
  {
-  "id": "261220_121829_42",
-  "data": "2026-12-20T09:21:41-03:00",
-  "titulo": "Lula critica R$ 68,7 bilhões em emendas e prevê a 1ª briga do novo mandato",
-  "linha_fina": "Congresso reservou R$ 57,4 bilhões em emendas, e outros R$ 11,3 bilhões ficam em programas que podem ter destino negociado por parlamentares.",
-  "categoria": "politica",
-  "texto": "<p>O presidente Luiz Inácio Lula da Silva criticou os R$ 68,7 bilhões que deputados e senadores poderão indicar ou negociar no Orçamento de 2027, aprovado pelo Congresso na quinta-feira (17). Para ele, a disputa pelo controle desses recursos pode ser a primeira briga do novo mandato.</p><p>A declaração foi dada na sexta-feira (18), na sede do Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo (SP), durante o ato de filiação do ministro Guilherme Boulos e da deputada federal Erika Hilton ao PT.</p><p>\"Enquanto a gente está levando o povo ao sacrifício, cortando algumas coisas, para sobrar dinheiro para investir, eles aumentam para R$ 68 bilhões de emendas. É quase que um assalto. E a gente não pode aceitar isso. Essa pode ser a primeira briga nossa no novo mandato\", afirmou o presidente.</p><p>Pelo texto aprovado, R$ 57,4 bilhões são reservados para emendas individuais e coletivas, que incluem as indicações de deputados e senadores, das bancadas estaduais e das comissões da Câmara e do Senado. Os outros R$ 11,3 bilhões estão em programas geridos pelo Executivo, mas que podem ter a destinação negociada com os parlamentares.</p><p>Lula disse que vai conversar com a liderança do PT quando voltar a Brasília para discutir o resultado da votação. Ele afirmou que pretende manter uma relação de harmonia com a Câmara e o Senado, mas defendeu a divisão de papéis entre os Poderes: \"quem governa é o governo, quem legisla é o poder legislativo e quem julga é o judiciário\".</p><p>O Orçamento ainda precisa ser sancionado pelo presidente. O governo pode vetar trechos do texto, e os vetos depois são analisados pelo Congresso.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/121829_42.jpg",
-  "credito_foto": "Reprodução/Vermelho",
-  "fonte": "Vermelho",
-  "resumos": "",
-  "tags": [
-   "Lula",
-   "Orçamento 2027",
-   "Emendas parlamentares",
-   "Congresso"
-  ]
- },
- {
   "id": "261220_121852_70",
   "data": "2026-12-20T09:21:41-03:00",
   "titulo": "Irã proíbe a venda de GTA VI por violência e nudez; Iraque já tinha banido o jogo",
@@ -7496,6 +7478,25 @@
    "viagem de fim de ano",
    "trânsito",
    "Governador Valadares"
+  ]
+ },
+ {
+  "id": "261222_133851_242",
+  "data": "2026-12-22T10:39:18-03:00",
+  "titulo": "Ambev oferece R$ 2,2 milhões e tira a Heineken do patrocínio do Carnaval de BH",
+  "linha_fina": "Belotur abriu sete cotas para a folia de 2027; Heineken, que ofereceu R$ 1 milhão por uma cota de apoio, diz que vai recorrer.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A disputa pelo patrocínio do Carnaval de Belo Horizonte de 2027 colocou frente a frente duas gigantes do setor de bebidas. A Ambev ofereceu R$ 2,2 milhões e garantiu a principal cota da festa, enquanto a HNK BR, do grupo Heineken, ficou de fora.</p>\n<p>Para a folia de 2027, a Belotur, empresa municipal de turismo, colocou sete cotas de patrocínio à disposição das empresas. O dinheiro será usado para organizar, estruturar e promover o Carnaval. A cota de Patrocínio, a partir de R$ 2 milhões, é única e permite ativar até cinco marcas, uma como Patrocínio Master e quatro como Patrocínio. Há ainda duas cotas de Apoio, a partir de R$ 1 milhão, e quatro de Colaboração, a partir de R$ 500 mil, cada uma com direito a uma marca.</p>\n<p>Pelas regras do edital, marcas concorrentes não podem dividir o patrocínio. Para definir quem é concorrente, a Belotur analisa os produtos e serviços, o segmento e o mercado de cada empresa. Quando rivais disputam cotas diferentes, fica com a vaga quem concorre à cota de maior valor.</p>\n<p>Foi o que aconteceu: a Ambev disputou a cota de Patrocínio, e a Heineken, que ofereceu R$ 1 milhão por uma cota de Apoio, acabou excluída. A empresa declarou que pretende recorrer e citou o item do edital que proíbe a participação de consórcios. O pedido ainda será avaliado.</p>\n<p>Apesar do patrocínio, o folião não vai encontrar uma única marca nas ruas. Ambulantes, comerciantes e vendedores autorizados poderão vender produtos de diferentes fabricantes. O que o edital proíbe são promoções e ativações de marcas concorrentes nos espaços e atividades oficiais organizados pela Belotur, para evitar o chamado marketing de emboscada. Também não há exclusividade publicitária sobre todo o Carnaval.</p>\n<p>Podem participar empresas públicas ou privadas que apresentem proposta e documentos de habilitação. Consórcios, empresas impedidas de contratar com o município e companhias em falência ou recuperação judicial sem plano homologado ficam de fora.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/133851_242.jpg",
+  "credito_foto": "Reprodução/Rede 98",
+  "fonte": "Rede 98",
+  "resumos": "",
+  "tags": [
+   "Carnaval de BH",
+   "Belotur",
+   "Ambev",
+   "Heineken",
+   "patrocínio"
   ]
  }
 ]
