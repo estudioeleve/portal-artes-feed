@@ -142141,5 +142141,33 @@
   "fonte": "O Cafezinho",
   "arte": "artes/2026-12-22/102152_19.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "07:52",
+  "id": "102204_59",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Atlético busca até R$ 700 milhões e pode ficar com até 70% da empresa da Arena MRV",
+  "titulo_orig": "Atlético-MG põe controle da Arena MRV na mesa por R$ 700 milhões",
+  "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-22/atletico-mg-poe-controle-da-arena-mrv-na-mesa-por-r--700-milhoes.html",
+  "fonte": "iG Esportes",
+  "arte": "artes/2026-12-22/102204_59.jpg",
+  "media_id": "18122867933609518"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "07:52",
+  "id": "102204_59",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Atlético busca até R$ 700 milhões e pode ficar com até 70% da empresa da Arena MRV",
+  "titulo_orig": "Atlético-MG põe controle da Arena MRV na mesa por R$ 700 milhões",
+  "link": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-22/atletico-mg-poe-controle-da-arena-mrv-na-mesa-por-r--700-milhoes.html",
+  "fonte": "iG Esportes",
+  "arte": "artes/2026-12-22/102204_59.jpg",
+  "media_id": "SITE"
  }
 ]
