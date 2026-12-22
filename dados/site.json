@@ -1,23 +1,5 @@
 [
  {
-  "id": "261220_172318_194",
-  "data": "2026-12-20T14:23:48-03:00",
-  "titulo": "Mega da Virada: especialista dá dicas para apostar em bolão com mais segurança",
-  "linha_fina": "Prefira bolões registrados pela Caixa e escreva nome e CPF no verso do comprovante; apostas vão até as 22h de 31 de dezembro.",
-  "categoria": "brasil",
-  "texto": "<p>Com o prêmio bilionário da Mega da Virada, muitos apostadores recorrem aos bolões para aumentar as chances de ganhar sem precisar pagar sozinhos por jogos com mais dezenas. Mas, para não ter dor de cabeça, alguns cuidados fazem diferença.</p>\n<p>O empresário Alessandro Montenegro, dono de uma lotérica em Fortaleza (CE) e conhecido como \"Rei do Bolão\", recomenda dar preferência aos bolões registrados oficialmente pela Caixa. Nesse formato, cada participante recebe um comprovante individual da sua cota, o que dá mais segurança na hora de resgatar a parte do prêmio.</p>\n<p>Outra dica é escrever o nome completo e o CPF no verso do comprovante físico. A identificação ajuda caso o bilhete seja perdido ou furtado.</p>\n<p>Segundo o empresário, apostar em mais dezenas aumenta a probabilidade de acerto, mas também deixa o jogo mais caro. No bolão, o custo é dividido entre os participantes, assim como o eventual prêmio.</p>\n<p>Mesmo com chances maiores, não existe garantia de vitória. A orientação é apostar com responsabilidade e sem comprometer o orçamento do mês, ainda mais em um período de gastos com as festas de fim de ano.</p>\n<p>As apostas para a Mega da Virada podem ser feitas nas lotéricas até as 22h de 31 de dezembro. Pelo portal Loterias Online, as cotas de bolões poderão ser compradas até as 9h de 1º de janeiro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/172318_194.jpg",
-  "credito_foto": "Foto: Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Mega da Virada",
-   "Loteria",
-   "Caixa",
-   "Bolão"
-  ]
- },
- {
   "id": "261220_181445_ento",
   "data": "2026-12-20T15:15:46-03:00",
   "titulo": "Depois da noite de estragos, BH entra em novo alerta de chuva com raios e ventos de até 50 km/h",
@@ -7473,6 +7455,25 @@
    "Edson Fachin",
    "Política",
    "Brasília"
+  ]
+ },
+ {
+  "id": "261222_191448_e-13",
+  "data": "2026-12-22T16:15:36-03:00",
+  "titulo": "Acaba a greve de ônibus em Brumadinho após acordo para pagar o 13º dos motoristas",
+  "linha_fina": "Paralisação começou pela manhã, parou as 18 linhas da cidade e terminou à tarde, depois de reunião entre empresa, sindicato e Prefeitura.",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>Os motoristas do transporte coletivo municipal de Brumadinho, na Região Metropolitana de Belo Horizonte, encerraram na tarde desta terça-feira (22) a greve iniciada pela manhã. A paralisação terminou depois de um acordo com a CAF Transportes, empresa que opera o sistema, para o pagamento da segunda parcela do 13º salário da categoria, que estava atrasada desde sexta-feira (18).</p>\n<p>A greve atingiu as 18 linhas do município, onde a passagem é gratuita, e envolveu cerca de 55 motoristas. Quem depende do ônibus passou a manhã sem transporte e teve de buscar outras formas de se deslocar.</p>\n<p>De acordo com o presidente do Sindicato dos Trabalhadores em Transportes Rodoviários de Brumadinho (STTRBRUM), Renato Campos Maia, a empresa atribuiu o atraso a dificuldades financeiras causadas pela falta de reajuste nos repasses da Prefeitura desde 2023.</p>\n<p>A negociação reuniu representantes da Prefeitura, do sindicato e da empresa. No encontro, o município informou que concluiu um relatório de diagnóstico do transporte coletivo, feito por uma empresa especializada, que deve servir de base para um novo acordo sobre o serviço.</p>\n<p>Antes do fim da paralisação, a Prefeitura de Brumadinho divulgou nota em que manifestou \"surpresa\" com a greve e afirmou que cumpre integralmente as obrigações do contrato, com todos os pagamentos em dia.</p>\n<p>A greve de Brumadinho não tem relação com a paralisação dos motoristas de Belo Horizonte e de parte da Grande BH nos últimos dias. Na capital, o impasse terminou na segunda-feira (21), em audiência no Tribunal Regional do Trabalho (TRT-MG), com reajuste de 5,6% sobre o salário de R$ 3.184 e vale-alimentação de R$ 900 para R$ 1.100. Também foi criada uma comissão para discutir a escala 5x2 e a incorporação ao salário do adicional de 20% pago aos motoristas que também cobram passagem.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/191448_e-13.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Brumadinho",
+   "Greve",
+   "Ônibus",
+   "Transporte",
+   "13º salário"
   ]
  }
 ]
