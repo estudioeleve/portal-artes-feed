@@ -1,14 +1,1 @@
-[
- {
-  "id": "224500_israel_eva_natal",
-  "tipo": "reels",
-  "portal": "one",
-  "titulo": "Por que o Natal desperta alegria em algumas pessoas e saudade em outras?",
-  "url_video": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/894176c9aaaa0a66704b33a77c744558fa8f0cee/dados/reels/coluna-eva-reis-natal-2026-12-22.mp4",
-  "collab": [
-   "evareisterapeuta"
-  ],
-  "legenda": "🎄💭 Como andam as suas emoções em meio a tudo que vem acontecendo?\n\nEnquanto algumas pessoas estão preocupadas com o que colocar sobre a mesa de Natal, outras tentam descobrir como lidar com a falta de quem já não estará sentado ao redor dela.\n\nNa coluna de hoje, a terapeuta e escritora Eva Reis (@evareisterapeuta) explica por que a mesma data desperta sentimentos tão diferentes: ao longo da vida, associamos experiências a emoções. Por isso, uma música, um cheiro ou até a decoração natalina podem ser agradáveis para uns e dolorosos para outros.\n\nE tem um detalhe que pouca gente percebe: às vezes, é justamente quem viveu Natais maravilhosos que encontra mais dificuldade para celebrar este ano, porque algumas das pessoas que tornavam aquele momento especial já não estão mais aqui.\n\n💙 O convite da Eva: antes de se cobrar pelo que acredita que deveria sentir, procure entender o que realmente está sentindo, e por quê. E estenda essa mesma compreensão ao outro. Você pode estar dividindo a mesa com alguém que vive um Natal muito diferente do seu.\n\nE se, neste Natal, além de desejar felicidade, você também oferecesse ao outro a liberdade de sentir?\n\n👇 Conta pra gente nos comentários: o que o Natal desperta em você?\n📲 Envie para alguém que precisa ouvir isso hoje.\n\n🎥 Coluna Eva Reis | Portal ONE News\n\n#PortalONENews #ColunaEvaReis #Natal #Emoções #SaúdeEmocional",
-  "instrucao": "Publicar com publicar.py --portal one --collab evareisterapeuta. COLLAB OBRIGATÓRIA (Israel, 22/12/2026): nunca publicar sem ela e nunca pelo Windsor (Reels pelo Windsor sai sem collab). Vídeo já pronto: não editar nem emendar encerramento. Se historico.py reclamar que o id não está no lote, registre a linha direto em dados/historico.json com o media_id e o link."
- }
-]
+[]
