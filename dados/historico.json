@@ -146559,5 +146559,61 @@
   "fonte": "www.otempo.com.br",
   "arte": "artes/2026-12-23/161706_arar.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "13:22",
+  "id": "161803_5",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Natal Iluminado de Luzia termina hoje com cortejo no Pinhões e Papai Noel na Pedra Bonita",
+  "titulo_orig": "Último dia do Natal Iluminado de Luzia têm circo, música e cortejo natalino",
+  "link": "https://jornalgeraes.com.br/natal-iluminado-luzia/",
+  "fonte": "Jornal Geraes",
+  "arte": "artes/2026-12-23/161803_5.jpg",
+  "media_id": "17992960668065807"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "13:22",
+  "id": "161803_5",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Natal Iluminado de Luzia termina hoje com cortejo no Pinhões e Papai Noel na Pedra Bonita",
+  "titulo_orig": "Último dia do Natal Iluminado de Luzia têm circo, música e cortejo natalino",
+  "link": "https://jornalgeraes.com.br/natal-iluminado-luzia/",
+  "fonte": "Jornal Geraes",
+  "arte": "artes/2026-12-23/161803_5.jpg",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "13:22",
+  "id": "161815_129",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Inmetro acha problema em um a cada cinco produtos de Natal; brinquedos lideram",
+  "titulo_orig": "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares",
+  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2026-12-23/161815_129.jpg",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "13:22",
+  "id": "161845_43",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "PEDRO LEOPOLDO",
+  "titulo": "Hospital de Pedro Leopoldo nega fechamento e diz que atendimento segue em 2027",
+  "titulo_orig": "Hospital de Pedro Leopoldo nega fechamento e garante atendimento normal em 2027",
+  "link": "https://pordentrodetudo.com.br/hospital-de-pedro-leopoldo-nega-fechamento-e-garante-atendimento-normal-em-2027/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
