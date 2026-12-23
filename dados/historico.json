@@ -145145,5 +145145,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-22/012201_259.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "22:51",
+  "id": "012207_48",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Foragido com 24 passagens pela polícia é recapturado em Ribeirão das Neves",
+  "titulo_orig": "Foragido com 24 registros é preso em Ribeirão das Neves",
+  "link": "https://conexao424.com.br/foragido-com-ao-menos-24-registros-policiais-por-homicidio-trafico-roubo-e-outros-crimes-e-preso-na-grande-bh/",
+  "fonte": "Conexão 424",
+  "arte": "artes/2026-12-22/012207_48.jpg",
+  "media_id": "18443748685180049"
  }
 ]
