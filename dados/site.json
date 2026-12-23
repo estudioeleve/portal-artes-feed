@@ -1,24 +1,5 @@
 [
  {
-  "id": "261221_131518_html",
-  "data": "2026-12-21T10:16:25-03:00",
-  "titulo": "Motociclista morre e garupa fica em estado grave após batida na MG-010, em BH",
-  "linha_fina": "Moto atingiu a traseira de um carro por volta das 5h10, na altura do Bairro Jaqueline, Região Norte; passageira de 20 anos foi levada ao João XXIII.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Um homem morreu e uma mulher de 20 anos ficou em estado gravíssimo depois de um acidente entre uma motocicleta e um carro na madrugada desta segunda-feira (21/12), na MG-010, em Belo Horizonte. A batida aconteceu no km 13, na altura do Bairro Jaqueline, na Região Norte da capital, no sentido Centro.</p>\n<p>De acordo com as informações repassadas à Polícia Militar, a moto em que estavam as duas vítimas bateu na traseira de um carro por volta das 5h10. Com a força do impacto, o motociclista foi arremessado para uma área de vegetação às margens da rodovia e morreu ainda no local. A idade dele não foi divulgada.</p>\n<p>A passageira, que estava na garupa, sofreu ferimentos graves e foi socorrida pelo Serviço de Atendimento Móvel de Urgência (Samu). Ela foi levada ao Hospital João XXIII, referência em trauma em Belo Horizonte. Até a última atualização, não havia informação sobre o estado de saúde atual da jovem.</p>\n<p>O motorista do carro permaneceu no local e contou aos policiais que estava saindo da pista marginal para acessar a pista principal da MG-010 quando sentiu um impacto na roda traseira esquerda do veículo. Segundo ele, não foi possível identificar de onde a motocicleta veio.</p>\n<p>A MG-010 é uma das principais ligações entre a Região Norte de BH, o Vetor Norte e o Aeroporto Internacional de Confins, com movimento intenso de motos e carros nas primeiras horas da manhã. As circunstâncias do acidente devem ser apuradas pela Polícia Civil.</p>\n<p>O Portal ONE News acompanha o caso e volta a informar se houver atualização sobre o estado de saúde da passageira ou a identificação da vítima.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/131518_html.jpg",
-  "credito_foto": "Foto: Alexandre Guzanshe/EM/D.A Press",
-  "fonte": "Estado de Minas",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "MG-010",
-   "Jaqueline",
-   "Trânsito",
-   "Samu"
-  ]
- },
- {
   "id": "261221_131521_a-21",
   "data": "2026-12-21T10:16:26-03:00",
   "titulo": "BH, Santa Luzia e mais 730 cidades sob alerta de chuva; risco de deslizamento",
@@ -7501,6 +7482,24 @@
    "Natal",
    "Réveillon",
    "Turismo"
+  ]
+ },
+ {
+  "id": "261223_114517_html",
+  "data": "2026-12-23T08:45:42-03:00",
+  "titulo": "Cinco bairros de Nova Lima podem ficar sem água até a tarde desta quarta (23)",
+  "linha_fina": "Manutenção emergencial afeta Capela Velha, Ecoville, Parque do Engenho, Jardim Amanda e São Sebastião das Águas Claras.",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>Moradores de cinco bairros de Nova Lima, na Região Metropolitana de Belo Horizonte, podem ficar sem água até a tarde desta quarta-feira (23). Segundo a Copasa, a intermitência no abastecimento é causada por uma manutenção emergencial na rede.</p>\n<p>Podem ser afetados os bairros Capela Velha, Fazenda do Engenho (Ecoville), Parque do Engenho, Parque Jardim Amanda e São Sebastião das Águas Claras, a região conhecida como Macacos.</p>\n<p>A previsão da companhia é que o fornecimento seja normalizado ainda nesta tarde. De acordo com a Copasa, os imóveis que têm caixa d'água podem não sentir os efeitos da interrupção.</p>\n<p>A orientação para quem mora nesses bairros é economizar a água da caixa até a volta do abastecimento: evitar lavar quintal e calçada, deixar a máquina de lavar para depois e tomar banhos mais curtos.</p>\n<p>Em caso de falta de água por muito tempo depois do prazo informado, o morador pode entrar em contato com a Copasa pelo telefone 115, de graça, ou pelos canais digitais da empresa.</p>\n",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/114517_html.jpg",
+  "credito_foto": "Leandro Couri/EM/D.A Press",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Nova Lima",
+   "Copasa",
+   "Falta de Água",
+   "Macacos"
   ]
  }
 ]
