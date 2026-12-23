@@ -144795,5 +144795,61 @@
   "fonte": "www.otempo.com.br",
   "arte": "artes/2026-12-22/001652_atal.jpg",
   "media_id": "18124246730276841"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "21:23",
+  "id": "002204_1",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Homem atira na cabeça da companheira e depois em si mesmo em casa em Contagem",
+  "titulo_orig": "Homem tenta matar companheira com tiro na cabeça na Grande BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-tenta-matar-companheira-com-tiro-na-cabeca-na-grande-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-22/002204_1.jpg",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "21:23",
+  "id": "002059_40",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "PF faz buscas na casa de Flávio Bolsonaro, e senador chama operação de pescaria",
+  "titulo_orig": "PF faz buscas na casa de Flávio Bolsonaro e ele reage: 'Pescaria probatória'",
+  "link": "https://pordentrodetudo.com.br/pf-buscas-casa-flavio-bolsonaro-reage-operacao-aposta-fugaz/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-12-22/002059_40.jpg",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "21:23",
+  "id": "002209_25",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Procon de Contagem fiscaliza lojas no Natal; veja o que o lojista deve conferir",
+  "titulo_orig": "Preço da vitrine diferente do caixa? Procon de Contagem fiscaliza lojas neste Natal",
+  "link": "https://pordentrodetudo.com.br/preco-da-vitrine-diferente-do-caixa-procon-de-contagem-fiscaliza-lojas-neste-natal/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-12-22/002209_25.jpg",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "21:23",
+  "id": "002204_1",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Homem atira na cabeça da companheira e depois em si mesmo em casa em Contagem",
+  "titulo_orig": "Homem tenta matar companheira com tiro na cabeça na Grande BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-tenta-matar-companheira-com-tiro-na-cabeca-na-grande-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-22/002204_1.jpg",
+  "media_id": "18160979167516100"
  }
 ]
