@@ -147203,5 +147203,19 @@
   "fonte": "STF",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "16:48",
+  "id": "192015_83",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "economia",
+  "titulo": "Trabuco anuncia equipe da Fazenda com Felipe Salto no Tesouro e Laura Carvalho",
+  "titulo_orig": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2026-12-23/192015_83.jpg",
+  "media_id": "18117111527615573"
  }
 ]
