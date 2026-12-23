@@ -1,24 +1,5 @@
 [
  {
-  "id": "261221_151635_34",
-  "data": "2026-12-21T12:20:48-03:00",
-  "titulo": "Cruzeiro insiste em Lorenzo para a lateral-esquerda, mas Cuiabá recusa todas as propostas",
-  "linha_fina": "Lateral de 19 anos foi titular na Série B; Raposa busca solução para setor considerado carente após saídas e reforços que não vingaram.",
-  "categoria": "cruzeiro",
-  "texto": "<p>O Cruzeiro tem um nome preferido para reforçar a lateral-esquerda em 2027: Lorenzo Martins, de 19 anos, do Cuiabá. O problema é que o clube mato-grossense não quer liberar o jogador e recusou todas as ofertas feitas pela Raposa nos últimos dias.</p><p>Segundo O Tempo, a diretoria do Cuiabá afirmou que não há um preço definido para a venda. O lateral tem contrato até dezembro de 2028.</p><p>Lorenzo se encaixa no perfil buscado pela SAF celeste: é jovem, tem margem para evoluir e ainda não está entre os atletas mais caros do mercado, o que evitaria um investimento alto em compra e salário neste momento.</p><p>A posição é vista como carente na Toca da Raposa. Depois das vendas de Kaiki Bruno e Kauã Prates no meio de 2026, o clube trouxe o argentino Gabriel Rojas, que não se firmou. Em setembro chegou Matías Viña, por empréstimo, que também não convenceu e será devolvido ao Flamengo. Nesse período, o zagueiro Lucas Villalba acabou improvisado na lateral e virou a opção mais confiável.</p><p>Natural de Porto Alegre, Lorenzo passou por Internacional, Novo Hamburgo, Palmeiras e Goiás antes de chegar ao Cuiabá em 2024. Promovido ao time profissional neste ano, virou titular em julho e disputou 21 jogos da Série B, com um gol marcado.</p><p>O Cruzeiro segue no mercado e pode voltar a negociar nos próximos dias, enquanto avalia outras alternativas para o setor.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/151635_34.jpg",
-  "credito_foto": "Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Cruzeiro",
-   "Lorenzo",
-   "Cuiabá",
-   "Mercado da Bola",
-   "Futebol"
-  ]
- },
- {
   "id": "261221_151639_26",
   "data": "2026-12-21T12:20:48-03:00",
   "titulo": "Azul tem voos de Confins para Cabo Frio no verão, com partidas diárias entre o Natal e o Réveillon",
@@ -7509,6 +7490,26 @@
    "Motoboy",
    "Viralizou",
    "Grinch"
+  ]
+ },
+ {
+  "id": "261223_141951_62",
+  "data": "2026-12-23T11:21:24-03:00",
+  "titulo": "BH faz operação de trânsito nas compras de Natal e mira fila dupla nos shoppings",
+  "linha_fina": "BHTrans, Guarda Civil e PM reforçam fiscalização em shoppings, no Centro, em Venda Nova e no Barreiro durante as festas",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A Prefeitura de Belo Horizonte iniciou nesta semana uma operação especial de mobilidade nas áreas comerciais, nos shoppings e na região central da capital. O objetivo é organizar o aumento do movimento de carros, pedestres e passageiros do transporte coletivo durante as compras e as festas de fim de ano.</p>\n<p>A ação é feita pela Unidade Integrada de Trânsito (UIT), que reúne a BHTrans, a Guarda Civil Municipal e o Batalhão de Trânsito da Polícia Militar. Os agentes vão intensificar o monitoramento das vias para coibir irregularidades como fila dupla e bloqueio de cruzamentos, que costumam provocar lentidão nesta época.</p>\n<p>Entre os pontos acompanhados estão o Pátio Savassi, o Shopping Cidade, o Diamond Mall, o BH Shopping, os shoppings populares do Centro, a Savassi, o Barro Preto, o Mercado Central, o Boulevard, o Minas Shopping, o Del Rey, o Shopping Estação BH, o centro comercial de Venda Nova, o Via Shopping e o centro comercial do Barreiro, além dos bairros Buritis, Gutierrez, Betânia e Salgado Filho.</p>\n<p>O entorno do Terminal Rodoviário, que fica mais cheio no fim de ano e nas férias, também terá equipes para organizar veículos e pedestres perto do estacionamento e do ponto de táxi.</p>\n<p>No transporte coletivo, agentes da BHTrans e da Superintendência de Mobilidade do Município (Sumob) vão acompanhar as linhas nas estações e pelo Centro Integrado de Operações (COP-BH), com atenção à pontualidade e aos intervalos. Com as câmeras em tempo real, a prefeitura pode ajustar semáforos, remanejar agentes e orientar pedestres sobre a travessia nas faixas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/141951_62.jpg",
+  "credito_foto": "Foto: Divulgação/PBH",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "trânsito",
+   "Natal",
+   "BHTrans",
+   "Venda Nova",
+   "compras"
   ]
  }
 ]
