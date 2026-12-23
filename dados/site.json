@@ -1,24 +1,5 @@
 [
  {
-  "id": "261221_111445_23",
-  "data": "2026-12-21T08:17:25-03:00",
-  "titulo": "Cafezinho custa R$ 11 em Confins e R$ 2,75 na rodoviária de BH, diz pesquisa",
-  "linha_fina": "Levantamento do MercadoMineiro mostra que os 15 produtos pesquisados são mais caros no aeroporto; cesta sai pelo dobro do preço.",
-  "categoria": "regiao-metropolitana",
-  "texto": "<p>Quem toma um cafezinho antes de viajar pode pagar até quatro vezes mais dependendo de onde embarca. Pesquisa do site MercadoMineiro feita entre 10 e 15 de dezembro mostra que o café de 100 ml custa, em média, R$ 11 no Aeroporto Internacional de Belo Horizonte, em Confins, contra R$ 2,75 na rodoviária de BH, uma diferença de 300%.</p><p>O levantamento reuniu 433 preços em 31 estabelecimentos e comparou 15 produtos vendidos nos dois terminais. Em todos eles o preço médio do aeroporto foi maior. Uma cesta com os 15 itens sairia por R$ 228,49 em Confins e por R$ 100,85 na rodoviária, mais que o dobro.</p><p>O café com leite de 300 ml custa em média R$ 15,54 no aeroporto e R$ 5 na rodoviária. O refresco sai por R$ 14,67 contra R$ 5, e a vitamina, por R$ 26,85 contra R$ 9,45. A dupla pão de queijo e cafezinho, clássico mineiro, custa R$ 8,25 na rodoviária e R$ 20,23 em Confins.</p><p>Entre os salgados, a coxinha simples custa R$ 14,98 no aeroporto e R$ 7 na rodoviária. O misto quente passa de R$ 10 para R$ 23,16.</p><p>Com o movimento de fim de ano, a dica para quem vai viajar é se programar: fazer um lanche antes de sair de casa ou levar algo para comer pode representar uma boa economia no orçamento da viagem.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/111445_23.jpg",
-  "credito_foto": "Foto: Reprodução",
-  "fonte": "Pesquisa MercadoMineiro",
-  "resumos": "",
-  "tags": [
-   "Confins",
-   "Aeroporto de Confins",
-   "Belo Horizonte",
-   "Preços",
-   "MercadoMineiro"
-  ]
- },
- {
   "id": "261221_111437_42",
   "data": "2026-12-21T08:17:25-03:00",
   "titulo": "Cratera enche de água no temporal e famílias deixam casas no São Francisco, em BH",
@@ -7498,6 +7479,25 @@
    "Calor",
    "Prefeitura de Lagoa Santa",
    "Animais"
+  ]
+ },
+ {
+  "id": "261223_102124_7",
+  "data": "2026-12-23T07:21:35-03:00",
+  "titulo": "Polícia do DF faz operação contra grupo suspeito de planejar ataques em Brasília perto da posse de Lula",
+  "linha_fina": "Operação Ante Impetum tem 15 alvos em 14 cidades de oito estados, incluindo Minas; conversas citavam Congresso, Planalto, aeroportos e metrô.",
+  "categoria": "politica",
+  "texto": "<p>A Polícia Civil do Distrito Federal (PCDF) deflagrou nesta quarta-feira (23) a Operação Ante Impetum contra um grupo suspeito de planejar ações violentas em Brasília em um período próximo à posse do presidente Luiz Inácio Lula da Silva (PT). Ao todo, são 15 alvos em 14 municípios de oito estados, entre eles Minas Gerais.</p>\n<p>Segundo a investigação, o Congresso Nacional e o Palácio do Planalto foram citados em conversas de integrantes do grupo, que se comunicavam por aplicativos de mensagens e redes sociais. Os diálogos indicavam a intenção de levar participantes para a capital federal. Também foram mencionados outros pontos da cidade, como aeroportos e o metrô.</p>\n<p>Os investigadores suspeitam que a rede tinha diferentes núcleos, com integrantes em comum e uma divisão informal de tarefas que envolvia recrutamento, financiamento, administração de grupos e preparação de ações violentas. A possível compra de armas, munições e artefatos explosivos e incendiários também está sendo apurada.</p>\n<p>A investigação é conduzida pela Divisão de Prevenção e Combate ao Extremismo Violento (DPCEV), ligada à Coordenação de Inteligência da PCDF, a partir de informações repassadas pelo Ministério da Justiça e Segurança Pública e pela Agência Brasileira de Inteligência (Abin).</p>\n<p>São Paulo concentra o maior número de alvos, com três investigados. Os demais estão em Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, Minas Gerais, Paraná e Mato Grosso. A Polícia Federal e as polícias civis de Pernambuco, São Paulo, Rio de Janeiro e Goiás ajudam no cumprimento dos mandados.</p>\n<p>A PCDF apura os crimes de associação criminosa, incitação pública à prática de crime e apologia de fato criminoso ou de autor de crime. Os nomes dos investigados não foram divulgados.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/102124_7.jpg",
+  "credito_foto": "Rafaela Felicciano/Metrópoles",
+  "fonte": "Metrópoles",
+  "resumos": "",
+  "tags": [
+   "Brasília",
+   "Polícia Civil do DF",
+   "Lula",
+   "Segurança",
+   "Minas Gerais"
   ]
  }
 ]
