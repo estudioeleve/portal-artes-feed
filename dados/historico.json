@@ -145775,5 +145775,19 @@
   "fonte": "agenciabrasil.ebc.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "08:35",
+  "id": "112403_38",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Quaest: 47% aprovam e 45% desaprovam o governo Lula; em Minas, aprovação é de 44%",
+  "titulo_orig": "Governo Lula é aprovado por 47%, aponta Quaest",
+  "link": "https://www.itatiaia.com.br/politica/governo-lula-e-aprovado-por-47-aponta-quaest/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-23/112403_38.jpg",
+  "media_id": "18048551993840024"
  }
 ]
