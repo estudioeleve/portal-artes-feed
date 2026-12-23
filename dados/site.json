@@ -1,23 +1,5 @@
 [
  {
-  "id": "261220_232204_2",
-  "data": "2026-12-20T20:23:34-03:00",
-  "titulo": "PMMG encena golpe da foto íntima e alerta: criminoso cria perfil falso e exige Pix em cinco minutos",
-  "linha_fina": "Depois da foto, aparece um falso pai dizendo que a jovem é menor e ameaçando a vítima; orientação é não pagar e procurar a polícia.",
-  "categoria": "minas-gerais",
-  "texto": "<p>A Polícia Militar de Minas Gerais encenou um golpe comum nas redes sociais para alertar a população: a extorsão depois do envio de uma foto íntima a um perfil desconhecido. Segundo a corporação, a chantagem pode começar poucos minutos depois da troca de imagens.</p>\n<p>Na simulação, um perfil falso se passa por uma jovem interessada, manda uma foto e pede uma imagem íntima de volta. Quando a vítima envia, entra em cena um suposto pai, que diz que a filha é menor de idade e ameaça expor a situação e acabar com o casamento da vítima se o dinheiro não for transferido.</p>\n<p>A pressão vem com urgência: o golpista exige o Pix em cinco minutos. Segundo a PM, é exatamente essa pressa que deve acender o sinal de alerta.</p>\n<p>A orientação é desconfiar de perfis desconhecidos que criam intimidade rápido demais, evitam chamadas de vídeo ou puxam conversa íntima logo no começo. Nunca envie fotos íntimas para quem você não conhece de verdade, principalmente se houver insistência ou pressão emocional.</p>\n<p>Quem for chantageado não deve fazer nenhum pagamento. A recomendação é parar de conversar, guardar prints da conversa, suspender as redes sociais e acionar a Polícia Militar pelo 190.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-20/232204_2.jpg",
-  "credito_foto": "PMMG/Divulgação",
-  "fonte": "Polícia Militar de Minas Gerais",
-  "resumos": "",
-  "tags": [
-   "PMMG",
-   "Golpe",
-   "Pix",
-   "Segurança"
-  ]
- },
- {
   "id": "261220_232208_15",
   "data": "2026-12-20T20:23:34-03:00",
   "titulo": "Celular na mão vira isca: PM de Minas lista seis atitudes para não ser alvo de ladrão na rua",
@@ -7488,6 +7470,25 @@
    "Feminicídio",
    "Polícia Civil",
    "Segurança"
+  ]
+ },
+ {
+  "id": "261222_001652_atal",
+  "data": "2026-12-22T21:17:57-03:00",
+  "titulo": "Falta de água atinge mais de 50 bairros de BH e Nova Lima em plena onda de calor",
+  "linha_fina": "Copasa fala em manutenção emergencial; Centro-Sul de BH e condomínios de Nova Lima são afetados, com volta prevista para a noite de quarta (23).",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Moradores de mais de 50 bairros de Belo Horizonte e de Nova Lima, na Grande BH, podem ficar sem água ou com o abastecimento falhando a partir desta terça-feira (22), às vésperas do Natal. Segundo a Copasa, o problema é causado por uma manutenção operacional emergencial no sistema.</p><p>A previsão da companhia é que o fornecimento seja normalizado de forma gradual ao longo da noite de quarta-feira (23). Imóveis que têm caixa-d'água podem não sentir os efeitos da interrupção, e a Copasa recomenda o uso consciente da água enquanto o serviço não volta ao normal.</p><p>Em Belo Horizonte, a maior parte dos bairros afetados fica na região Centro-Sul. A lista inclui Acaba Mundo, Alto Vera Cruz, Anchieta, Barroca, Belvedere, Carmo, Cidade Jardim, Comiteco, Coração de Jesus, Cruzeiro, Das Mansões, Estoril, Estrela, Fazendinha, Funcionários, Grajaú, Gutierrez, Luxemburgo, Mangabeiras, Marçola, Monte São José, Nossa Senhora da Aparecida, Nossa Senhora da Conceição, Nossa Senhora de Fátima, Nossa Senhora do Rosário, Novo São Lucas, Olhos d'Água, Santa Efigênia, Santa Isabel, Santa Lúcia, Santa Rita de Cássia, Santo Antônio, São Bento, São Jorge II, São Lucas, São Pedro, Serra, Sion, Vila Barragem Santa Lúcia, Vila Fumec, Vila Novo São Lucas e Vila Paris.</p><p>Em Nova Lima, podem ser afetados os bairros Jardim da Torre, Jardim das Mangabeiras, Jardinaves, Piemonte, Serra do Curral Del Rey, Vale do Sereno, Vale dos Cristais, Vila Castela, Vila da Serra e Village Terrasse.</p><p>A interrupção acontece em meio à onda de calor que atinge a capital mineira, com máximas previstas na casa dos 35 °C, o que aumenta o consumo de água nas casas. Mais cedo, nesta terça, a Copasa já tinha avisado sobre falhas no abastecimento em bairros das regiões Pampulha, Norte e Noroeste de BH, além de Santa Luzia e Lagoa Santa, com volta prevista para a madrugada de quarta.</p><p>Quem tiver problemas além do prazo informado pode entrar em contato com a Copasa pelo telefone 115, pelo aplicativo ou pelo site da companhia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/001652_atal.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Nova Lima",
+   "Copasa",
+   "Falta de Água",
+   "Calor"
   ]
  }
 ]
