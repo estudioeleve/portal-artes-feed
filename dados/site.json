@@ -1,23 +1,5 @@
 [
  {
-  "id": "261221_121623_48",
-  "data": "2026-12-21T09:17:26-03:00",
-  "titulo": "Vila Nova procura Dudu, mas contrato e salário no Atlético dificultam negócio",
-  "linha_fina": "Dirigente do clube goiano disse à ESPN que procurou o atacante duas vezes em 2026; vínculo com o Galo vai até dezembro de 2027.",
-  "categoria": "atletico",
-  "texto": "<p>De volta à Série A do Campeonato Brasileiro, o Vila Nova tem interesse em contratar o atacante Dudu, do Atlético. O vice-presidente financeiro e de futebol do clube goiano, Hugo Jorge Bravo, contou em entrevista à ESPN que procurou o jogador em dois momentos de 2026, mas admitiu que a parte financeira é o grande obstáculo.</p><p>Dudu nasceu em Goiânia e é torcedor declarado do Vila Nova. Segundo o dirigente, o primeiro contato foi no meio do ano, para reforçar o time na reta final da Série B. A conversa foi retomada depois do fim da temporada. \"Sempre foi um atleta que nos atendeu muito bem, mas nós temos uma dificuldade: o contrato dele\", afirmou Bravo, citando o salário alto e o vínculo longo com o Galo.</p><p>Aos 34 anos, Dudu tem contrato com o Atlético até dezembro de 2027. Na última temporada, ele perdeu espaço: entrou em campo 38 vezes, apenas 12 como titular, e fez quatro gols, com duas assistências.</p><p>Revelado pelo Cruzeiro em 2009, o atacante passou por Coritiba, Dínamo de Kiev e Grêmio antes de virar ídolo no Palmeiras, onde disputou 452 jogos, marcou 88 gols e ganhou duas Libertadores e quatro Brasileiros.</p><p>O Atlético não comentou o interesse do clube goiano. O futuro do atacante deve ser definido no planejamento do elenco para 2027.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/121623_48.jpg",
-  "credito_foto": "Foto: Pedro Souza/Atlético",
-  "fonte": "Lance! / ESPN",
-  "resumos": "",
-  "tags": [
-   "Atlético",
-   "Dudu",
-   "Vila Nova",
-   "Mercado da Bola"
-  ]
- },
- {
   "id": "261221_131518_html",
   "data": "2026-12-21T10:16:25-03:00",
   "titulo": "Motociclista morre e garupa fica em estado grave após batida na MG-010, em BH",
@@ -7500,6 +7482,25 @@
    "Região Norte",
    "PMMG",
    "Segurança"
+  ]
+ },
+ {
+  "id": "261223_112520_88",
+  "data": "2026-12-23T08:25:30-03:00",
+  "titulo": "Rodoviária do Rio espera mais de 865 mil passageiros nas festas, com pico nesta quarta (23)",
+  "linha_fina": "Terminal programou 27.390 ônibus até 4 de janeiro, sendo 7.919 extras; Região dos Lagos lidera a procura por embarques.",
+  "categoria": "brasil",
+  "texto": "<p>A Rodoviária do Rio, segundo terminal da América Latina em movimento de passageiros, espera receber mais de 865 mil viajantes entre o Natal e o dia 4 de janeiro de 2027. A previsão é de 433.580 desembarques e 431.882 embarques.</p>\n<p>Para dar conta da procura, estão programados 27.390 ônibus entre partidas e chegadas, dos quais 7.919 são horários extras.</p>\n<p>O dia de maior movimento no Natal é esta quarta-feira (23): cerca de 35,9 mil pessoas devem embarcar no terminal e 37,5 mil devem chegar de ônibus à capital fluminense. Segundo a direção da rodoviária, os números indicam mais turistas chegando ao Rio para as festas.</p>\n<p>A rede hoteleira da cidade também está cheia: a nove dias do Réveillon, a ocupação média é de quase 80%, de acordo com pesquisa do HotéisRIO. Ipanema e Leblon lideram, com 83%, seguidos pelo Centro e por Copacabana e Leme. Para a noite da virada, a taxa já chega a quase 90%.</p>\n<p>Entre os destinos mais procurados por quem sai do Rio estão as cidades da Região dos Lagos, como Búzios, Arraial do Cabo e Cabo Frio.</p>\n<p>Quem vai viajar de ônibus nestes dias deve chegar ao terminal com antecedência, levar documento com foto e, se possível, comprar a passagem antes pela internet para evitar filas.</p>\n",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/112520_88.jpg",
+  "credito_foto": "Rovena Rosa/Agência Brasil",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "Rio de Janeiro",
+   "Rodoviária do Rio",
+   "Natal",
+   "Réveillon",
+   "Turismo"
   ]
  }
 ]
