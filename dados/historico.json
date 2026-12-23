@@ -146713,5 +146713,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "13:35",
+  "id": "161815_129",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Inmetro acha problema em um a cada cinco produtos de Natal; brinquedos lideram",
+  "titulo_orig": "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares",
+  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2026-12-23/161815_129.jpg",
+  "media_id": "18114626633578039"
  }
 ]
