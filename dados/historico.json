@@ -145635,5 +145635,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-23/101654_14.jpg",
   "media_id": "18233384746336617"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "08:17",
+  "id": "111545_html",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Caminhão pega fogo na BR-381 em Sabará e trânsito fica parado nos dois sentidos",
+  "titulo_orig": "BR-381: incêndio em caminhão bloqueia trânsito na Grande BH",
+  "link": "https://www.em.com.br/gerais/2026/12/7558670-br-381-incendio-em-caminhao-bloqueia-transito-na-grande-bh.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-23/111545_html.jpg",
+  "media_id": "17933422206438945"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "08:18",
+  "id": "111547_e-bh",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Mulher baleada pelo marido na frente dos filhos em Contagem morre no hospital",
+  "titulo_orig": "Morre mulher baleada na cabeça pelo marido na frente dos filhos na Grande BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/morre-mulher-baleada-na-cabeca-pelo-marido-na-frente-dos-filhos-na-grande-bh",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-23/111547_e-bh.jpg",
+  "media_id": "17964559923273365"
  }
 ]
