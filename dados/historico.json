@@ -147441,5 +147441,19 @@
   "fonte": "Jornal Diário de Contagem",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "18:23",
+  "id": "211854_12",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "na_estrada",
+  "titulo": "Acidente com caminhão e quatro carros prende três nas ferragens na BR-040",
+  "titulo_orig": "Vítimas ficam presas às ferragens em batida com caminhão e quatro carros na BR-040, em Sete Lagoas",
+  "link": "https://pordentrodetudo.com.br/vitimas-presas-as-ferragens-acidente-com-caminhao-e-carros-mobiliza-bombeiros-na-br-040-em-sete-lagoas/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-12-23/211854_12.jpg",
+  "media_id": "18125355283958891"
  }
 ]
