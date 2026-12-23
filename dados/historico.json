@@ -145817,5 +145817,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-23/112407_15.jpg",
   "media_id": "18113207720192366"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "09:15",
+  "id": "121335_html",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "urgente",
+  "titulo": "Ônibus cai em ribanceira na MGC-135 em Buenópolis; motorista morre e 30 se ferem",
+  "titulo_orig": "Ônibus de turismo capota na MGC-135 e motorista morre preso às ferragens",
+  "link": "https://www.em.com.br/gerais/2026/12/7558696-onibus-de-turismo-capota-na-mgc-135-e-motorista-morre-preso-as-ferragens.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-23/121335_html.jpg",
+  "media_id": "17918185782571369"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "09:15",
+  "id": "121338_html",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Dudu Georgescu, ídolo romeno duas vezes Chuteira de Ouro, é encontrado morto no Canadá",
+  "titulo_orig": "Duas vezes Chuteira de Ouro é encontrado morto, e polícia não descarta homicídio",
+  "link": "https://www.em.com.br/esportes/2026/12/7558692-duas-vezes-chuteira-de-ouro-e-encontrado-morto-e-policia-nao-descarta-homicidio.html",
+  "fonte": "www.em.com.br",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
