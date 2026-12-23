@@ -147847,5 +147847,33 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-23/232840_72.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "20:59",
+  "id": "232850_37",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "Rio chega a 41°C e aciona pela primeira vez o nível máximo de alerta de calor",
+  "titulo_orig": "Rio registra 41°C nesta quarta e aciona nível Calor 5 pela 1ª vez",
+  "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2026-12-23/232850_37.jpg",
+  "media_id": "18139738861706626"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "20:59",
+  "id": "232850_37",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "Rio chega a 41°C e aciona pela primeira vez o nível máximo de alerta de calor",
+  "titulo_orig": "Rio registra 41°C nesta quarta e aciona nível Calor 5 pela 1ª vez",
+  "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2026-12-23/232850_37.jpg",
+  "media_id": "SITE"
  }
 ]
