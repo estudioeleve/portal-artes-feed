@@ -147819,5 +147819,33 @@
   "fonte": "No Ataque",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "20:46",
+  "id": "232840_72",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Jovem é preso com aparelho que destrava carros ao tentar furtar picape em BH",
+  "titulo_orig": "Homem que furtava carros no Castelo é preso com equipamentos de alta tecnologia",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/homem-que-furtava-carros-no-castelo-e-preso-com-equipamentos-de-alta-tecnologia",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-23/232840_72.jpg",
+  "media_id": "18123737240100780"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "20:46",
+  "id": "232840_72",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Jovem é preso com aparelho que destrava carros ao tentar furtar picape em BH",
+  "titulo_orig": "Homem que furtava carros no Castelo é preso com equipamentos de alta tecnologia",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/homem-que-furtava-carros-no-castelo-e-preso-com-equipamentos-de-alta-tecnologia",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-23/232840_72.jpg",
+  "media_id": "SITE"
  }
 ]
