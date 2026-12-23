@@ -145061,5 +145061,19 @@
   "fonte": "BH 24 Horas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "22:26",
+  "id": "012157_16",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Condenado por ataque da Máfia Azul que matou atleticano em 2021 é preso em Minas",
+  "titulo_orig": "Integrante da Máfia Azul é preso cinco anos após ataque que matou torcedor do Atlético em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/integrante-da-mafia-azul-e-preso-cinco-anos-apos-ataque-que-matou-torcedor-do-atletico-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-22/012157_16.jpg",
+  "media_id": "18114730409461251"
  }
 ]
