@@ -146279,5 +146279,33 @@
   "fonte": "BH 24 Horas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "11:36",
+  "id": "142311_50",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "STF impede União de reter R$ 107,6 milhões de Minas por dívida de banco extinto",
+  "titulo_orig": "Mendonça impede União de reter R$ 107,6 milhões do governo de Minas por dívida de banco extinto",
+  "link": "https://ofator.com.br/informacao/mendonca-stf-divida-minas-caixa-uniao/",
+  "fonte": "O Fator",
+  "arte": "artes/2026-12-23/142311_50.jpg",
+  "media_id": "18122723851812859"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "11:36",
+  "id": "142311_50",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "STF impede União de reter R$ 107,6 milhões de Minas por dívida de banco extinto",
+  "titulo_orig": "Mendonça impede União de reter R$ 107,6 milhões do governo de Minas por dívida de banco extinto",
+  "link": "https://ofator.com.br/informacao/mendonca-stf-divida-minas-caixa-uniao/",
+  "fonte": "O Fator",
+  "arte": "artes/2026-12-23/142311_50.jpg",
+  "media_id": "SITE"
  }
 ]
