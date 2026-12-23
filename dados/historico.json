@@ -146531,5 +146531,33 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-23/151815_6.jpg",
   "media_id": "18142867006638675"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "13:20",
+  "id": "161706_arar",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Morre servidora que caiu na saída da Cidade Administrativa após alarme de incêndio",
+  "titulo_orig": "Morre servidora que caiu durante evacuação da Cidade Administrativa após alarme de incêndio disparar",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/morre-servidora-que-caiu-durante-evacuacao-da-cidade-administrativa-apos-alarme-de-incendio-disparar",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-23/161706_arar.jpg",
+  "media_id": "18114834941263696"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "13:20",
+  "id": "161706_arar",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Morre servidora que caiu na saída da Cidade Administrativa após alarme de incêndio",
+  "titulo_orig": "Morre servidora que caiu durante evacuação da Cidade Administrativa após alarme de incêndio disparar",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/morre-servidora-que-caiu-durante-evacuacao-da-cidade-administrativa-apos-alarme-de-incendio-disparar",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-23/161706_arar.jpg",
+  "media_id": "SITE"
  }
 ]
