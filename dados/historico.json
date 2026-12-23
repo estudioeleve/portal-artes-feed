@@ -146307,5 +146307,33 @@
   "fonte": "O Fator",
   "arte": "artes/2026-12-23/142311_50.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "11:48",
+  "id": "141947_12",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH entra em alerta de baixa umidade até domingo, em meio à onda de calor",
+  "titulo_orig": "Em meio à onda de calor, Belo Horizonte tem alerta de baixa umidade | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/em-meio-a-onda-de-calor-belo-horizonte-tem-alerta-de-baixa-umidade/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-23/141947_12.jpg",
+  "media_id": "17964950016015630"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "11:48",
+  "id": "141947_12",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "BH entra em alerta de baixa umidade até domingo, em meio à onda de calor",
+  "titulo_orig": "Em meio à onda de calor, Belo Horizonte tem alerta de baixa umidade | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/em-meio-a-onda-de-calor-belo-horizonte-tem-alerta-de-baixa-umidade/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-23/141947_12.jpg",
+  "media_id": "SITE"
  }
 ]
