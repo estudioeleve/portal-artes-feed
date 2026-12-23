@@ -145075,5 +145075,47 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-22/012157_16.jpg",
   "media_id": "18114730409461251"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "22:28",
+  "id": "012708_27",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Fux critica Gilmar no julgamento sobre a \"guerra de liminares\", e pedido de vista adia decisão no STF",
+  "titulo_orig": "Fux critica Gilmar Mendes em votação que tenta colocar fim a guerra de liminares no STF",
+  "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/fux-critica-gilmar-mendes-em-votacao-que-tenta-colocar-fim-a-guerra-de-liminares-no-stf.ghtml",
+  "fonte": "G1",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "22:28",
+  "id": "012723_181",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Nova lei prevê multa para quem contratar serviço feito com carroça em BH",
+  "titulo_orig": "Nova lei pune contratação de serviços com carroças em BH",
+  "link": "https://conexao424.com.br/nova-lei-preve-punicao-para-quem-contratar-servicos-feitos-com-carrocas-em-bh/",
+  "fonte": "Conexão 424",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "22:28",
+  "id": "012734_318",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Cesta nas Férias: 21 mil famílias ainda não buscaram os alimentos em BH, e prazo acaba dia 28",
+  "titulo_orig": "Cesta nas Férias: 21 mil famílias ainda não retiraram alimentos gratuitos em BH; prazo acaba dia 28",
+  "link": "https://www.hojeemdia.com.br/educacao/cesta-nas-ferias-21-mil-familias-ainda-n-o-retiraram-alimentos-gratuitos-em-bh-prazo-acaba-dia-28-1.1145550",
+  "fonte": "Hoje em Dia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
