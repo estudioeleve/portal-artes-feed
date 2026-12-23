@@ -147329,5 +147329,19 @@
   "fonte": "Economic News Brasil",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "17:21",
+  "id": "201726_10",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "BH caminha para o fim de ano mais quente da história, com até 38°C, diz MetSul",
+  "titulo_orig": "Belo Horizonte vai enfrentar o fim de ano mais quente da história, projeta meteorologista da MetSul",
+  "link": "https://www.otempo.com.br/cidades/2026/12/23/belo-horizonte-vai-enfrentar-o-fim-de-ano-mais-quente-da-historia-projeta-meteorologista-da-metsul",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-23/201726_10.jpg",
+  "media_id": "18123459383109078"
  }
 ]
