@@ -1,24 +1,5 @@
 [
  {
-  "id": "261221_171907_62",
-  "data": "2026-12-21T14:21:59-03:00",
-  "titulo": "Salário mínimo de R$ 1.743 vai injetar quase R$ 11 bilhões no comércio de Minas",
-  "linha_fina": "Estimativa do Dieese-MG: reajuste de R$ 122 a partir de janeiro alcança cerca de 7 milhões de mineiros e favorece o pequeno negócio.",
-  "categoria": "comercio",
-  "texto": "<p>O reajuste do salário mínimo para R$ 1.743, que entra em vigor em 1º de janeiro de 2027, deve acrescentar R$ 10,97 bilhões à renda anual dos mineiros. A estimativa é do Departamento Intersindical de Estatística e Estudos Socioeconômicos em Minas Gerais (Dieese-MG), feita a pedido do Diário do Comércio.</p>\n<p>O aumento de R$ 122 em relação ao piso atual, de R$ 1.621, alcança cerca de 7 milhões de pessoas no Estado, entre beneficiários do INSS, empregados com carteira, trabalhadores por conta própria, trabalhadores domésticos e empregadores.</p>\n<p>Os aposentados e pensionistas formam o maior grupo: são aproximadamente 3,6 milhões de pessoas, que devem receber juntas R$ 5,72 bilhões a mais ao longo do ano, pouco mais da metade de todo o valor. Em seguida aparecem os empregados, com 1,9 milhão de pessoas e R$ 3,06 bilhões, e os trabalhadores por conta própria, com 966 mil pessoas e R$ 1,41 bilhão.</p>\n<p>Segundo o supervisor técnico do Dieese-MG, Fernando Duarte, o dinheiro extra tende a circular nos próprios municípios onde vivem os beneficiários, o que favorece os negócios locais que dependem do consumo das famílias. O efeito é maior nas cidades de menor porte, que não têm uma atividade industrial ou agrícola forte.</p>\n<p>Supermercados, padarias, salões de beleza, barbearias e bares estão entre os segmentos que mais devem se beneficiar. Para o pequeno empreendedor, o começo do ano é um bom momento para planejar estoque, promoções e formas de pagamento pensando no aumento da renda de quem recebe o piso.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/171907_62.jpg",
-  "credito_foto": "Reprodução/Diário do Comércio",
-  "fonte": "Diário do Comércio",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "Salário Mínimo",
-   "Dieese",
-   "Comércio",
-   "Economia"
-  ]
- },
- {
   "id": "261221_171926_125",
   "data": "2026-12-21T14:23:49-03:00",
   "titulo": "Pesquisa mostra que 73% dos empreendedores esperam vender mais no Natal de 2026",
@@ -7507,6 +7488,25 @@
    "Sede-MG",
    "Empreendedorismo",
    "Associações Comerciais"
+  ]
+ },
+ {
+  "id": "261223_161706_arar",
+  "data": "2026-12-23T13:19:47-03:00",
+  "titulo": "Morre servidora que caiu na saída da Cidade Administrativa após alarme de incêndio",
+  "linha_fina": "Sirlene Maria Lopes, da Secretaria de Educação, estava internada desde 8 de outubro, quando o alarme disparou no prédio Minas.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Morreu na segunda-feira (21) a servidora da Secretaria de Estado de Educação Sirlene Maria Lopes, que se feriu ao cair durante a evacuação da Cidade Administrativa, no bairro Serra Verde, região de Venda Nova, em Belo Horizonte. A morte foi confirmada pelo Governo de Minas nesta quarta-feira (23).</p>\n<p>O acidente aconteceu em 8 de outubro, quando o alarme de incêndio do prédio Minas disparou e os funcionários precisaram deixar o edifício. Durante a saída, Sirlene caiu. Ela foi socorrida pelo Corpo de Bombeiros e levada a um hospital, onde ficou internada desde então.</p>\n<p>Segundo colegas, o estado de saúde da servidora piorou na semana passada. A despedida foi na terça-feira (22), no cemitério Bosque da Esperança, em Belo Horizonte.</p>\n<p>Em nota, a Secretaria de Estado de Educação lamentou a morte, disse que presta apoio à família e manifestou solidariedade aos amigos e colegas de trabalho. A pasta informou que as circunstâncias e as causas da morte devem ser esclarecidas pelos profissionais de saúde responsáveis pelo atendimento.</p>\n<p>Depois da evacuação, os bombeiros vistoriaram todos os andares do prédio Minas e confirmaram as condições de segurança da edificação, que foi liberada para uso. O motivo do disparo do alarme de incêndio ainda está sendo apurado.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/161706_arar.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Cidade Administrativa",
+   "Belo Horizonte",
+   "Venda Nova",
+   "Secretaria de Educação",
+   "Governo de Minas"
   ]
  }
 ]
