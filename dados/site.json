@@ -1,23 +1,5 @@
 [
  {
-  "id": "261221_202425_82",
-  "data": "2026-12-21T17:25:37-03:00",
-  "titulo": "Câmara aprova regras para academias: educador físico obrigatório e desfibrilador nas grandes",
-  "linha_fina": "Projeto exige profissional habilitado durante todo o funcionamento, formulário de saúde do aluno e desfibrilador em unidades com mais de mil alunos.",
-  "categoria": "brasil",
-  "texto": "<p>A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que cria regras de segurança para o funcionamento das academias em todo o país. O texto, o Projeto de Lei 6.059/2026, segue agora para o Senado, onde também precisa ser votado antes de entrar em vigor.</p>\n<p>A principal obrigação é manter, no mínimo, um profissional de educação física habilitado em cada unidade durante todo o horário de funcionamento. O projeto também determina que os alunos preencham um formulário sobre condições de saúde que possam afetar sua segurança durante os exercícios.</p>\n<p>O preenchimento será requisito para fazer e renovar a matrícula, e a ficha deverá ser atualizada todo ano, em papel ou em meio eletrônico, seguindo as regras da Lei Geral de Proteção de Dados (LGPD). Quem relatar alguma condição de risco terá de apresentar atestado médico de aptidão física. O regulamento do governo federal poderá prever dispensas ou triagens complementares com base em critérios técnicos.</p>\n<p>As academias com mais de mil alunos ativos terão de manter pelo menos um desfibrilador externo automático (DEA) em funcionamento, em local de fácil acesso e sinalizado, disponível durante todo o expediente e com manutenção em dia. Os funcionários designados para emergências deverão receber treinamento periódico para reconhecer parada cardiorrespiratória, chamar o socorro e usar o aparelho.</p>\n<p>Os deputados aprovaram um texto substitutivo ao projeto de autoria do deputado Átila Lira (PP-PI), relatado por Doutor Luizinho (PP-RJ). Se aprovado pelo Senado e sancionado, o texto muda a rotina de milhares de academias, inclusive pequenos estabelecimentos de bairro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/202425_82.jpg",
-  "credito_foto": "Foto: Rovena Rosa/Agência Brasil",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "Câmara dos Deputados",
-   "Academias",
-   "Saúde",
-   "Educação Física"
-  ]
- },
- {
   "id": "261221_202430_79",
   "data": "2026-12-21T17:25:37-03:00",
   "titulo": "Comissão do Senado aprova fim da \"taxa rosa\", preço maior em produto feito para mulher",
@@ -7507,6 +7489,25 @@
    "Belo Horizonte",
    "Consumidor",
    "Polícia Civil"
+  ]
+ },
+ {
+  "id": "261223_193549_4",
+  "data": "2026-12-23T16:35:58-03:00",
+  "titulo": "Moraes assina mais 60 decisões e chega a 280 penas do 8 de Janeiro recalculadas",
+  "linha_fina": "Recálculo aplica a Lei da Dosimetria; prioridade é para quem está preso e para condenados a penas menores.",
+  "categoria": "politica",
+  "texto": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), assinou nesta quarta-feira (23) mais 60 decisões que recalculam as penas de condenados pelos atos de 8 de Janeiro. Com elas, já são 280 execuções penais revistas desde o início do trabalho.</p><p>O recálculo aplica a Lei da Dosimetria (Lei 15.402/2026), que mudou a forma de calcular as penas dos crimes contra o Estado Democrático de Direito. Moraes é o relator das execuções penais desses processos.</p><p>Segundo o STF, a análise prioriza as pessoas que continuam presas e as condenadas a penas menores. Na segunda-feira (21) foram 64 decisões, e na terça (22), outras 50.</p><p>O tribunal mantém em seu site uma lista pública com o número de cada execução penal que já teve a pena recalculada. A relação é atualizada à medida que novas decisões são assinadas, para que a sociedade possa acompanhar a aplicação da nova lei.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/193549_4.jpg",
+  "credito_foto": "Foto: Divulgação/STF",
+  "fonte": "STF",
+  "resumos": "",
+  "tags": [
+   "STF",
+   "Alexandre de Moraes",
+   "8 de Janeiro",
+   "Lei da Dosimetria",
+   "Política"
   ]
  }
 ]
