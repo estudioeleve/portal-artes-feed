@@ -25,6 +25,9 @@ def moldura_png(portal, ed, ti, saida):
         linhas = pg.evaluate('document.body.dataset.linhas')
         pg.locator('#arte').screenshot(path=saida, omit_background=True)
         b.close()
+    # PADRÃO (Israel, 22/12/2026): título SEMPRE em até 3 linhas, fonte 48,6 px, nunca diminuir. 4 linhas = encurtar o título.
+    if linhas and int(linhas) > 3:
+        raise SystemExit(f'TITULO COM {linhas} LINHAS: encurte para caber em 3 linhas (padrão do Portal, fonte não diminui)')
     return linhas
 
 
