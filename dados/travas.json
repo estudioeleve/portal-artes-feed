@@ -1,43 +1,8 @@
 {
- "noticia-122200_kayete": {
-  "quem": "robo-1560-5973",
-  "desde": 1797956995.2589633,
-  "min": 600
- },
- "noticia-122205_revoada": {
-  "quem": "robo-1658-4101",
-  "desde": 1797956998.4043953,
-  "min": 600
- },
- "noticia-122210_sarzedo": {
-  "quem": "robo-1757-4860",
-  "desde": 1797957001.1827753,
-  "min": 600
- },
- "noticia-122215_barbacena": {
-  "quem": "robo-1857-4781",
-  "desde": 1797957003.9194286,
-  "min": 600
- },
- "noticia-122220_plrs": {
-  "quem": "robo-1956-8209",
-  "desde": 1797957006.61126,
-  "min": 600
- },
- "noticia-132400_fenomenal": {
-  "quem": "robo-2055-1428",
-  "desde": 1797957009.3111062,
-  "min": 600
- },
  "fila-221222_catira_vivo": {
   "quem": "robo-495-8692",
   "desde": 1797981376.5365615,
   "min": 600
- },
- "noticia-231606_266": {
-  "quem": "robo-2175-5802",
-  "desde": 1797982315.7229385,
-  "min": 180
  },
  "noticia-001652_atal": {
   "quem": "robo-1220-6569",
@@ -87,6 +52,11 @@
  "noticia-021702_8": {
   "quem": "robo-1427-5066",
   "desde": 1797992532.0138745,
+  "min": 180
+ },
+ "noticia-021736_24": {
+  "quem": "robo-1795-7665",
+  "desde": 1797993311.412786,
   "min": 180
  }
 }
