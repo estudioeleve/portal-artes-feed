@@ -146993,5 +146993,33 @@
   "fonte": "Conexão 424",
   "arte": "artes/2026-12-23/181846_44.jpg",
   "media_id": "18376638934245682"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "15:24",
+  "id": "182426_29",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "De férias, Fred, do Atlético, faz safári na Tanzânia e dá água a girafa e zebras",
+  "titulo_orig": "Jogador do Atlético-MG curte férias em resort cinco estrelas na Tanzânia ao lado de animais selvagens",
+  "link": "https://www.nsctotal.com.br/esportes/jogador-do-atletico-mg-curte-ferias-em-resort-cinco-estrelas-na-tanzania-ao-lado-de-animais-selvagens",
+  "fonte": "NSC Total",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "15:24",
+  "id": "182429_77",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Campeã mundial de taekwondo, Maria Clara Pacheco entra na lista Forbes Under 30",
+  "titulo_orig": "Maria Clara Pacheco entra na lista da Forbes Under 30 após temporada histórica no taekwondo",
+  "link": "https://ge.globo.com/sp/santos-e-regiao/taekwondo/noticia/2026/12/23/maria-clara-pacheco-entra-na-lista-da-forbes-under-30-apos-temporada-historica-no-taekwondo.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

@@ -1,43 +1,5 @@
 [
  {
-  "id": "261221_192515_28",
-  "data": "2026-12-21T16:25:26-03:00",
-  "titulo": "INSS nega que a fila tenha voltado a crescer e diz que tempo de decisão caiu para 21 dias",
-  "linha_fina": "Instituto tinha 1,18 milhão de pedidos em análise em 13 de dezembro, o menor número em quatro anos, e recebe 1,3 milhão de novos requerimentos por mês.",
-  "categoria": "brasil",
-  "texto": "<p>O Ministério da Previdência Social e o Instituto Nacional do Seguro Social (INSS) divulgaram nesta segunda-feira (21) uma nota para negar que a fila de pedidos de benefícios tenha voltado a crescer. Segundo os órgãos, a meta de atendimento sem fila, alcançada no fim de agosto e anunciada em 3 de setembro, continua sendo cumprida.</p>\n<p>O INSS explica que é preciso separar fila de espera do fluxo normal de atendimento. O instituto recebe, em média, 1,3 milhão de novos pedidos por mês. Zerar a fila, de acordo com a nota, não significa ter zero requerimentos no sistema, e sim conseguir analisar o volume que chega a cada mês.</p>\n<p>Em 13 de dezembro havia 1,18 milhão de requerimentos em análise, o menor número dos últimos quatro anos, segundo o órgão. Nos primeiros 13 dias do mês, o INSS recebeu 550 mil novos pedidos e concluiu 578 mil processos, ou seja, mais do que entrou.</p>\n<p>O tempo médio para decidir um pedido também caiu: era de 59 dias em fevereiro, passou para 34 dias em agosto e chegou a 21 dias em dezembro, sem contar o período em que o instituto espera o cidadão apresentar documentos.</p>\n<p>O governo atribui o resultado a mutirões, à ampliação da teleperícia e do Atestmed (análise de atestados sem perícia presencial), ao reforço de servidores e ao programa de gerenciamento de benefícios. Desde 2023, o número de pedidos cresceu mais de 40%, de 897 mil para cerca de 1,3 milhão por mês.</p>\n<p>Quem tem pedido em andamento pode acompanhar pelo aplicativo ou site Meu INSS ou pela Central 135.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/192515_28.jpg",
-  "credito_foto": "Divulgação/INSS",
-  "fonte": "Ministério da Previdência Social e INSS",
-  "resumos": "",
-  "tags": [
-   "INSS",
-   "Previdência Social",
-   "Aposentadoria",
-   "Brasil"
-  ]
- },
- {
-  "id": "261221_163244_-trt",
-  "data": "2026-12-21T16:33:17-03:00",
-  "titulo": "Greve chega ao fim: motoristas de BH aceitam reajuste de 5,6% e vale de R$ 1.100",
-  "linha_fina": "Categoria aprovou a proposta por 1.133 votos a 7, segundo o sindicato; TRT-MG vai homologar o acordo",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A greve dos motoristas de ônibus de Belo Horizonte chegou ao fim nesta segunda-feira (21). A categoria aprovou a proposta negociada com as empresas na Justiça do Trabalho, e o resultado foi apresentado em audiência no Tribunal Regional do Trabalho de Minas Gerais (TRT-MG).</p>\n<p>De acordo com o STTRBH, sindicato que representa os rodoviários da capital, 1.140 trabalhadores votaram: 1.133 foram a favor e 7 contra. As assembleias passaram pelas garagens da cidade a partir de sábado e terminaram por volta das 13h de hoje.</p>\n<p>Pelo acordo, os salários sobem 5,6%. O salário-base do motorista passa de R$ 3.184 para R$ 3.362,30. Já o vale-alimentação vai de R$ 900 para R$ 1.100.</p>\n<p>O resultado ficou abaixo do que a categoria pedia. Os motoristas queriam 10% de reajuste, vale de R$ 1.300 e a incorporação ao salário do adicional de 20% ligado ao acúmulo das funções de dirigir e cobrar a passagem. As empresas, por sua vez, tinham começado a negociação oferecendo 2%.</p>\n<p>O desembargador José Marlon de Freitas anunciou que vai homologar o acordo. Com isso, o caso não precisará ser resolvido em um julgamento de dissídio coletivo. O presidente do STTRBH, Paulo César Silva, disse estar satisfeito com o desfecho e avaliou que o dissídio seria prejudicial ao trabalhador.</p>\n<p>As paralisações começaram em 11 de dezembro. No dia 17, os motoristas de BH rejeitaram a proposta. Na sexta-feira (18), o TRT-MG deu 48 horas para uma nova consulta aos trabalhadores e exigiu que pelo menos 60% da operação fosse mantida.</p>\n<p>Também na sexta, passageiros de Santa Luzia encontraram garagem fechada e a Estação São Benedito lotada e sem ônibus no começo da manhã. No mesmo dia, segundo o sindicato das empresas metropolitanas (Sintram), os trabalhadores das outras cidades da Grande BH já tinham aceitado os termos, e o impasse seguia apenas na capital.</p>\n<p>Nesta segunda-feira, os ônibus já circulavam normalmente em BH desde o início da manhã, à espera da audiência.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-21/163244_-trt.jpg",
-  "credito_foto": "Foto: Fred Magno/O Tempo",
-  "fonte": "O Tempo e BHAZ",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Greve de ônibus",
-   "Transporte",
-   "TRT-MG",
-   "STTRBH",
-   "Santa Luzia"
-  ]
- },
- {
   "id": "261221_201833_88",
   "data": "2026-12-21T17:21:50-03:00",
   "titulo": "Incêndio em lote assusta moradores perto de prédios no Sagrada Família, em BH",
@@ -7511,6 +7473,43 @@
    "motociclistas",
    "PRF",
    "Rodovida"
+  ]
+ },
+ {
+  "id": "261223_182426_29",
+  "data": "2026-12-23T15:24:45-03:00",
+  "titulo": "De férias, Fred, do Atlético, faz safári na Tanzânia e dá água a girafa e zebras",
+  "linha_fina": "Meio-campista e a esposa se hospedaram em resort cinco estrelas dentro de santuário com vista para o Kilimanjaro.",
+  "categoria": "atletico",
+  "texto": "<p>O meio-campista Fred, camisa 7 do Atlético, está aproveitando as férias de fim de temporada com a esposa, Monique Salum, em um safári na Tanzânia, na África Oriental.</p><p>O casal se hospedou no Serval Wildlife, um resort cinco estrelas localizado dentro de um santuário de animais, com vista para o Monte Kilimanjaro, o ponto mais alto da África, com 5.895 metros de altitude.</p><p>Nos vídeos publicados nas redes sociais, Fred e a esposa aparecem dando água a uma girafa, a um antílope e a zebras, e posando perto de uma leoa. O hotel combina hospedagem de luxo com a preservação de espécies selvagens, e os hóspedes podem acompanhar de perto a rotina dos animais soltos pelo santuário.</p><p>Dentro de campo, o volante termina 2026 como um dos destaques do Galo. Sonho antigo da diretoria alvinegra, ele foi contratado em agosto, depois de deixar o Fenerbahçe, da Turquia.</p><p>O elenco do Atlético se reapresenta no início de janeiro para a pré-temporada de 2027, que começa com o Campeonato Mineiro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/182426_29.jpg",
+  "credito_foto": "Foto: Reprodução/Instagram @fred08oficial",
+  "fonte": "NSC Total",
+  "resumos": "",
+  "tags": [
+   "Fred",
+   "Atlético",
+   "férias",
+   "Tanzânia",
+   "Galo"
+  ]
+ },
+ {
+  "id": "261223_182429_77",
+  "data": "2026-12-23T15:24:45-03:00",
+  "titulo": "Campeã mundial de taekwondo, Maria Clara Pacheco entra na lista Forbes Under 30",
+  "linha_fina": "Atleta de 20 anos, de São Vicente (SP), venceu todas as lutas da temporada e foi eleita a melhor do mundo.",
+  "categoria": "esporte",
+  "texto": "<p>A lutadora de taekwondo Maria Clara Pacheco, de 20 anos, natural de São Vicente, no litoral de São Paulo, foi incluída na lista Forbes Under 30, que destaca jovens talentos de diferentes áreas.</p><p>O reconhecimento coroa uma fase histórica da atleta. Campeã mundial na categoria até 57 kg, ela terminou o circuito na liderança dos rankings mundial e olímpico e foi eleita a melhor atleta do mundo pela World Taekwondo, entidade que comanda a modalidade.</p><p>Na temporada, Maria Clara conquistou oito títulos, venceu todas as lutas que disputou e subiu ao lugar mais alto do pódio em todas as competições. Entre as conquistas estão o Grand Prix Final, três etapas do Grand Prix, os Jogos Sul-Americanos, a President's Cup, o Brazil Open e o Grand Slam Champions Series.</p><p>Ela também foi eleita a melhor atleta de taekwondo do Brasil no Prêmio Brasil Olímpico, do Comitê Olímpico do Brasil.</p><p>Com os resultados, a brasileira se consolida como um dos principais nomes do taekwondo mundial e uma das apostas do país para os próximos ciclos olímpicos.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/182429_77.jpg",
+  "credito_foto": "Foto: Alexandre Loureiro/COB",
+  "fonte": "ge",
+  "resumos": "",
+  "tags": [
+   "Maria Clara Pacheco",
+   "taekwondo",
+   "Forbes Under 30",
+   "esporte olímpico"
   ]
  }
 ]
