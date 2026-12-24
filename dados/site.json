@@ -1,24 +1,5 @@
 [
  {
-  "id": "261222_102307_81",
-  "data": "2026-12-22T07:25:27-03:00",
-  "titulo": "Governo de Minas nomeia Ione Maria Pinheiro conselheira do TCE e abre crédito de R$ 29,3 milhões",
-  "linha_fina": "Diário do Executivo desta terça traz mudanças em secretarias, emergência em Martins Soares e reforço para Bombeiros e Educação.",
-  "categoria": "minas-gerais",
-  "texto": "<p>O Governo de Minas publicou no Diário do Executivo desta terça-feira (22) uma série de nomeações, exonerações e designações em secretarias e órgãos estaduais. O principal ato é a nomeação de Ione Maria Pinheiro para o cargo de conselheira do Tribunal de Contas do Estado de Minas Gerais (TCE-MG).</p>\n<p>A indicação de Ione Maria Pinheiro teve aprovação da Assembleia Legislativa e preenche uma vaga que cabe ao Legislativo estadual. O TCE é o órgão responsável por fiscalizar as contas do Estado e dos 853 municípios mineiros.</p>\n<p>Na Secretaria de Planejamento e Gestão (Seplag), houve remanejamento de cargos em comissão e gratificações. Na Secretaria de Desenvolvimento Social (Sedese) e na Secretaria de Justiça e Segurança Pública (Sejusp), foram publicadas exonerações e nomeações para cargos de direção e assessoramento, numa recomposição das estruturas das pastas.</p>\n<p>O Diário Oficial também traz a abertura de crédito suplementar de R$ 29,3 milhões para diferentes órgãos, entre eles o Gabinete Militar do Governador, a Secretaria de Educação e o Corpo de Bombeiros Militar. Além disso, o Estado reconheceu a situação de emergência em Martins Soares, na Zona da Mata, atingida por vendaval em outubro, o que permite apoio da Defesa Civil e envio de ajuda humanitária.</p>\n<p>Na área disciplinar, a Controladoria-Geral aplicou a pena de demissão a um servidor da Secretaria de Educação, depois de processo administrativo. As mudanças acontecem nos últimos dias da atual gestão, antes da posse do governador eleito, Cleitinho, marcada para 6 de janeiro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/102307_81.jpg",
-  "credito_foto": "Foto: Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Governo de Minas",
-   "TCE-MG",
-   "Ione Maria Pinheiro",
-   "Minas Gerais",
-   "Política"
-  ]
- },
- {
   "id": "261222_102315_75",
   "data": "2026-12-22T07:25:28-03:00",
   "titulo": "Empresa de BH leva inteligência artificial a bancos e planos de saúde em toda a América Latina",
@@ -7510,6 +7491,25 @@
    "festas",
    "Deputamadre",
    "Anderson Noise"
+  ]
+ },
+ {
+  "id": "261224_094500_mec",
+  "data": "2026-12-24T06:37:34-03:00",
+  "titulo": "MEC autoriza curso de Medicina da UFU em Ituiutaba; primeira turma começa no segundo semestre de 2027",
+  "linha_fina": "Campus Pontal terá 30 vagas por ano até 2029 e passará a 60 vagas anuais, em duas entradas, a partir de 2030.",
+  "categoria": "educacao",
+  "texto": "<p>O Ministério da Educação (MEC) autorizou a Universidade Federal de Uberlândia (UFU) a abrir o curso de Medicina no Campus Pontal, em Ituiutaba, no Triângulo Mineiro. A autorização foi formalizada pela Portaria nº 681, publicada no Diário Oficial da União nesta quarta-feira (23).</p>\n<p>A oferta de vagas será feita em etapas. Nos processos seletivos de 2027, 2028 e 2029, o curso terá 30 vagas por ano, em entrada única. A primeira turma deve começar as aulas no segundo semestre de 2027.</p>\n<p>A partir de 2030, a UFU passará a oferecer 60 vagas anuais em Ituiutaba, divididas em duas entradas semestrais de 30 estudantes cada.</p>\n<p>Segundo o MEC, a abertura faz parte da estratégia de ampliar a formação de médicos nas universidades federais e levar cursos para o interior, longe dos grandes centros, para que os profissionais sejam formados onde há mais necessidade. O ministério classificou a medida como um compromisso com a qualidade da formação e com a redução das desigualdades regionais.</p>\n<p>A expectativa é que o novo curso ajude a melhorar o atendimento de saúde no Pontal do Triângulo e em regiões vizinhas, que hoje dependem de cidades maiores para ter acesso a especialistas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/094500_mec.jpg",
+  "credito_foto": "Reprodução/Conexão 424",
+  "fonte": "Conexão 424, com informações de O Tempo",
+  "resumos": "",
+  "tags": [
+   "Medicina",
+   "UFU",
+   "Ituiutaba",
+   "MEC",
+   "educação"
   ]
  }
 ]
