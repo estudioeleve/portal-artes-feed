@@ -1,23 +1,5 @@
 [
  {
-  "id": "261222_122215_barbacena",
-  "data": "2026-12-22T12:20:47-03:00",
-  "titulo": "Chuva não espanta o público, e última Parada Natalina lota o Centro de Barbacena",
-  "linha_fina": "Sonho de Natal segue até quinta (24) com mais de 90 apresentações gratuitas, shows, concerto e projeção mapeada",
-  "categoria": "minas-gerais",
-  "texto": "A última Parada Natalina do Sonho de Natal Barbacena 2026 reuniu milhares de pessoas na Rua XV de Novembro na noite de domingo (20). Mesmo com chuva forte no fim da tarde e garoa durante o desfile, o público ficou no calçadão do comércio, de guarda-chuva na mão, do começo ao fim.\n\nO cortejo saiu às 19h30 da Praça Dom Silvério e seguiu até o Jardim Municipal, com 32 alas, mais de 150 personagens, carros alegóricos e o Papai Noel dourado no trenó. A chegada teve fogos de baixo ruído.\n\nCom a parada, o evento entra na reta final. Até quinta-feira, 24 de dezembro, são mais de 90 apresentações gratuitas, entre elas o Concerto de Natal do Conservatório Municipal Heitor Villa-Lobos, os shows de Pedro Lucci, Sarah Rodriguez e Ana Gouvêa, o espetáculo infantil “O Reino Encantado de Gelo” e a projeção mapeada “Luz da Fé”.",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/122215_barbacena.jpg",
-  "credito_foto": "Foto: Divulgação / Sonho de Natal Barbacena",
-  "fonte": "Grupo Balo",
-  "resumos": "",
-  "tags": [
-   "Barbacena",
-   "Sonho de Natal",
-   "Parada Natalina",
-   "Natal em Minas"
-  ]
- },
- {
   "id": "261222_122220_plrs",
   "data": "2026-12-22T12:20:47-03:00",
   "titulo": "Pedro Leopoldo Rodeio Show 2027 confirma Luan Santana, que se junta a Leonardo",
@@ -7501,6 +7483,25 @@
    "São Paulo",
    "Corpo de Bombeiros",
    "Defesa Civil"
+  ]
+ },
+ {
+  "id": "261224_142719_22",
+  "data": "2026-12-24T11:27:30-03:00",
+  "titulo": "Marília Campos celebra acordo de Cleitinho com o governo Lula sobre a dívida de Minas: \"Pode contar comigo\"",
+  "linha_fina": "Senadora eleita diz que fez a ponte entre os governos; acordo com a AGU pode abater quase R$ 19 bilhões da dívida de cerca de R$ 190 bilhões.",
+  "categoria": "politica",
+  "texto": "<p>A senadora eleita Marília Campos (PT-MG) comemorou nas redes sociais, nesta quinta-feira (24), o diálogo entre o governador eleito Cleitinho Azevedo (Republicanos) e o presidente Luiz Inácio Lula da Silva (PT) para reduzir a dívida de Minas Gerais com a União, estimada em quase R$ 190 bilhões.</p><p>A ex-prefeita de Contagem afirmou que ajudou a fazer a ponte entre os dois governos porque considera grave a situação fiscal do estado. Ela compartilhou o vídeo em que Cleitinho telefona para o ministro-chefe da Advocacia-Geral da União (AGU), Jorge Messias, para anunciar um acordo que pode abater quase R$ 19 bilhões do débito.</p><p>\"Agradeço ao presidente Lula e ao ministro Jorge Messias por esse compromisso com o povo mineiro. Parabenizo o governador eleito Cleitinho pela iniciativa de unir forças em defesa do nosso estado. Cleitinho pode continuar contando comigo\", escreveu a senadora eleita.</p><p>Cleitinho respondeu agradecendo o gesto e voltou a chamar Marília de sua \"senadora preferida\". \"Vamos juntos cuidar desse povo maravilhoso de Minas Gerais! Conte comigo\", disse. O vice-governador eleito, Luís Eduardo Falcão (Republicanos), também agradeceu e elogiou a \"atuação decisiva\" dela na conversa com o governo federal.</p><p>A aproximação entre o futuro governo, de oposição a Lula, e uma senadora do PT chama a atenção às vésperas da posse, marcada para 6 de janeiro de 2027. O acordo anunciado por Cleitinho prevê o uso de créditos que Minas tem a receber da União para abater parte da dívida.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/142719_22.jpg",
+  "credito_foto": "Foto: Waldemir Barreto/Agência Senado",
+  "fonte": "Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Marília Campos",
+   "Cleitinho",
+   "Lula",
+   "Dívida de Minas",
+   "Política"
   ]
  }
 ]
