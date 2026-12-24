@@ -1,24 +1,5 @@
 [
  {
-  "id": "261222_112320_36",
-  "data": "2026-12-22T08:26:17-03:00",
-  "titulo": "Festas de fim de ano aquecem venda de frutas vermelhas, mesmo com clima difícil no Sul de Minas",
-  "linha_fina": "Procura por morango, amora, framboesa e mirtilo cresce no Natal; chuva e umidade reduzem a produção e exigem cuidado do produtor.",
-  "categoria": "comercio",
-  "texto": "<p>O Natal e o Ano-Novo aumentam a procura por morangos, amoras, framboesas e mirtilos, e quem produz e vende frutas vermelhas no Sul de Minas aposta no fim de ano para melhorar o caixa. A região foi reconhecida como Polo de Frutas Vermelhas, o que amplia as perspectivas para os produtores rurais.</p><p>O desafio, desta vez, é o clima. Segundo a técnica Thaynara Peixoto, do programa de Assistência Técnica e Gerencial do Sistema Faemg Senar, os dias nublados, a chuva frequente e a umidade alta reduzem a produção e a qualidade das frutas, que são delicadas e se machucam com facilidade.</p><p>A umidade elevada também favorece doenças que atacam flores e frutos, aumentando o descarte e diminuindo a quantidade de morangos que chegam ao mercado. Produtores que cultivam em estufa conseguem reduzir os danos, mas não eliminá-los.</p><p>Para o comerciante de hortifrúti, mercearia, confeitaria e sorveteria, a dica é se programar: com oferta menor, os preços tendem a subir perto das festas. Fechar compra com antecedência, negociar direto com o produtor e conservar bem as frutas na refrigeração ajudam a evitar perdas.</p><p>O movimento mostra como datas festivas puxam as vendas no campo e na cidade, e como o pequeno negócio pode aproveitar a demanda maior do fim de ano com planejamento.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/112320_36.jpg",
-  "credito_foto": "Foto: Reprodução/Jornal da Região",
-  "fonte": "Jornal da Região",
-  "resumos": "",
-  "tags": [
-   "comércio",
-   "frutas vermelhas",
-   "morango",
-   "Sul de Minas",
-   "Natal"
-  ]
- },
- {
   "id": "261222_112345_52",
   "data": "2026-12-22T08:26:17-03:00",
   "titulo": "Guarda municipal de BH é procurado suspeito de matar a companheira em Igarapé",
@@ -7510,6 +7491,25 @@
    "Sebrae Minas",
    "Exportação",
    "Comércio"
+  ]
+ },
+ {
+  "id": "261224_112839_0",
+  "data": "2026-12-24T08:32:46-03:00",
+  "titulo": "Maior Superlua desde 2019 ilumina BH; Lua cheia no Natal só vai se repetir em 2034",
+  "linha_fina": "Fenômeno foi visto a olho nu entre a noite de quarta (23) e a madrugada desta quinta (24); a Lua parecia até 14% maior.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A maior Superlua desde fevereiro de 2019 pôde ser vista entre a noite desta quarta-feira (23) e a madrugada desta quinta-feira (24), véspera de Natal. O fenômeno foi observado a olho nu em Belo Horizonte, na Grande BH e em todo o Brasil, onde o céu estava sem nuvens.</p>\n<p>A Superlua acontece quando a Lua cheia coincide com o período em que o satélite está mais próximo da Terra. Segundo o Observatório Nacional, nessas condições a Lua pode parecer até 14% maior e até 30% mais brilhante do que uma Lua cheia que ocorre quando ela está mais distante do planeta.</p>\n<p>A fase cheia começou oficialmente às 22h28 de quarta-feira. Às 5h29 desta quinta, a Lua chegou ao perigeu, o ponto de maior aproximação da Terra, a cerca de 356.649 quilômetros do planeta.</p>\n<p>Isso acontece porque a órbita da Lua ao redor da Terra não é um círculo perfeito, mas uma elipse. No caminho, ela passa por um ponto mais próximo, o perigeu, e por um ponto mais distante, chamado apogeu. Quando a Lua cheia cai perto do perigeu, temos a chamada Superlua.</p>\n<p>Para ver o fenômeno não é preciso telescópio nem binóculo, só céu limpo. Quem perdeu ainda pode apreciar a Lua bem cheia e brilhante nas próximas noites.</p>\n<p>A coincidência com o Natal também chama a atenção: uma Lua cheia na época natalina só vai se repetir em 2034, exatamente no dia 25 de dezembro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/112839_0.jpg",
+  "credito_foto": "TV Globo",
+  "fonte": "g1 Minas",
+  "resumos": "",
+  "tags": [
+   "Superlua",
+   "Lua cheia",
+   "Belo Horizonte",
+   "Natal",
+   "astronomia"
   ]
  }
 ]
