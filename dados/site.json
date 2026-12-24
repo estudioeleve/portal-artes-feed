@@ -1,23 +1,5 @@
 [
  {
-  "id": "261222_191719_139",
-  "data": "2026-12-22T16:20:00-03:00",
-  "titulo": "Moradores do Vale das Roseiras, em Matozinhos, plantam muda e debatem proteção do Ribeirão da Mata",
-  "linha_fina": "Ação de educação ambiental reuniu comunidade, estudantes e poder público em parceria com o Comitê da Bacia do Rio das Velhas.",
-  "categoria": "matozinhos",
-  "texto": "<p>A comunidade do Vale das Roseiras, em Matozinhos, recebeu uma ação de educação ambiental voltada à proteção dos rios e córregos da região. A atividade foi organizada pela Secretaria Municipal de Meio Ambiente em parceria com a UTE Ribeirão da Mata, ligada ao Comitê da Bacia Hidrográfica do Rio das Velhas.</p>\n<p>O encontro reuniu moradores, estudantes, representantes da Prefeitura e de instituições parceiras. Os participantes trocaram experiências e discutiram os desafios ambientais enfrentados pelo bairro e pela cidade, como a preservação das nascentes e o cuidado com os cursos d'água.</p>\n<p>Um dos momentos foi o plantio de uma muda às margens de um afluente do Ribeirão da Mata, que corta o Vetor Norte da Grande BH e deságua no Rio das Velhas. O gesto simbólico reforçou a importância de proteger as margens e a água que abastece a região.</p>\n<p>A iniciativa também buscou estimular a participação dos moradores nas ações de cuidado com o meio ambiente. A conscientização ganha peso num momento de calor forte e de alerta para a falta de água em cidades do Vetor Norte neste fim de ano.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/191719_139.jpg",
-  "credito_foto": "Reprodução/Mega Cidade",
-  "fonte": "Mega Cidade",
-  "resumos": "",
-  "tags": [
-   "Matozinhos",
-   "Meio Ambiente",
-   "Ribeirão da Mata",
-   "Rio das Velhas"
-  ]
- },
- {
   "id": "261222_191721_57",
   "data": "2026-12-22T16:20:00-03:00",
   "titulo": "Cachaça mineira ganha selo com valor nacional: IMA passa a inspecionar no lugar do governo federal",
@@ -7499,6 +7481,24 @@
    "Maratona de BH",
    "Corrida de rua",
    "Esporte"
+  ]
+ },
+ {
+  "id": "261224_193449_205",
+  "data": "2026-12-24T16:35:03-03:00",
+  "titulo": "INSS concede mais de 1 milhão de BPCs em 2026, e espera pelo benefício cai para 32 dias",
+  "linha_fina": "Alta de 76% em relação a 2025; Minas é o terceiro estado com mais concessões. Pedido é feito pelo 135 ou pelo Meu INSS.",
+  "categoria": "brasil",
+  "texto": "<p>O INSS concedeu mais de 1 milhão de Benefícios de Prestação Continuada (BPC-Loas) entre janeiro e meados de dezembro de 2026, segundo dados divulgados pelo Governo Federal. O número representa aumento de 76% em relação aos 618 mil pedidos aprovados em todo o ano de 2025.</p>\n<p>O tempo médio para a decisão de um pedido também caiu bastante. Em janeiro, a análise levava em média 104 dias. Agora, são 32 dias, abaixo do prazo de 90 dias acordado com o Supremo Tribunal Federal, uma redução de 69,2%.</p>\n<p>O crescimento é maior quando comparado aos anos anteriores: foram cerca de 692 mil BPCs concedidos em 2022 e 805 mil em 2023. Do total deste ano, 411 mil benefícios foram para pessoas idosas e 679 mil para pessoas com deficiência, que representam 62,28% das concessões.</p>\n<p>São Paulo foi o estado com mais benefícios concedidos e o único em que os idosos ficaram à frente das pessoas com deficiência. Em seguida aparecem Bahia, Minas Gerais e Rio de Janeiro.</p>\n<p>O BPC garante um salário mínimo por mês e não exige contribuição à Previdência. Têm direito idosos com 65 anos ou mais e pessoas com deficiência de qualquer idade, desde que a renda da família seja de até um quarto do salário mínimo por pessoa e o Cadastro Único esteja atualizado.</p>\n<p>O pedido pode ser feito pelo telefone 135 ou pelo Meu INSS, no site ou no aplicativo. Quem já tem o benefício deve manter o CadÚnico em dia para evitar bloqueio ou suspensão do pagamento.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/193449_205.jpg",
+  "credito_foto": "Foto: Divulgação/INSS",
+  "fonte": "Agência Gov",
+  "resumos": "",
+  "tags": [
+   "INSS",
+   "BPC",
+   "Benefício",
+   "Minas Gerais"
   ]
  }
 ]
