@@ -149471,5 +149471,33 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-24/153029_106.jpg",
   "media_id": "18100573073267163"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "12:52",
+  "id": "124500_anacastela",
+  "bloco": "pedido",
+  "portal": "one",
+  "ed": "entretenimento",
+  "titulo": "Ana Castela é a nova atração confirmada no Pedro Leopoldo Rodeio Show 2027",
+  "titulo_orig": "",
+  "link": "email:grupobalo",
+  "fonte": "Grupo Balo",
+  "arte": "artes/2026-12-24/124500_anacastela.jpg",
+  "media_id": "18035470799879188"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "12:52",
+  "id": "124600_tracosdeminas",
+  "bloco": "pedido",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Praça da Liberdade recebe exposição gratuita ao ar livre com obras de artistas mineiros",
+  "titulo_orig": "",
+  "link": "email:grupobalo",
+  "fonte": "Grupo Balo",
+  "arte": "artes/2026-12-24/124600_tracosdeminas.jpg",
+  "media_id": "18119572841522749"
  }
 ]
