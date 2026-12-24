@@ -148827,5 +148827,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-24/112836_68.jpg",
   "media_id": "18120114268858651"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "08:59",
+  "id": "112839_0",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Maior Superlua desde 2019 ilumina BH; Lua cheia no Natal só vai se repetir em 2034",
+  "titulo_orig": "Maior Superlua desde 2019 ilumina o céu de BH na véspera de Natal; fenômeno poderá se repetir em 2034",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/24/maior-superlua-desde-2019-ilumina-o-ceu-de-bh-na-vespera-de-natal-fenomeno-podera-se-repetir-em-2034.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-24/112839_0.jpg",
+  "media_id": "18080342843616452"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "08:59",
+  "id": "115906_idos",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Carro bate em mureta do Anel Rodoviário no São Francisco, e duas pessoas ficam feridas",
+  "titulo_orig": "Acidente no Anel Rodoviário de BH deixa dois feridos",
+  "link": "https://www.otempo.com.br/cidades/2026/12/24/acidente-no-anel-rodoviario-de-bh-deixa-dois-feridos",
+  "fonte": "www.otempo.com.br",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

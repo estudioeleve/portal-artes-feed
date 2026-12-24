@@ -1,23 +1,5 @@
 [
  {
-  "id": "261222_121536_67",
-  "data": "2026-12-22T09:22:15-03:00",
-  "titulo": "Depois de 14 anos de espera, Jardim Colonial ganha UBS em Ribeirão das Neves",
-  "linha_fina": "Unidade com duas equipes de Saúde da Família começa a atender nesta terça-feira (22).",
-  "categoria": "ribeirao-das-neves",
-  "texto": "<p>A Prefeitura de Ribeirão das Neves inaugurou nesta segunda-feira (21) a Unidade Básica de Saúde (UBS) do bairro Jardim Colonial. A entrega encerra uma espera de mais de 14 anos dos moradores da região. Os atendimentos começam nesta terça-feira (22).</p>\n<p>Classificada como de porte 2, a UBS vai abrigar duas equipes da Estratégia Saúde da Família, responsáveis pelo atendimento da população do Jardim Colonial e de bairros próximos. Segundo a Secretaria Municipal de Saúde, a unidade já começa a funcionar com médica na equipe.</p>\n<p>De acordo com a administração municipal, esta é a décima unidade de saúde entregue no mandato do prefeito Túlio Raposo. A conclusão da obra contou com recursos de emendas parlamentares impositivas. Na cerimônia, a Prefeitura citou a emenda da vereadora Isabela Guimarães, mas registros da construção mostram que outros parlamentares também destinaram recursos em 2020 para terminar o posto, entre eles os vereadores Pastor Dário e Weberson Diretor e os ex-vereadores Messias Veríssimo e Carlinhos Figueiredo (in memoriam). Mesmo com as emendas, a obra não foi concluída na gestão anterior.</p>\n<p>Em discurso, o prefeito afirmou que a meta da gestão é inaugurar, em média, cinco unidades de saúde por ano no biênio 2025–2026, e destacou a atuação do deputado estadual Vitório Júnior na busca de recursos para a saúde do município.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/121536_67.jpg",
-  "credito_foto": "Reprodução/RibeiraoDasNeves.net",
-  "fonte": "Prefeitura de Ribeirão das Neves",
-  "resumos": "",
-  "tags": [
-   "Ribeirão das Neves",
-   "saúde",
-   "UBS",
-   "Jardim Colonial"
-  ]
- },
- {
   "id": "261222_121528_88",
   "data": "2026-12-22T09:23:57-03:00",
   "titulo": "Noite violenta em BH termina com quatro mortos em quatro bairros diferentes",
@@ -7511,6 +7493,25 @@
    "Contagem",
    "Câmara de BH",
    "eleições 2030"
+  ]
+ },
+ {
+  "id": "261224_115906_idos",
+  "data": "2026-12-24T08:59:37-03:00",
+  "titulo": "Carro bate em mureta do Anel Rodoviário no São Francisco, e duas pessoas ficam feridas",
+  "linha_fina": "Segundo os Bombeiros, o motorista saiu andando sem rumo pela pista, em estado de choque; as vítimas foram levadas ao João XXIII.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Duas pessoas ficaram feridas depois que o carro em que estavam bateu contra a mureta de proteção do Anel Rodoviário de Belo Horizonte, no fim da noite dessa quarta-feira (23). O acidente aconteceu na altura do bairro São Francisco, na Região da Pampulha, no sentido Rio de Janeiro.</p>\n<p>Segundo o Corpo de Bombeiros, depois da batida o homem que estava no carro teria caminhado sem rumo pela rodovia, em estado de choque. Ele foi socorrido pelos militares com um trauma no tórax, causado pelo cinto de segurança.</p>\n<p>A outra vítima, uma mulher, sofreu um corte no rosto e escoriações. As idades dos dois não foram divulgadas.</p>\n<p>Depois do atendimento no local, as duas vítimas foram levadas conscientes para o Hospital de Pronto-Socorro João XXIII, na Região Centro-Sul da capital. Até a última atualização, não havia informações sobre o que provocou o acidente.</p>\n<p>O Anel Rodoviário é um dos trechos com mais acidentes da Grande BH e concentra o tráfego de quem atravessa a capital entre as BRs 040, 262 e 381. Com o movimento maior de viagens no feriado de Natal, a orientação é redobrar a atenção, respeitar os limites de velocidade e não dirigir cansado ou depois de beber.</p>\n<p>O uso do cinto de segurança, mesmo causando lesões em batidas fortes, é o que mais evita mortes e ferimentos graves em acidentes de trânsito. Em caso de acidente, a orientação é sinalizar o local e acionar os Bombeiros pelo 193 ou o Samu pelo 192.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/115906_idos.jpg",
+  "credito_foto": "CBMMG/Divulgação",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Anel Rodoviário",
+   "acidente",
+   "Belo Horizonte",
+   "Corpo de Bombeiros",
+   "São Francisco"
   ]
  }
 ]
