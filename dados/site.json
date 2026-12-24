@@ -1,24 +1,5 @@
 [
  {
-  "id": "261222_092001_19",
-  "data": "2026-12-22T06:22:44-03:00",
-  "titulo": "Damião veta projeto que liberava cancelas e guaritas em ruas de Belo Horizonte",
-  "linha_fina": "Prefeito alegou inconstitucionalidade e conflito com o Plano Diretor; Ministério Público já havia recomendado o veto integral.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>O prefeito de Belo Horizonte, Álvaro Damião (União), vetou o projeto de lei que permitia o uso de cancelas e guaritas em ruas da capital. A proposta tinha sido aprovada pela Câmara Municipal em novembro. Na justificativa, o prefeito apontou inconstitucionalidade e contrariedade ao interesse público.</p>\n<p>O texto era do presidente da Câmara, vereador Professor Juliano Lopes (Podemos), e autorizava a Prefeitura a permitir que associações de moradores controlassem o acesso a determinadas vias. Pela proposta, a medida não poderia atrapalhar o trânsito nos bairros vizinhos, e quem não morasse no local continuaria com direito de entrar, mas poderia ter de se identificar ou fazer cadastro na portaria.</p>\n<p>No fim de novembro, o Ministério Público de Minas Gerais (MPMG) recomendou o veto integral. O promotor de Justiça Fábio Finotti argumentou que a medida contrariava o Plano Diretor da capital, gerava insegurança jurídica e trazia prejuízo à coletividade, já que as ruas são espaços públicos.</p>\n<p>Ao vetar o projeto, Damião levou em conta a manifestação do MP e também avaliações técnicas da Secretaria Municipal de Política Urbana e da Procuradoria-Geral do Município, que indicaram falta de compatibilidade com o Plano Diretor.</p>\n<p>O veto agora volta para a Câmara Municipal, que pode mantê-lo ou derrubá-lo em votação no plenário. Para derrubar a decisão do prefeito, é preciso o voto da maioria absoluta dos vereadores.</p>\n<p>O tema divide opiniões em Belo Horizonte: de um lado, moradores que pedem mais segurança em ruas sem saída e loteamentos; de outro, quem defende o livre acesso às vias públicas da cidade.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/092001_19.jpg",
-  "credito_foto": "Foto: Reprodução/Rede 98",
-  "fonte": "Rede 98",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Álvaro Damião",
-   "Câmara de BH",
-   "Plano Diretor",
-   "Política"
-  ]
- },
- {
   "id": "261222_092006_3",
   "data": "2026-12-22T06:22:44-03:00",
   "titulo": "Cleitinho toma posse como governador de Minas em 6 de janeiro, na Assembleia",
@@ -7507,6 +7488,25 @@
    "World Aquatics",
    "Claudia Poll",
    "Esporte"
+  ]
+ },
+ {
+  "id": "261223_013129_51",
+  "data": "2026-12-23T22:31:43-03:00",
+  "titulo": "Vai viajar nas festas? Mapa da ANTT mostra pedágios, obras e postos da PRF no caminho",
+  "linha_fina": "Ferramenta gratuita traça a rota nas rodovias federais concedidas, como BR-040 e BR-381, e permite abrir o trajeto no Waze ou compartilhar pelo WhatsApp.",
+  "categoria": "brasil",
+  "texto": "<p>Quem vai pegar a estrada nas festas de fim de ano e nas férias pode planejar a viagem com o Mapa Interativo das Concessões Rodoviárias, ferramenta gratuita da Agência Nacional de Transportes Terrestres (ANTT). O serviço mostra onde ficam pedágios, obras, bases de atendimento das concessionárias e postos da Polícia Rodoviária Federal (PRF) ao longo das rodovias federais concedidas.</p>\n<p>Para usar, basta acessar o mapa no site da ANTT, informar a cidade de origem e a de destino e visualizar a rota. A partir daí, o motorista escolhe os filtros que quer consultar: praças de pedágio, pórticos de cobrança eletrônica, bases de atendimento, postos da PRF, pontos de parada e obras em andamento.</p>\n<p>Ao clicar em cada ponto sinalizado, aparecem as informações disponíveis sobre o local, como o tipo de intervenção ou de serviço. O mapa também identifica quais concessionárias administram cada trecho do percurso.</p>\n<p>A ferramenta indica ainda os pórticos do sistema de livre passagem, o chamado free flow, em que a cobrança do pedágio é feita eletronicamente, sem cabines nem cancelas. Assim, o motorista sabe com antecedência onde será cobrado e evita surpresas e multas por falta de pagamento.</p>\n<p>Depois de montar o trajeto, é possível abrir a rota no Waze, compartilhar o percurso pelo WhatsApp, copiar o link ou imprimir a consulta.</p>\n<p>Para quem sai da Grande BH, a consulta é útil em rodovias muito usadas no fim de ano, como a BR-040, que deve receber mais de 650 mil veículos nas festas segundo a concessionária, e a BR-381. A recomendação das autoridades é revisar o veículo, evitar os horários de pico e respeitar os limites de velocidade.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/013129_51.jpg",
+  "credito_foto": "Alberto Ruy/Comunicação da ANTT",
+  "fonte": "ANTT",
+  "resumos": "",
+  "tags": [
+   "ANTT",
+   "Rodovias",
+   "Pedágio",
+   "Viagem",
+   "PRF"
   ]
  }
 ]
