@@ -148323,5 +148323,33 @@
   "fonte": "ge.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "23:28",
+  "id": "022726_272",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "New York Cosmos, clube que teve Pelé como astro, suspende as atividades e fica fora da liga em 2027",
+  "titulo_orig": "New York Cosmos, ex-time de Pelé, encerra atividades no futebol",
+  "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/23/new-york-cosmos-ex-time-de-pele-encerra-atividades-no-futebol.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "23:28",
+  "id": "022658_316",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Quem é Camilo Santana, o senador cearense escolhido por Lula para comandar a Casa Civil",
+  "titulo_orig": "Camilo Santana conquistou Lula com vitórias eleitorais e desagradou PT com pragmatismo",
+  "link": "https://www1.folha.uol.com.br/poder/2026/12/camilo-santana-conquistou-lula-com-vitorias-eleitorais-e-desagradou-pt-com-pragmatismo.shtml",
+  "fonte": "Folha de S.Paulo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
