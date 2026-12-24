@@ -1,100 +1,5 @@
 [
  {
-  "id": "261222_112259_76",
-  "data": "2026-12-22T08:26:15-03:00",
-  "titulo": "Torneira seca no Natal: Pedro Leopoldo e Matozinhos enfrentam falta de água",
-  "linha_fina": "Moradores relatam dias sem abastecimento na semana do Natal; em Pedro Leopoldo, Copasa vai ampliar de 4 para 12 os caminhões-pipa.",
-  "categoria": "pedro-leopoldo",
-  "texto": "<p>Moradores de Pedro Leopoldo e de Matozinhos, no Vetor Norte da Grande BH, estão enfrentando falta de água em plena semana do Natal. Em Pedro Leopoldo, os relatos voltaram a se espalhar pelas redes sociais e por grupos de mensagens desde as primeiras horas desta terça-feira (22). Em Matozinhos, moradores do bairro Vista Alegre afirmam estar há cinco dias sem abastecimento.</p><p>Em Pedro Leopoldo, a região Norte, como o bairro Teotônio Batista de Freitas, está entre as mais atingidas. Por lá, o fim de semana já tinha sido de torneira seca. A previsão que circula entre os moradores é de que, em alguns pontos, o problema possa se estender até o dia 31. Na prática, o abastecimento está intermitente: há água durante o dia, mas o fornecimento para na parte alta da cidade no fim da tarde e só volta à noite, depois do horário de maior consumo.</p><p>A explicação é a combinação de dias muito quentes, consumo alto e um sistema que já trabalha no limite. Pedro Leopoldo é a última cidade da linha de abastecimento, o chamado \"fim de rede\", e sente primeiro qualquer falha no caminho. A cidade consome cerca de 18 milhões de litros de água por dia, numa rede pensada para uma população bem menor. Para reduzir os transtornos, a Copasa vai ampliar de 4 para 12 o número de caminhões-pipa na cidade.</p><p>Na semana passada, a Prefeitura informou que a Copasa apresentou proposta de mais de R$ 100 milhões em investimentos, com ampliação de 50% da capacidade de abastecimento em três anos. Entre as primeiras obras estão a troca de uma bomba de cerca de 35 anos na Rua São Paulo, que abastece o reservatório Adélia Issa, e um novo reservatório de 250 mil litros no bairro Mirante. A bomba principal da região Norte já foi trocada.</p><p>Em Matozinhos, a situação mais difícil é nas partes altas do bairro Vista Alegre, como a Rua Braúnas, onde, segundo os moradores, a água simplesmente não chega. São dias sem água para beber, cozinhar e tomar banho em meio ao calor forte.</p><p>Até a publicação desta matéria, a Copasa não havia divulgado nota oficial sobre a falta de água desta semana nas duas cidades nem previsão de normalização. O Portal ONE News segue acompanhando.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/112259_76.jpg",
-  "credito_foto": "Foto ilustrativa: Ebahir/Pexels",
-  "fonte": "Por Dentro de Tudo",
-  "resumos": "",
-  "tags": [
-   "Pedro Leopoldo",
-   "Matozinhos",
-   "falta de água",
-   "Copasa",
-   "Vetor Norte"
-  ]
- },
- {
-  "id": "261222_112239_5",
-  "data": "2026-12-22T08:26:16-03:00",
-  "titulo": "Sem luz desde domingo, moradores de condomínio em Lagoa Santa cobram a Cemig",
-  "linha_fina": "Famílias do Condomínio Estância Real estão sem energia desde a noite de domingo (20) e temem perder alimentos e eletrodomésticos.",
-  "categoria": "lagoa-santa",
-  "texto": "<p>Moradores do Condomínio Estância Real, em Lagoa Santa, na Grande BH, estão sem energia elétrica desde as 18h06 de domingo (20) e cobram uma solução da Cemig. Até a manhã de segunda-feira (21), o fornecimento ainda não tinha sido restabelecido, e as famílias seguiam sem um prazo para a volta da luz.</p><p>Uma moradora decidiu ir pessoalmente a uma agência da Cemig em busca de atendimento. Segundo o relato dela, havia apenas duas atendentes no local e nenhum responsável pela ocorrência para recebê-la. Ela conta que foi informada de que abrir um novo protocolo poderia acrescentar mais 24 horas de espera, contadas a partir do pedido, e que não conseguiu um prazo por escrito para o restabelecimento do serviço.</p><p>A preocupação vai além do desconforto de passar a noite no escuro, em dias de calor forte. Há alimentos guardados nas geladeiras, com risco de estragar, e o medo de que eletrodomésticos sejam danificados quando a energia voltar. A moradora afirma que não quer perder de novo a comida guardada em casa nem ouvir depois que os aparelhos queimados não são responsabilidade da companhia.</p><p>Segundo os moradores, não é a primeira vez: o condomínio já enfrentou outros problemas no fornecimento de energia na semana passada. Eles cobram respostas, um prazo para a normalização e esclarecimentos sobre os prejuízos.</p><p>Quem tiver aparelho danificado por oscilação ou volta da energia pode pedir ressarcimento à Cemig pelos canais de atendimento da empresa, informando o número do protocolo da ocorrência. Até a publicação desta matéria, a Cemig não havia se manifestado sobre o caso. O espaço segue aberto.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/112239_5.jpg",
-  "credito_foto": "Foto: @focalizando_noticias",
-  "fonte": "Por Dentro de Tudo",
-  "resumos": "",
-  "tags": [
-   "Lagoa Santa",
-   "Cemig",
-   "falta de energia",
-   "Estância Real",
-   "Vetor Norte"
-  ]
- },
- {
-  "id": "261222_112255_42",
-  "data": "2026-12-22T08:26:16-03:00",
-  "titulo": "Idoso de 69 anos é morto a tiros após recusar levar drogas para traficante em BH",
-  "linha_fina": "Crime foi na Vila Senhor dos Passos, o Buraco Quente, região Noroeste; suspeito de 25 anos teria ligação com facção e não foi preso.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Um idoso de 69 anos foi assassinado a tiros na noite de segunda-feira (21) na Vila Senhor dos Passos, conhecida como Buraco Quente, na região Noroeste de Belo Horizonte. Segundo a Polícia Militar, a motivação do crime seria a recusa da vítima em prestar serviços para um traficante da região, depois de várias ameaças.</p><p>De acordo com a PM, o idoso foi abordado por um suspeito de 25 anos, que pediu que ele transportasse uma carga de drogas. Diante da negativa, o homem teria ido até a própria casa, no Beco Tancredo Neves, buscado uma arma de fogo e voltado para atirar três vezes contra a vítima.</p><p>O idoso chegou a ser levado a um pronto-socorro, mas não resistiu aos ferimentos. Ainda segundo a polícia, o suspeito teria ligação com a facção Terceiro Comando Puro (TCP), do Rio de Janeiro, e é conhecido por provocar tumultos com moradores do aglomerado.</p><p>O crime acontece em meio a uma disputa entre facções em Belo Horizonte. Nas últimas semanas, a capital registrou uma série de mortes atribuídas à guerra entre grupos criminosos, incluindo outro idoso morto em ataque no Aglomerado Ventosa.</p><p>Até a última atualização, ninguém havia sido preso. O caso deve ser investigado pela Polícia Civil. Informações sobre o suspeito podem ser passadas de forma anônima pelo Disque-Denúncia Unificado, no número 181.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/112255_42.jpg",
-  "credito_foto": "Foto: Divulgação/PMMG",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "homicídio",
-   "Buraco Quente",
-   "Vila Senhor dos Passos",
-   "PMMG"
-  ]
- },
- {
-  "id": "261222_112250_0",
-  "data": "2026-12-22T08:26:16-03:00",
-  "titulo": "Quaest: governo de Mateus Simões tem 36% de aprovação e fica em 25º no país",
-  "linha_fina": "Governador de Minas é aprovado por 36% e desaprovado por 26%; ele aparece em último entre os governadores do Sudeste.",
-  "categoria": "politica",
-  "texto": "<p>O trabalho do governador de Minas Gerais, Mateus Simões (PSD), é aprovado por 36% dos eleitores mineiros, segundo pesquisa Quaest divulgada nesta terça-feira (22). Outros 26% desaprovam a gestão, e 38% não souberam ou não quiseram responder.</p><p>Os índices ficaram estáveis em relação ao levantamento anterior, divulgado em 29 de setembro, que trouxe exatamente os mesmos percentuais de aprovação, desaprovação e de quem não soube responder.</p><p>Apesar de ter mais aprovação do que desaprovação, Simões aparece em último lugar entre os governadores do Sudeste. Tarcísio de Freitas, de São Paulo, tem o maior índice da região, com 65%. Em seguida vêm Ricardo Couto, do Rio de Janeiro, com 56%, e Ricardo Ferraço, do Espírito Santo, com 48%.</p><p>No ranking nacional, com os governadores das 27 unidades da Federação, o mineiro ocupa a 25ª posição. Fica à frente apenas de Coronel Marcos Rocha, de Rondônia, com 34%, e de Roberto Cidade, do Amazonas, com 31%.</p><p>A Quaest entrevistou 25.786 pessoas com 16 anos ou mais em todo o país, em entrevistas presenciais nos domicílios, entre 16 e 20 de dezembro. Em Minas Gerais, foram 1.506 entrevistados. A margem de erro no estado é de três pontos percentuais, para mais ou para menos, com nível de confiança de 95%.</p><p>A pergunta feita foi: \"Você aprova ou desaprova o trabalho que o governador vem fazendo até aqui?\". O mandato de Simões termina no início de janeiro, quando o governador eleito, Cleitinho, toma posse na Assembleia Legislativa.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/112250_0.jpg",
-  "credito_foto": "Foto: Reprodução/TV Globo",
-  "fonte": "g1 Minas",
-  "resumos": "",
-  "tags": [
-   "Mateus Simões",
-   "Quaest",
-   "pesquisa",
-   "governo de Minas",
-   "aprovação"
-  ]
- },
- {
-  "id": "261222_112247_145",
-  "data": "2026-12-22T08:26:16-03:00",
-  "titulo": "Crateras tomam rua em São José da Lapa e moradores não conseguem tirar o carro da garagem",
-  "linha_fina": "No bairro Dom Pedro I, asfalto cede há dois meses; moradores falam em \"jogo de empurra\" entre Prefeitura e Copasa.",
-  "categoria": "regiao-metropolitana",
-  "texto": "<p>Moradores do bairro Dom Pedro I, em São José da Lapa, na Grande BH, dizem que há cerca de dois meses enfrentam dificuldade até para entrar e sair das garagens das próprias casas. O motivo são buracos grandes e o desgaste do asfalto em uma rua do bairro, onde o pavimento vem cedendo e abrindo crateras em frente aos imóveis.</p><p>Imagens enviadas pelos moradores mostram crateras profundas, placas de asfalto trincadas, acúmulo de água e barro e até entulho colocado na tentativa de segurar o avanço do estrago. O problema fica na antiga Rua 39, na altura do número 71. Segundo os relatos, a situação piorou depois das chuvas e de intervenções ligadas à rede de esgoto em casas da região.</p><p>Um morador afirma que a população ficou no meio de um impasse entre a Prefeitura e a Copasa, num \"jogo de empurra\" sem solução definitiva. Ele conta que já fez várias ligações para a companhia e cobrou vereadores e a administração municipal, sem resultado.</p><p>\"São dois meses implorando à Prefeitura e à Copasa. Estamos ficando sem conseguir acessar a garagem das nossas casas\", desabafou. Para ele, se a companhia não concluir os reparos, o município deveria assumir a recuperação da rua.</p><p>A Copasa e a Prefeitura de São José da Lapa foram procuradas para informar de quem é a responsabilidade pela recomposição do asfalto e qual o prazo para o serviço. Até a publicação, não havia resposta oficial. O espaço segue aberto.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/112247_145.jpg",
-  "credito_foto": "Foto: @sjlnaescuta",
-  "fonte": "Por Dentro de Tudo",
-  "resumos": "",
-  "tags": [
-   "São José da Lapa",
-   "Dom Pedro I",
-   "buracos",
-   "Copasa",
-   "Vetor Norte"
-  ]
- },
- {
   "id": "261222_112303_4",
   "data": "2026-12-22T08:26:16-03:00",
   "titulo": "Aluguel quase dobra em BH em cinco anos, e população de rua cresce 76%",
@@ -7512,6 +7417,100 @@
    "Rolezinho",
    "Trânsito",
    "Segurança"
+  ]
+ },
+ {
+  "id": "261224_102524_2",
+  "data": "2026-12-24T07:30:30-03:00",
+  "titulo": "Escola de samba da Zona Leste de BH leva a luta contra o feminicídio para o Carnaval de 2027",
+  "linha_fina": "Samba-enredo \"Em briga de marido e mulher, a Zona Leste mete a colher\" foi escrito pelo presidente e pelo vice da Unidos da Zona Leste.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A GRES Unidos da Zona Leste, escola de samba de Belo Horizonte, vai levar para a avenida no Carnaval de 2027 um samba-enredo contra o feminicídio. A música tem o título \"Em briga de marido e mulher, a Zona Leste mete a colher\".</p>\n<p>A letra foi escrita pelo presidente da escola, Ricardo Barrão, e pelo vice-presidente e intérprete, Ednardo Souza. Segundo Ednardo, a ideia nasceu como uma denúncia diante do número de mulheres assassinadas no país, e a escola quer usar o desfile e a passarela como um protesto.</p>\n<p>De acordo com ele, a Zona Leste tem a tradição de falar sobre os problemas da sociedade, e o combate à violência contra a mulher é uma luta de todos. Um dos trechos do samba diz: \"É a nossa obrigação, não deixar matarem as mulheres da nação\".</p>\n<p>O tema chega em um momento de números altos. Entre janeiro e novembro deste ano, o Brasil registrou 1.335 vítimas de feminicídio, segundo levantamento dos ministérios da Justiça e da Segurança Pública. Em 2025, foram 1.568 mulheres mortas, conforme o Fórum Brasileiro de Segurança Pública.</p>\n<p>Desde que a lei do feminicídio entrou em vigor, em março de 2015, pelo menos 13.703 mulheres foram assassinadas por serem mulheres, ainda segundo o Fórum.</p>\n<p>Quem presenciar ou sofrer violência pode denunciar pelo 180 (Central de Atendimento à Mulher) ou pelo 190, em caso de emergência.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/102524_2.jpg",
+  "credito_foto": "Foto: Imagens cedidas à Itatiaia",
+  "fonte": "Rádio Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Carnaval 2027",
+   "Feminicídio",
+   "Unidos da Zona Leste",
+   "Cultura"
+  ]
+ },
+ {
+  "id": "261224_102536_34",
+  "data": "2026-12-24T07:30:31-03:00",
+  "titulo": "Michel Salgado, ídolo do Real Madrid, elogia Arena MRV e aposta no futuro de Gabriel Veneno",
+  "linha_fina": "Técnico do North falou depois do empate em 1 a 1 com o Atlético em jogo-treino nesta quarta-feira (23).",
+  "categoria": "atletico",
+  "texto": "<p>O técnico do North, o espanhol Michel Salgado, ídolo do Real Madrid, elogiou a Arena MRV e o elenco do Atlético depois do empate em 1 a 1 no jogo-treino realizado na manhã desta quarta-feira (23), em Belo Horizonte.</p>\n<p>Salgado disse que foi uma honra enfrentar uma equipe histórica em um estádio \"tão lindo\". Sobre o time do Galo, afirmou que os jogadores são jovens, mas muito bons e rápidos no um contra um.</p>\n<p>O treinador destacou também Gabriel Veneno, autor do gol atleticano. Segundo ele, o North colocou um volante para marcar o jovem sempre que ele puxava para o meio, mas, quando a equipe cansou, Veneno decidiu com uma jogada que mostra que é \"um jogador diferente\". Salgado afirmou que o atacante vai ser \"um menino de futuro para o Brasil\".</p>\n<p>O espanhol também parabenizou os próprios jogadores pela parte física e disse que o resultado foi o de menos, já que se tratava de um treino.</p>\n<p>Ex-lateral do Real Madrid, Salgado já trabalhou na seleção do Egito e no futebol saudita, mas não como técnico principal. Ele foi anunciado pelo North, de Montes Claros, em 27 de setembro, com foco no Campeonato Mineiro, na Copa do Brasil e na Série D.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/102536_34.jpg",
+  "credito_foto": "Foto: Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Atlético",
+   "Arena MRV",
+   "Michel Salgado",
+   "North",
+   "Gabriel Veneno"
+  ]
+ },
+ {
+  "id": "261224_102541_63",
+  "data": "2026-12-24T07:30:31-03:00",
+  "titulo": "Mesmo com risco de cassação no TSE, Deltan Dallagnol ganha gabinete no Senado",
+  "linha_fina": "Ato de Davi Alcolumbre incluiu o ex-procurador na distribuição de salas da próxima legislatura, seis dias após maioria no TSE contra o registro.",
+  "categoria": "politica",
+  "texto": "<p>O senador eleito Deltan Dallagnol (Novo-PR) ganhou um gabinete no Senado, mesmo com o risco de ter a eleição anulada. A sala fica na ala Teotônio Vilela.</p>\n<p>A inclusão foi feita em ato da Presidência publicado nesta quarta-feira (23), em que Davi Alcolumbre (União-AP) distribuiu os gabinetes aos senadores da próxima legislatura.</p>\n<p>A decisão saiu seis dias depois de o Tribunal Superior Eleitoral (TSE) formar maioria para negar o registro de candidatura do ex-procurador da Lava Jato e anular os votos dele. Quatro ministros votaram contra a candidatura, mas o julgamento foi suspenso por um pedido de vista do ministro André Mendonça. Horas depois, Deltan foi diplomado pelo Tribunal Regional Eleitoral do Paraná.</p>\n<p>Segundo a imprensa de Brasília, aliados de Deltan reclamavam nos bastidores da demora de Alcolumbre em liberar uma sala para ele, e duas solicitações formais chegaram a ser enviadas à Presidência do Senado.</p>\n<p>O caso só deve ter um desfecho quando o TSE retomar o julgamento. Até lá, Deltan segue diplomado e com direito a tomar posse em fevereiro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/102541_63.jpg",
+  "credito_foto": "Foto: Divulgação",
+  "fonte": "O Globo",
+  "resumos": "",
+  "tags": [
+   "Deltan Dallagnol",
+   "Senado",
+   "TSE",
+   "Davi Alcolumbre",
+   "Política"
+  ]
+ },
+ {
+  "id": "261224_102549_56",
+  "data": "2026-12-24T07:30:31-03:00",
+  "titulo": "Frango frito e jantar a dois: como é o Natal no Japão, onde só 1% da população é cristã",
+  "linha_fina": "No país, a noite de 24 de dezembro lembra o Dia dos Namorados, e o balde de frango virou tradição desde uma campanha de 1974.",
+  "categoria": "mundo",
+  "texto": "<p>Quem passeia por Tóquio em dezembro vê árvores iluminadas, lojas cheias de presentes vermelhos e verdes e restaurantes com cardápios especiais. Parece um Natal como o nosso, mas no Japão apenas cerca de 1% da população é cristã e o dia 25 de dezembro nem é feriado.</p>\n<p>Por lá, a noite de 24 de dezembro tem clima romântico, parecido com o Dia dos Namorados: casais saem para jantar fora e hotéis e restaurantes ficam com reservas esgotadas semanas antes.</p>\n<p>O prato mais famoso da data também surpreende: frango frito. A tradição começou em 1974, quando a rede americana KFC, que tinha chegado ao país em 1970, lançou uma campanha de Natal com um balde de frango e uma garrafa de vinho, com o slogan \"Kentucky para o Natal\". Na época, quase não havia comemoração natalina no Japão, e a ideia pegou.</p>\n<p>Hoje, estima-se que 3,6 milhões de famílias japonesas encomendem o frango de Natal e enfrentem filas para retirar o pedido. No dia 24, as vendas da rede chegam a ser cerca de dez vezes maiores que a média do ano.</p>\n<p>Nas famílias com crianças, também é comum montar árvore, comprar presentes e comemorar em casa, mas sem o caráter religioso que a data tem no Brasil.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/102549_56.jpg",
+  "credito_foto": "Foto: Getty Images via BBC",
+  "fonte": "BBC/g1",
+  "resumos": "",
+  "tags": [
+   "Japão",
+   "Natal",
+   "Curiosidades",
+   "Mundo"
+  ]
+ },
+ {
+  "id": "261224_102706_83",
+  "data": "2026-12-24T07:30:31-03:00",
+  "titulo": "Movimento de cargas nos aeroportos de Minas cai 7,2% em 2026; Confins puxa a queda",
+  "linha_fina": "Volume foi de 44,4 mil para 41,2 mil toneladas de janeiro a novembro, segundo a Anac; Uberlândia foi na contramão e cresceu 12,2%.",
+  "categoria": "minas-gerais",
+  "texto": "<p>A movimentação de cargas nos aeroportos de Minas Gerais caiu 7,2% entre janeiro e novembro de 2026, em comparação com o mesmo período do ano passado. O volume passou de 44,4 mil para 41,2 mil toneladas, segundo dados da Agência Nacional de Aviação Civil (Anac).</p>\n<p>O Aeroporto Internacional de Belo Horizonte, em Confins, que responde por mais de 90% das cargas do estado, teve queda de 6,3%, de 41,2 mil para 38,6 mil toneladas. Sozinho, o terminal explica cerca de 81% da redução registrada em Minas.</p>\n<p>As quedas mais fortes foram em Araxá e Patos de Minas, no Alto Paranaíba. Em Araxá, o volume caiu 97%, de 429,2 para 13,3 toneladas, e o aeroporto passou da terceira para a décima posição no ranking estadual. Em Patos de Minas, a retração foi de 95,2%.</p>\n<p>Também tiveram recuo os aeroportos de Uberaba (22,6%), Zona da Mata (18,4%), Governador Valadares (11,6%), Montes Claros (4,1%) e Vale do Aço (0,2%). Na contramão, Uberlândia cresceu 12,2% e chegou a quase 1,6 mil toneladas.</p>\n<p>No transporte de passageiros, o movimento ficou praticamente estável, com alta de 0,2%, de 12,9 milhões para 12,93 milhões de pessoas. Oito dos dez principais aeroportos mineiros tiveram queda de passageiros no período.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/102706_83.jpg",
+  "credito_foto": "Foto: Reprodução/Diário do Comércio",
+  "fonte": "Diário do Comércio",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "Aeroporto de Confins",
+   "Anac",
+   "Economia",
+   "Cargas"
   ]
  }
 ]
