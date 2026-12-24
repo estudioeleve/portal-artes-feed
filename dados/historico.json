@@ -149653,5 +149653,19 @@
   "fonte": "Correio do Povo Penedo",
   "arte": "artes/2026-12-24/161801_31.jpg",
   "media_id": "18095210366267828"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "13:47",
+  "id": "161732_36",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Mercado Central de BH fica aberto até as 18h nesta véspera de Natal para as ceias",
+  "titulo_orig": "Na véspera de Natal, Mercado Central fica aberto até as 18h para abastecer ceias",
+  "link": "https://www.otempo.com.br/economia/2026/12/24/na-vespera-de-natal-mercado-central-fica-aberto-ate-as-18h-para-abastecer-ceias",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-24/161732_36.jpg",
+  "media_id": "17971417050252370"
  }
 ]
