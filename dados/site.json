@@ -1,24 +1,5 @@
 [
  {
-  "id": "261222_191706_117",
-  "data": "2026-12-22T16:20:00-03:00",
-  "titulo": "PM aperta o cerco ao \"rolezinho do grau\" no Vetor Norte e pede denúncias pelo 190",
-  "linha_fina": "36º Batalhão intensifica fiscalização contra manobras perigosas de moto, veículos adulterados e perturbação do sossego.",
-  "categoria": "regiao-metropolitana",
-  "texto": "<p>A Polícia Militar, por meio do 36º Batalhão, intensificou a fiscalização contra o chamado \"rolezinho do grau\", encontros de motociclistas que empinam motos e fazem manobras arriscadas em vias públicas. A operação foi divulgada nesta terça-feira (22) e alcança cidades do Vetor Norte da Grande BH, como São José da Lapa.</p>\n<p>Segundo a corporação, a prática não é lazer, é crime. A fiscalização reforçada mira três problemas: manobras perigosas que colocam em risco pedestres e outros motoristas, veículos adulterados, como motos com escapamento modificado ou sem placa, e a perturbação do sossego dos moradores, principalmente à noite e nos fins de semana.</p>\n<p>A PM pede a ajuda da população. Quem souber de pontos de concentração ligados ao \"rolezinho do grau\" deve avisar pelo telefone 190. A informação ajuda as equipes a chegar ao local antes de um acidente.</p>\n<p>A campanha faz parte das ações de segurança viária do batalhão no fim de ano, período em que o movimento nas ruas aumenta. Além das abordagens, a fiscalização pode resultar em multa, apreensão do veículo e encaminhamento dos condutores à delegacia.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/191706_117.jpg",
-  "credito_foto": "Divulgação/PMMG - 36º BPM",
-  "fonte": "PMMG",
-  "resumos": "",
-  "tags": [
-   "PMMG",
-   "São José da Lapa",
-   "Vetor Norte",
-   "Trânsito",
-   "Segurança"
-  ]
- },
- {
   "id": "261222_191719_139",
   "data": "2026-12-22T16:20:00-03:00",
   "titulo": "Moradores do Vale das Roseiras, em Matozinhos, plantam muda e debatem proteção do Ribeirão da Mata",
@@ -7500,6 +7481,24 @@
    "Recolhimento",
    "Cosméticos",
    "Saúde"
+  ]
+ },
+ {
+  "id": "261224_193326_188",
+  "data": "2026-12-24T16:34:23-03:00",
+  "titulo": "Marca chinesa Peak dá nome à Maratona de BH de 2027, que espera 14 mil corredores",
+  "linha_fina": "Prova vira Maratona Oficial de Belo Horizonte Peak e acontece de 13 a 16 de maio, nos 130 anos da capital; Ambev também entra como patrocinadora.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>A Maratona Oficial de Belo Horizonte terá uma marca internacional como patrocinadora principal em 2027. A fabricante chinesa de artigos esportivos Peak assumiu os naming rights da prova, que passa a se chamar Maratona Oficial de Belo Horizonte Peak. Segundo a organização, é a primeira corrida do Brasil a ter uma marca chinesa nessa posição.</p>\n<p>A aproximação começou na edição de estreia, em maio de 2026, quando a empresa participou como uma das apoiadoras. Fundada na China em 1989, a Peak produz calçados, roupas e acessórios esportivos e vem ampliando a presença no segmento de corrida.</p>\n<p>Para o idealizador da maratona, Lucas Conduru Davis, a parceria mostra que a prova entrega resultado às marcas. \"Ter uma marca esportiva internacional assinando o nome da competição fortalece o evento e demonstra a confiança no trabalho que estamos desenvolvendo em Belo Horizonte\", afirmou. Ele avalia que as marcas chinesas evoluíram em tecnologia e design e estão cada vez mais competitivas no mercado de tênis de corrida.</p>\n<p>A organização também anunciou parceria com a Ambev, que leva à prova as marcas Gatorade, Michelob Ultra e Red Bull. Uma campanha promocional vai sortear a um participante uma viagem para Lake Garda, no norte da Itália, com passagem, hospedagem e inscrição em uma corrida patrocinada. As regras serão divulgadas nos canais oficiais do evento.</p>\n<p>A segunda edição está marcada para 13 a 16 de maio de 2027, ano em que Belo Horizonte completa 130 anos. A expectativa é reunir cerca de 14 mil corredores em quatro modalidades: maratona de 42 km, meia maratona de 21 km, Corrida Noturna de 5 km e Corrida Kids. Na estreia, em 2026, a prova reuniu mais de 5 mil atletas do Brasil e do exterior.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/193326_188.jpg",
+  "credito_foto": "Foto: Reverso Filmes/Divulgação",
+  "fonte": "Maratona Oficial de Belo Horizonte",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Maratona de BH",
+   "Corrida de rua",
+   "Esporte"
   ]
  }
 ]
