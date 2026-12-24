@@ -149849,5 +149849,19 @@
   "fonte": "TV Sim Brasil",
   "arte": "artes/2026-12-24/171409_18.jpg",
   "media_id": "18651740149024370"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "14:46",
+  "id": "171444_347",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Com 82% das famílias endividadas, 71% dos clientes buscam o menor preço no Natal",
+  "titulo_orig": "Com alto endividamento, 71% dos consumidores procuram preços mais baixos neste fim de ano",
+  "link": "https://mercadoeconsumo.com.br/24/12/2026/noticias-varejo/com-alto-endividamento-71-dos-consumidores-procuram-precos-mais-baixos-neste-fim-de-ano/",
+  "fonte": "Mercado&Consumo",
+  "arte": "artes/2026-12-24/171444_347.jpg",
+  "media_id": "18122729783070749"
  }
 ]
