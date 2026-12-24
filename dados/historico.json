@@ -148295,5 +148295,19 @@
   "fonte": "Gazeta do Povo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "23:25",
+  "id": "022215_0",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Wellington Dias deixa o MDS para liderar o governo no Senado; Gleisi assume a pasta",
+  "titulo_orig": "Wellington Dias deixa o MDS e será líder do governo no Senado; Gleisi Hoffmann assume a pasta",
+  "link": "https://acritica.net/noticias/wellington-dias-assume-lideranca-do-governo-no-senado-e-dara-lugar-a-gleisi-no-ministerio/",
+  "fonte": "A Crítica de Campo Grande",
+  "arte": "artes/2026-12-23/022215_0.jpg",
+  "media_id": "17956886922051652"
  }
 ]
