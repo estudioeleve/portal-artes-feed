@@ -148505,5 +148505,19 @@
   "fonte": "www.otempo.com.br",
   "arte": "artes/2026-12-24/093043_e-bh.jpg",
   "media_id": "18125195168119114"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "07:02",
+  "id": "093304_html",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Minas tem 2,77 milhões de raios em 2026, quase o dobro do ano passado, diz Cemig",
+  "titulo_orig": "Uberlândia e região registram aumento de quase 190 mil raios em um ano",
+  "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/24/uberlandia-e-regiao-registram-aumento-de-quase-190-mil-raios-em-um-ano.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-24/093304_html.jpg",
+  "media_id": "18182233657445732"
  }
 ]
