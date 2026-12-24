@@ -1,24 +1,5 @@
 [
  {
-  "id": "261222_112315_22",
-  "data": "2026-12-22T08:26:17-03:00",
-  "titulo": "Sérgio Dias, dos Mutantes, se aposenta dos palcos após diagnóstico de doença rara",
-  "linha_fina": "Guitarrista de 76 anos tem parkinsonismo atípico e perdeu parte dos movimentos das mãos; fundo vai ajudar no tratamento.",
-  "categoria": "entretenimento",
-  "texto": "<p>O guitarrista Sérgio Dias, um dos fundadores da banda Os Mutantes, anunciou nesta segunda-feira (21) que vai se aposentar dos palcos. O comunicado foi feito pela Sweet Relief Musicians Fund, organização que oferece ajuda financeira a músicos e trabalhadores da indústria da música.</p><p>Em 2024, Sérgio recebeu o diagnóstico de parkinsonismo atípico, uma condição neurológica rara que vem afetando aos poucos a mobilidade e a capacidade de tocar guitarra. Segundo o comunicado, ele perdeu grande parte dos movimentos das mãos.</p><p>Aos 76 anos e depois de seis décadas de carreira, o músico disse que deixar os palcos é uma decisão dolorosa. \"Viver com parkinsonismo atípico tem sido extremamente desafiador, e ter que me aposentar dos palcos é de partir o coração. A música me proporcionou uma vida linda\", declarou, agradecendo aos fãs pelo apoio.</p><p>Para ajudar o artista nesta nova fase, a organização criou o Sergio Dias Fund, que vai arrecadar dinheiro para cuidados médicos, tratamentos e despesas do dia a dia.</p><p>Os Mutantes surgiram em São Paulo nos anos 1960, ao lado de Arnaldo Baptista e Rita Lee, e se tornaram um dos nomes mais importantes do rock brasileiro e da Tropicália, com influência reconhecida por artistas do mundo inteiro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/112315_22.jpg",
-  "credito_foto": "Foto: Flavio Moraes/g1",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Sérgio Dias",
-   "Mutantes",
-   "música",
-   "aposentadoria",
-   "parkinsonismo"
-  ]
- },
- {
   "id": "261222_112320_36",
   "data": "2026-12-22T08:26:17-03:00",
   "titulo": "Festas de fim de ano aquecem venda de frutas vermelhas, mesmo com clima difícil no Sul de Minas",
@@ -7510,6 +7491,25 @@
    "Vittorio Medioli",
    "Governo de Minas",
    "Investimentos"
+  ]
+ },
+ {
+  "id": "261224_103308_172",
+  "data": "2026-12-24T07:33:38-03:00",
+  "titulo": "Queijo Canastra vai aparecer na TV chinesa e produtores miram exportação",
+  "linha_fina": "Equipes da CCTV e da CGTN gravaram em São Roque de Minas; reportagens serão exibidas em mandarim e espanhol.",
+  "categoria": "comercio",
+  "texto": "<p>O Queijo Canastra vai ganhar espaço na televisão chinesa. Equipes da China Central Television (CCTV), emissora estatal da China, e do canal internacional China Global Television Network (CGTN) gravaram duas reportagens em São Roque de Minas, no Sudoeste de Minas Gerais, nos dias 18 e 19 de dezembro.</p>\n<p>O interesse veio depois que a Unesco reconheceu, em dezembro de 2024, os modos de fazer o Queijo Minas Artesanal como Patrimônio Cultural Imaterial da Humanidade. Durante a visita, os jornalistas acompanharam a produção desde a ordenha até a fabricação e conheceram as características da região que dão sabor e textura ao queijo. O material será exibido em mandarim e em espanhol.</p>\n<p>Para o presidente da Associação dos Produtores de Queijo Canastra (Aprocan), João Carlos Leite, a divulgação em um país com mais de um bilhão de habitantes é uma oportunidade para negócios futuros. Segundo ele, a Canastra já tem condições de produzir para exportação, principalmente queijos maturados e extramaturados.</p>\n<p>O Sebrae Minas trabalha há anos com os produtores da região, na melhoria da qualidade, na profissionalização e no acesso a mercados. O gerente regional Leonardo Mól lembra que a entidade participou da Indicação Geográfica, da criação da marca e do selo de caseína, que garante a origem do queijo.</p>\n<p>O secretário executivo da Aprocan, Higor Freitas, reconhece que ainda há barreiras regulatórias para exportar queijo feito com leite cru, mas acredita que a exposição internacional pode abrir mercados e atrair turistas para a região.</p>\n<p>Para o pequeno produtor e o comerciante mineiro, o caso mostra como selo de origem, qualidade e organização em associação ajudam a levar um produto local para mercados maiores.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/103308_172.jpg",
+  "credito_foto": "Foto: Thiago Carvalho/Sebrae Minas",
+  "fonte": "Sebrae Minas",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "Queijo Canastra",
+   "Sebrae Minas",
+   "Exportação",
+   "Comércio"
   ]
  }
 ]
