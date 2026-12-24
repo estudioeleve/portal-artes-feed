@@ -148211,5 +148211,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-23/012459_42.jpg",
   "media_id": "18497178406114973"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "23:10",
+  "id": "012604_186",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Kaio Jorge, do Cruzeiro, reúne Léo Santana e Léo Pereira em festa no Recife",
+  "titulo_orig": "Kaio Jorge, do Cruzeiro, promove festa com astro do axé, zagueiro do Flamengo e ex-Seleção | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/esportes/famosos-do-esporte/kaio-jorge-do-cruzeiro-promove-festa-com-astro-do-axe-zagueiro-do-flamengo-e-ex-selecao/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-23/012604_186.jpg",
+  "media_id": "17925990129536047"
  }
 ]
