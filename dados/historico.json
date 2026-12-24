@@ -148015,5 +148015,33 @@
   "fonte": "Congresso em Foco",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "21:23",
+  "id": "001716_0",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Cessar-fogo de Natal entre Ucrânia e Rússia começa após ataque que matou 19",
+  "titulo_orig": "Cessar-fogo entre Ucrânia e Rússia começa e Trump diz: 'Espero que honrem'",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/23/cessar-fogo-ucrania-russia-comeca-trump.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-23/001716_0.jpg",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "21:36",
+  "id": "001751_23",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Câmara de Nova Lima adia para terça (29) votação do plano diretor da cidade",
+  "titulo_orig": "Após insatisfação com prazos, votação do plano diretor de Nova Lima fica para a última semana do ano | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/politica/apos-insatisfacao-com-prazos-votacao-do-plano-diretor-de-nova-lima-fica-para-a-ultima-semana-do-ano/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-23/001751_23.jpg",
+  "media_id": "18089984531711992"
  }
 ]
