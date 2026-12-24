@@ -149863,5 +149863,19 @@
   "fonte": "Mercado&Consumo",
   "arte": "artes/2026-12-24/171444_347.jpg",
   "media_id": "18122729783070749"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "15:24",
+  "id": "181832_45",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Véspera de Natal tem fila na Wepink e cliente atrás de presente barato no Del Rey",
+  "titulo_orig": "Véspera de Natal é de fila na Wepink, presentes de última hora e menos brinquedos em shopping",
+  "link": "https://www.otempo.com.br/economia/2026/12/24/vespera-de-natal-e-de-fila-na-wepink-presentes-de-ultima-hora-e-menos-brinquedos-em-shopping",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-24/181832_45.jpg",
+  "media_id": "17988744030133569"
  }
 ]
