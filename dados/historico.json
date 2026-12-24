@@ -148043,5 +148043,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-23/001751_23.jpg",
   "media_id": "18089984531711992"
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "21:49",
+  "id": "001834_40",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "economia",
+  "titulo": "Dólar cai para R$ 5,64 e Bolsa sobe no último pregão antes do Natal",
+  "titulo_orig": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2026-12-23/001834_40.jpg",
+  "media_id": "18007698927001321"
  }
 ]
