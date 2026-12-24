@@ -149667,5 +149667,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-24/161732_36.jpg",
   "media_id": "17971417050252370"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "14:00",
+  "id": "162136_19",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "entretenimento",
+  "titulo": "Simone Mendes barrada nos EUA: governo Trump fala em indício de informação falsa",
+  "titulo_orig": "Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/24/simone-mendes-barrada-nos-eua-governo-trump-cita-indicios-de-informacoes-falsas-ao-comentar-o-caso.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-24/162136_19.jpg",
+  "media_id": "18226239430354870"
  }
 ]
