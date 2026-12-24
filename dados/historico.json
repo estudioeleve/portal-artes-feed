@@ -149191,5 +149191,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-24/132228_98.jpg",
   "media_id": "18138700531847836"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "10:40",
+  "id": "132348_enso",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "BR-040 tem trânsito tranquilo na manhã da véspera de Natal, apesar da previsão",
+  "titulo_orig": "BR-040 tem trânsito tranquilo na manhã de véspera de Natal, apesar de previsão de fluxo intenso",
+  "link": "https://www.otempo.com.br/cidades/2026/12/24/br-040-tem-transito-tranquilo-na-manha-de-vespera-de-natal-apesar-de-previsao-de-fluxo-intenso",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-24/132348_enso.jpg",
+  "media_id": "17998611309076526"
  }
 ]
