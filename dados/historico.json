@@ -151949,5 +151949,19 @@
   "fonte": "G1",
   "arte": "artes/2026-12-25/132201_18.jpg",
   "media_id": "17983979987921181"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "11:19",
+  "id": "141723_casa",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Preso por engano nos EUA, jovem morre com pai, mãe e irmão ao voltar para casa",
+  "titulo_orig": "Homem é preso por engano e morre com familiares em acidente na volta para casa",
+  "link": "https://www.otempo.com.br/mundo/2026/12/25/homem-e-preso-por-engano-e-morre-com-familiares-em-acidente-na-volta-para-casa",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-25/141723_casa.jpg",
+  "media_id": "17985127146170271"
  }
 ]
