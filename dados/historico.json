@@ -151935,5 +151935,19 @@
   "fonte": "MeuPlayStation",
   "arte": "artes/2026-12-25/132156_93.jpg",
   "media_id": "17966923472999777"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "11:02",
+  "id": "132201_18",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Caminhão arrasta fios e deixa 228 imóveis sem luz no Natal em Uberlândia",
+  "titulo_orig": "Caminhão-prancha arrasta fios, danifica poste e deixa mais de 220 imóveis sem energia na manhã de Natal em Uberlândia",
+  "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/25/caminhao-prancha-arrasta-fios-danifica-poste-e-deixa-mais-de-220-imoveis-sem-energia-na-manha-de-natal-em-uberlandia.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-25/132201_18.jpg",
+  "media_id": "17983979987921181"
  }
 ]
