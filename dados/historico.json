@@ -152089,5 +152089,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-25/141801_45.jpg",
   "media_id": "18060783284811995"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "11:44",
+  "id": "141805_46",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Operação prende dois jovens com quase 50 kg de maconha e carro BYD em Ipatinga",
+  "titulo_orig": "Ação integrada entre polícia militar, civil e MP resulta na apreensão de 50 kg de maconha em Ipatinga | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/acao-integrada-entre-policia-militar-civil-e-mp-resulta-na-apreensao-de-50-kg-de-maconha-em-ipatinga/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-25/141805_46.jpg",
+  "media_id": "18464553418124789"
  }
 ]
