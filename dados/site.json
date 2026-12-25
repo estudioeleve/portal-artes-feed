@@ -1,43 +1,5 @@
 [
  {
-  "id": "261223_222120_agua",
-  "data": "2026-12-23T19:22:40-03:00",
-  "titulo": "Adutora rompe e 52 bairros de BH e Nova Lima ficam com falta d'água até quinta",
-  "linha_fina": "Copasa adiou a normalização para a tarde de quinta (24), véspera de Natal; Centro-Sul de BH e Vila da Serra estão entre os afetados",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A falta de água em bairros de Belo Horizonte e de Nova Lima vai durar mais do que o previsto. O rompimento de uma adutora que abastece a Estação de Tratamento de Água (ETA) de São Sebastião das Águas Claras, em Nova Lima, levou a Copasa a adiar a normalização do abastecimento para a tarde desta quinta-feira (24), véspera de Natal.</p>\n<p>Segundo a companhia, o problema pode causar falta de água ou intermitência no fornecimento em 52 bairros das duas cidades. A previsão inicial era concluir a manutenção emergencial e normalizar o serviço ainda na noite desta quarta-feira (23), mas a complexidade do reparo exigiu mais tempo. O conserto deve ser concluído apenas à noite, e a retomada será gradual.</p>\n<p>Em Belo Horizonte, a lista inclui bairros da região Centro-Sul e do entorno, como Acaba Mundo, Alto Vera Cruz, Anchieta, Barroca, Belvedere, Carmo, Cidade Jardim, Comiteco, Coração de Jesus, Cruzeiro, Estoril, Fazendinha, Funcionários, Grajaú, Gutierrez, Luxemburgo, Mangabeiras, Santa Efigênia, Santa Isabel, Santa Lúcia, Santo Antônio, São Bento, São Lucas, São Pedro, Serra, Sion, Vila Fumec e Vila Paris, entre outros.</p>\n<p>Em Nova Lima, podem ser afetados Jardim da Torre, Jardim das Mangabeiras, Jardinaves, Piemonte, Serra do Curral Del Rey, Vale do Sereno, Vale dos Cristais, Vila Castela, Vila da Serra e Village Terrasse.</p>\n<p>A Copasa informou que imóveis com caixa-d'água podem não sentir a interrupção e recomendou o uso consciente e racional da água durante o período. O problema acontece em meio à onda de calor que colocou Belo Horizonte e a região metropolitana em alerta vermelho do Instituto Nacional de Meteorologia (Inmet), com temperaturas cerca de 5°C acima da média.</p>\n<p>A orientação é evitar desperdício, priorizar o consumo para beber, cozinhar e higiene, e acompanhar os canais oficiais da companhia para saber quando o abastecimento for retomado em cada bairro. Em caso de dúvida, o atendimento da Copasa funciona pelo telefone 115.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/222120_agua.jpg",
-  "credito_foto": "Foto: Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Copasa",
-   "falta de água",
-   "Nova Lima",
-   "Belo Horizonte",
-   "adutora"
-  ]
- },
- {
-  "id": "261223_221752_54",
-  "data": "2026-12-23T19:22:40-03:00",
-  "titulo": "Deputado mineiro Reginaldo Lopes aceita convite de Lula e vai comandar a Secom",
-  "linha_fina": "Deputado federal do PT de Minas foi confirmado na lista de ministros do quarto mandato de Lula, divulgada nesta quarta (23)",
-  "categoria": "politica",
-  "texto": "<p>O deputado federal Reginaldo Lopes (PT-MG) aceitou o convite do presidente Luiz Inácio Lula da Silva para assumir a Secretaria de Comunicação Social da Presidência da República (Secom). A confirmação foi oficializada nesta quarta-feira (23), com a divulgação da lista de ministros do quarto mandato de Lula.</p>\n<p>Com a escolha, Minas Gerais ganha mais um nome no primeiro escalão do governo federal que começa no dia 5 de janeiro de 2027, data da posse presidencial. A Secom tem status de ministério e é responsável pela comunicação institucional do governo, pela publicidade oficial e pela relação com a imprensa.</p>\n<p>Reginaldo Lopes está entre os deputados federais mais votados de Minas Gerais e já foi líder do PT na Câmara dos Deputados. Ao longo dos mandatos, ganhou espaço como articulador do partido no Congresso e próximo do presidente.</p>\n<p>O deputado também vinha atuando em pautas de interesse do estado, como as obras de duplicação da BR-381 entre Belo Horizonte e o Vale do Aço. Nesta semana, o Movimento Pró-Vidas da BR-381 citou contatos com ele na cobrança pelo acordo de reassentamento das famílias que vivem às margens da rodovia, na saída de BH.</p>\n<p>A lista de ministros do novo mandato vem sendo anunciada aos poucos pelo Palácio do Planalto. Nesta quarta, o governo também confirmou outros nomes e mudanças na estrutura da Esplanada, como a criação de uma secretaria de projetos estratégicos.</p>\n<p>Ao deixar a Câmara para assumir a Secom, Reginaldo abre vaga para o suplente da coligação, que deve assumir a cadeira na Câmara dos Deputados.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/221752_54.jpg",
-  "credito_foto": "Foto: Reprodução/Diário do Comércio",
-  "fonte": "Diário do Comércio",
-  "resumos": "",
-  "tags": [
-   "Reginaldo Lopes",
-   "Secom",
-   "governo Lula",
-   "ministros",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "261223_221811_320",
   "data": "2026-12-23T19:24:45-03:00",
   "titulo": "Bombeiros usam cães farejadores em busca por corpo em Matozinhos, mas nada é encontrado",
@@ -7459,6 +7421,44 @@
    "Move",
    "Corpo de Bombeiros",
    "Trânsito"
+  ]
+ },
+ {
+  "id": "261225_232112_33",
+  "data": "2026-12-25T20:24:25-03:00",
+  "titulo": "Mulher é esfaqueada pelo enteado no dia de Natal em Santa Luzia, diz PM",
+  "linha_fina": "Vítima de 38 anos foi levada ao Hospital Odilon Behrens com ferimentos no pescoço e no braço; suspeito, de 19 anos, foi agredido por moradores.",
+  "categoria": "santa-luzia",
+  "texto": "<p>Uma mulher de 38 anos foi esfaqueada pelo próprio enteado, de 19 anos, nesta sexta-feira (25), dia de Natal, em Santa Luzia, na Região Metropolitana de Belo Horizonte. Ela foi atingida no pescoço e no antebraço e levada ao Hospital Odilon Behrens, na capital, onde segue internada em estado clínico delicado, porém estável.</p>\n<p>De acordo com o boletim de ocorrência da Polícia Militar, quando os militares chegaram ao local encontraram o suspeito bastante ferido. Ele havia sido espancado por moradores da região logo depois do ataque à madrasta e precisou ser levado a uma Unidade de Pronto Atendimento (UPA) por causa de um forte sangramento na cabeça. A faca usada no crime foi apreendida.</p>\n<p>O companheiro da vítima, que é pai do jovem, relatou aos policiais que o filho e a mulher não tinham um bom relacionamento e que eram frequentes as discussões entre os dois.</p>\n<p>Ainda segundo a PM, durante o atendimento médico o suspeito disse aos militares que a madrasta exercia sobre ele uma \"pressão psicológica\" e admitiu que só parou de golpeá-la porque achou que ela já estivesse morta. Familiares afirmaram à polícia acreditar que o rapaz possa ter desenvolvido esquizofrenia.</p>\n<p>O caso foi registrado como tentativa de feminicídio e deve ser investigado pela Polícia Civil. O suspeito ficou sob responsabilidade da polícia enquanto recebia atendimento.</p>\n<p>Casos de violência contra a mulher podem ser denunciados pelo 190, da Polícia Militar, ou pelo 180, a Central de Atendimento à Mulher, que funciona 24 horas e aceita denúncias anônimas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/232112_33.jpg",
+  "credito_foto": "Foto: Karoline Barreto/Imprensa MG",
+  "fonte": "Rádio Itatiaia, com informações da PMMG",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "PMMG",
+   "Hospital Odilon Behrens",
+   "Violência contra a mulher",
+   "Polícia"
+  ]
+ },
+ {
+  "id": "261225_232228_35",
+  "data": "2026-12-25T20:24:25-03:00",
+  "titulo": "Rodrigo Faro transforma a luta da esposa contra o câncer em novela feita com IA",
+  "linha_fina": "Série \"Um Milagre Chamado Vera\", com nove episódios no Instagram, conta a batalha de Vera Viel contra um sarcoma e divide opiniões nas redes.",
+  "categoria": "entretenimento",
+  "texto": "<p>O apresentador Rodrigo Faro virou assunto nas redes sociais neste Natal ao transformar a luta da esposa, Vera Viel, contra o câncer em uma novela vertical produzida com inteligência artificial. A iniciativa dividiu opiniões entre os internautas.</p>\n<p>A série, chamada \"Um Milagre Chamado Vera\", tem nove episódios publicados no perfil de Faro no Instagram. O último foi ao ar nesta quinta-feira (24) e mostra a cura da esposa, com um tom religioso. \"Neste Natal, nosso maior presente é a vida. Se você está enfrentando uma batalha, não desista\", diz o apresentador no episódio final.</p>\n<p>Vera Viel foi diagnosticada em 2024 com sarcoma sinovial, um tipo raro e maligno de câncer de partes moles, que apareceu na coxa esquerda. Ela passou por tratamento e o casal acompanhou a recuperação publicamente nas redes.</p>\n<p>No Instagram de Faro, a maior parte dos comentários é de emoção e elogios, principalmente pela mensagem de fé. Seguidores chamaram a produção de \"a história mais emocionante deste Natal\".</p>\n<p>No X, antigo Twitter, a reação foi bem diferente. Muitos usuários criticaram a exposição da doença de Vera e o uso de inteligência artificial para contar uma história real, classificando a novela como constrangedora.</p>\n<p>Até a publicação desta matéria, Rodrigo Faro não havia comentado as críticas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/232228_35.jpg",
+  "credito_foto": "Foto: Reprodução/Instagram",
+  "fonte": "Metrópoles",
+  "resumos": "",
+  "tags": [
+   "Rodrigo Faro",
+   "Vera Viel",
+   "Inteligência artificial",
+   "Câncer",
+   "Entretenimento"
   ]
  }
 ]
