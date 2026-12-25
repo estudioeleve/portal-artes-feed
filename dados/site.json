@@ -1,24 +1,5 @@
 [
  {
-  "id": "261223_212445_47",
-  "data": "2026-12-23T18:25:04-03:00",
-  "titulo": "Material escolar: mesma lista pode custar R$ 247 ou R$ 631; veja como economizar",
-  "linha_fina": "Pesquisa do Procon mostra diferença de quase R$ 400 entre lojas; escola não pode pedir produto de limpeza nem marca específica.",
-  "categoria": "comercio",
-  "texto": "<p>Com a matrícula feita e a lista de material escolar em mãos, muitas famílias começam agora, entre o Natal e o início de janeiro, uma das compras mais caras do começo do ano. E pesquisar faz muita diferença: a mesma lista, com os mesmos itens e marcas, pode custar quase R$ 400 a mais dependendo da loja.</p>\n<p>Uma pesquisa do Procon-RJ para o ano letivo de 2027, feita nos dias 10 e 11 de dezembro em seis lojas online com 60 produtos, mostrou que uma lista básica de 23 itens saiu por R$ 247,32 somando os menores preços. Com os maiores preços, a mesma lista chegou a R$ 631,25, diferença de R$ 383,93. Segundo o órgão, comparar item por item pode reduzir o gasto em até 60,8%.</p>\n<p>Alguns exemplos chamam a atenção: a mesma cola em bastão de 10 gramas variou de R$ 0,69 a R$ 11,60, e o mesmo apontador com depósito, de R$ 3,29 a R$ 19,60. Nenhuma loja teve o menor preço em todos os produtos.</p>\n<p>Em Minas, o Procon Assembleia recomenda visitar pelo menos três papelarias antes de comprar, reunir outros pais para comprar em quantidade e negociar desconto, e comprar aos poucos, conforme o cronograma de uso da escola.</p>\n<p>Também vale conferir a lista: a Lei Estadual 16.669/2007 e a Lei Federal 9.870/1999 proíbem que as escolas exijam materiais de uso coletivo, como produtos de limpeza, higiene e expediente. Álcool em gel, papel higiênico, giz e caneta para quadro branco são custos da escola. A instituição também não pode exigir marca específica, com exceção dos livros didáticos.</p>\n<p>Para o lojista de papelaria, é a hora de caprichar nos preços e nos combos: o consumidor está pesquisando mais e tende a fechar onde encontra a lista completa com bom preço.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/212445_47.jpg",
-  "credito_foto": "Foto: Reprodução/Por Dentro de Tudo",
-  "fonte": "Procon-RJ e Procon Assembleia",
-  "resumos": "",
-  "tags": [
-   "material escolar",
-   "Procon",
-   "volta às aulas",
-   "economia",
-   "papelarias"
-  ]
- },
- {
   "id": "261223_222120_agua",
   "data": "2026-12-23T19:22:40-03:00",
   "titulo": "Adutora rompe e 52 bairros de BH e Nova Lima ficam com falta d'água até quinta",
@@ -7459,6 +7440,25 @@
    "Ministério da Defesa",
    "Exército",
    "Política"
+  ]
+ },
+ {
+  "id": "261225_225134_m-bh",
+  "data": "2026-12-25T19:52:15-03:00",
+  "titulo": "Idoso de 62 anos dorme ao volante e bate na mureta do Move na Cristiano Machado",
+  "linha_fina": "Acidente foi no sentido Centro, na altura do bairro da Graça; idoso ficou preso, saiu pelo porta-malas e foi levado ao hospital com traumatismo.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Um motorista de 62 anos dormiu ao volante e bateu o carro contra a mureta que separa as pistas dos veículos particulares e a dos ônibus do Move na Avenida Cristiano Machado, em Belo Horizonte, na tarde desta sexta-feira (25), dia de Natal. O acidente aconteceu no sentido Centro, na altura do bairro da Graça, na região Nordeste da capital.</p><p>De acordo com o Corpo de Bombeiros Militar de Minas Gerais (CBMMG), a vítima sofreu traumatismo cranioencefálico, possível fratura nas costelas e escoriações pelo corpo.</p><p>Com o impacto, o idoso ficou preso dentro do veículo, e as portas estavam travadas. Os bombeiros precisaram retirá-lo pelo porta-malas do automóvel.</p><p>Uma equipe do Serviço de Atendimento Móvel de Urgência (Samu) prestou os primeiros socorros e levou o motorista para um hospital. O estado de saúde dele não foi informado até a publicação desta matéria.</p><p>Depois do resgate, os militares espalharam serragem sobre uma mancha de óleo que ficou no asfalto, para evitar novos acidentes. A Cristiano Machado é um dos principais corredores de ligação entre a região Norte, Venda Nova e o Centro de BH, e motoristas devem redobrar a atenção ao passar pelo trecho.</p><p>Especialistas em trânsito lembram que o cansaço e a sonolência estão entre as causas de acidentes graves, principalmente em períodos de calor intenso e feriados. A orientação é parar e descansar ao sentir sono ao volante.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/225134_m-bh.jpg",
+  "credito_foto": "Foto: CBMMG/Divulgação",
+  "fonte": "O Tempo, com informações do Corpo de Bombeiros",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Avenida Cristiano Machado",
+   "Move",
+   "Corpo de Bombeiros",
+   "Trânsito"
   ]
  }
 ]
