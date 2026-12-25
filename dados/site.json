@@ -1,24 +1,5 @@
 [
  {
-  "id": "261223_121809_297",
-  "data": "2026-12-23T09:20:50-03:00",
-  "titulo": "PM aperta cerco aos rolezinhos do grau; Minas já apreendeu 2.072 motos em 2026",
-  "linha_fina": "Manobras perigosas e escapamentos barulhentos aumentam no fim do ano; no Aglomerado da Serra, moradores penduraram faixa contra a prática.",
-  "categoria": "minas-gerais",
-  "texto": "<p>O barulho das motos com escapamento adulterado e as manobras de \"grau\", quando o piloto anda só com uma roda, voltaram a tirar o sossego de moradores de Belo Horizonte e de outras cidades de Minas neste fim de ano. A Polícia Militar intensificou as operações contra os chamados \"rolezinhos do grau\".</p>\n<p>Dados da Secretaria de Estado de Justiça e Segurança Pública (Sejusp) mostram que, de janeiro a novembro de 2026, Minas registrou 2.072 apreensões de motocicletas por direção perigosa, média de seis por dia. O problema costuma piorar em dezembro: em 2024, as apreensões subiram 97% de novembro para dezembro; em 2025, a alta foi de 22%.</p>\n<p>No Aglomerado da Serra, na Região Centro-Sul de BH, moradores resolveram agir por conta própria e penduraram uma faixa na Praça do Cardoso proibindo os motociclistas de \"cortar giro\" e \"dar grau\" no local.</p>\n<p>A PM orienta que a população denuncie os encontros pelo 190 ou pelo 181, informando local e horário. Empinar moto é infração gravíssima no Código de Trânsito, com multa, suspensão do direito de dirigir e recolhimento do veículo. O escapamento alterado também gera multa e retenção da moto.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/121809_297.jpg",
-  "credito_foto": "Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "PMMG",
-   "Motos",
-   "Segurança",
-   "Belo Horizonte",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "261223_121802_185",
   "data": "2026-12-23T09:20:50-03:00",
   "titulo": "Sine BH oferece 424 vagas nesta quarta (23), com salários de até R$ 3 mil",
@@ -7481,6 +7462,25 @@
    "Polícia Federal",
    "Rodovias",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "261225_133832_16",
+  "data": "2026-12-25T10:38:59-03:00",
+  "titulo": "Cleitinho diz que vai abrir mão do plano de saúde vitalício do Senado e usar o SUS como governador",
+  "linha_fina": "Governador eleito de Minas afirma que a renúncia vale também para a família; benefício passaria a valer em janeiro, quando deixa o Senado.",
+  "categoria": "politica",
+  "texto": "<p>O senador Cleitinho Azevedo (Republicanos-MG), eleito governador de Minas Gerais, anunciou que vai abrir mão do plano de saúde vitalício que o Senado oferece a ex-parlamentares. Segundo ele, a renúncia também vale para os familiares. O benefício passaria a ser concedido a partir de janeiro de 2027, quando ele deixa o mandato de senador para assumir o governo mineiro.</p>\n<p>\"Agora em janeiro serei ex-senador e teria direito a esse plano, não só para mim, mas para minha família. Estou abrindo mão. Como governador, vou usar o SUS. Toda vez que precisar, vou para o SUS. Quero dar exemplo e ver quantos políticos vão tomar a mesma atitude\", declarou.</p>\n<p>Cleitinho afirmou que a decisão faz parte de uma iniciativa para reduzir gastos públicos e mostrar que políticos também devem abrir mão de benefícios. Segundo ele, já foram gastos R$ 187,6 milhões com o plano de saúde vitalício de senadores, e quase 90% desse valor corresponde a despesas com ex-senadores.</p>\n<p>O senador também comparou os gastos médios com saúde no Senado. De acordo com ele, um senador gasta, em média, R$ 2,3 milhões em quatro anos de mandato, o equivalente a cerca de R$ 48 mil por mês.</p>\n<p>A tabela de contribuição mensal do plano do Senado varia conforme a faixa etária. Em 2026, a contribuição para titulares de 39 a 42 anos é de R$ 501,93 por mês; entre 43 e 46 anos, o valor sobe para R$ 533,80. Pelas contas do Poder360, a contribuição de Cleitinho nos quatro anos de mandato seria de cerca de R$ 24,7 mil, bem abaixo dos R$ 188 mil que ele afirma ter usado no período.</p>\n<p>Cleitinho toma posse como governador de Minas Gerais em janeiro de 2027.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/133832_16.jpg",
+  "credito_foto": "Agência Senado/Reprodução Poder360",
+  "fonte": "Poder360",
+  "resumos": "",
+  "tags": [
+   "Cleitinho",
+   "Senado",
+   "SUS",
+   "Governo de Minas",
+   "Política"
   ]
  }
 ]
