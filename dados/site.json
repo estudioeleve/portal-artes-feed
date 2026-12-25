@@ -1,24 +1,5 @@
 [
  {
-  "id": "261223_201809_5",
-  "data": "2026-12-23T17:20:47-03:00",
-  "titulo": "Fim da escala 6x1 encarece a hora trabalhada no Natal enquanto lojas ampliam horário",
-  "linha_fina": "Comerciantes precisam reorganizar equipes para cobrir os horários estendidos de fim de ano sem descumprir a nova jornada.",
-  "categoria": "comercio",
-  "texto": "<p>O fim da escala 6x1 chegou ao comércio justamente no período mais forte de vendas do ano. Desde 16 de dezembro, a jornada semanal caiu de 44 para 42 horas sem redução de salário, o que deixou a hora trabalhada 4,76% mais cara para os contratos atingidos pela mudança.</p><p>A redução está prevista na Emenda Constitucional nº 141/2026. Na prática, o empregador passa a contar com menos horas de cada funcionário pelo mesmo salário mensal. Pelas orientações do Ministério do Trabalho e Emprego, o divisor usado para calcular o salário-hora passou de 220 para 210, o que também encarece as horas extras.</p><p>Ao mesmo tempo, os shoppings mantêm os horários estendidos de Natal. Segundo a Associação Brasileira de Shopping Centers (Abrasce), 85% dos empreendimentos adotaram horário especial, e o mais comum é das 10h às 23h. A entidade estima que os shoppings movimentem R$ 6,16 bilhões entre 18 e 24 de dezembro, alta de 3,3% sobre o ano passado.</p><p>Para o lojista, o desafio está na organização das equipes: é preciso garantir até 13 horas de atendimento por dia com menos horas disponíveis por empregado. Entidades do setor de serviços, como a Abrasel, alertam que o custo extra pode ser repassado aos preços.</p><p>A recomendação para o pequeno comerciante é planejar as escalas com antecedência, calcular o custo das horas extras com o novo divisor, considerar contratações temporárias e conversar com o contador ou o sindicato da categoria para não descumprir a nova jornada. Quem tem dúvidas pode procurar a CDL, o Sebrae e a Fecomércio da sua região.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/201809_5.jpg",
-  "credito_foto": "Foto: Reprodução/Economic News Brasil",
-  "fonte": "Economic News Brasil",
-  "resumos": "",
-  "tags": [
-   "Comércio",
-   "Escala 6x1",
-   "Natal",
-   "Lojistas",
-   "Trabalho"
-  ]
- },
- {
   "id": "261223_211854_12",
   "data": "2026-12-23T18:22:52-03:00",
   "titulo": "Acidente com caminhão e quatro carros prende três nas ferragens na BR-040",
@@ -7457,6 +7438,25 @@
    "Tráfico de drogas",
    "Minas Gerais",
    "Segurança"
+  ]
+ },
+ {
+  "id": "261225_213546_88",
+  "data": "2026-12-25T18:36:02-03:00",
+  "titulo": "Incêndio atinge casa na zona norte de Lavras na tarde de Natal; Bombeiros controlam as chamas",
+  "linha_fina": "Fogo começou por volta das 16h na Rua Lourdes Lasmar Daher, entre os bairros Nova Era I e Cohab; causas são apuradas.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Um incêndio atingiu uma casa na zona norte de Lavras, no Sul de Minas, na tarde desta sexta-feira (25), feriado de Natal. O Corpo de Bombeiros foi acionado e conseguiu controlar as chamas.</p>\n<p>A ocorrência começou por volta das 16h, na Rua Lourdes Lasmar Daher, entre os bairros Nova Era I e Cohab Júlio Sidney Pinto, perto da Igreja São Judas Tadeu. Moradores da região registraram a fumaça e a movimentação das viaturas.</p>\n<p>Mesmo depois de conter o fogo, os militares continuaram no local para fazer o rescaldo, trabalho que evita que as chamas voltem a se espalhar, e para avaliar a segurança do imóvel.</p>\n<p>As causas do incêndio ainda são apuradas, assim como o tamanho dos prejuízos. Até a última atualização, não havia confirmação de feridos.</p>\n<p>Nas festas de fim de ano, os Bombeiros reforçam alguns cuidados para evitar incêndios em casa: não deixar velas acesas sem ninguém por perto, não sobrecarregar tomadas com pisca-piscas e outros aparelhos, desligar enfeites elétricos ao sair ou dormir e manter fogões e botijões de gás longe de materiais inflamáveis. Em caso de fogo, o telefone dos Bombeiros é o 193.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/213546_88.jpg",
+  "credito_foto": "Foto: Alex Gonçalves/Lavras24Horas",
+  "fonte": "Lavras24Horas",
+  "resumos": "",
+  "tags": [
+   "Lavras",
+   "Corpo de Bombeiros",
+   "Incêndio",
+   "Minas Gerais",
+   "Natal"
   ]
  }
 ]

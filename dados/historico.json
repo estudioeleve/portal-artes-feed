@@ -153251,5 +153251,19 @@
   "fonte": "Plantão Brasil",
   "arte": "artes/2026-12-25/211536_43.jpg",
   "media_id": "18192596872420001"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "18:36",
+  "id": "213546_88",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Incêndio atinge casa na zona norte de Lavras na tarde de Natal; Bombeiros controlam as chamas",
+  "titulo_orig": "Bombeiros controlam incêndio em residência na zona norte de Lavras na tarde de Natal",
+  "link": "https://lavras24horas.com.br/portal/bombeiros-controlam-incendio-em-residencia-na-zona-norte-de-lavras-na-tarde-de-natal/",
+  "fonte": "Lavras24Horas",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
