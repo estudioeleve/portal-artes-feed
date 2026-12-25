@@ -150857,5 +150857,33 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "21:32",
+  "id": "003204_190",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "Governo libera mais de 10 mil moradias do Minha Casa, Minha Vida em 18 estados, incluindo Minas",
+  "titulo_orig": "Governo libera mais de 10 mil moradias do Minha Casa, Minha Vida em 18 estados; Bahia soma 650 unidades - Metro 1",
+  "link": "https://www.metro1.com.br/noticias/brasil/193365,governo-federal-libera-mais-de-10-mil-moradias-do-minha-casa-minha-vida-em-18-estados-bahia-soma-650-unidades-na-lista",
+  "fonte": "Rádio Metrópole",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "21:32",
+  "id": "003209_205",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Família faz apelo para achar cachorro que fugiu durante mudança em BH e sonha com reencontro no Natal",
+  "titulo_orig": "Cão desaparecido mobiliza família e cidade em busca emocionante",
+  "link": "https://noticias.r7.com/minas-gerais/balanco-geral-mg/video/cao-desaparecido-mobiliza-familia-e-cidade-em-busca-emocionante-24122026/",
+  "fonte": "R7",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
