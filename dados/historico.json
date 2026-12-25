@@ -153265,5 +153265,19 @@
   "fonte": "Lavras24Horas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "18:48",
+  "id": "211637_237",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Sob onda de calor, BH tem oito projetos de climatização parados na Câmara",
+  "titulo_orig": "Sob alerta de onda de calor, BH tem oito projetos sobre climatização e áreas verdes à espera de aprovação definitiva",
+  "link": "https://rede98.com.br/noticias/politica/sob-alerta-de-onda-de-calor-bh-tem-oito-projetos-sobre-climatizacao-e-areas-verdes-a-espera-de-aprovacao-definitiva/",
+  "fonte": "Rede 98",
+  "arte": "artes/2026-12-25/211637_237.jpg",
+  "media_id": "18113611559247511"
  }
 ]
