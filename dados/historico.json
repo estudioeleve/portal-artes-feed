@@ -152593,5 +152593,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-25/171545_70.jpg",
   "media_id": "18150014497612611"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "14:44",
+  "id": "171649_28",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Moraes reduz penas em 336 dos 337 casos do 8 de Janeiro revistos pela Dosimetria",
+  "titulo_orig": "Moraes reduz penas em 336 dos 337 casos analisados sob a Lei da Dosimetria",
+  "link": "https://valor.globo.com/politica/noticia/2026/12/25/moraes-reduz-penas-em-336-dos-337-casos-analisados-sob-a-lei-da-dosimetria.ghtml",
+  "fonte": "Valor Econômico",
+  "arte": "artes/2026-12-25/171649_28.jpg",
+  "media_id": "17885008506633206"
  }
 ]
