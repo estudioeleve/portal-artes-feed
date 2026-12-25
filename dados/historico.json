@@ -153097,5 +153097,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "17:24",
+  "id": "202143_349",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Morre aos 63 anos Geraldinho Rezende, chef mineiro campeão de reality da TV",
+  "titulo_orig": "Morre aos 63 anos Geraldinho Rezende, chef ganhador do 'Fecha a Conta Comida Mineira' e ex-vereador de Uberlândia",
+  "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/25/morre-aos-63-anos-geraldinho-rezende-chef-ganhador-do-fecha-a-conta-comida-mineira-e-ex-vereador-de-uberlandia.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-25/202143_349.jpg",
+  "media_id": "18031314266922411"
  }
 ]
