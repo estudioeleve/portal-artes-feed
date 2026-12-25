@@ -152551,5 +152551,33 @@
   "fonte": "O Imparcial",
   "arte": "artes/2026-12-25/171521_175.jpg",
   "media_id": "18116534885300627"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "14:22",
+  "id": "172125_179",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Homem com 35 passagens pela polícia é preso suspeito de agredir e estuprar companheira em Espera Feliz",
+  "titulo_orig": "Homem com 35 registros policiais é preso suspeito de agredir e estuprar companheira em Espera Feliz - BH 24 Horas",
+  "link": "https://bh24horas.com.br/noticias/policial/homem-com-35-registros-policiais-e-preso-suspeito-de-agredir-e-estuprar-companheira-em-espera-feliz/",
+  "fonte": "BH 24 Horas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "14:22",
+  "id": "172228_144",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Recesso de Natal em Betim: veja o que abre e o que fecha até domingo",
+  "titulo_orig": "Betim fecha serviços municipais na quinta e sexta de Natal; veja o que funciona",
+  "link": "https://realpublicacao.com/2026/12/25/recesso-natal-servicos-betim/",
+  "fonte": "Real Publicação",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
