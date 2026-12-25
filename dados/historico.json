@@ -151557,5 +151557,19 @@
   "fonte": "Correio do Povo Penedo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "08:30",
+  "id": "111809_9",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Juiz de Fora decreta calamidade pela 3ª vez em 2026 após chuvas e quatro mortes",
+  "titulo_orig": "Juiz de Fora (MG) decreta calamidade pública pela 3ª vez em 2026 após sequência de chuvas intensas | CNN Brasil",
+  "link": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/juiz-de-fora-mg-decreta-calamidade-publica-pela-3a-vez-em-2026-apos-sequencia-de-chuvas-intensas/",
+  "fonte": "CNN Brasil",
+  "arte": "artes/2026-12-25/111809_9.jpg",
+  "media_id": "18107302310643607"
  }
 ]
