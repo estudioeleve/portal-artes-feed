@@ -1,42 +1,5 @@
 [
  {
-  "id": "261223_121833_178",
-  "data": "2026-12-23T09:20:51-03:00",
-  "titulo": "Grande BH tem três assassinatos em pouco mais de duas horas, em Sabará, Contagem e Nova Lima",
-  "linha_fina": "Crimes aconteceram na tarde de terça (22); ninguém foi preso até o momento.",
-  "categoria": "regiao-metropolitana",
-  "texto": "<p>Três pessoas foram assassinadas em cidades da Região Metropolitana de Belo Horizonte em um intervalo de pouco mais de duas horas, na tarde desta terça-feira (22). Os crimes aconteceram em Sabará, Contagem e Nova Lima, e nenhum suspeito havia sido preso até a publicação desta matéria.</p>\n<p>Em Sabará, Gladson Teles dos Santos, de 33 anos, foi morto com vários tiros de pistola na Rua Campinho, no bairro Mangueiras. Segundo familiares ouvidos pela Polícia Militar, ele trabalhava como terceirizado em uma mineradora. A motivação do crime ainda é desconhecida.</p>\n<p>Em Contagem, Breno William Soares Caetano, de 26 anos, foi morto com golpes de faca ou facão no bairro Colonial. O corpo foi encontrado pela mãe em uma área de mata perto da Rua Registro. De acordo com a PM, o jovem vinha recebendo ameaças.</p>\n<p>O terceiro homicídio foi registrado em Nova Lima. A Polícia Civil vai investigar os três casos. Informações que ajudem a identificar os autores podem ser passadas de forma anônima pelo Disque-Denúncia 181.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/121833_178.jpg",
-  "credito_foto": "Imagem ilustrativa/Unsplash",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Sabará",
-   "Contagem",
-   "Nova Lima",
-   "Homicídio",
-   "PMMG"
-  ]
- },
- {
-  "id": "261223_121837_117",
-  "data": "2026-12-23T09:20:51-03:00",
-  "titulo": "Motorista fica preso às ferragens após batida com caminhão na MG-252 e é levado de helicóptero",
-  "linha_fina": "Acidente foi em Perdigão, no Centro-Oeste de Minas; homem de 30 anos foi resgatado em estado grave pelo Arcanjo dos Bombeiros.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Um homem de 30 anos ficou preso às ferragens e gravemente ferido depois de uma batida de frente entre um carro e um caminhão na tarde desta terça-feira (22), por volta das 14h, na MG-252, em Perdigão, no Centro-Oeste de Minas.</p>\n<p>Segundo o Corpo de Bombeiros, o motorista do carro sofreu ferimentos graves, principalmente em uma das pernas. Com o impacto, ele ficou preso dentro do veículo.</p>\n<p>Os militares usaram ferramentas hidráulicas de corte e expansão para retirar a porta do motorista. O trabalho foi feito em conjunto com a equipe do Samu. Depois da liberação médica, a vítima foi retirada pelo lado do passageiro com uma prancha.</p>\n<p>Por causa da gravidade, os Bombeiros acionaram o helicóptero Arcanjo 013, que prestou atendimento avançado e levou o homem, em estado grave, para um hospital. As causas do acidente não foram informadas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/121837_117.jpg",
-  "credito_foto": "CBMMG/Divulgação",
-  "fonte": "Corpo de Bombeiros (CBMMG)",
-  "resumos": "",
-  "tags": [
-   "Perdigão",
-   "Acidente",
-   "Corpo de Bombeiros",
-   "MG-252"
-  ]
- },
- {
   "id": "261223_121844_35",
   "data": "2026-12-23T09:20:51-03:00",
   "titulo": "Governo de Minas encerra transição com todas as reuniões transmitidas ao público",
@@ -7482,6 +7445,43 @@
    "Nova York",
    "Prisão por engano",
    "Acidente"
+  ]
+ },
+ {
+  "id": "261225_141801_45",
+  "data": "2026-12-25T11:21:06-03:00",
+  "titulo": "No Natal, Cleitinho faz chamada de vídeo com Flávio Bolsonaro: \"Conta com nós\"",
+  "linha_fina": "Governador eleito de Minas passou a véspera de Natal com aliados cotados para cargos no futuro governo e falou com o senador, que está nos EUA.",
+  "categoria": "politica",
+  "texto": "<p>O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), fez uma chamada de vídeo com o senador Flávio Bolsonaro (PL-RJ) durante a confraternização de Natal com familiares e aliados políticos, nesta quinta-feira (24). O senador está nos Estados Unidos.</p>\n<p>O registro foi publicado primeiro pelo vereador de Belo Horizonte Vile Santos (PL), que participou da festa, e depois compartilhado por Cleitinho nas redes sociais. Na gravação, o governador eleito aparece ao lado de Vile e cumprimenta o senador: \"Tá bom, meu irmão? Feliz Natal para você, Fernanda e suas filhas. Que Deus dê saúde para você. Conta com nós\".</p>\n<p>A confraternização reuniu nomes cotados para cargos importantes na próxima gestão estadual. Vile Santos é apontado para assumir a Secretaria de Comunicação Social. O deputado estadual Noraldino Júnior (PSB) é cotado para ser o líder do governo na Assembleia Legislativa de Minas Gerais (ALMG).</p>\n<p>Também esteve presente o deputado federal Euclydes Pettersen (Republicanos), citado como possível secretário de Governo. Ele é investigado no caso dos descontos indevidos em aposentadorias e pensões do Instituto Nacional do Seguro Social (INSS).</p>\n<p>Além do encontro com aliados, Cleitinho passou o Natal com a esposa e os dois filhos. O novo governo de Minas toma posse em 1º de janeiro de 2027.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/141801_45.jpg",
+  "credito_foto": "Reprodução/Redes sociais",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Cleitinho",
+   "Flávio Bolsonaro",
+   "Governo de Minas",
+   "Política"
+  ]
+ },
+ {
+  "id": "261225_141805_46",
+  "data": "2026-12-25T11:21:06-03:00",
+  "titulo": "Operação prende dois jovens com quase 50 kg de maconha e carro BYD em Ipatinga",
+  "linha_fina": "Ação da PM, da Polícia Civil e do Gaeco apreendeu também haxixe, balanças de precisão, máquinas de cartão e celulares no Vale do Aço.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Uma operação integrada das polícias Militar e Civil, com o Grupo de Atuação Especial de Combate ao Crime Organizado (Gaeco) do Ministério Público, terminou com a prisão de dois homens e a apreensão de quase 50 quilos de maconha em Ipatinga, no Vale do Aço, na noite desta quinta-feira (24).</p>\n<p>De acordo com as informações apuradas, os policiais receberam denúncias de que dois homens estariam envolvidos no armazenamento e na distribuição de grandes quantidades de drogas na região. Após investigação, os suspeitos, ambos de 25 anos, foram localizados e presos.</p>\n<p>A maior parte da droga era de uma variedade de maconha conhecida como Amnesia Haze. Também foram apreendidas porções de outra variedade, uma porção de haxixe e 12 papelotes de maconha.</p>\n<p>Os policiais recolheram ainda quatro balanças de precisão, duas máquinas de cartão, dois telefones celulares e um carro da marca BYD, que foi removido para o pátio do Detran.</p>\n<p>Os dois presos foram levados ao plantão digital da 1ª Delegacia Regional de Polícia Civil de Ipatinga, junto com todo o material apreendido. O caso segue sob investigação.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/141805_46.jpg",
+  "credito_foto": "PMMG/Divulgação",
+  "fonte": "Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Ipatinga",
+   "Vale do Aço",
+   "PMMG",
+   "Polícia Civil",
+   "Tráfico de drogas"
   ]
  }
 ]
