@@ -1,24 +1,5 @@
 [
  {
-  "id": "261223_212438_44",
-  "data": "2026-12-23T18:25:03-03:00",
-  "titulo": "Sesc libera para todos em Minas biblioteca virtual gratuita com 120 mil livros",
-  "linha_fina": "Acervo tem livros digitais, audiolivros, jornais e revistas; cadastro é feito pelo aplicativo Sesc em Minas.",
-  "categoria": "minas-gerais",
-  "texto": "<p>O Sesc em Minas abriu para toda a população o acesso gratuito à sua Biblioteca Virtual, na plataforma Árvore de Livros. São mais de 120 mil títulos, entre livros digitais, audiolivros, jornais e revistas nacionais e internacionais, sem custo para o leitor.</p>\n<p>Até agora, o serviço era restrito a usuários do Sesc Conecta de Contagem e de Poços de Caldas, que precisavam fazer cadastro presencial nas unidades. Com a mudança, qualquer pessoa pode se cadastrar pelo celular, sem sair de casa.</p>\n<p>O catálogo reúne obras de mais de 400 editoras, com clássicos da literatura, histórias em quadrinhos, sagas, livros técnicos e conteúdos para todas as idades. São mais de 2 mil audiolivros, e o acervo recebe novidades todos os meses.</p>\n<p>A plataforma permite mudar o tamanho da letra, personalizar o fundo da tela e marcar trechos. Há recursos de acessibilidade, como leitura em voz alta, fonte adaptada para pessoas com dislexia e opções de contraste. Também é possível baixar os livros e ler sem internet.</p>\n<p>Para acessar, basta baixar o aplicativo Sesc em Minas, tocar em \"Descubra Mais\", entrar em \"Sesc Conecta\" e fazer o cadastro. Os dados de acesso chegam por e-mail, e a leitura pode ser feita no site ou no aplicativo da Árvore de Livros.</p>\n<p>A ampliação faz parte das ações de educação e cultura do Sesc no estado, que tem 38 unidades fixas e 13 móveis, atendendo trabalhadores do comércio, seus dependentes e a comunidade.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/212438_44.jpg",
-  "credito_foto": "Foto: Gabriel Pinheiro/Sesc em Minas",
-  "fonte": "Sesc em Minas",
-  "resumos": "",
-  "tags": [
-   "Sesc",
-   "biblioteca virtual",
-   "livros",
-   "leitura",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "261223_212445_47",
   "data": "2026-12-23T18:25:04-03:00",
   "titulo": "Material escolar: mesma lista pode custar R$ 247 ou R$ 631; veja como economizar",
@@ -7459,6 +7440,25 @@
    "Eduardo Domínguez",
    "Futebol",
    "Belo Horizonte"
+  ]
+ },
+ {
+  "id": "261225_222835_14",
+  "data": "2026-12-25T19:28:55-03:00",
+  "titulo": "Governo fecha compra de dois canhões de Israel por US$ 7,96 milhões após impasse de dois anos",
+  "linha_fina": "Contrato com a Elbit Systems, sem licitação, saiu após a queda de Netanyahu; negócio pode chegar a R$ 1 bilhão com até 36 obuseiros.",
+  "categoria": "politica",
+  "texto": "<p>O governo federal fechou com o novo governo de Israel a compra de dois canhões móveis autopropulsados de 155 milímetros, fabricados pela Elbit Systems. O negócio encerra um impasse que se arrastava havia dois anos e foi acertado após a queda do primeiro-ministro Benjamin Netanyahu.</p><p>O contrato foi assinado em 14 de dezembro e publicado no Diário Oficial da União, com validade até 15 de dezembro de 2028. A contratação foi feita com dispensa de licitação, pelo valor de US$ 7,96 milhões, o equivalente a cerca de R$ 45 milhões.</p><p>Em 2024, o ministro da Defesa, José Múcio Monteiro, mandou adiar a assinatura para diminuir a resistência de petistas e aliados do presidente Lula, contrários à compra de armas israelenses durante o governo Netanyahu, por causa da ofensiva militar na Faixa de Gaza.</p><p>Na época, personalidades e ex-ministros, como Chico Buarque, José Dirceu e Paulo Sérgio Pinheiro, enviaram carta ao presidente pedindo a interrupção da importação, em iniciativa apoiada pela Anistia Internacional e pelo coletivo Vozes Judaicas por Libertação.</p><p>Embora a compra atual envolva só dois equipamentos, o acordo inicial prevê que o total possa chegar a R$ 1 bilhão ao longo do tempo, com a aquisição de até 36 obuseiros do mesmo modelo para o Exército Brasileiro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/222835_14.jpg",
+  "credito_foto": "Foto: Reprodução/Jornal do Brasil",
+  "fonte": "Jornal do Brasil, com informações da Folhapress",
+  "resumos": "",
+  "tags": [
+   "Governo Lula",
+   "Israel",
+   "Ministério da Defesa",
+   "Exército",
+   "Política"
   ]
  }
 ]
