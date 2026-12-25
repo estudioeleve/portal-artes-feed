@@ -151039,5 +151039,19 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-24/012349_16.jpg",
   "media_id": "18513847345103530"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "22:30",
+  "id": "012949_126",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Com quase 40°C, moradores e turistas se refrescam no Rio São Francisco, no Norte de Minas",
+  "titulo_orig": "Calor de quase 40°C leva moradores e turistas a buscar refresco no Rio São Francisco, no Norte de Minas | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/calor-de-quase-40c-leva-moradores-e-turistas-a-buscar-refresco-no-rio-sao-francisco-no-norte-de-minas/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

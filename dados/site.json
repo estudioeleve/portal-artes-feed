@@ -1,24 +1,5 @@
 [
  {
-  "id": "261222_012207_48",
-  "data": "2026-12-22T22:25:02-03:00",
-  "titulo": "Foragido com 24 registros policiais é recapturado pela PM no bairro Girassol, em Ribeirão das Neves",
-  "linha_fina": "Homem de 33 anos, conhecido como Pinguá, não voltou ao presídio após saída para trabalho externo; ele quebrou os celulares ao ver os policiais.",
-  "categoria": "ribeirao-das-neves",
-  "texto": "<p>Um homem de 33 anos foragido da Justiça foi preso na noite de segunda-feira (21), no bairro Girassol, em Ribeirão das Neves, na Grande BH. Valdeir Vieira Barbosa Menezes, conhecido como Pinguá, tinha um mandado de recaptura expedido pela Comarca de Muriaé, na Zona da Mata.</p><p>De acordo com a Polícia Militar, ele acumula pelo menos 24 registros policiais entre 2007 e 2026. Entre eles estão duas ocorrências de homicídio, cinco de tráfico de drogas e três de posse ou porte ilegal de arma de fogo, além de furtos, roubos, ameaças, agressões e disparo de arma.</p><p>A Justiça determinou a regressão de regime em julho deste ano, depois que ele recebeu o direito ao trabalho externo e não voltou para a unidade prisional. Com informações sobre o paradeiro, policiais do Grupo Especializado em Recobrimento (GER) foram até a casa dele no Girassol.</p><p>Ao perceber a chegada dos militares, o homem quebrou os celulares que tinha e se entregou. Nada de ilegal foi encontrado com ele na revista. Segundo a PM, há indícios de ligação com o grupo criminoso conhecido como \"Tudo 2\", associado a uma facção, e de atuação em crimes na região de Lagoa Santa.</p><p>Depois da prisão, ele foi levado para uma delegacia da Polícia Civil, onde a ocorrência foi registrada.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/012207_48.jpg",
-  "credito_foto": "Foto: Reprodução/g1 Minas",
-  "fonte": "g1 Minas",
-  "resumos": "",
-  "tags": [
-   "Ribeirão das Neves",
-   "foragido",
-   "recaptura",
-   "Polícia Militar",
-   "Girassol"
-  ]
- },
- {
   "id": "261222_012226_20",
   "data": "2026-12-22T22:25:02-03:00",
   "titulo": "Lei sancionada permite que app BH SIM mostre onde está o caminhão do lixo em BH",
@@ -7483,6 +7464,25 @@
    "Pedro Lima",
    "São Paulo",
    "Mercado da bola"
+  ]
+ },
+ {
+  "id": "261224_012949_126",
+  "data": "2026-12-24T22:30:03-03:00",
+  "titulo": "Com quase 40°C, moradores e turistas se refrescam no Rio São Francisco, no Norte de Minas",
+  "linha_fina": "Inmet mantém alerta de grande perigo para 820 cidades mineiras até segunda-feira (28), com temperaturas até 5°C acima da média.",
+  "categoria": "minas-gerais",
+  "texto": "<p>A onda de calor extremo que atinge 15 estados e o Distrito Federal levou moradores e turistas a buscar alívio nas águas do Rio São Francisco, na cidade de São Francisco, no Norte de Minas Gerais, nesta quinta-feira (24), véspera de Natal.</p>\n<p>Os termômetros da cidade ribeirinha, que tem cerca de 55 mil habitantes, marcaram mínima de 23°C e máxima de 39°C. As margens do rio ficaram movimentadas ao longo do dia, com famílias aproveitando o feriado para fugir do calor.</p>\n<p>O Instituto Nacional de Meteorologia (Inmet) emitiu alerta de grande perigo para 820 municípios mineiros. O aviso vale até segunda-feira (28) e prevê temperaturas até 5°C acima da média, com riscos à saúde da população.</p>\n<p>A orientação é reforçar a hidratação, evitar atividades físicas nos horários mais quentes, manter os ambientes ventilados e dar atenção especial a crianças e idosos. Quem for se banhar em rios deve escolher locais conhecidos e seguros e evitar entrar na água depois de consumir bebida alcoólica.</p>\n<p>O calor intenso também atinge outras regiões do país, principalmente o Centro-Oeste, o Sudeste, o Sul e o interior do Nordeste. A previsão para o Natal e o fim de semana é de pouca chuva na maior parte do Brasil, com precipitações concentradas no oeste da Região Norte e no extremo sul do Rio Grande do Sul. As temperaturas podem chegar a 40°C no Rio de Janeiro e a 39°C em Cuiabá e Teresina.</p>\n<p>Em caso de emergência, a população pode acionar a Defesa Civil pelo telefone 199.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/012949_126.jpg",
+  "credito_foto": "Foto: Osmar Macedo/Itatiaia",
+  "fonte": "Rádio Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "São Francisco",
+   "Calor",
+   "Inmet",
+   "Rio São Francisco"
   ]
  }
 ]
