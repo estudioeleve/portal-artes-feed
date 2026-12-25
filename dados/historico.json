@@ -152733,5 +152733,33 @@
   "fonte": "No Ataque",
   "arte": "artes/2026-12-25/182007_88.jpg",
   "media_id": "18666956977061583"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "15:39",
+  "id": "183853_17",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Fazenda publica novas regras do Propag, e Tesouro decide quais bens de Minas abatem a dívida",
+  "titulo_orig": "União publica novas regras do Propag e negociação da dívida de Minas pode ser impactada",
+  "link": "https://pordentrodetudo.com.br/uniao-publica-novas-regras-do-propag-e-negociacao-da-divida-de-minas-pode-ser-impactada/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "15:39",
+  "id": "183857_54",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "entretenimento",
+  "titulo": "Nora de Leonardo agradece acolhimento da família no Natal após fala polêmica do cantor",
+  "titulo_orig": "Nora de Leonardo publica mensagem após polêmica do cantor",
+  "link": "https://gente.ig.com.br/celebridades/2026-12-25/nora-de-leonardo-publica-mensagem-apos-polemica-do-cantor.html",
+  "fonte": "iG Gente",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
