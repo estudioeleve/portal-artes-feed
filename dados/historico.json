@@ -151599,5 +151599,19 @@
   "fonte": "Conexão Política",
   "arte": "artes/2026-12-25/111826_68.jpg",
   "media_id": "18040569461920067"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "08:54",
+  "id": "111816_36",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Rússia e Ucrânia trocam acusações de violar o cessar-fogo de Natal; há mortos",
+  "titulo_orig": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/25/russia-e-ucrania-trocam-acusacoes-de-violacao-do-cessar-fogo-de-natal-ataques-deixam-mortos-e-feridos.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-25/111816_36.jpg",
+  "media_id": "18085285547396684"
  }
 ]
