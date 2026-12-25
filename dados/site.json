@@ -1,23 +1,5 @@
 [
  {
-  "id": "261223_121829_172",
-  "data": "2026-12-23T09:20:51-03:00",
-  "titulo": "BH pode chegar a 35°C nesta quarta (23), e onda de calor segue até sábado",
-  "linha_fina": "Defesa Civil alerta para calor intenso e umidade do ar perto de 30% à tarde; temperatura não chegava a esse nível desde setembro.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Depois de dias de chuva forte, Belo Horizonte enfrenta uma onda de calor que deve durar pelo menos até sábado (26), segundo a Defesa Civil da capital. Nesta quarta-feira (23), os termômetros podem chegar a 35°C, marca que não era registrada na cidade desde setembro.</p>\n<p>A previsão é de céu claro a parcialmente nublado, com forte calor e baixa umidade relativa do ar à tarde, em torno de 30%. A mínima do dia foi de 20,1°C, às 5h, na estação Cercadinho, na Região Oeste.</p>\n<p>O calor é provocado por uma massa de ar quente que se estabeleceu sobre a região. A Defesa Civil recomenda beber bastante água, evitar a exposição direta ao sol, principalmente entre 10h e 16h, usar roupas leves e protetor solar e redobrar os cuidados com crianças, idosos e animais de estimação.</p>\n<p>Também é importante evitar atividades físicas nos horários mais quentes e manter os ambientes ventilados. Moradores de Santa Luzia e de outras cidades da Grande BH devem sentir o mesmo calor ao longo da semana.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/121829_172.jpg",
-  "credito_foto": "Leandro Couri/EM/D.A Press",
-  "fonte": "Estado de Minas",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Calor",
-   "Defesa Civil",
-   "Previsão do Tempo"
-  ]
- },
- {
   "id": "261223_121833_178",
   "data": "2026-12-23T09:20:51-03:00",
   "titulo": "Grande BH tem três assassinatos em pouco mais de duas horas, em Sabará, Contagem e Nova Lima",
@@ -7482,6 +7464,24 @@
    "Tarifa social",
    "Energia elétrica",
    "Brasil"
+  ]
+ },
+ {
+  "id": "261225_141723_casa",
+  "data": "2026-12-25T11:19:04-03:00",
+  "titulo": "Preso por engano nos EUA, jovem morre com pai, mãe e irmão ao voltar para casa",
+  "linha_fina": "Jordy Lopez, de 26 anos, foi solto após a Justiça descobrir que outro homem usava o nome dele; carro da família foi atingido por caminhão em Nova York.",
+  "categoria": "mundo",
+  "texto": "<p>Um jovem de 26 anos que havia sido preso por engano nos Estados Unidos morreu em um acidente de carro junto com o pai, a mãe e um irmão, quando voltava para casa depois de ser solto. A tragédia aconteceu na quarta-feira (23), em Saugerties, no estado de Nova York, segundo a Polícia Estadual.</p>\n<p>Jordy Lopez foi detido na segunda-feira (21) por agentes do serviço de US Marshals, dentro de casa, e levado para Lowville, no condado de Lewis, sob a acusação de estuprar uma menina menor de idade. Nos dias seguintes, as autoridades concluíram que o verdadeiro suspeito se passava por Jordy e tinha usado o nome dele. O promotor Jeffrey Tompkins retirou as acusações.</p>\n<p>De acordo com um primo do jovem, a vítima da denúncia não reconheceu Jordy em um procedimento de identificação, e ele estava na República Dominicana na época do crime.</p>\n<p>A família viajou até o norte do estado para buscá-lo a tempo do Natal. Na volta, o carro, dirigido pelo pai, Roberto F. Lopez, de 56 anos, furou um pneu. Quando ele reduzia a velocidade para parar no acostamento, o veículo foi atingido por um caminhão-baú.</p>\n<p>Morreram Jordy, o pai, a mãe, Lucia Reyes, de 55 anos, e o irmão Roberto Lopez, de 31. O irmão Joel Lopez, de 28 anos, e o motorista do caminhão, de 25, foram levados a um hospital em Kingston e não correm risco de morte. Segundo a polícia, nenhum dos envolvidos apresentava sinais de embriaguez.</p>\n<p>Na noite de quinta-feira (24), cerca de 15 amigos e vizinhos se reuniram diante da casa da família, no bairro de Cypress Hills, no Brooklyn, acenderam velas e deixaram mensagens em um cartaz na varanda enfeitada para o Natal. A família deixa ainda a filha caçula, de 23 anos, que não estava na viagem.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/141723_casa.jpg",
+  "credito_foto": "Reprodução/Redes sociais",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Estados Unidos",
+   "Nova York",
+   "Prisão por engano",
+   "Acidente"
   ]
  }
 ]
