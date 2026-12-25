@@ -1,23 +1,5 @@
 [
  {
-  "id": "261223_121802_185",
-  "data": "2026-12-23T09:20:50-03:00",
-  "titulo": "Sine BH oferece 424 vagas nesta quarta (23), com salários de até R$ 3 mil",
-  "linha_fina": "Há 65 oportunidades para quem não tem experiência; supermercados concentram a maior parte das vagas.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Quem procura emprego antes do Natal tem 424 oportunidades abertas no Sistema Nacional de Emprego de Belo Horizonte (Sine BH) nesta quarta-feira (23). As vagas são para trabalhadores com e sem experiência.</p>\n<p>Do total, 359 vagas exigem experiência e 65 são para quem ainda busca a primeira colocação ou está mudando de área. O setor supermercadista é o que mais oferece oportunidades.</p>\n<p>O maior salário da lista é de até R$ 3 mil, para acabador de mármore e granito. A relação completa das vagas e a forma de inscrição estão no site da Prefeitura de Belo Horizonte.</p>\n<p>O atendimento nos postos do Sine é feito somente com agendamento, tanto para consulta de vagas quanto para o seguro-desemprego. Os serviços também podem ser solicitados pelo aplicativo Sine Fácil, pela Carteira de Trabalho Digital ou pelo site empregabrasil.mte.gov.br.</p>\n<p>Os postos ficam na Rua dos Caetés, 342, no Centro (Sine BH Resolve), e na Rua Barão de Coromandel, 982, no Barreiro. A lista de vagas é atualizada diariamente, por isso vale consultar com frequência.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/121802_185.jpg",
-  "credito_foto": "PBH/Divulgação",
-  "fonte": "Hoje em Dia",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Sine BH",
-   "Emprego",
-   "Vagas"
-  ]
- },
- {
   "id": "261223_121829_172",
   "data": "2026-12-23T09:20:51-03:00",
   "titulo": "BH pode chegar a 35°C nesta quarta (23), e onda de calor segue até sábado",
@@ -7481,6 +7463,25 @@
    "SUS",
    "Governo de Minas",
    "Política"
+  ]
+ },
+ {
+  "id": "261225_133923_1",
+  "data": "2026-12-25T10:39:41-03:00",
+  "titulo": "STF decide que fim do ICMS sobre subsídio da tarifa social de energia só vale daqui para a frente",
+  "linha_fina": "Plenário acolheu pedido de São Paulo e afastou devolução de valores passados; estado estimava perda de mais de R$ 1 bilhão por ano.",
+  "categoria": "brasil",
+  "texto": "<p>O Supremo Tribunal Federal (STF) decidiu que a decisão que afastou a cobrança de ICMS sobre a subvenção usada para reduzir a conta de luz de consumidores de baixa renda só vai produzir efeitos a partir da publicação da ata do julgamento de mérito. Na prática, os estados não terão de devolver o imposto cobrado antes disso.</p>\n<p>Por unanimidade, o Plenário acolheu em parte os embargos de declaração apresentados pelo estado de São Paulo para modular os efeitos da decisão. O julgamento ocorreu em sessão virtual encerrada em 15 de dezembro, e todos os ministros acompanharam o voto do relator, ministro Cristiano Zanin.</p>\n<p>Ficaram de fora da modulação apenas as ações judiciais e os processos administrativos que já estavam em andamento sobre o mesmo tema. Nos demais casos, não haverá restituição dos valores referentes a fatos ocorridos até a publicação da ata.</p>\n<p>Em seu voto, Zanin destacou que o entendimento do Supremo mudou a jurisprudência do Superior Tribunal de Justiça (STJ), que até então considerava legítimo incluir a subvenção econômica na base de cálculo do ICMS sobre a energia elétrica. Como a cobrança estava amparada nessa jurisprudência consolidada, aplicar a nova regra de forma retroativa poderia comprometer a segurança jurídica.</p>\n<p>O relator também levou em conta a estimativa do governo paulista de que a decisão provocaria perda anual de arrecadação superior a R$ 1 bilhão. Segundo o ministro, a retirada repentina de uma receita que por décadas fez parte do orçamento dos estados poderia prejudicar a gestão financeira e a continuidade de políticas públicas essenciais.</p>\n<p>Para o consumidor de baixa renda inscrito na tarifa social, a decisão confirma que o desconto na conta de luz não pode mais servir de base para a cobrança do imposto daqui para a frente.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/133923_1.jpg",
+  "credito_foto": "Reprodução/ConJur",
+  "fonte": "Consultor Jurídico (ConJur)",
+  "resumos": "",
+  "tags": [
+   "STF",
+   "ICMS",
+   "Tarifa social",
+   "Energia elétrica",
+   "Brasil"
   ]
  }
 ]
