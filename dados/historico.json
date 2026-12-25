@@ -153209,5 +153209,19 @@
   "fonte": "Nova Lima News",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "18:22",
+  "id": "211519_78",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "POLÍCIA",
+  "titulo": "Mulher denuncia estupro durante corrida de moto por aplicativo em BH",
+  "titulo_orig": "Mulher denuncia estupro em corrida de moto por app e diz que suspeito ameaçou abandoná-la na BR-040",
+  "link": "https://www.otempo.com.br/cidades/2026/12/25/mulher-denuncia-estupro-em-corrida-de-moto-por-app-e-diz-que-suspeito-ameacou-abandona-la-na-br-040",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-25/211519_78.jpg",
+  "media_id": "18006560805010904"
  }
 ]
