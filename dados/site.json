@@ -1,24 +1,5 @@
 [
  {
-  "id": "261223_222012_47",
-  "data": "2026-12-23T19:24:46-03:00",
-  "titulo": "Pedro Lourenço diz que Cruzeiro precisa vender e não fará grandes contratações em 2027",
-  "linha_fina": "Dono da SAF afirma que não chegou proposta por jogadores e prevê ano difícil para o futebol sem o patrocínio das bets",
-  "categoria": "cruzeiro",
-  "texto": "<p>O dono da SAF do Cruzeiro, Pedro Lourenço, avisou nesta quarta-feira (23) que o clube não vai fazer grandes investimentos em reforços para 2027 e que precisa vender jogadores para reforçar o caixa. Em entrevista à Rádio Itatiaia, ele também negou que a Raposa tenha recebido propostas por atletas do elenco.</p>\n<p>\"Todo mundo fala que tem proposta, mas não chegou nenhuma. Quem chegar, nós vamos estudar. O clube precisa vender. Não vamos fazer grandes investimentos, porque não tem como fazer, não tem receita\", disse o empresário.</p>\n<p>Segundo Pedro Lourenço, a ideia é apostar em jovens que precisam de espaço para aparecer. Ele afirmou que o elenco já tem muitos atacantes e que só haverá reforço para o setor se alguém sair.</p>\n<p>O dirigente atribui a dificuldade ao fim dos patrocínios das casas de apostas no futebol brasileiro. Para ele, todos os clubes vão sentir a falta desse dinheiro, e os valores das negociações devem cair. \"Vai ser um ano muito difícil para o futebol. Não só para o Cruzeiro, para todos os clubes\", afirmou.</p>\n<p>Até agora, o Cruzeiro pouco se movimentou no mercado. A possível novidade é o retorno de Gabigol, emprestado ao Santos, mas o atacante prefere seguir no time paulista, e os clubes podem negociar uma venda. Por outro lado, Fagner não teve o contrato renovado, e Bruno Rodrigues e Viña voltaram aos clubes de origem com o fim dos empréstimos.</p>\n<p>Em 2027, o Cruzeiro disputa o Campeonato Mineiro, o Brasileirão, a Copa do Brasil e a Libertadores. A estreia no estadual está prevista para 6 de janeiro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/222012_47.jpg",
-  "credito_foto": "Foto: Fernando Moreno/AGIF",
-  "fonte": "UOL",
-  "resumos": "",
-  "tags": [
-   "Cruzeiro",
-   "Pedro Lourenço",
-   "mercado da bola",
-   "SAF",
-   "2027"
-  ]
- },
- {
   "id": "261223_232840_72",
   "data": "2026-12-23T20:32:38-03:00",
   "titulo": "Jovem é preso com aparelho que destrava carros ao tentar furtar picape em BH",
@@ -7460,6 +7441,25 @@
    "SUS",
    "Carnaval",
    "Saúde"
+  ]
+ },
+ {
+  "id": "261225_232633_95",
+  "data": "2026-12-25T20:27:00-03:00",
+  "titulo": "Central Digital de Libras passa a atender pessoas surdas dos 853 municípios de Minas",
+  "linha_fina": "Serviço gratuito funciona 24 horas pelo aplicativo ICOM e conecta o cidadão a intérpretes em atendimentos de saúde, Justiça e outros órgãos.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Pessoas surdas de qualquer um dos 853 municípios de Minas Gerais passaram a ter acesso gratuito e remoto a intérpretes de Língua Brasileira de Sinais (Libras). A ampliação da Central Estadual Digital de Libras foi anunciada pelo Governo de Minas, por meio da Secretaria de Estado de Desenvolvimento Social (Sedese).</p>\n<p>Até então, o atendimento presencial estava disponível apenas em Belo Horizonte, na Região Metropolitana e em Juiz de Fora. Agora, o serviço é feito pela internet e chega a todas as regiões do estado, sem que o cidadão precise se deslocar.</p>\n<p>A central funciona 24 horas por dia, todos os dias da semana. Pela plataforma, o usuário é conectado a um intérprete que faz a tradução simultânea entre Libras e a língua portuguesa durante atendimentos em órgãos e serviços públicos, como consultas de saúde, questões judiciais e outras demandas.</p>\n<p>Para usar, é preciso instalar o aplicativo ICOM, disponível para Android e iOS, fazer um cadastro simples e escolher a opção \"Governo de Minas\". O usuário entra em uma fila e, em poucos minutos, começa a conversa com o intérprete. O serviço é operado em parceria com a empresa ICOM.</p>\n<p>Segundo o Governo de Minas, a medida busca facilitar o acesso a informações e direitos e dar mais autonomia às pessoas surdas no contato com o poder público.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/232633_95.jpg",
+  "credito_foto": "Foto: Reprodução/BH 24 Horas",
+  "fonte": "BH 24 Horas, com informações da Sedese",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "Libras",
+   "Sedese",
+   "Acessibilidade",
+   "Governo de Minas"
   ]
  }
 ]
