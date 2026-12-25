@@ -151585,5 +151585,19 @@
   "fonte": "Revista Oeste",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "08:42",
+  "id": "111826_68",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Voa Brasil prometeu 3 milhões de passagens a R$ 200, mas vendeu só 44 mil",
+  "titulo_orig": "Pobre viajando de avião? Governo Lula anunciou 3 milhões de passagens a R$ 200, mas vendeu apenas 44 mil",
+  "link": "https://www.conexaopolitica.com.br/politica/pobre-viajando-de-aviao-governo-lula-anunciou-3-milhoes-de-passagens-a-r-200-mas-vendeu-apenas-44-mil/",
+  "fonte": "Conexão Política",
+  "arte": "artes/2026-12-25/111826_68.jpg",
+  "media_id": "18040569461920067"
  }
 ]
