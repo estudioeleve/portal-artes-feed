@@ -153237,5 +153237,19 @@
   "fonte": "Lavras24Horas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "18:35",
+  "id": "211536_43",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Primeira mulher a comandar a PM de Minas vai deixar o cargo em janeiro",
+  "titulo_orig": "Primeira mulher a comandar a PM mineira em 251 anos deixará o cargo em janeiro",
+  "link": "https://www.plantaobrasil.net/noticias/171153-primeira-mulher-a-comandar-a-pm-mineira-em-251-anos-deixara-o-cargo-em-janeiro",
+  "fonte": "Plantão Brasil",
+  "arte": "artes/2026-12-25/211536_43.jpg",
+  "media_id": "18192596872420001"
  }
 ]
