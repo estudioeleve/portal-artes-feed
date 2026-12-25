@@ -1,24 +1,5 @@
 [
  {
-  "id": "261223_101702_41",
-  "data": "2026-12-23T07:20:09-03:00",
-  "titulo": "CGU e Sebrae lançam guia gratuito para pequenos negócios disputarem licitações e contratos grandes",
-  "linha_fina": "Material \"Integridade Cabe no Seu Negócio\" traz dez diretrizes; pesquisa mostra que 82% dos pequenos empresários não têm programa de integridade.",
-  "categoria": "comercio",
-  "texto": "<p>A Controladoria-Geral da União (CGU) e o Sebrae lançaram um guia gratuito para ajudar micro e pequenas empresas a criar programas de integridade e, com isso, ganhar espaço em licitações públicas e em contratos com grandes companhias. O material se chama \"Integridade Cabe no Seu Negócio\" e traz dez diretrizes práticas de transparência e ética.</p>\n<p>A iniciativa responde a um cenário de pouco conhecimento sobre o tema. Pesquisa do Sebrae feita em 2026 mostrou que 82% dos pequenos empresários não têm programa de integridade ou nem sabem o que é. Numa escala de 1 a 10, o conhecimento médio dos entrevistados sobre o assunto foi de apenas 3,8.</p>\n<p>Segundo Gabriel Portella, gerente de Integridade Corporativa do Sebrae, adotar essas práticas não exige investimento alto nem estrutura complexa. O principal, de acordo com ele, é o compromisso do dono do negócio com a transparência.</p>\n<p>O tema virou diferencial na hora de vender para o poder público. A Lei de Licitações (Lei nº 14.133/2021) prevê que programas de integridade podem ser usados como critério de desempate entre concorrentes, e o Decreto nº 12.304/2024 regulamenta a avaliação desses programas nas contratações federais. Grandes empresas também passaram a exigir esse cuidado dos fornecedores.</p>\n<p>Para o lojista e o pequeno empreendedor que querem vender para prefeituras, órgãos públicos ou grandes redes, a dica é baixar o guia nos sites da CGU e do Sebrae e procurar o atendimento do Sebrae, que oferece orientação gratuita sobre o tema.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/101702_41.jpg",
-  "credito_foto": "Agência Senado",
-  "fonte": "CGU / Sebrae",
-  "resumos": "",
-  "tags": [
-   "Sebrae",
-   "CGU",
-   "Licitações",
-   "Pequenos Negócios",
-   "Comércio"
-  ]
- },
- {
   "id": "261223_101715_46",
   "data": "2026-12-23T07:20:09-03:00",
   "titulo": "Sobrado desaba após deslizamento em Franco da Rocha (SP); adolescente é resgatada e três pessoas estão sob escombros",
@@ -7478,6 +7459,25 @@
    "Acidente",
    "Corpo de Bombeiros",
    "Sul de Minas"
+  ]
+ },
+ {
+  "id": "261225_113034_141",
+  "data": "2026-12-25T08:30:48-03:00",
+  "titulo": "Férias em Minas: Itabira tem 44 poemas de Drummond pelas ruas e cachoeira de 110 metros",
+  "linha_fina": "A cerca de 100 km de BH, a cidade natal do poeta oferece roteiro a pé pelos Caminhos Drummondianos e as cachoeiras do distrito de Ipoema.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Quem procura um passeio de férias perto de Belo Horizonte tem em Itabira, na região Central de Minas, a cerca de 100 km da capital, um roteiro que mistura literatura e natureza. A cidade natal de Carlos Drummond de Andrade espalhou 44 placas com versos do poeta pelas ruas onde ele viveu.</p>\n<p>Os chamados Caminhos Drummondianos colocam cada poema diante do lugar que o inspirou: a casa da infância, a câmara, o sobrado, a igreja. As placas são de ferro fundido e pesam cerca de 240 kg cada, segundo a Fundação Cultural Carlos Drummond de Andrade. A primeira foi instalada em 1997, e o conjunto ganhou novo desenho em 2009, feito pelo artista Léo Santana, autor da estátua do poeta em Copacabana.</p>\n<p>O roteiro a pé passa por três casas de memória: a Casa de Drummond, sobrado onde ele passou parte da infância; o Memorial Carlos Drummond de Andrade, projeto de Oscar Niemeyer aberto em 1998, na encosta do Pico do Amor, com vista para toda a cidade; e a Fazenda do Pontal, casa da família reconstruída em 2004.</p>\n<p>Fora do centro, o distrito de Ipoema reúne mais de 50 cachoeiras. A Cachoeira do Meio tem cerca de 110 metros de queda no meio da mata, e o acesso exige guia. A mais visitada é a Cachoeira Alta, a 12 km do distrito, com poço para banho. Ipoema também tem o Museu do Tropeiro, com peças e histórias de quem cruzava Minas no lombo de mula.</p>\n<p>Outro destino é a Serra dos Alves, povoado de casinhas e capela cercado de montanhas, com mirante para o vale. Para quem vai de carro, o ideal é reservar um fim de semana para conhecer a cidade e os distritos com calma.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/113034_141.jpg",
+  "credito_foto": "HVL/Wikimedia Commons",
+  "fonte": "Revista Oeste",
+  "resumos": "",
+  "tags": [
+   "Itabira",
+   "Carlos Drummond de Andrade",
+   "Turismo",
+   "Ipoema",
+   "Minas Gerais"
   ]
  }
 ]
