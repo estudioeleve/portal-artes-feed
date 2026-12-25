@@ -152229,5 +152229,33 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-25/151947_41.jpg",
   "media_id": "18187907902431587"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "12:26",
+  "id": "152615_63",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Gonet pede que Mendonça, Moraes, Toffoli e Nunes Marques fiquem fora de novo sorteio do caso Master",
+  "titulo_orig": "PGR pede exclusão de quatro ministros do STF em eventual novo sorteio do caso Banco Master - Poder Paraíba",
+  "link": "https://poderparaiba.com.br/pgr-pede-exclusao-de-quatro-ministros-do-stf-em-eventual-novo-sorteio-do-caso-banco-master/",
+  "fonte": "Poder Paraíba",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "12:26",
+  "id": "152619_1",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "DF cria estatal para absorver rombo do BRB causado por operações com o Banco Master",
+  "titulo_orig": "Governo do Distrito Federal cria estatal para administrar reestruturação do BRB",
+  "link": "https://veja.abril.com.br/economia/governo-do-distrito-federal-cria-estatal-para-administrar-reestruturacao-do-brb/",
+  "fonte": "VEJA",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
