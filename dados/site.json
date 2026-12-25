@@ -1,119 +1,5 @@
 [
  {
-  "id": "261222_012226_20",
-  "data": "2026-12-22T22:25:02-03:00",
-  "titulo": "Lei sancionada permite que app BH SIM mostre onde está o caminhão do lixo em BH",
-  "linha_fina": "Texto autoriza rastreio dos caminhões, consulta de itinerários, alertas e denúncias sobre a coleta, mas não obriga a Prefeitura nem fixa prazo.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>O prefeito de Belo Horizonte, Álvaro Damião (União Brasil), sancionou nesta terça-feira (22) uma lei que autoriza a Prefeitura a ampliar o aplicativo BH SIM para acompanhar a coleta de lixo. O texto, do vereador Tileléo (PP), foi publicado no Diário Oficial do Município.</p><p>Pela lei, o aplicativo poderá mostrar em tempo real por onde passam os caminhões de coleta, informar os itinerários programados, enviar alertas e receber denúncias sobre o serviço. Uma das funções previstas, chamada \"Lixo na Hora e Longe da Sua Porta\", avisa o morador quando o caminhão estiver chegando perto do endereço cadastrado.</p><p>A ideia é que o morador saiba a hora certa de colocar o lixo para fora, evitando sacos espalhados na calçada por muito tempo. Também haverá um canal específico para reclamar de falhas na coleta.</p><p>Segundo o autor, o objetivo é dar mais transparência à limpeza urbana e facilitar o descarte correto dos resíduos.</p><p>A lei, porém, apenas autoriza a mudança: a implantação não é obrigatória e não tem prazo definido. Os novos recursos dependem de a Prefeitura decidir ampliar o aplicativo.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/012226_20.jpg",
-  "credito_foto": "Foto: Reprodução/BH 24 Horas",
-  "fonte": "Diário Oficial do Município",
-  "resumos": "",
-  "tags": [
-   "BH SIM",
-   "coleta de lixo",
-   "Belo Horizonte",
-   "aplicativo",
-   "SLU"
-  ]
- },
- {
-  "id": "261222_012227_134",
-  "data": "2026-12-22T22:25:02-03:00",
-  "titulo": "BC informa exposição de dados de 471 mil chaves Pix de clientes da Neon",
-  "linha_fina": "Nome, CPF e dados da conta ficaram expostos entre agosto e novembro; saldos e senhas não foram atingidos, e o aviso só chega pelo app do banco.",
-  "categoria": "brasil",
-  "texto": "<p>O Banco Central informou nesta terça-feira (22) que dados de 471.843 chaves Pix de clientes da Neon Pagamentos ficaram expostos. É o sétimo incidente com o Pix em 2026 e o 27º desde que o sistema foi lançado, em novembro de 2020.</p><p>A exposição aconteceu entre 1º de agosto e 27 de novembro e envolveu nome do usuário, CPF, instituição, número da agência, número e tipo da conta, estatísticas de fraude e a própria chave Pix. Segundo o BC, o problema foi causado por falhas pontuais nos sistemas da instituição.</p><p>Dados protegidos pelo sigilo bancário, como saldos, senhas e extratos, não foram atingidos, e as informações expostas não permitem movimentar dinheiro. Mesmo com baixo impacto, o BC disse que decidiu divulgar o caso por transparência.</p><p>Os clientes afetados serão avisados apenas pelo aplicativo ou pelo internet banking da Neon. O Banco Central pede que as pessoas desconsiderem ligações, SMS, mensagens e e-mails sobre o assunto, que podem ser tentativas de golpe.</p><p>O caso será investigado, e a instituição pode receber multa, suspensão ou até exclusão do Pix, conforme a gravidade. Com 27 milhões de clientes, a Neon atua como banco digital e é classificada como instituição de pagamento.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/012227_134.jpg",
-  "credito_foto": "Foto: Bruno Peres/Agência Brasil",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "Pix",
-   "Banco Central",
-   "Neon",
-   "vazamento de dados",
-   "golpe"
-  ]
- },
- {
-  "id": "261222_012233_183",
-  "data": "2026-12-22T22:25:02-03:00",
-  "titulo": "PBH promete 600 ônibus novos e recapeamento dos corredores em 2027 para segurar a passagem",
-  "linha_fina": "Damião diz que frota nova e asfalto melhor reduzem gasto com diesel e manutenção e permitem manter a tarifa principal em R$ 6,25.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A Prefeitura de Belo Horizonte anunciou nesta terça-feira (22) que vai colocar 600 ônibus novos no sistema em 2027 e dar prioridade ao recapeamento das ruas usadas pelo transporte coletivo. Segundo o prefeito Álvaro Damião (União Brasil), as duas medidas devem reduzir o subsídio pago às empresas e ajudar a manter a passagem principal em R$ 6,25 no próximo ano.</p><p>De acordo com o prefeito, cerca de 400 ônibus já entraram na frota em 2026. Com os 600 previstos, a capital chegaria a mil veículos novos, além de 100 ônibus elétricos.</p><p>\"As economias que se fazem tanto no diesel, porque o consumo do ônibus novo é menor, quanto na manutenção deles, nos permitem fazer uma mudança no sistema que a prefeitura vinha fazendo até hoje, que era aumentar a passagem todo final de ano\", afirmou Damião.</p><p>A segunda frente é o asfalto. O recapeamento vai se concentrar nos trajetos das linhas, nos corredores e nas faixas exclusivas de ônibus. A avaliação da Prefeitura é que ruas em melhor estado diminuem o desgaste dos veículos e, com isso, os gastos com conserto.</p><p>O anúncio faz parte da nova política tarifária, que também cortou pela metade a passagem das linhas alimentadoras. A redução do subsídio às empresas é um dos pontos mais cobrados por vereadores e entidades nos debates sobre o transporte da capital.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/012233_183.jpg",
-  "credito_foto": "Foto: Reprodução/BH 24 Horas",
-  "fonte": "Prefeitura de Belo Horizonte",
-  "resumos": "",
-  "tags": [
-   "ônibus",
-   "PBH",
-   "Álvaro Damião",
-   "tarifa",
-   "transporte coletivo"
-  ]
- },
- {
-  "id": "261222_012314_127",
-  "data": "2026-12-22T22:25:02-03:00",
-  "titulo": "Bombeiros encerram buscas por idoso de 79 anos desaparecido em Nova Serrana; Polícia Civil assume",
-  "linha_fina": "Gentil Alves de Lima sumiu em 12 de dezembro, depois de sair de um sítio para cuidar do gado; câmeras o mostraram indo em direção a uma mata.",
-  "categoria": "minas-gerais",
-  "texto": "<p>O Corpo de Bombeiros Militar de Minas Gerais encerrou as buscas em áreas de mata por Gentil Alves de Lima, de 79 anos, desaparecido desde 12 de dezembro em Nova Serrana, no Centro-Oeste do estado. O último dia de trabalho em campo foi sexta-feira (18), sem que o idoso fosse encontrado.</p><p>O fim da operação foi confirmado nesta terça-feira (22), quando a Polícia Civil passou a acompanhar o caso como desaparecimento de pessoa.</p><p>Gentil sumiu depois de sair de um sítio na região conhecida como Mamão, perto do bairro Novo Horizonte, para fazer o manejo do gado. Os familiares perceberam a ausência, começaram a procurar e acionaram os bombeiros no domingo (13).</p><p>Câmeras de propriedades rurais vizinhas ajudaram a orientar as buscas. Uma imagem mostra o idoso passando por uma estrada de acesso ao sítio por volta das 3h09 do dia 12. Outra, das 5h30, o registra caminhando em direção a uma mata, a cerca de 100 metros de onde costumava trabalhar. Foi o último registro conhecido.</p><p>Equipes e parentes percorreram matas, pastos, propriedades rurais e terrenos de difícil acesso. Quem tiver informações sobre o paradeiro de Gentil pode ligar para a polícia pelo 190 ou para o Disque Denúncia, no 181.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/012314_127.jpg",
-  "credito_foto": "Foto: Reprodução/BH 24 Horas",
-  "fonte": "Corpo de Bombeiros",
-  "resumos": "",
-  "tags": [
-   "Nova Serrana",
-   "desaparecido",
-   "Corpo de Bombeiros",
-   "Polícia Civil",
-   "idoso"
-  ]
- },
- {
-  "id": "261222_012708_27",
-  "data": "2026-12-22T22:28:01-03:00",
-  "titulo": "Fux critica Gilmar no julgamento sobre a \"guerra de liminares\", e pedido de vista adia decisão no STF",
-  "linha_fina": "Placar está 2 a 1 pela proposta de Gilmar de limitar decisões individuais; Mendonça pediu vista e Fachin manteve a votação aberta até 8 de janeiro.",
-  "categoria": "politica",
-  "texto": "<p>O julgamento no Supremo Tribunal Federal (STF) que discute limites para as decisões individuais dos ministros ficou para depois. O ministro André Mendonça pediu vista, ou seja, mais tempo para analisar o caso, e o resultado não será proclamado enquanto ele não devolver o processo, o que pode levar até 90 dias. Antes disso, Luiz Fux abriu divergência e fez críticas duras a Gilmar Mendes.</p><p>A discussão começou depois que, na semana passada, ministros tomaram decisões opostas sobre a diplomação do senador eleito pelo Paraná Deltan Dallagnol (Novo), num vai e vem de liminares. Gilmar apresentou uma questão de ordem propondo que um ministro não possa, sozinho, derrubar a decisão de outro em processos diferentes, e que toda liminar individual seja levada logo ao plenário.</p><p>Gilmar também questionou Fux por ter usado um processo sobre a responsabilidade das redes sociais para derrubar uma decisão de tema eleitoral. Para ele, \"nada há de republicano em semelhante modo de proceder\".</p><p>Na noite de segunda-feira (21), Fux apresentou um voto de 55 páginas. Defendeu que qualquer mudança seja discutida em sessão presencial e feita por alteração no regimento interno, questionou a pressa de uma sessão extraordinária no recesso e citou decisões do próprio Gilmar. \"Entre uma afirmação e outra, não mudou o regimento. Mudou o lado em que a urgência se encontra\", escreveu. Ele ainda criticou a postura do colega como decano: \"Antiguidade é fato do calendário; decanato é conduta\".</p><p>Nesta terça-feira (22), Cristiano Zanin acompanhou Gilmar, e o placar ficou em 2 a 1. O presidente do STF, Edson Fachin, manteve a sessão virtual aberta até 8 de janeiro para os demais votos. Em mensagem de Natal, Fachin pediu respeito entre os colegas: \"Podemos discordar sem deixar de nos respeitar\".</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/012708_27.jpg",
-  "credito_foto": "Foto: Reprodução/Jornal Nacional",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "STF",
-   "Gilmar Mendes",
-   "Luiz Fux",
-   "liminares",
-   "Fachin"
-  ]
- },
- {
-  "id": "261222_012723_181",
-  "data": "2026-12-22T22:28:01-03:00",
-  "titulo": "Nova lei prevê multa para quem contratar serviço feito com carroça em BH",
-  "linha_fina": "Texto publicado no Diário Oficial reforça a proibição da tração animal, em vigor desde janeiro, e alcança também quem contrata ou se beneficia do serviço.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Uma lei publicada no Diário Oficial do Município nesta terça-feira (22) passa a prever punições para quem contratar, intermediar ou se beneficiar de serviços feitos com carroças em Belo Horizonte. O uso de veículos de tração animal já é proibido na capital desde janeiro deste ano.</p><p>Entre as sanções estão multa, apreensão de equipamentos, embargo de obras ou serviços, cassação do licenciamento e interdição da atividade ou do estabelecimento. Na prática, a lei deixa claro que a responsabilidade não é só de quem conduz a carroça, mas também de quem paga pelo serviço, como em fretes e retirada de entulho.</p><p>O texto nasceu de um projeto do vereador Wanderley Porto (PRD). Segundo ele, a ideia é tornar explícita uma proibição que já estava implícita na legislação, dando mais segurança jurídica à aplicação, sem criar penalidades novas e usando um regime de sanções que já existe.</p><p>A circulação de veículos de tração animal em Belo Horizonte foi proibida em 22 de janeiro de 2026, com base na Lei 11.285, de 2021. A mesma legislação criou o programa Carreto do Bem, que prevê a troca gradual das carroças por veículos motorizados para os antigos carroceiros.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-22/012723_181.jpg",
-  "credito_foto": "Foto: Reprodução/g1 Minas",
-  "fonte": "Diário Oficial do Município",
-  "resumos": "",
-  "tags": [
-   "carroças",
-   "tração animal",
-   "Belo Horizonte",
-   "Carreto do Bem",
-   "lei"
-  ]
- },
- {
   "id": "261222_012734_318",
   "data": "2026-12-22T22:28:01-03:00",
   "titulo": "Cesta nas Férias: 21 mil famílias ainda não buscaram os alimentos em BH, e prazo acaba dia 28",
@@ -7483,6 +7369,118 @@
    "Calor",
    "Inmet",
    "Rio São Francisco"
+  ]
+ },
+ {
+  "id": "261224_022212_28",
+  "data": "2026-12-24T23:25:54-03:00",
+  "titulo": "Projeto aprovado no Congresso pode cortar até 440 mil vagas de jovem aprendiz",
+  "linha_fina": "Mudança no cálculo da cota tira funções perigosas e insalubres da conta; multa por aprendiz não contratado sobe para R$ 1.500. Texto vai à sanção.",
+  "categoria": "comercio",
+  "texto": "<p>Um projeto aprovado pelo Congresso Nacional pode reduzir em quase dois terços o número de vagas que as empresas são obrigadas a oferecer a jovens aprendizes. Segundo estudo do Ministério do Trabalho, mais de 440 mil das 718 mil vagas hoje ocupadas por aprendizes no Brasil podem ser afetadas pela mudança, que agora segue para sanção do presidente Lula (PT).</p>\n<p>Pela lei atual, empresas com sete ou mais funcionários precisam ter de 5% a 15% dos postos que exigem formação profissional ocupados por aprendizes de 14 a 24 anos. A emenda apresentada no Senado e aprovada também pela Câmara mantém esses percentuais, mas diminui a base de cálculo: deixam de contar as atividades perigosas, insalubres, externas, ligadas à safra e incompatíveis com o trabalho de menores de 18 anos.</p>\n<p>Na prática, setores como agropecuária, transporte, telemarketing e segurança privada passariam a ser obrigados a contratar bem menos aprendizes. Ao defender a emenda no começo de dezembro, a senadora Tereza Cristina (PP) afirmou que a regra atual distorce a cota ao incluir funções que adolescentes não podem exercer.</p>\n<p>O Centro de Integração Empresa-Escola (CIEE) discorda. Para Humberto Casagrande Neto, da entidade, o programa vai até os 24 anos e, nas funções vetadas a menores, as empresas podem contratar aprendizes de 18 a 24 anos, um grupo grande de jovens que terminou o ensino médio e procura a primeira profissão.</p>\n<p>O texto também endurece a punição para quem descumpre a lei: a multa por aprendiz não contratado passa de R$ 416 para R$ 1.500. A ideia é evitar que sair mais barato pagar a multa do que cumprir a cota.</p>\n<p>O Ministério Público do Trabalho pediu o veto integral do projeto, por entender que as mudanças reduzem as oportunidades para os jovens. Se Lula vetar o texto, no todo ou em parte, a decisão volta para análise do Congresso.</p>\n<p>Para o comerciante e o pequeno empresário, a recomendação é acompanhar a sanção: a cota e a multa novas só passam a valer depois da publicação da lei.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/022212_28.jpg",
+  "credito_foto": "Foto: Reprodução/TV Globo",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "Jovem Aprendiz",
+   "Congresso Nacional",
+   "Comércio",
+   "Emprego",
+   "CIEE"
+  ]
+ },
+ {
+  "id": "261224_022308_5",
+  "data": "2026-12-24T23:25:54-03:00",
+  "titulo": "Golpe invade iPhone desatualizado sem nenhum clique e rouba contas do Instagram",
+  "linha_fina": "Kaspersky identificou ataque que infecta o aparelho só ao abrir uma página; alvo são criptomoedas, senhas e contas de Instagram e Telegram.",
+  "categoria": "brasil",
+  "texto": "<p>Pesquisadores da Kaspersky identificaram uma campanha de ataques contra usuários de iPhone capaz de infectar o aparelho sem que a vítima precise clicar em nada. A descoberta foi divulgada em 21 de dezembro pela Equipe Global de Pesquisa e Análise (GReAT) da empresa de segurança.</p>\n<p>Segundo os pesquisadores, o ataque usa dois conjuntos de ferramentas que exploram falhas do sistema: um deles atinge iPhones com iOS 13 a 17, e o outro é voltado ao iOS 18. Basta uma página maliciosa ser carregada em um aparelho desatualizado para a infecção acontecer.</p>\n<p>O código malicioso foi encontrado funcionando dentro do aplicativo do Instagram, o que sugere que as páginas são espalhadas por anúncios ou links nas redes sociais.</p>\n<p>O principal objetivo dos criminosos é roubar criptomoedas guardadas em carteiras digitais como Coinbase Wallet, MetaMask e Trust Wallet. O programa também coleta gravações de áudio, capturas de tela, fotos, arquivos e as senhas salvas no chaveiro do iOS. A Kaspersky confirmou casos de contas de Instagram e Telegram invadidas.</p>\n<p>De acordo com a empresa, a Apple já corrigiu as falhas exploradas, e os iPhones com o sistema atualizado estão protegidos. Como o programa fica só na memória do aparelho e não resiste a uma reinicialização, a recomendação é reiniciar o celular com regularidade, manter o iOS sempre em dia e encerrar as sessões abertas no Instagram e no Telegram.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/022308_5.jpg",
+  "credito_foto": "Foto: Reprodução/TecMundo",
+  "fonte": "TecMundo",
+  "resumos": "",
+  "tags": [
+   "iPhone",
+   "Golpe",
+   "Segurança Digital",
+   "Instagram",
+   "Kaspersky"
+  ]
+ },
+ {
+  "id": "261224_022320_37",
+  "data": "2026-12-24T23:25:54-03:00",
+  "titulo": "Natal em Nova York deve atrair recorde de 8 milhões de turistas, acima da Copa do Mundo",
+  "linha_fina": "Temporada de festas gera impacto direto de US$ 500 milhões; casas iluminadas de Dyker Heights, no Brooklyn, viraram atração.",
+  "categoria": "mundo",
+  "texto": "<p>Nova York deve receber um número recorde de visitantes nesta temporada de fim de ano. O Departamento de Turismo da cidade estima que 8,1 milhões de pessoas passem por lá durante as festas, mais do que o movimento registrado durante a Copa do Mundo, no meio do ano.</p>\n<p>A temporada de Natal gera um impacto econômico direto de cerca de US$ 500 milhões. Com média de 8 °C em dezembro, turistas enfrentam o frio para patinar no gelo, passear pelas feirinhas de Natal e ver as vitrines decoradas da Quinta Avenida, cenários que ficaram famosos nos filmes de Hollywood.</p>\n<p>Entre os visitantes estão muitos brasileiros. Os irmãos Marina e Eduardo Martins contaram que aproveitaram o frio para patinar e descreveram o Natal na cidade como mágico.</p>\n<p>Uma das atrações mais procuradas fica longe de Manhattan. Em Dyker Heights, no Brooklyn, moradores transformam as casas em um grande espetáculo de luzes há 40 anos, com Papais Noéis gigantes, neve artificial e até telões. Guias levam grupos todos os dias ao bairro.</p>\n<p>A empresária brasileira Jaqueline Queiroz, que mora em Nova York há 20 anos, levou os filhos pela primeira vez ao bairro iluminado e disse que o lugar parece \"um mundo especial de Natal\".</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/022320_37.jpg",
+  "credito_foto": "Foto: Reprodução/TV Globo",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "Nova York",
+   "Natal",
+   "Turismo",
+   "Estados Unidos"
+  ]
+ },
+ {
+  "id": "261224_022334_92",
+  "data": "2026-12-24T23:25:54-03:00",
+  "titulo": "Petições no STF mais que dobram em seis anos, enquanto abertura de inquéritos cai",
+  "linha_fina": "Registros passaram de 588 para 1.226 entre 2021 e 2026; André Mendonça concentra o maior número de petições em tramitação.",
+  "categoria": "politica",
+  "texto": "<p>O Supremo Tribunal Federal (STF) registrou alta de 108,5% no número de petições recebidas entre 2021 e 2026. Os registros passaram de 588 para 1.226 no período, segundo levantamento feito com base no Relatório de Atividades do tribunal e na plataforma Corte Aberta.</p>\n<p>No sentido contrário, a abertura de novos inquéritos caiu 31,25%, de 16 para 11. A diferença chama atenção porque a petição é usada para pedidos, manifestações e medidas que não se encaixam em outras classes processuais, inclusive em apurações conduzidas no Supremo, sem a necessidade de abrir um inquérito formal, que tem regras próprias de prazo e prorrogação.</p>\n<p>Hoje há 907 petições em tramitação no STF. O ministro André Mendonça concentra o maior número, com 230 processos, seguido pelo presidente da Corte, Edson Fachin, com 156, e por Alexandre de Moraes, com 135. Entre os 58 inquéritos em andamento, Moraes é relator de 17, Mendonça de oito e Fachin de sete.</p>\n<p>Uma das petições sob responsabilidade de Mendonça é a que apura suspeitas de fraude envolvendo o Banco Master. A relatoria chegou a ir para a Presidência em setembro, mas Fachin determinou a volta do caso ao ministro em dezembro.</p>\n<p>A distribuição das petições costuma ser feita por sorteio. Quando há ligação com processo já em andamento, vale a prevenção, que manda o novo pedido ao relator do caso anterior, como ocorreu no inquérito das fake news, relatado por Moraes e arquivado por Fachin em novembro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/022334_92.jpg",
+  "credito_foto": "Foto: Reprodução/Diário do Poder",
+  "fonte": "Diário do Poder",
+  "resumos": "",
+  "tags": [
+   "STF",
+   "André Mendonça",
+   "Edson Fachin",
+   "Alexandre de Moraes",
+   "Política"
+  ]
+ },
+ {
+  "id": "261224_022401_81",
+  "data": "2026-12-24T23:25:54-03:00",
+  "titulo": "Trump diz que vai decidir \"nas próximas semanas\" se faz ação militar em Cuba",
+  "linha_fina": "Em entrevista à NBC na véspera de Natal, presidente americano afirmou não saber se a ilha fabrica armas e disse que \"vamos descobrir\".",
+  "categoria": "mundo",
+  "texto": "<p>O presidente dos Estados Unidos, Donald Trump, afirmou nesta quinta-feira (24) que o governo americano vai avaliar nas próximas semanas a necessidade de uma ação militar em Cuba. A declaração foi dada por telefone à emissora NBC News, na véspera de Natal.</p>\n<p>\"Não sabemos, mas nas próximas semanas vamos chegar a uma conclusão\", disse Trump. Segundo ele, Washington ainda não sabe se a ilha está fabricando armas, \"mas vamos descobrir\".</p>\n<p>No início de dezembro, em outra entrevista à mesma emissora, o republicano já havia dito acreditar que \"algo vai acontecer com Cuba\" antes do fim do mandato e admitido a possibilidade de troca no comando do país caribenho.</p>\n<p>Desta vez, questionado de novo sobre uma eventual mudança de governo em Havana, Trump disse não ter certeza e comparou a situação ao conflito entre Estados Unidos e Irã. \"Derrubamos dois regimes no Irã e agora eles têm um terceiro regime\", afirmou. \"Ainda é um pouco cedo no cronograma para Cuba.\"</p>\n<p>As falas ocorrem em meio ao endurecimento do discurso de integrantes do alto escalão do governo americano sobre uma possível incursão na ilha.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/022401_81.jpg",
+  "credito_foto": "Foto: Reprodução/Jornal da Cidade Online",
+  "fonte": "NBC News",
+  "resumos": "",
+  "tags": [
+   "Donald Trump",
+   "Cuba",
+   "Estados Unidos",
+   "Mundo"
+  ]
+ },
+ {
+  "id": "261224_022414_29",
+  "data": "2026-12-24T23:25:55-03:00",
+  "titulo": "Grávida do primeiro filho, Sasha ganha beijo de João Lucas na barriga no Natal",
+  "linha_fina": "Casal espera um menino; dias antes, a filha de Xuxa cantou \"Lua de Cristal\" com a mãe no show do Maracanã.",
+  "categoria": "entretenimento",
+  "texto": "<p>Grávida do primeiro filho, Sasha Meneghel ganhou um beijo na barriga do marido, o cantor e ator João Lucas, em fotos de Natal publicadas por ele nos Stories do Instagram nesta quinta-feira (24). Nas imagens, o casal aparece aproveitando a data em meio à natureza.</p>\n<p>\"Feliz Natal, da nossa família, pra vocês\", escreveu João Lucas. Os dois anunciaram a gravidez no fim de outubro e esperam um menino.</p>\n<p>Sasha, filha de Xuxa e Luciano Szafir, também roubou a cena no show mais recente da turnê da mãe, \"O Último Voo da Nave\", no domingo (20), no Maracanã, no Rio de Janeiro, quando as duas cantaram juntas o clássico \"Lua de Cristal\".</p>\n<p>Nas redes, Xuxa destacou o momento ao lado da filha. \"Ter minha filha (com meu netinho na barriga) ao meu lado cantando Lua de Cristal foi a cereja do bolo pra fechar esse ano incrível com chave de ouro\", escreveu a apresentadora, que agradeceu ao público que enfrentou a chuva no estádio.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/022414_29.jpg",
+  "credito_foto": "Foto: Reprodução/Instagram",
+  "fonte": "Quem",
+  "resumos": "",
+  "tags": [
+   "Sasha Meneghel",
+   "João Lucas",
+   "Xuxa",
+   "Natal",
+   "Entretenimento"
   ]
  }
 ]
