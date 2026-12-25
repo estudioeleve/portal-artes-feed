@@ -151529,5 +151529,33 @@
   "fonte": "O TEMPO Betim",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "08:24",
+  "id": "112341_184",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "cruzeiro",
+  "titulo": "Cruzeiro quer jogar o Mineiro no Independência para cortar gastos; clássico fica no Mineirão",
+  "titulo_orig": "Independência ou Mineirão? Cruzeiro busca acordo para reduzir gastos em 2027",
+  "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/25/independencia-ou-mineirao-cruzeiro-busca-acordo-para-reduzir-gastos-em-2027.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "08:24",
+  "id": "112347_173",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Batida entre carreta, van e carro fecha a MGC-491 em Elói Mendes e carga derrama perto de córrego",
+  "titulo_orig": "Correio do Povo Penedo - Acidente na MGC-491 provoca derramamento e risco ambiental",
+  "link": "https://correiodopovo-al.com.br/noticia/2026/12/25/acidente-na-mgc-491-provoca-derramamento-e-risco-ambiental",
+  "fonte": "Correio do Povo Penedo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

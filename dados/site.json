@@ -1,24 +1,5 @@
 [
  {
-  "id": "261223_101650_85",
-  "data": "2026-12-23T07:20:09-03:00",
-  "titulo": "Câmeras com inteligência artificial acham em Montes Claros moto furtada em Sabará",
-  "linha_fina": "Sistema Guardiã dos Montes emitiu alerta na Avenida Sidney Chaves; moto tinha registro de furto desde agosto e o condutor foi levado à delegacia.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Uma motocicleta furtada em Sabará, na Região Metropolitana de Belo Horizonte, foi encontrada a mais de 400 quilômetros dali, em Montes Claros, no Norte de Minas, graças a um sistema de câmeras com inteligência artificial. A moto foi identificada na sexta-feira (18), quando circulava pela Avenida Sidney Chaves.</p>\n<p>O veículo tinha registro de furto desde agosto. O alerta foi emitido pelo Guardiã dos Montes, sistema de videomonitoramento implantado pela Prefeitura de Montes Claros, que cruza as imagens com bancos de dados de veículos furtados ou roubados.</p>\n<p>Depois do alerta, a Guarda Municipal mobilizou três viaturas para a abordagem. A moto foi recuperada e o condutor foi levado à delegacia para prestar esclarecimentos.</p>\n<p>O Guardiã dos Montes usa recursos de inteligência artificial e reconhecimento facial para ajudar a identificar veículos com restrição e pessoas com mandado de prisão em aberto, além de situações que exigem a presença das forças de segurança.</p>\n<p>Segundo a administração de Montes Claros, a ocorrência mostra como o monitoramento eletrônico amplia a capacidade de resposta das equipes. Para os moradores de Sabará e da Grande BH que tiveram veículos furtados, o caso também serve de lembrete: manter o boletim de ocorrência registrado é o que permite que sistemas como esse localizem o veículo em qualquer lugar.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/101650_85.jpg",
-  "credito_foto": "Divulgação/Prefeitura de Montes Claros",
-  "fonte": "Gazeta Norte Mineira",
-  "resumos": "",
-  "tags": [
-   "Sabará",
-   "Montes Claros",
-   "Guarda Municipal",
-   "Segurança",
-   "Furto de Moto"
-  ]
- },
- {
   "id": "261223_101702_41",
   "data": "2026-12-23T07:20:09-03:00",
   "titulo": "CGU e Sebrae lançam guia gratuito para pequenos negócios disputarem licitações e contratos grandes",
@@ -7478,6 +7459,25 @@
    "Betim",
    "Basquete",
    "Esporte"
+  ]
+ },
+ {
+  "id": "261225_112347_173",
+  "data": "2026-12-25T08:24:12-03:00",
+  "titulo": "Batida entre carreta, van e carro fecha a MGC-491 em Elói Mendes e carga derrama perto de córrego",
+  "linha_fina": "Carreta desceu uma ribanceira depois de tentar desviar de um carro acidentado; órgãos ambientais foram chamados por causa do material espalhado.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Um acidente entre uma carreta, uma van e um carro de passeio interditou totalmente a rodovia MGC-491, na altura do km 220, em Elói Mendes, no Sul de Minas. Parte da carga transportada pela van se espalhou pela pista e provocou preocupação ambiental, porque há um córrego a cerca de 500 metros do local.</p>\n<p>Segundo o Corpo de Bombeiros, o carro de passeio já tinha se envolvido em outro acidente e estava parado na rodovia. Os ocupantes estavam fora do veículo, sinalizando a pista para alertar os motoristas.</p>\n<p>A carreta seguia de Elói Mendes para Paraguaçu e, ao encontrar o carro acidentado, o motorista tentou desviar pela contramão. Nesse momento, bateu na van, que vinha no sentido contrário. Com o impacto, o condutor da carreta perdeu o controle, saiu da pista e desceu uma ribanceira. A van ficou imobilizada sobre a via, com a carga espalhada.</p>\n<p>Órgãos ambientais foram acionados para identificar o material, avaliar o risco e definir a contenção e o transbordo da carga. Até a última atualização dos bombeiros, não havia confirmação de que o produto tivesse chegado ao córrego.</p>\n<p>A pista ficou fechada nos dois sentidos durante o atendimento. Motoristas que passam pela região devem redobrar a atenção e seguir as orientações das equipes no local.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/112347_173.jpg",
+  "credito_foto": "Divulgação/CBMMG",
+  "fonte": "Corpo de Bombeiros Militar de Minas Gerais",
+  "resumos": "",
+  "tags": [
+   "Elói Mendes",
+   "MGC-491",
+   "Acidente",
+   "Corpo de Bombeiros",
+   "Sul de Minas"
   ]
  }
 ]
