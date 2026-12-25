@@ -153419,5 +153419,19 @@
   "fonte": "Jornal do Brasil",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "19:40",
+  "id": "222409_126",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Explosão em forno de padaria fere funcionário e fogo destrói prédio em Botelhos",
+  "titulo_orig": "Explosão em padaria deixa funcionário gravemente ferido no Natal em MG",
+  "link": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/cidades/2026/12/25/explosao-em-padaria-deixa-funcionario-gravemente-ferido-no-natal-em-mg.html",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-25/222409_126.jpg",
+  "media_id": "18004376174823572"
  }
 ]
