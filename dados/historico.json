@@ -154441,5 +154441,19 @@
   "fonte": "O GLOBO",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "08:38",
+  "id": "111947_10",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Morre aos 95 anos Walmir Lima, pioneiro do samba baiano e autor de \"Ilha de Maré\"",
+  "titulo_orig": "Quem era Walmir Lima, cantor e compositor baiano que morreu aos 95 anos",
+  "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/26/quem-era-walmir-lima.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-26/111947_10.jpg",
+  "media_id": "18123396575100806"
  }
 ]
