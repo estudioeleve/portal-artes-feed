@@ -1,23 +1,5 @@
 [
  {
-  "id": "261223_002020_88",
-  "data": "2026-12-23T21:22:34-03:00",
-  "titulo": "Rio vai cobrar taxa de até R$ 20 por dia de turistas a partir de março de 2027",
-  "linha_fina": "Lei sancionada por Eduardo Cavaliere cobra R$ 20 de estrangeiros e R$ 10 de visitantes de outros estados; moradores do RJ são isentos.",
-  "categoria": "brasil",
-  "texto": "<p>O prefeito do Rio de Janeiro, Eduardo Cavaliere, sancionou sem vetos a lei que cria uma taxa diária de até R$ 20 para turistas que visitarem a capital fluminense. A norma foi publicada no Diário Oficial do Município nesta quarta-feira (23) e deve começar a valer em março de 2027.</p>\n<p>Chamada de Taxa de Promoção e Fomento ao Turismo, a cobrança vale para quem se hospedar em hotéis, pousadas e imóveis de temporada, inclusive alugados por aplicativos. Passageiros de cruzeiros também vão pagar.</p>\n<p>O valor depende de onde o visitante mora, não da nacionalidade: R$ 20 por dia para quem reside no exterior, R$ 10 para moradores de outros estados e isenção para quem vive no estado do Rio. A cobrança é limitada a sete dias seguidos, com descontos progressivos a partir do quinto dia.</p>\n<p>Também ficam isentas crianças com menos de 12 anos e pessoas que estiverem na cidade para trabalhar em eventos. O recolhimento será feito pelos meios de hospedagem, locadores, plataformas de pagamento e operadoras de cruzeiros.</p>\n<p>O projeto, de autoria do vereador Márcio Ribeiro (PSD) e da Comissão de Constituição, Justiça e Redação, foi aprovado pela Câmara Municipal em 10 de dezembro. Para mineiros que pretendem viajar ao Rio a partir de março, a taxa será de R$ 10 por dia de hospedagem.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/002020_88.jpg",
-  "credito_foto": "Reprodução/Congresso em Foco",
-  "fonte": "Congresso em Foco",
-  "resumos": "",
-  "tags": [
-   "Rio de Janeiro",
-   "Turismo",
-   "Eduardo Cavaliere",
-   "Brasil"
-  ]
- },
- {
   "id": "261223_012445_21",
   "data": "2026-12-23T22:29:46-03:00",
   "titulo": "Delegado da Polícia Civil é preso no Aeroporto de Confins com cogumelos e ecstasy",
@@ -7461,6 +7443,25 @@
    "Incêndio",
    "Corpo de Bombeiros",
    "Idosos"
+  ]
+ },
+ {
+  "id": "261225_022410_7",
+  "data": "2026-12-25T23:28:31-03:00",
+  "titulo": "Briga em churrasco de Natal termina com pedreiro baleado no pescoço em BH",
+  "linha_fina": "Inimizade antiga entre vizinhos acabou em facada e tiros na Rua das Orquídeas; adolescente de 13 anos foi atingida de raspão na mão.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Uma confraternização de Natal terminou com um pedreiro baleado no pescoço e uma adolescente ferida nesta sexta-feira (25), na Rua das Orquídeas, no bairro Jardim Vitória, região Nordeste de Belo Horizonte. Dois homens, ambos na faixa dos 50 anos, foram detidos pela Polícia Militar por tentativa de homicídio.</p>\n<p>De acordo com testemunhas, a ocorrência envolve uma inimizade antiga entre moradores da mesma rua. Durante o encontro com familiares, o homem que preparava o churrasco teria sido agredido a socos por um vizinho que invadiu a casa.</p>\n<p>Segundo familiares do dono do imóvel, ele reagiu para se defender e atingiu o invasor com uma faca. O homem ferido, então, foi até a própria residência, pegou uma arma de fogo, voltou ao local e fez vários disparos contra as pessoas que estavam na confraternização.</p>\n<p>Um pedreiro que prestava serviço no imóvel foi atingido no pescoço. Ele recebeu o primeiro atendimento na Unidade de Pronto Atendimento (UPA) de Sabará e depois foi transferido em estado delicado para o Hospital João XXIII, referência em trauma na capital. Uma adolescente de 13 anos sofreu um ferimento de raspão na mão, sem gravidade.</p>\n<p>A Polícia Militar levou os dois envolvidos para a UPA de Sabará, onde receberam atendimento, com previsão de serem encaminhados depois à delegacia. A Polícia Civil deve investigar o caso.</p>\n<p>O estado de saúde do pedreiro não havia sido atualizado até a publicação desta matéria.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/022410_7.jpg",
+  "credito_foto": "Reprodução/Itatiaia",
+  "fonte": "Rádio Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Jardim Vitória",
+   "PMMG",
+   "Segurança",
+   "Natal"
   ]
  }
 ]
