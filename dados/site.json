@@ -1,23 +1,5 @@
 [
  {
-  "id": "261224_222512_97",
-  "data": "2026-12-24T19:27:44-03:00",
-  "titulo": "Gaúcho que mora em BH viraliza com vídeos sobre o jeito mineiro de falar",
-  "linha_fina": "Lucas se mudou para a capital em 2020, casou com uma mineira e mostra expressões como \"cê tá doido\" e \"fica agarrado\".",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Um gaúcho que vive em Belo Horizonte tem feito sucesso nas redes sociais ao mostrar, com bom humor, o jeito especial dos mineiros falarem. Lucas se mudou para a capital mineira em 2020 e passou a gravar vídeos sobre o que aprendeu desde então.</p>\n<p>Nos vídeos, ele destaca expressões que fazem parte do dia a dia de quem é de Minas, como \"cê tá doido\" e \"fica agarrado\", e comenta hábitos que chamaram a atenção dele logo que chegou.</p>\n<p>Casado com uma mineira, Lucas diz que se apaixonou pela comida e pelas tradições do estado. Um dos costumes que mais o marcaram foi o de servir as visitas primeiro. \"No Sul, não servimos os outros primeiro, é algo que aprendi aqui\", contou em entrevista à RECORD Minas.</p>\n<p>O olhar de quem veio de fora tem encantado os próprios mineiros, que se identificam com as situações e compartilham os vídeos nas redes. Nos comentários, muitos seguidores brincam que ele já pode ser considerado mineiro \"de carteirinha\".</p>\n<p>O sucesso dos vídeos mostra como o sotaque e os costumes de Minas continuam despertando curiosidade e carinho em gente de todo o Brasil, principalmente na época de festas, quando as famílias se reúnem em volta da mesa.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/222512_97.jpg",
-  "credito_foto": "Reprodução/RECORD Minas",
-  "fonte": "R7",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Viralizou",
-   "Minas Gerais",
-   "Cultura"
-  ]
- },
- {
   "id": "261224_222515_78",
   "data": "2026-12-24T19:27:45-03:00",
   "titulo": "Governo remaneja orçamento do FGTS de 2026 para programas de moradia, cidades e transporte",
@@ -7442,6 +7424,26 @@
    "Belo Horizonte",
    "Natal",
    "viral"
+  ]
+ },
+ {
+  "id": "261226_232653_5",
+  "data": "2026-12-26T20:27:22-03:00",
+  "titulo": "Onda de calor aumenta o risco de infarto e AVC; veja como se proteger",
+  "linha_fina": "Cardiologista alerta que o calor extremo sobrecarrega o coração e que a desidratação é o principal perigo, sobretudo para idosos e cardíacos.",
+  "categoria": "saude",
+  "texto": "<p>As altas temperaturas que atingem Belo Horizonte, a Região Metropolitana e várias partes do país podem aumentar o risco de infarto e de acidente vascular cerebral (AVC). O alerta é do cardiologista Ítalo Menezes, do Instituto Dante Pazzanese de Cardiologia, em São Paulo, em entrevista à Record TV.</p>\n<p>Segundo o especialista, o calor extremo exige mais esforço do sistema cardiovascular e pode favorecer complicações, principalmente em quem já tem doenças preexistentes, como hipertensão, diabetes ou problemas cardíacos.</p>\n<p>O médico explica que estudos mostram aumento significativo das mortes por causas cardiovasculares durante ondas de calor intenso. A desidratação é uma das maiores preocupações, porque a perda de líquidos e de sais minerais compromete o funcionamento do organismo e pode alterar a pressão e a circulação.</p>\n<p>Para reduzir os riscos, a orientação é beber água ao longo do dia, mesmo sem sentir sede, evitar exercícios físicos nos horários mais quentes, procurar lugares com sombra e ventilação e usar roupas leves. O consumo excessivo de bebidas alcoólicas também deve ser evitado, porque favorece a desidratação.</p>\n<p>Idosos, crianças e pessoas com problemas cardíacos precisam de atenção especial. Sintomas como dor no peito, falta de ar, tontura, fraqueza em um lado do corpo, dificuldade para falar ou boca torta exigem atendimento imediato: o Samu atende pelo 192.</p>\n<p>A Grande BH, incluindo Santa Luzia, está sob aviso vermelho de onda de calor do Instituto Nacional de Meteorologia (Inmet), com temperaturas acima de 34°C e risco à saúde. A chuva só deve voltar no início de janeiro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/232653_5.jpg",
+  "credito_foto": "Foto: Reprodução/Record TV",
+  "fonte": "Record TV",
+  "resumos": "",
+  "tags": [
+   "calor",
+   "infarto",
+   "AVC",
+   "saúde",
+   "onda de calor",
+   "desidratação"
   ]
  }
 ]

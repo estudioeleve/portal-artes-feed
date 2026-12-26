@@ -156233,5 +156233,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-26/232029_15.jpg",
   "media_id": "18019057730761536"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "20:27",
+  "id": "232653_5",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "SAÚDE",
+  "titulo": "Onda de calor aumenta o risco de infarto e AVC; veja como se proteger",
+  "titulo_orig": "Calor extremo aumenta risco de infarto e AVC, alerta cardiologista",
+  "link": "https://pordentrodetudo.com.br/calor-extremo-risco-infarto-avc-cardiologista/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "20:27",
+  "id": "232702_248",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Lula vai criar secretaria de assuntos econômicos no Planalto e escolhe Guilherme Mello para o comando",
+  "titulo_orig": "Lula decide criar secretaria de assuntos econômicos para acomodar Guilherme Mello | Blogs | CNN Brasil",
+  "link": "https://www.cnnbrasil.com.br/blogs/larissa-rodrigues/politica/lula-decide-criar-secretaria-de-assuntos-economicos-para-acomodar-guilherme-mello/",
+  "fonte": "CNN Brasil",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
