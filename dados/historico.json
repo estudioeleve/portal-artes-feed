@@ -153881,5 +153881,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-25/011937_346.jpg",
   "media_id": "18086870816362440"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "23:26",
+  "id": "022450_html",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "urgente",
+  "titulo": "Incêndio em casa de repouso mata ao menos 13 idosos no Natal em Porto Belo (SC)",
+  "titulo_orig": "Incêndio em lar de idosos deixa ao menos 13 mortos em Porto Belo, em SC",
+  "link": "https://www.em.com.br/nacional/2026/12/7559705-incendio-em-lar-de-idosos-deixa-ao-menos-13-mortos-em-porto-belo-em-sc.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-25/022450_html.jpg",
+  "media_id": "18109368263399183"
  }
 ]
