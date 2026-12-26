@@ -1,43 +1,5 @@
 [
  {
-  "id": "261224_093226_fim",
-  "data": "2026-12-24T06:35:57-03:00",
-  "titulo": "Moraes revisa ao menos 280 penas do 8 de Janeiro em uma semana; caso de Bolsonaro fica para o fim",
-  "linha_fina": "Recálculos pela Lei da Dosimetria priorizam condenados presos e com penas menores; defesa do ex-presidente espera redução de cerca de cinco anos.",
-  "categoria": "politica",
-  "texto": "<p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), já assinou pelo menos 280 decisões de revisão de penas de condenados pelo 8 de Janeiro e pela tentativa de golpe de Estado, uma semana depois do início dos recálculos com base na Lei da Dosimetria. O caso do ex-presidente Jair Bolsonaro (PL) ainda não foi analisado.</p>\n<p>As revisões começaram em 17 de dezembro, dois dias depois de o plenário do STF validar a lei aprovada pelo Congresso. O ritmo aumentou nos últimos dias: só na terça (22) e na quarta-feira (23), foram 110 decisões. O total corresponde a 61,5% dos 455 condenados apontados como possíveis beneficiados.</p>\n<p>Entre os casos já revistos está o de Débora Rodrigues dos Santos, conhecida como \"Débora do Batom\", cuja pena caiu de 14 anos para nove anos e seis meses. A pena de Antônio Cláudio Alves Ferreira, condenado por danificar o relógio histórico de Dom João 6º no Palácio do Planalto, passou de 17 para 11 anos e seis meses. A redução não é automática e depende da análise individual de cada condenado.</p>\n<p>Moraes deu prioridade aos presos e às penas mais baixas. Bolsonaro, condenado a 27 anos e três meses por liderar a trama golpista e hoje em prisão domiciliar, deve ficar para as etapas finais. A defesa espera redução de cerca de cinco anos, mas o alcance do benefício ainda é incerto.</p>\n<p>Pela nova lei, quando os crimes de golpe de Estado e de abolição violenta do Estado Democrático de Direito decorrem de uma mesma conduta, as penas deixam de ser somadas: vale a do crime mais grave, com aumento de um sexto até a metade. A norma também reduz penas de quem agiu em contexto de multidão sem financiar nem liderar os atos e permite progressão de regime após um sexto da pena. Moraes ressaltou que as mudanças não representam anistia.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/093226_fim.jpg",
-  "credito_foto": "Luiz Oliveira/STF",
-  "fonte": "CNN Brasil",
-  "resumos": "",
-  "tags": [
-   "STF",
-   "Alexandre de Moraes",
-   "8 de Janeiro",
-   "Lei da Dosimetria",
-   "Bolsonaro"
-  ]
- },
- {
-  "id": "261224_093224_gaos",
-  "data": "2026-12-24T06:35:57-03:00",
-  "titulo": "Ministério da Saúde habilita hospitais para incentivo em doação de órgãos; Risoleta Neves, em BH, está na lista",
-  "linha_fina": "Portaria publicada no Diário Oficial inclui sete hospitais mineiros no programa que reforça as equipes de doação e transplantes.",
-  "categoria": "saude",
-  "texto": "<p>O Ministério da Saúde publicou no Diário Oficial da União a habilitação de hospitais de vários estados para receber incentivo financeiro voltado à doação de órgãos e transplantes. A medida reforça as Equipes Hospitalares de Doação para Transplantes (e-DOT), dentro do Programa Nacional de Qualidade na Doação de Órgãos e Tecidos (PRODOT).</p>\n<p>A Portaria SAES/MS nº 5.487, de 4 de dezembro de 2026, define os hospitais habilitados de acordo com a estrutura e o cumprimento das normas do programa. O recurso, chamado Incentivo Financeiro de Qualificação em Doação e Transplantes (IFQ-DOT), deve melhorar a identificação de possíveis doadores, a manutenção e a captação de órgãos, ampliando os transplantes no SUS.</p>\n<p>Minas Gerais tem sete unidades na lista: o Hospital Risoleta Tolentino Neves, em Belo Horizonte; o Hospital Philadelfia, em Teófilo Otoni; o Hospital Universitário Alzira Velano, em Alfenas; o Hospital Santa Isabel, em Ubá; a Santa Casa de São João del-Rei; o Hospital Regional João Penido, em Juiz de Fora; e o Hospital e Maternidade Vital Brazil, em Timóteo.</p>\n<p>Também foram contemplados hospitais de São Paulo, do Rio Grande do Sul e da Paraíba. As habilitações valem por quatro anos.</p>\n<p>Cabe aos estados e municípios definir como o dinheiro será repassado aos hospitais, que por sua vez devem destinar o valor integralmente às equipes de doação cadastradas nos sistemas oficiais. A doação de órgãos depende da autorização da família, por isso a orientação é conversar com os parentes e deixar clara a vontade de ser doador.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/093224_gaos.jpg",
-  "credito_foto": "Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "doação de órgãos",
-   "transplantes",
-   "Ministério da Saúde",
-   "Hospital Risoleta Neves",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "261224_093048_html",
   "data": "2026-12-24T06:35:57-03:00",
   "titulo": "Natal baladeiro: festas pós-ceia em BH começam à meia-noite com house, disco e rock",
@@ -7457,6 +7419,43 @@
    "parques",
    "música",
    "cultura"
+  ]
+ },
+ {
+  "id": "261226_103246_2",
+  "data": "2026-12-26T07:33:34-03:00",
+  "titulo": "BH tem sábado de 35 °C e umidade de 20%, nível parecido com o do deserto do Saara",
+  "linha_fina": "Defesa Civil prevê céu claro e umidade em nível crítico à tarde; Inmet mantém alerta de grande perigo por onda de calor até segunda (28).",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Belo Horizonte deve ter mais um dia de calor forte e ar muito seco neste sábado (26). Segundo a Defesa Civil municipal, a temperatura máxima pode chegar a 35 °C, com céu claro a parcialmente nublado, e a umidade relativa do ar pode cair para 20% no período da tarde.</p>\n<p>O índice é parecido com o registrado em regiões de deserto. No Saara, no Norte da África, a umidade do ar costuma variar entre 14% e 20%. A Organização Mundial da Saúde (OMS) considera que índices abaixo de 60% já não são adequados para a saúde humana.</p>\n<p>O dia amanheceu com céu limpo e mínima de 19,9 °C na capital. Durante a madrugada, a sensação térmica chegou a 11,3 °C na estação Cercadinho, no bairro Buritis, na região Oeste, um dos pontos mais altos da cidade. BH e a maior parte de Minas seguem sob alerta de grande perigo por onda de calor do Instituto Nacional de Meteorologia (Inmet), válido até segunda-feira (28).</p>\n<p>A Defesa Civil orienta a população a se hidratar ao longo do dia, preferir alimentos leves e frescos, como saladas, frutas e carnes grelhadas, e evitar frituras. Também é importante dormir em local arejado, com umidificador ou uma bacia com água no quarto, evitar atividade física e exposição ao sol entre 10h e 17h e não tomar banhos muito quentes, que ressecam a pele.</p>\n<p>Quem tiver problemas respiratórios deve procurar atendimento médico. O órgão também pede que ninguém faça queimadas em lotes, matas ou florestas. Em caso de incêndio, a orientação é ligar para o Corpo de Bombeiros (193), a Defesa Civil (199) ou a Polícia Militar (190).</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/103246_2.jpg",
+  "credito_foto": "Arquivo/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "calor",
+   "umidade do ar",
+   "Defesa Civil",
+   "onda de calor"
+  ]
+ },
+ {
+  "id": "261226_103251_14",
+  "data": "2026-12-26T07:33:34-03:00",
+  "titulo": "Live de Lula com Janones neste sábado pode confirmar João Campos na Ciência e Tecnologia",
+  "linha_fina": "Transmissão está marcada para as 11h; prefeito do Recife é cotado para o ministério, mas ainda não há anúncio oficial.",
+  "categoria": "politica",
+  "texto": "<p>O presidente Luiz Inácio Lula da Silva (PT) faz neste sábado (26), às 11h, uma transmissão ao vivo com o deputado federal André Janones (Rede-MG). A expectativa é de que, durante a live, Lula possa anunciar o prefeito do Recife, João Campos (PSB), como ministro da Ciência e Tecnologia no quarto mandato.</p>\n<p>A possibilidade ganhou força depois que a atual ministra da pasta, Luciana Santos, disse na quarta-feira (23) que as conversas com o presidente sobre o comando do ministério seriam concluídas depois do Natal.</p>\n<p>As lives semanais com Janones têm sido usadas por Lula para anunciar nomes da nova equipe. No domingo (20), o presidente confirmou nesse formato Esther Dweck, Margareth Menezes e Luiz Marinho, além de indicar o diplomata Audo Faleiro para o Itamaraty.</p>\n<p>Se confirmada, a escolha de João Campos amplia a presença de Pernambuco no primeiro escalão. Até agora, o único pernambucano confirmado é Jorge Messias, na Advocacia-Geral da União (AGU). A definição também deve mexer com a política do Recife e com as articulações para as eleições municipais de 2028.</p>\n<p>A posse do quarto governo Lula está marcada para 5 de janeiro de 2027. Até a publicação desta matéria, não havia anúncio oficial sobre a escolha de João Campos.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/103251_14.jpg",
+  "credito_foto": "Reprodução",
+  "fonte": "Blog do Nill Júnior",
+  "resumos": "",
+  "tags": [
+   "Lula",
+   "João Campos",
+   "Janones",
+   "ministérios"
   ]
  }
 ]
