@@ -153895,5 +153895,47 @@
   "fonte": "www.em.com.br",
   "arte": "artes/2026-12-25/022450_html.jpg",
   "media_id": "18109368263399183"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "23:30",
+  "id": "022643_3",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Homem de 29 anos morre afogado ao tentar atravessar ribeirão na madrugada de Natal no Sul de Minas",
+  "titulo_orig": "Homem de 29 anos morre afogado ao tentar atravessar ribeirão na madrugada de Natal em Senador Amaral",
+  "link": "https://www.lavras24horas.com.br/portal/homem-de-29-anos-morre-afogado-ao-tentar-atravessar-ribeirao-na-madrugada-de-natal-em-senador-amaral/",
+  "fonte": "Lavras24Horas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "23:30",
+  "id": "022708_83",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Incêndio atinge casa no Natal em Lavras e vizinhos deixam imóveis por risco na estrutura",
+  "titulo_orig": "Incêndio em residência no Natal deixa moradores e vizinhos sob orientação de evacuação em Lavras",
+  "link": "https://lavras24horas.com.br/portal/incendio-em-residencia-no-natal-deixa-moradores-e-vizinhos-sob-orientacao-de-evacuacao-em-lavras/",
+  "fonte": "Lavras24Horas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "23:30",
+  "id": "022736_71",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Wellington Dias vê \"forte possibilidade\" de reeleição de Alcolumbre e Hugo Motta no Congresso",
+  "titulo_orig": "Wellington Dias vê \"forte possibilidade\" de reeleição de Alcolumbre e Motta | SBT News",
+  "link": "https://sbtnews.sbt.com.br/noticia/politica/wellington-dias-ve-forte-possibilidade-de-reeleicao-de-alcolumbre-e-motta",
+  "fonte": "SBT News",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
