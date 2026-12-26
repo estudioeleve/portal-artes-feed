@@ -154287,5 +154287,19 @@
   "fonte": "Nill Junior",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "07:44",
+  "id": "103246_2",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "BH tem sábado de 35 °C e umidade de 20%, nível parecido com o do deserto do Saara",
+  "titulo_orig": "BH pode ter calor de 35°C e 'clima de deserto' neste sábado; confira a previsão do tempo",
+  "link": "https://www.otempo.com.br/cidades/2026/12/26/bh-pode-ter-calor-de-35-c-e-clima-de-deserto-neste-sabado-confira-a-previsao-do-tempo",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-26/103246_2.jpg",
+  "media_id": "18086943998374971"
  }
 ]
