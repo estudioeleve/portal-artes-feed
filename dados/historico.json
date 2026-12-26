@@ -155085,5 +155085,33 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-26/151921_6.jpg",
   "media_id": "18108062339545440"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "13:19",
+  "id": "161701_16",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Em BH, quase 7 em cada 10 moradores dizem sentir em casa os efeitos de eventos climáticos extremos",
+  "titulo_orig": "Em BH, 7 em 10 dizem ser afetados por eventos climáticos extremos em casa, como ondas de calor",
+  "link": "https://www.otempo.com.br/cidades/2026/12/26/em-bh-7-em-10-dizem-ser-afetados-por-eventos-climaticos-extremos-em-casa-como-ondas-de-calor",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "13:19",
+  "id": "161713_4",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Em live com Janones, Lula cita Kassab e indica nome do Ceará para o 4º mandato",
+  "titulo_orig": "Após negar novos anúncios, Lula cita Kassab e Domingos Neto no 4º mandato",
+  "link": "https://www.poder360.com.br/poder-governo/apos-negar-novos-anuncios-lula-cita-kassab-e-domingos-neto-no-4o-mandato/",
+  "fonte": "Poder360",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
