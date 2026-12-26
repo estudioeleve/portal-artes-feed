@@ -1,23 +1,5 @@
 [
  {
-  "id": "261224_222515_78",
-  "data": "2026-12-24T19:27:45-03:00",
-  "titulo": "Governo remaneja orçamento do FGTS de 2026 para programas de moradia, cidades e transporte",
-  "linha_fina": "Instrução normativa do Ministério das Cidades fixa R$ 8,3 bilhões para o Pró-Transporte; Sudeste fica com a maior fatia.",
-  "categoria": "brasil",
-  "texto": "<p>O Ministério das Cidades publicou no Diário Oficial da União a Instrução Normativa MCID nº 38, de 18 de dezembro de 2026, que remaneja recursos do orçamento do Fundo de Garantia do Tempo de Serviço (FGTS) para este ano. A medida ajusta a distribuição regional e o dinheiro destinado aos programas Pró-Moradia, Pró-Cidades e Pró-Transporte.</p>\n<p>A norma altera instruções normativas publicadas em dezembro de 2025. Segundo o texto, o objetivo é melhorar a aplicação das verbas e garantir que o orçamento operacional do FGTS cumpra as metas físicas previstas para infraestrutura urbana e habitação em todo o país.</p>\n<p>No Pró-Moradia, o orçamento passa a ter limite máximo de R$ 221,6 milhões, voltado para construção de moradias, oferta de lotes urbanizados, desenvolvimento institucional e parcerias público-privadas. O documento também detalha a divisão dos recursos por região, e o Sudeste aparece com a maior parte dos investimentos do conjunto de programas habitacionais.</p>\n<p>O Pró-Transporte, programa de infraestrutura e mobilidade urbana, teve o valor total fixado em R$ 8,3 bilhões, com metas ligadas à geração de empregos e ao atendimento da população. O Sudeste também concentra a maior fatia, com R$ 6,1 bilhões.</p>\n<p>Na prática, o remanejamento define quanto do dinheiro do FGTS pode ser usado em financiamentos para estados, municípios e empresas em obras de moradia, saneamento e transporte, o que pode influenciar projetos também em Minas Gerais e na Grande BH.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/222515_78.jpg",
-  "credito_foto": "Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "FGTS",
-   "Ministério das Cidades",
-   "Habitação",
-   "Brasil"
-  ]
- },
- {
   "id": "261224_222523_101",
   "data": "2026-12-24T19:27:45-03:00",
   "titulo": "Mãe de MC Kevin visita túmulo do cantor na véspera de Natal: \"A saudade está demais\"",
@@ -7444,6 +7426,25 @@
    "saúde",
    "onda de calor",
    "desidratação"
+  ]
+ },
+ {
+  "id": "261226_232736_183",
+  "data": "2026-12-26T20:27:53-03:00",
+  "titulo": "Tião Maia: o boiadeiro mineiro de Passos que montou um império na Austrália sem falar inglês",
+  "linha_fina": "Pecuarista chegou a Sydney em 1975 com um taxista como intérprete e, um ano depois, explorava uma fazenda de 1,1 milhão de hectares em Queensland.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Quando desembarcou em Sydney, na Austrália, em março de 1975, o pecuarista mineiro Sebastião Ferreira Maia não falava uma palavra de inglês. Contratou um taxista como intérprete e saiu pelo país procurando fazendas. Um ano depois, já tinha os direitos de exploração de uma das maiores propriedades do estado de Queensland, com 1,1 milhão de hectares, quase o dobro da área do Distrito Federal. A história foi resgatada em reportagem da Gazeta do Povo.</p>\n<p>Conhecido no Brasil como Tião Maia, o empresário nasceu em Passos, no Sul de Minas, e começou a vida como boiadeiro, organizando o transporte de gado por ferrovia até o Rio de Janeiro. Em 1952, fundou em Araçatuba (SP) o frigorífico T. Maia, que chegou a empregar cerca de 600 pessoas e a abater 200 mil bois em um ano, numa época em que quatro multinacionais dominavam 60% do mercado nacional de carne.</p>\n<p>O sucesso aproximou o pecuarista de figuras poderosas. Ele foi amigo e sócio dos ex-presidentes Juscelino Kubitschek e João Goulart e manteve negócios com o comandante Rolim Amaro, fundador da TAM. Nos anos 1970, já era apontado como dono de uma das maiores fortunas do país, com terras em Minas Gerais e Mato Grosso.</p>\n<p>A relação com o poder, porém, também trouxe problemas. Segundo registros da época, ele chegou a ficar preso por 16 dias após a deposição de Jango, em 1964. Na década seguinte, o controle do governo sobre o setor, com cotas de abate para os frigoríficos, aumentou os atritos e pesou na decisão de levar os investimentos para fora do Brasil.</p>\n<p>Na Austrália, Tião Maia chegou durante uma grave crise da pecuária: o preço do boi para abate tinha caído quase 64% em dois anos. Nos cinco anos seguintes, o valor mais que quadruplicou. O tamanho dos negócios do mineiro acabou virando assunto no Parlamento de Queensland, onde políticos passaram a se preocupar com a concentração de terras e com a influência dele sobre o mercado de carne.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/232736_183.jpg",
+  "credito_foto": "Foto: Reprodução/Gazeta do Povo",
+  "fonte": "Gazeta do Povo",
+  "resumos": "",
+  "tags": [
+   "Tião Maia",
+   "Passos",
+   "pecuária",
+   "Austrália",
+   "agronegócio"
   ]
  }
 ]
