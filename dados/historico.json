@@ -153979,5 +153979,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-25/022410_7.jpg",
   "media_id": "17947155750401175"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "06:20",
+  "id": "091706_9",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Gutierrez, Estoril e São Bento lideram avisos de falta de água em BH em 2026",
+  "titulo_orig": "Veja quais bairros de BH mais receberam avisos de falta de água em 2026",
+  "link": "https://www.otempo.com.br/cidades/2026/12/26/veja-quais-bairros-de-bh-mais-receberam-avisos-de-falta-de-agua-em-2026",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-26/091706_9.jpg",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "06:21",
+  "id": "091713_2",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Datafolha: rejeição aos ministros do STF cai de 47% para 40% em três meses",
+  "titulo_orig": "Rejeição ao STF cai para 40% após atingir ápice histórico, aponta Datafolha",
+  "link": "https://www.brasil247.com/brasil/rejeicao-ao-stf-cai-para-40-apos-atingir-apice-historico-aponta-datafolha/",
+  "fonte": "Brasil 247",
+  "arte": "artes/2026-12-26/091713_2.jpg",
+  "media_id": "17965691208016347"
  }
 ]
