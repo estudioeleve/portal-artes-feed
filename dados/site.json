@@ -1,23 +1,5 @@
 [
  {
-  "id": "261224_161732_36",
-  "data": "2026-12-24T13:20:19-03:00",
-  "titulo": "Mercado Central de BH fica aberto até as 18h nesta véspera de Natal para as ceias",
-  "linha_fina": "Corredores cheios, mas sem lotação; lojistas dizem que o movimento está menor que em outros anos, e o mercado projeta alta de 8% a 10% no ano.",
-  "categoria": "comercio",
-  "texto": "<p>Quem ainda não fechou as compras da ceia pode recorrer ao Mercado Central, no Centro de Belo Horizonte, até as 18h desta quinta-feira (24), véspera de Natal. Na manhã de hoje, pouco antes das 11h, os corredores estavam cheios, mas sem lotação, com consumidores atrás de castanhas, frutas secas, pêssegos, ameixas, azeitonas e bacalhau.</p>\n<p>Clientes ouvidos pela reportagem de O Tempo disseram que o mercado estava mais tranquilo do que em outros anos, o que facilitava circular com o carrinho. Uma aposentada de 71 anos contou que deixou tudo para a última hora, como costuma fazer, e uma dentista que frequenta o mercado desde criança afirmou que os preços não mudaram em relação ao que pagava antes.</p>\n<p>O diretor-presidente do Mercado Central, Geraldo Campos, espera fechar 2026 com um público de 8% a 10% maior que o de 2025. Segundo ele, dezembro tem sido satisfatório, mas foi afetado por fatores fora do comum, como as chuvas intensas em parte do mês, a greve dos motoristas de ônibus na última semana e a onda de calor que mantém os termômetros da capital acima dos 30 °C. Campos lembrou que, além de ser o ponto turístico mais visitado da Grande BH, o mercado continua cumprindo a função de abastecer a mesa dos belo-horizontinos.</p>\n<p>Entre os lojistas, a avaliação é mais cautelosa. Vendedores de frutas e de produtos importados disseram que o fluxo na véspera costumava ser maior e que, em anos anteriores, o corredor já estaria tomado de gente a essa altura. A expectativa de boas vendas em dezembro, porém, se manteve.</p>\n<p>Os corredores dos bares eram os mais movimentados na manhã desta quinta. A saída do estacionamento, que em alguns anos provoca congestionamento perto da Rua Santa Catarina, ficou lenta em alguns momentos, mas o trânsito seguiu fluindo. Quem for ao mercado à tarde deve se programar, já que o funcionamento termina às 18h.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/161732_36.jpg",
-  "credito_foto": "Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Mercado Central",
-   "Natal",
-   "Comércio"
-  ]
- },
- {
   "id": "261224_161801_31",
   "data": "2026-12-24T13:20:19-03:00",
   "titulo": "Carreta com 1,4 mil botijões de gás tomba e pega fogo, com explosões, na MGC-135",
@@ -7450,6 +7432,24 @@
    "Sul de Minas",
    "Incêndio",
    "Corpo de Bombeiros"
+  ]
+ },
+ {
+  "id": "261226_163239_46",
+  "data": "2026-12-26T13:32:50-03:00",
+  "titulo": "Em live com Janones, Lula diz que \"homem verdadeiro\" não deixa a mulher pagar a conta",
+  "linha_fina": "Presidente fez o comentário ao recomendar um restaurante em São Paulo e respondeu em tom de piada a quem o chamou de machista.",
+  "categoria": "politica",
+  "texto": "<p>O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que um \"homem verdadeiro não deixa a mulher pagar uma conta\". A frase foi dita durante transmissão ao vivo com o deputado André Janones (Rede-MG), enquanto Lula recomendava a Casa do Saulo, restaurante do chef paraense Saulo Jennings na rua Bela Cintra, em São Paulo.</p>\n<p>Ao falar do restaurante, o presidente sugeriu que os homens levem as companheiras para jantar no local. Também recomendou que as mulheres levem os namorados, mas disse que, nesse caso, a conta deve ficar com eles. \"Eu sou de uma terra em que um homem verdadeiro não deixa a mulher pagar uma conta. Não deixa pagar uma conta. Eu pago a conta\", declarou.</p>\n<p>Em seguida, Lula brincou que, mesmo sem dinheiro, pagaria a despesa com recursos da companheira. \"Mesmo que eu não tiver dinheiro, eu pego o dinheiro dela e eu pago com o dinheiro dela. Mas eu pago\", disse.</p>\n<p>Uma pessoa ao fundo reagiu à fala, e o presidente respondeu em tom de piada: \"Machista mesmo? Magina, cara\". A primeira-dama, Janja da Silva, acompanhava a transmissão.</p>\n<p>Na mesma live, Lula comentou a montagem do governo para o quarto mandato, citou o presidente do PSD, Gilberto Kassab, e voltou a criticar a cobertura da imprensa. Janones, por sua vez, disse ter errado em um voto sobre as regras do Conanda para vítimas de violência sexual.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/163239_46.jpg",
+  "credito_foto": "Foto: Reprodução/Poder360",
+  "fonte": "Poder360",
+  "resumos": "",
+  "tags": [
+   "Lula",
+   "André Janones",
+   "Janja",
+   "Política"
   ]
  }
 ]
