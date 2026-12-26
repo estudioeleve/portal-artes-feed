@@ -155197,5 +155197,19 @@
   "fonte": "Jornal da Região",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "13:32",
+  "id": "161559_0",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Câmera flagra homem furtando sofá de dentro de lavanderia no Centro de BH",
+  "titulo_orig": "VÍDEO: homem furta sofá de dentro de lavanderia no Centro de BH",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/26/homem-e-suspeito-de-furtar-sofa-de-dentro-de-lavanderia-no-centro-de-bh.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-26/161559_0.jpg",
+  "media_id": "18141138475664147"
  }
 ]
