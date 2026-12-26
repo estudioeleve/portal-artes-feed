@@ -154749,5 +154749,19 @@
   "fonte": "Conexão Itajubá",
   "arte": "artes/2026-12-26/131921_31.jpg",
   "media_id": "18131199856931105"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "10:50",
+  "id": "131949_1",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Lojista: comércio só pode abrir em 1º de janeiro se a convenção coletiva permitir",
+  "titulo_orig": "Vai trabalhar no Natal ou no Réveillon? Entenda quando é folga compensatória e quando é pagamento em dobro",
+  "link": "https://pordentrodetudo.com.br/trabalhar-natal-reveillon-folga-pagamento-em-dobro/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2026-12-26/131949_1.jpg",
+  "media_id": "18109637072014922"
  }
 ]
