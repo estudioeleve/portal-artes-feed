@@ -156261,5 +156261,19 @@
   "fonte": "Gazeta do Povo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "20:39",
+  "id": "232034_19",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Advogado suspeito de incitar atentado contra Lula é preso no Triângulo Mineiro",
+  "titulo_orig": "Advogado que divulgou ameaças contra Lula e apoiadores é preso em Minas Gerais",
+  "link": "https://g1.globo.com/politica/noticia/2026/12/26/advogado-que-divulgou-ameacas-contra-lula-e-apoiadores-e-preso-em-minas-gerais.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-26/232034_19.jpg",
+  "media_id": "18117963827233611"
  }
 ]
