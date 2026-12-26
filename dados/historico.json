@@ -155463,5 +155463,47 @@
   "fonte": "www.em.com.br",
   "arte": "artes/2026-12-26/181726_html.jpg",
   "media_id": "18136904248805375"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "15:23",
+  "id": "182233_181",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Lula diz que vai voltar ao Fórum de Davos depois de ficar fora no terceiro mandato",
+  "titulo_orig": "Lula diz que vai voltar a Davos após ausência no terceiro mandato",
+  "link": "https://www1.folha.uol.com.br/mercado/2026/12/lula-diz-que-vai-voltar-a-davos-apos-ausencia-no-terceiro-mandato.shtml",
+  "fonte": "Folha de S.Paulo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "15:23",
+  "id": "182237_198",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "economia",
+  "titulo": "Governo dá mais prazo às montadoras para cumprir regras ambientais do programa Mover",
+  "titulo_orig": "Governo dá mais tempo à indústria automotiva para cumprir o Mover e deixa malus em aberto | Blogs | CNN Brasil",
+  "link": "https://www.cnnbrasil.com.br/blogs/jorge-moraes/auto/governo-da-mais-tempo-a-industria-automotiva-para-cumprir-o-mover-e-deixa-malus-em-aberto/",
+  "fonte": "CNN Brasil",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "15:23",
+  "id": "182241_107",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Em live, Lula brinca que tem cinco clones para substituí-lo em viagens e compromissos",
+  "titulo_orig": "Lula brinca que tem clones para substituí-lo em viagens",
+  "link": "https://www.poder360.com.br/poder-governo/lula-brinca-que-tem-clones-para-substitui-lo-em-viagens/",
+  "fonte": "Poder360",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
