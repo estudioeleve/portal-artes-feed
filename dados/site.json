@@ -1,24 +1,5 @@
 [
  {
-  "id": "261224_202637_57",
-  "data": "2026-12-24T17:29:22-03:00",
-  "titulo": "Atlético contrata Felipe Rabelo, ex-Bragantino e Real Valladolid, para comandar saúde e performance",
-  "linha_fina": "Novo gestor vai integrar departamento médico, fisioterapia, fisiologia e preparação física do time principal.",
-  "categoria": "atletico",
-  "texto": "<p>O Atlético anunciou nesta quinta-feira (24) a contratação de Felipe Rabelo para o cargo de gestor executivo de saúde e performance. O nome se junta ao de Cadu Santoro, novo diretor de futebol, na reformulação do departamento para a temporada de 2027.</p>\n<p>Segundo nota do clube, Rabelo terá a missão de integrar e fortalecer as áreas ligadas à saúde e ao desempenho dos atletas, como departamento médico, fisioterapia, fisiologia e preparação física, buscando alinhamento entre os setores e mais eficiência nos processos.</p>\n<p>O profissional tem mais de 15 anos de experiência no esporte. Entre 2023 e 2025, trabalhou no Bragantino. Antes, passou pelo Athletico-PR e pelo Real Valladolid, da Espanha.</p>\n<p>O Galo se reapresenta em janeiro para a pré-temporada, de olho na estreia no Campeonato Mineiro de 2027.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/202637_57.jpg",
-  "credito_foto": "Foto: Divulgação/Atlético",
-  "fonte": "ge",
-  "resumos": "",
-  "tags": [
-   "Atlético",
-   "Galo",
-   "Felipe Rabelo",
-   "Performance",
-   "Reforços"
-  ]
- },
- {
   "id": "261224_202714_59",
   "data": "2026-12-24T17:29:22-03:00",
   "titulo": "Governo federal envia 38 bombeiros em missão humanitária para ajudar o Paraguai após enchentes",
@@ -7438,6 +7419,25 @@
    "Lucas Silva",
    "Futebol",
    "Esporte"
+  ]
+ },
+ {
+  "id": "261226_222123_nhos",
+  "data": "2026-12-26T19:23:29-03:00",
+  "titulo": "Galpão queimado no Padre Eustáquio pode desabar e casas vizinhas têm rachaduras",
+  "linha_fina": "Defesa Civil encontrou telhado no chão, paredes comprometidas e rachaduras em duas casas da Rua Três Pontas; 250 motos elétricas foram atingidas.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>O galpão atingido por um incêndio na manhã deste sábado (26/12), no bairro Padre Eustáquio, em Belo Horizonte, corre risco muito alto de desabamento. A constatação é da Defesa Civil da capital, que vistoriou o local à tarde e encontrou danos também em dois imóveis vizinhos.</p>\n<p>No depósito de motocicletas elétricas, no número 316 da Rua Perdizes, na esquina com a Avenida Dom Pedro II, a estrutura do telhado desabou por completo e parte das paredes do mezanino também caiu. Segundo os técnicos, há risco iminente de queda do que ainda está de pé: trechos da fachada, paredes, a laje do mezanino e as instalações do escritório.</p>\n<p>Por causa da gravidade dos danos e das condições insalubres, o responsável pelo imóvel foi notificado a isolar toda a edificação e a retirar os materiais que ficaram na via pública.</p>\n<p>Os vizinhos também sentiram os efeitos do fogo. Em um imóvel da Rua Três Pontas, no número 1.994, a vistoria encontrou trincas, rachaduras e deslocamentos nas paredes da garagem e do escritório, com risco de desabamento; o dono terá de isolar esses cômodos. No número 2.010 da mesma rua, o muro de divisa desabou em parte e o trecho restante tem rachaduras e pode cair. A orientação é isolar toda a área dos fundos.</p>\n<p>O incêndio começou pela manhã e, durante o combate às chamas, a parte de cima da construção desabou. Cerca de 250 motos elétricas foram danificadas. Segundo informações preliminares passadas ao Corpo de Bombeiros, o fogo pode ter começado em uma bateria de lítio, mas a causa ainda não foi confirmada. Ninguém ficou ferido.</p>\n<p>À tarde, os Bombeiros divulgaram imagens do interior do galpão, que mostram estruturas retorcidas, paredes comprometidas e material carbonizado.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/222123_nhos.jpg",
+  "credito_foto": "Divulgação/Corpo de Bombeiros",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Padre Eustáquio",
+   "Incêndio",
+   "Defesa Civil",
+   "Corpo de Bombeiros"
   ]
  }
 ]
