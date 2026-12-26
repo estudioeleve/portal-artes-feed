@@ -1,24 +1,5 @@
 [
  {
-  "id": "261224_103121_142",
-  "data": "2026-12-24T07:32:20-03:00",
-  "titulo": "Embaixador da Finlândia se reúne com Cleitinho e discute investimentos finlandeses em Minas",
-  "linha_fina": "Encontro com o governador eleito teve a participação de Vittorio Medioli, futuro secretário de Planejamento e Gestão; Cleitinho ganhou camisa da seleção finlandesa.",
-  "categoria": "politica",
-  "texto": "<p>O embaixador da Finlândia no Brasil, Antti Kaski, esteve em Minas Gerais e se reuniu com o governador eleito Cleitinho Azevedo. A visita foi acompanhada pela cônsul honorária da Finlândia em Minas, Patrícia Matos de Azeredo Coutinho.</p>\n<p>Também participou do encontro o empresário Vittorio Medioli, eleito deputado estadual e escolhido para ser secretário de Estado de Planejamento e Gestão no governo Cleitinho, que começa em janeiro.</p>\n<p>Segundo a cônsul, a reunião tratou de caminhos para futuros investimentos e parcerias econômicas de empresas finlandesas no estado. Ela classificou o encontro como de extrema importância para fortalecer as relações entre a Finlândia e Minas Gerais.</p>\n<p>No fim da reunião, Cleitinho foi presenteado com a camisa oficial da seleção de futebol da Finlândia, como símbolo de amizade e cooperação. Na foto, o governador eleito aparece vestindo a camisa da seleção mineira e segurando a peça finlandesa.</p>\n<p>A Finlândia tem empresas com atuação forte em áreas como tecnologia, mineração, papel e celulose e energia, setores que também têm peso na economia mineira. Ainda não foram anunciados acordos ou valores de investimento.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/103121_142.jpg",
-  "credito_foto": "Foto: Divulgação/Reprodução O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Cleitinho",
-   "Finlândia",
-   "Vittorio Medioli",
-   "Governo de Minas",
-   "Investimentos"
-  ]
- },
- {
   "id": "261224_103308_172",
   "data": "2026-12-24T07:33:38-03:00",
   "titulo": "Queijo Canastra vai aparecer na TV chinesa e produtores miram exportação",
@@ -7457,6 +7438,25 @@
    "Tráfico de Drogas",
    "Minas Gerais",
    "Segurança"
+  ]
+ },
+ {
+  "id": "261226_112614_161",
+  "data": "2026-12-26T08:26:27-03:00",
+  "titulo": "Governo Lula e Fonteles encomendaram pesquisas no Piauí para medir reação à renúncia do governador",
+  "linha_fina": "Reeleito com 71% dos votos, Rafael Fonteles deve deixar o cargo antes da posse para assumir o MEC; levantamentos deram resultados opostos.",
+  "categoria": "politica",
+  "texto": "<p>A Secretaria de Comunicação Social (Secom) do governo Lula e o grupo político do governador reeleito do Piauí, Rafael Fonteles (PT), contrataram pesquisas para medir como o eleitorado piauiense reagiria à provável renúncia dele para assumir o Ministério da Educação, segundo a coluna do jornal O Globo.</p>\n<p>Fonteles foi reeleito no primeiro turno com 71% dos votos válidos e deve renunciar ao mandato assim que for confirmado no MEC, o que está previsto para os próximos dias. Seria a primeira vez que um governador abre mão de um novo mandato antes mesmo de assumi-lo para ir para a Esplanada dos Ministérios.</p>\n<p>De acordo com a coluna, os dois levantamentos tiveram resultados opostos. A pesquisa da Secom apontou uma leve maioria contra a saída do governador, enquanto a do grupo político dele indicou que a maior parte dos entrevistados apoia a ida para Brasília. Procurado pela coluna, Fonteles não respondeu.</p>\n<p>O objetivo das pesquisas foi avaliar o risco de a renúncia ser vista como estelionato eleitoral. O Piauí é governado pelo PT desde 2015 e deu a Lula a maior votação proporcional do país em 2022 e 2026. A oposição controla a capital, Teresina.</p>\n<p>Cotado como possível sucessor de Lula em 2030, Fonteles, de 41 anos, deve entregar o governo ao vice e aliado Washington Bandeira, que foi seu secretário de Educação. Pela Constituição, chefes do Executivo não podem se licenciar para assumir ministérios, ao contrário de deputados, senadores e vereadores, por isso a renúncia é obrigatória.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/112614_161.jpg",
+  "credito_foto": "Ricardo Stuckert/PR",
+  "fonte": "O Globo",
+  "resumos": "",
+  "tags": [
+   "Rafael Fonteles",
+   "Piauí",
+   "Lula",
+   "Ministério da Educação",
+   "Política"
   ]
  }
 ]
