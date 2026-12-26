@@ -153727,5 +153727,19 @@
   "fonte": "bncamazonas.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "21:33",
+  "id": "001941_110",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Jovem de 20 anos e mulher de 42 são mortos a tiros na Vila Aldeia, em BH",
+  "titulo_orig": "Dupla ligada ao TCP é assassinada na Vila Aldeia, BH",
+  "link": "https://conexao424.com.br/dupla-ligada-ao-tcp-e-morta-a-tiros-por-suspeitos-que-seriam-do-comando-vermelho-na-aldeia-em-bh/",
+  "fonte": "Conexão 424",
+  "arte": "artes/2026-12-25/001941_110.jpg",
+  "media_id": "18255920350312403"
  }
 ]
