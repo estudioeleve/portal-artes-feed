@@ -154721,5 +154721,19 @@
   "fonte": "Migalhas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "10:25",
+  "id": "131912_34",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Empresário de 71 anos morre atacado pelo próprio rottweiler em Pouso Alegre",
+  "titulo_orig": "Morre empresário atacado pelo próprio cachorro no Sul de Minas",
+  "link": "https://www.em.com.br/gerais/2026/12/7559750-morre-empresario-atacado-pelo-proprio-cachorro-no-sul-de-minas.html",
+  "fonte": "Estado de Minas",
+  "arte": "artes/2026-12-26/131912_34.jpg",
+  "media_id": "18034521420456748"
  }
 ]
