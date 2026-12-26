@@ -1,24 +1,5 @@
 [
  {
-  "id": "261223_002011_27",
-  "data": "2026-12-23T21:22:34-03:00",
-  "titulo": "STF proíbe restringir acesso de mulheres a cursos e estágios da Aeronáutica",
-  "linha_fina": "Por unanimidade, ministros entenderam que a natureza militar das atividades, por si só, não justifica vagas só para homens.",
-  "categoria": "brasil",
-  "texto": "<p>O Supremo Tribunal Federal decidiu, por unanimidade, que a Aeronáutica não pode restringir o acesso de mulheres a cursos e estágios apenas por causa do sexo. O julgamento foi concluído no Plenário virtual no último dia 18.</p>\n<p>Os ministros declararam a inconstitucionalidade parcial de trechos da Lei 12.464/2011, que trata dos requisitos para ingresso em cursos de formação e adaptação de oficiais e praças da Força Aérea. Com isso, fica afastada qualquer interpretação que reserve vagas exclusivamente para homens.</p>\n<p>A ação foi apresentada pela Procuradoria-Geral da República. O relator, ministro Nunes Marques, destacou que a Constituição protege o trabalho da mulher com base na igualdade e na proibição de discriminação, inclusive contra regras que parecem neutras, mas na prática criam barreiras.</p>\n<p>Segundo o voto, a natureza operacional das atividades militares, por si só, não justifica a exclusão de mulheres. Qualquer diferença entre candidatos por sexo precisa estar prevista em lei e baseada em critérios técnicos que mostrem a real necessidade para o cargo.</p>\n<p>O relator lembrou que o STF já garantiu às mulheres o direito de disputar todas as vagas em concursos das polícias e bombeiros militares estaduais, e que os mesmos fundamentos valem para a Aeronáutica.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-23/002011_27.jpg",
-  "credito_foto": "Reprodução/Consultor Jurídico",
-  "fonte": "Consultor Jurídico",
-  "resumos": "",
-  "tags": [
-   "STF",
-   "Aeronáutica",
-   "Mulheres",
-   "Nunes Marques",
-   "Brasil"
-  ]
- },
- {
   "id": "261223_002020_88",
   "data": "2026-12-23T21:22:34-03:00",
   "titulo": "Rio vai cobrar taxa de até R$ 20 por dia de turistas a partir de março de 2027",
@@ -7461,6 +7442,25 @@
    "Falta de Água",
    "Comércio",
    "Felipe Cláudio de Sales"
+  ]
+ },
+ {
+  "id": "261225_022450_html",
+  "data": "2026-12-25T23:25:44-03:00",
+  "titulo": "Incêndio em casa de repouso mata ao menos 13 idosos no Natal em Porto Belo (SC)",
+  "linha_fina": "Fogo atingiu a Casa de Repouso Lírio do Campo, no bairro Perequê, na noite desta sexta (25); governo de SC decretou luto oficial.",
+  "categoria": "brasil",
+  "texto": "<p>Um incêndio em uma casa de repouso deixou pelo menos 13 idosos mortos na noite desta sexta-feira (25), dia de Natal, em Porto Belo, no litoral norte de Santa Catarina. O fogo atingiu a Casa de Repouso Lírio do Campo, que fica no bairro Perequê.</p>\n<p>Segundo o Corpo de Bombeiros Militar de Santa Catarina (CBMSC), o chamado foi recebido às 19h24. A corporação mobilizou nove viaturas, entre caminhões de combate a incêndio, caminhões-tanque para abastecimento de água, um caminhão com escada mecânica, ambulâncias e um veículo de resgate.</p>\n<p>Além das vítimas fatais, outros idosos foram retirados com vida do imóvel, parte deles em estado grave, e levados para atendimento em hospitais da região. Informações iniciais apontam que pelo menos oito pessoas foram resgatadas.</p>\n<p>O incêndio foi controlado, mas as equipes continuaram no local fazendo buscas e avaliando a estrutura. De acordo com a Prefeitura de Porto Belo, algumas áreas ainda apresentam risco. Defesa Civil, Assistência Social, Polícia Militar e Polícia Científica atuam de forma integrada no atendimento à ocorrência, e a área foi isolada.</p>\n<p>A Polícia Civil e a Polícia Científica foram acionadas para os procedimentos de investigação e de identificação das vítimas. As causas do incêndio ainda não foram esclarecidas.</p>\n<p>O governador de Santa Catarina, Jorginho Mello (PL), lamentou a tragédia nas redes sociais e anunciou que vai decretar luto oficial no estado. \"Equipes do Corpo de Bombeiros e nossa Polícia Científica já trabalham no local para apurar as causas desta tragédia\", escreveu. Ele também prestou solidariedade às famílias das vítimas.</p>\n<p>O Portal ONE News acompanha o caso e atualiza as informações assim que houver novos dados oficiais sobre as vítimas e a causa do fogo.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/022450_html.jpg",
+  "credito_foto": "Reprodução/Redes Sociais",
+  "fonte": "Estado de Minas e O Tempo",
+  "resumos": "",
+  "tags": [
+   "Santa Catarina",
+   "Porto Belo",
+   "Incêndio",
+   "Corpo de Bombeiros",
+   "Idosos"
   ]
  }
 ]
