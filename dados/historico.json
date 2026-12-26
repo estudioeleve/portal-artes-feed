@@ -154693,5 +154693,33 @@
   "fonte": "Terra",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "10:24",
+  "id": "132409_115",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Esperidião Amin e Tereza Cristina propõem limitar sigilo em investigações que envolvem autoridades",
+  "titulo_orig": "Esperidião e Tereza Cristina propõem limitar sigilo contra autoridades",
+  "link": "https://www.congressoemfoco.com.br/noticia/132774/esperidiao-e-tereza-cristina-propoem-limitar-sigilo-contra-autoridades",
+  "fonte": "Congresso em Foco",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "10:24",
+  "id": "132416_101",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "OAB vai ao STF contra novas regras de precatórios e de benefícios do INSS da emenda do ajuste fiscal",
+  "titulo_orig": "OAB contesta no STF novas regras para precatórios e benefícios do INSS - Migalhas",
+  "link": "https://www.migalhas.com.br/quentes/471205/oab-contesta-no-stf-novas-regras-para-precatorios-e-beneficios-do-inss",
+  "fonte": "Migalhas",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
