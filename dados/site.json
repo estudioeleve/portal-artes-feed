@@ -1,24 +1,5 @@
 [
  {
-  "id": "261224_202714_59",
-  "data": "2026-12-24T17:29:22-03:00",
-  "titulo": "Governo federal envia 38 bombeiros em missão humanitária para ajudar o Paraguai após enchentes",
-  "linha_fina": "Militares do Paraná, Rio Grande do Sul e Paraíba vão atuar de 24 de dezembro a 7 de janeiro em busca, salvamento e assistência.",
-  "categoria": "brasil",
-  "texto": "<p>O governo federal designou um grupo de bombeiros militares para integrar a missão brasileira de assistência humanitária ao Paraguai, atingido por fortes chuvas e inundações nos últimos dias. A medida foi formalizada em decreto publicado no Diário Oficial da União nesta quinta-feira (24).</p>\n<p>A comitiva reúne 38 integrantes de corporações de três estados: 17 militares do Corpo de Bombeiros da Polícia Militar do Paraná, 20 agentes do Corpo de Bombeiros Militar do Rio Grande do Sul e uma oficial do Corpo de Bombeiros Militar da Paraíba.</p>\n<p>A missão está autorizada a atuar entre 24 de dezembro de 2026 e 7 de janeiro de 2027, período que inclui o deslocamento das equipes. A coordenação é do Ministério das Relações Exteriores.</p>\n<p>Os profissionais escolhidos têm experiência em operações de busca, salvamento e atendimento a populações atingidas por desastres naturais. O envio de militares estaduais tem o objetivo de reforçar a capacidade de resposta do país vizinho diante da emergência.</p>\n<p>O decreto se baseia nas atribuições da Presidência da República e em leis que tratam da participação brasileira em missões de ajuda humanitária e da movimentação de pessoal no serviço público federal.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/202714_59.jpg",
-  "credito_foto": "Foto: Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Paraguai",
-   "Bombeiros",
-   "Ajuda humanitária",
-   "Enchentes",
-   "Governo federal"
-  ]
- },
- {
   "id": "261224_211947_14",
   "data": "2026-12-24T18:23:45-03:00",
   "titulo": "Influenciador Filipe Catira, baleado na cabeça em Santa Luzia, segue no CTI em BH",
@@ -7438,6 +7419,25 @@
    "Incêndio",
    "Defesa Civil",
    "Corpo de Bombeiros"
+  ]
+ },
+ {
+  "id": "261226_222204_3",
+  "data": "2026-12-26T19:25:49-03:00",
+  "titulo": "Gasolina, diesel e gás de cozinha: ICMS sobe em 1º de fevereiro; veja quanto",
+  "linha_fina": "Diesel tem a maior alta, de 11,1%; imposto do botijão de 13 kg passa de R$ 19,11 para R$ 20,02. Frete pode pesar para o comércio.",
+  "categoria": "comercio",
+  "texto": "<p>O imposto estadual que incide sobre a gasolina, o diesel e o gás de cozinha vai subir em todo o Brasil a partir de 1º de fevereiro de 2027. A mudança foi definida pelos Convênios ICMS nº 127 e nº 128, aprovados pelo Conselho Nacional de Política Fazendária (Confaz) em 27 de outubro de 2026 e publicados no Diário Oficial da União no dia seguinte.</p>\n<p>Na gasolina, o ICMS passa de R$ 1,57 para R$ 1,64 por litro, sete centavos a mais. No diesel e no biodiesel, a alta é a maior: de R$ 1,17 para R$ 1,30 por litro, treze centavos a mais, um reajuste de 11,1%. No gás liquefeito de petróleo (GLP), o gás de cozinha, o imposto sobe de R$ 1,47 para R$ 1,54 por quilo.</p>\n<p>Na prática, só a parcela do ICMS no botijão de 13 quilos vai de R$ 19,11 para R$ 20,02, uma diferença de R$ 0,91 antes de qualquer outro custo. Para quem abastece o carro toda semana, os sete centavos por litro da gasolina parecem pouco, mas se somam no orçamento do mês.</p>\n<p>Desde a Lei Complementar nº 192, de 2022, o ICMS dos combustíveis é monofásico: é cobrado uma única vez na cadeia, com valor fixo por litro ou por quilo, igual em todos os estados, e corrigido uma vez por ano com base nos preços médios apurados pela ANP.</p>\n<p>O diesel merece atenção especial de comerciantes e pequenos empresários da Grande BH. É ele que move os ônibus, os caminhões que abastecem supermercados e feiras e boa parte das mercadorias que chegam às lojas. Com o imposto 11,1% mais alto, o impacto pode aparecer no frete e, depois, no preço de alimentos e produtos.</p>\n<p>Imposto maior, porém, não significa preço final subindo na mesma medida. O repasse depende de distribuidoras, postos e revendas de gás, que podem absorver ou repassar a diferença em ritmos diferentes. A recomendação para quem tem negócio é revisar custos de entrega, renegociar fretes quando possível e se planejar para o reajuste antes de fevereiro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/222204_3.jpg",
+  "credito_foto": "Reprodução",
+  "fonte": "Confaz",
+  "resumos": "",
+  "tags": [
+   "ICMS",
+   "Combustíveis",
+   "Gás de Cozinha",
+   "Comércio",
+   "Confaz"
   ]
  }
 ]
