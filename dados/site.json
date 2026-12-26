@@ -1,24 +1,5 @@
 [
  {
-  "id": "261224_115906_idos",
-  "data": "2026-12-24T08:59:37-03:00",
-  "titulo": "Carro bate em mureta do Anel Rodoviário no São Francisco, e duas pessoas ficam feridas",
-  "linha_fina": "Segundo os Bombeiros, o motorista saiu andando sem rumo pela pista, em estado de choque; as vítimas foram levadas ao João XXIII.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Duas pessoas ficaram feridas depois que o carro em que estavam bateu contra a mureta de proteção do Anel Rodoviário de Belo Horizonte, no fim da noite dessa quarta-feira (23). O acidente aconteceu na altura do bairro São Francisco, na Região da Pampulha, no sentido Rio de Janeiro.</p>\n<p>Segundo o Corpo de Bombeiros, depois da batida o homem que estava no carro teria caminhado sem rumo pela rodovia, em estado de choque. Ele foi socorrido pelos militares com um trauma no tórax, causado pelo cinto de segurança.</p>\n<p>A outra vítima, uma mulher, sofreu um corte no rosto e escoriações. As idades dos dois não foram divulgadas.</p>\n<p>Depois do atendimento no local, as duas vítimas foram levadas conscientes para o Hospital de Pronto-Socorro João XXIII, na Região Centro-Sul da capital. Até a última atualização, não havia informações sobre o que provocou o acidente.</p>\n<p>O Anel Rodoviário é um dos trechos com mais acidentes da Grande BH e concentra o tráfego de quem atravessa a capital entre as BRs 040, 262 e 381. Com o movimento maior de viagens no feriado de Natal, a orientação é redobrar a atenção, respeitar os limites de velocidade e não dirigir cansado ou depois de beber.</p>\n<p>O uso do cinto de segurança, mesmo causando lesões em batidas fortes, é o que mais evita mortes e ferimentos graves em acidentes de trânsito. Em caso de acidente, a orientação é sinalizar o local e acionar os Bombeiros pelo 193 ou o Samu pelo 192.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-24/115906_idos.jpg",
-  "credito_foto": "CBMMG/Divulgação",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Anel Rodoviário",
-   "acidente",
-   "Belo Horizonte",
-   "Corpo de Bombeiros",
-   "São Francisco"
-  ]
- },
- {
   "id": "261224_122303_184",
   "data": "2026-12-24T09:27:46-03:00",
   "titulo": "Torneiras secam antes das 8h e bairros de Pedro Leopoldo ficam sem água no Natal",
@@ -7448,6 +7429,25 @@
    "Piracema",
    "IEF",
    "Meio Ambiente"
+  ]
+ },
+ {
+  "id": "261226_131857_77",
+  "data": "2026-12-26T10:20:31-03:00",
+  "titulo": "Incêndio destrói galpão de pneus em Betim; casas vizinhas ficam interditadas",
+  "linha_fina": "Fogo atingiu depósito e fábrica de pneus na região da Vila Bemge; ninguém ficou ferido e a Polícia Civil vai apurar a causa.",
+  "categoria": "betim",
+  "texto": "<p>Um incêndio de grandes proporções destruiu um galpão usado como depósito e fábrica de pneus na madrugada deste sábado (26), em Betim, na Região Metropolitana de Belo Horizonte. O imóvel fica na Rua Mangueira, no bairro Chácaras Santo Antônio, na região da Vila Bemge. Ninguém se feriu.</p>\n<p>O Corpo de Bombeiros Militar de Minas Gerais (CBMMG) foi acionado por volta da 0h15. De acordo com a corporação, o fogo começou na parte externa da edificação e avançou rapidamente para o interior, onde os pneus estavam armazenados. As chamas chegaram a cerca de três metros de altura, com muita fumaça.</p>\n<p>Pelo tamanho do incêndio e pelo risco de o fogo alcançar as casas vizinhas, a operação mobilizou 20 bombeiros e oito viaturas. Ao todo, foram usados aproximadamente 160 mil litros de água. As chamas também atingiram a fiação da rede elétrica, e a concessionária de energia precisou ser chamada.</p>\n<p>Segundo os bombeiros, o risco de o fogo se espalhar para as residências próximas foi eliminado. Mesmo assim, as casas do entorno seguem interditadas até a avaliação da Defesa Civil, que também foi acionada.</p>\n<p>Na manhã deste sábado, as equipes ainda trabalhavam no rescaldo, fase em que são procurados e apagados os focos que restam. Os militares aguardavam a chegada de máquinas pesadas para remover os escombros e avançar no trabalho.</p>\n<p>A perícia da Polícia Civil esteve no local e vai investigar o que provocou o incêndio e o tamanho do prejuízo. Até a última atualização, a causa do fogo não havia sido informada.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/131857_77.jpg",
+  "credito_foto": "CBMMG/Divulgação",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Betim",
+   "Corpo de Bombeiros",
+   "Incêndio",
+   "Defesa Civil",
+   "Região Metropolitana"
   ]
  }
 ]
