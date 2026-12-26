@@ -155981,5 +155981,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-26/212234_181.jpg",
   "media_id": "18138957049839924"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "18:51",
+  "id": "212221_44",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "EUA levam cerca de 20 aviões-tanque para a Flórida, perto de Cuba",
+  "titulo_orig": "Exército dos EUA reposiciona aviões-tanque na Flórida, perto de Cuba",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/26/exercito-dos-eua-cuba.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-26/212221_44.jpg",
+  "media_id": "18174467953468642"
  }
 ]
