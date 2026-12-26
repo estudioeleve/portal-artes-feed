@@ -154259,5 +154259,19 @@
   "fonte": "Estado de Minas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "07:32",
+  "id": "101522_13",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Cleitinho vai depender da ALMG para criar ao menos cinco secretarias em Minas",
+  "titulo_orig": "Com reforma no radar, Cleitinho dependerá da ALMG para criar ao menos cinco secretarias",
+  "link": "https://www.otempo.com.br/politica/2026/12/26/com-reforma-no-radar-cleitinho-dependera-da-almg-para-criar-ao-menos-cinco-secretarias",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-26/101522_13.jpg",
+  "media_id": "18122129780103987"
  }
 ]
