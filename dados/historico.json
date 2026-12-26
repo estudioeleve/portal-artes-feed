@@ -155351,5 +155351,19 @@
   "fonte": "Jornal da Região",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "14:35",
+  "id": "171825_0",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "BH entra em alerta de calor extremo até terça, com tardes acima de 35 graus",
+  "titulo_orig": "BH tem alerta de onda de calor extremo até terça-feira, com temperaturas de 35 °C ou mais",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/26/bh-tem-alerta-de-onda-de-calor-extremo-ate-terca-feira-com-temperaturas-de-35-c-ou-mais.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-26/171825_0.jpg",
+  "media_id": "17932423887433286"
  }
 ]
