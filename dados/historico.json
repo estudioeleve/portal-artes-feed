@@ -158571,5 +158571,19 @@
   "fonte": "NaTelinha",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "17:21",
+  "id": "201545_138",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Homem cai de 18 metros em cachoeira de Itabirito e é resgatado de helicóptero",
+  "titulo_orig": "Homem fica ferido após queda de 18 metros em cachoeira de Itabirito; vídeo mostra resgate",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/27/homem-fica-ferido-apos-queda-de-18-metros-em-cachoeira-de-itabirito-video-mostra-resgate.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-27/201545_138.jpg",
+  "media_id": "18091953062558265"
  }
 ]
