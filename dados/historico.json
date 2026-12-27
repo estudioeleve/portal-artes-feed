@@ -157171,5 +157171,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-27/111627_13.jpg",
   "media_id": "17910698217350198"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "08:47",
+  "id": "111640_32",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Fachin descarta 'acordão' e dá até março para o STF decidir sobre o caso Master",
+  "titulo_orig": "Fachin fixa março para STF decidir rumos de apuração sobre ministros no caso Master",
+  "link": "https://www.diariodocentrodomundo.com.br/fachin-descarta-acordao-com-o-congresso-e-da-prazo-para-stf-enfrentar-caso-master/",
+  "fonte": "Diário do Centro do Mundo",
+  "arte": "artes/2026-12-27/111640_32.jpg",
+  "media_id": "18116390225636489"
  }
 ]
