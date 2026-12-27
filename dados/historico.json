@@ -156387,5 +156387,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-26/002242_2.jpg",
   "media_id": "17962831389313547"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "21:29",
+  "id": "002840_356",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Pedro Lourenço diz que Cruzeiro não consegue pagar o contrato do Mineirão sem as bets: \"É um novo futebol\"",
+  "titulo_orig": "\"É um novo futebol depois das bets\": dono do Cruzeiro e do Supermercados BH expõe a conta da proibição - BNLData",
+  "link": "https://bnldata.com.br/e-um-novo-futebol-depois-das-bets-dono-do-cruzeiro-e-do-supermercados-bh-expoe-a-conta-da-proibicao/",
+  "fonte": "BNLData",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "21:29",
+  "id": "002813_199",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Projeto quer dobrar para 60% o desconto de impostos de personal trainers e professores de educação física",
+  "titulo_orig": "Felipe Carreras propõe dobrar redução fiscal para serviços de educação física",
+  "link": "https://www.congressoemfoco.com.br/amp/noticia/132778/carreras-propoe-dobrar-reducao-fiscal-para-servicos-de-educacao-fisica",
+  "fonte": "Congresso em Foco",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
