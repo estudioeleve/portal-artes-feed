@@ -158473,5 +158473,61 @@
   "fonte": "Conexão 424",
   "arte": "artes/2026-12-27/201643_366.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "17:19",
+  "id": "201555_11",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo-horizonte",
+  "titulo": "Calorão na Feira Hippie: visitantes enfrentam o sol com água, leques, chapéus e picolés",
+  "titulo_orig": "Onda de calor: visitantes apostam em água, leques e picolés na Feira Hippie",
+  "link": "https://www.em.com.br/gerais/2026/12/7560093-onda-de-calor-visitantes-apostam-em-agua-leques-e-picoles-na-feira-hippie.html",
+  "fonte": "Estado de Minas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "17:19",
+  "id": "201631_90",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "contagem",
+  "titulo": "Contagem aprova orçamento de R$ 4,47 bilhões para 2027; educação e saúde têm as maiores fatias",
+  "titulo_orig": "Orçamento de Contagem aprovado: R$ 4,5 bilhões",
+  "link": "https://www.diariodecontagem.com.br/Materia/21265/16/orcamento-de-contagem-aprovado-r-45-bilhoes/",
+  "fonte": "Jornal Diário de Contagem",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "17:19",
+  "id": "201654_1",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas-gerais",
+  "titulo": "Mulheres no comando: delegadas contam como transformaram a Polícia Civil de Minas",
+  "titulo_orig": "Em cargos de comando, mulheres ajudar a transformar a Polícia Civil mineira",
+  "link": "https://www.metropoles.com/minas-gerais/em-cargos-de-comando-mulheres-ajudar-a-transformar-a-policia-civil-mineira",
+  "fonte": "Metrópoles",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "17:19",
+  "id": "201658_74",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao-metropolitana",
+  "titulo": "São José da Lapa já se chamou Carrancas; conheça a origem do nome da cidade",
+  "titulo_orig": "São José da Lapa já se chamou Carrancas — e o santo apareceu na pedreira",
+  "link": "https://pordentrodetudo.com.br/sao-jose-da-lapa-ja-se-chamou-carrancas-santo-na-pedreira/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
