@@ -1,24 +1,5 @@
 [
  {
-  "id": "261225_091718_11",
-  "data": "2026-12-25T06:20:57-03:00",
-  "titulo": "Lula começa o último mandato sem sucessor definido para 2030; Camilo e Alckmin são cotados",
-  "linha_fina": "Novo chefe da Casa Civil, Camilo Santana desponta entre aliados; Alckmin, que vai para a Segurança Pública, também é citado.",
-  "categoria": "politica",
-  "texto": "<p>O presidente Luiz Inácio Lula da Silva (PT) começa em 1º de janeiro o seu quarto e último mandato sem um nome definido para sucedê-lo nas eleições de 2030. Além de governar o país, o petista terá a missão de escolher quem vai disputar o Palácio do Planalto pelo seu grupo político daqui a quatro anos.</p><p>A lista de possíveis herdeiros deve mudar conforme o desempenho das diferentes áreas do governo. Ministros que se destacarem podem ganhar força, enquanto outros podem perder espaço ao longo do caminho.</p><p>Desde o fim da eleição de 2026, o senador Camilo Santana (PT) é apontado por aliados como o principal nome. Ele coordenou a campanha de Lula no segundo turno e foi confirmado como novo chefe da Casa Civil, considerada a pasta mais importante da Esplanada, por acompanhar todas as áreas do governo e ter contato direto com o presidente. Foi da Casa Civil que saiu Dilma Rousseff, escolhida por Lula para sucedê-lo em 2010.</p><p>Camilo, porém, já enfrentou desgastes dentro do PT. Durante a votação de um projeto de ajuste fiscal, tentou incluir uma emenda que flexibilizava a escala 5x2. Nos debates da PEC da Segurança Pública, defendeu a redução da maioridade penal para 16 anos em crimes hediondos, contrariando uma bandeira histórica do partido.</p><p>Outro nome lembrado é o do vice-presidente Geraldo Alckmin (PSB), que conquistou a confiança de Lula e de boa parte da base. Ele vai assumir o Ministério da Segurança Pública, uma das vitrines do novo governo. Bons resultados na área podem fortalecer o seu nome para 2030. Contra ele pesa o perfil mais conservador e liberal na economia, que encontra resistência em setores do PT.</p><p>A definição, segundo aliados, não deve acontecer tão cedo.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/091718_11.jpg",
-  "credito_foto": "Foto: Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Lula",
-   "Camilo Santana",
-   "Geraldo Alckmin",
-   "Eleições 2030",
-   "Política"
-  ]
- },
- {
   "id": "261225_091714_0",
   "data": "2026-12-25T06:20:57-03:00",
   "titulo": "Férias em BH: exposições gratuitas na Praça da Liberdade e no Centro ficam em cartaz até fevereiro",
@@ -7428,6 +7409,25 @@
    "Ministérios",
    "Governo Federal",
    "Política"
+  ]
+ },
+ {
+  "id": "261227_101638_9-12",
+  "data": "2026-12-27T07:18:30-03:00",
+  "titulo": "Calorão em BH tem alerta de risco muito alto até terça; máxima pode chegar a 36°C",
+  "linha_fina": "Defesa Civil prorrogou o alerta de onda de calor na capital; segunda-feira (28) deve ter máxima de 36°C, segundo o Inmet.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>O calorão vai continuar em Belo Horizonte pelo menos até terça-feira (29). A Defesa Civil da capital prorrogou o alerta de onda de calor classificado como de \"risco muito alto\", porque a massa de ar quente que está sobre Minas Gerais deve manter as tardes com temperaturas perto ou acima dos 35°C.</p><p>Pela previsão do Instituto Nacional de Meteorologia (Inmet), este domingo (27) deve ter mínima de 20°C e máxima de 35°C na capital. Na segunda-feira (28), a máxima pode chegar a 36°C, com mínima de 19°C e céu entre claro e parcialmente nublado.</p><p>O calor já entrou para a história. Na véspera de Natal (24), a regional Venda Nova registrou 35,3°C, a terceira maior temperatura de um mês de dezembro em BH desde 1960, atrás apenas dos 35,7°C de 1º de dezembro de 2023 e dos 35,5°C de 28 de dezembro de 2025. Das dez maiores marcas de dezembro na série histórica, nove aconteceram nos últimos quatro anos.</p><p>No estado, 820 municípios, cerca de 96% das cidades mineiras, estão sob alerta vermelho de onda de calor do Inmet, de grande perigo, válido até as 18h de segunda-feira (28). As máximas podem bater 40°C em algumas regiões. Mesmo com o calor, o instituto emitiu aviso amarelo de tempestade para 416 municípios neste domingo, com possibilidade de chuva isolada, rajadas de vento e granizo, principalmente no Triângulo e no Sul de Minas.</p><p>A Defesa Civil orienta beber água ao longo do dia, mesmo sem sede, preferir alimentos leves, evitar bebida alcoólica e excesso de café, e fugir do sol entre 10h e 16h. Roupas leves e claras, chapéu, óculos e protetor solar ajudam. Também é recomendado manter a casa ventilada, umidificar o ar e evitar exercícios intensos nos horários mais quentes. Em caso de tontura, fraqueza, dor de cabeça forte, náusea ou falta de ar, procure atendimento médico.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/101638_9-12.jpg",
+  "credito_foto": "Foto: Larissa Ricci/Metrópoles",
+  "fonte": "Metrópoles",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Defesa Civil",
+   "Calor",
+   "Inmet",
+   "Venda Nova"
   ]
  }
 ]
