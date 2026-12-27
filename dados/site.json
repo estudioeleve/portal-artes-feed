@@ -1,25 +1,5 @@
 [
  {
-  "id": "261225_222439_onte",
-  "data": "2026-12-25T19:27:31-03:00",
-  "titulo": "BH tem o Natal mais quente dos últimos dez anos, com 34,9 °C em Venda Nova",
-  "linha_fina": "Máxima desta sexta (25) supera os 34,1 °C do Natal de 2025; véspera teve 35,3 °C, terceiro dia mais quente de dezembro desde 1960.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Belo Horizonte registrou neste Natal a maior temperatura máxima para o dia 25 de dezembro dos últimos dez anos. Os termômetros chegaram a 34,9 °C na região de Venda Nova nesta sexta-feira (25), segundo dados da Defesa Civil de Belo Horizonte e do Instituto Nacional de Meteorologia (Inmet).</p><p>A marca supera em 0,8 °C o recorde anterior para a data, registrado no Natal de 2025, quando a região Centro-Sul atingiu 34,1 °C. Na lista dos Natais mais quentes da década aparecem ainda 2023 (33,5 °C em Venda Nova), 2017 (32,8 °C na Pampulha) e 2016 (32,6 °C na Pampulha). O Natal mais ameno do período foi o de 2024, com 27,3 °C.</p><p>A véspera também foi de calor forte. Na quinta-feira (24), Venda Nova marcou 35,3 °C, o que fez da data o terceiro dia mais quente de dezembro na história da capital, considerando os registros disponíveis desde 1960. O valor fica atrás apenas de 1º de dezembro de 2023 (35,7 °C) e de 28 de dezembro de 2025 (35,5 °C).</p><p>Com os 34,9 °C desta sexta, o Natal passou a ocupar a sétima posição entre os dias mais quentes de 2026 em BH. O recorde do ano continua sendo 29 de setembro, com 36,6 °C na Pampulha, seguido de 1º de outubro (36,4 °C em Venda Nova) e 27 de setembro (35,6 °C em Venda Nova).</p><p>Venda Nova tem aparecido com frequência no topo das medições nesta onda de calor: a região também registrou 34,8 °C em 20 de dezembro e 34,7 °C em 19 de dezembro.</p><p>Com o calor intenso e a umidade baixa, a recomendação é beber água ao longo do dia, evitar exposição ao sol entre 10h e 16h, usar roupas leves e protetor solar e redobrar os cuidados com crianças, idosos e animais de estimação.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/222439_onte.jpg",
-  "credito_foto": "Foto: Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Venda Nova",
-   "Calor",
-   "Onda de Calor",
-   "Defesa Civil",
-   "Inmet"
-  ]
- },
- {
   "id": "261225_222409_126",
   "data": "2026-12-25T19:27:31-03:00",
   "titulo": "Explosão em forno de padaria fere funcionário e fogo destrói prédio em Botelhos",
@@ -7384,6 +7364,24 @@
    "Balão",
    "Terminal de ônibus",
    "Bombeiros"
+  ]
+ },
+ {
+  "id": "261227_200000_palmital_homicidio",
+  "data": "2026-12-27T19:59:54-03:00",
+  "titulo": "Homem é morto no bairro Palmital, em Santa Luzia, na tarde deste domingo",
+  "linha_fina": "Crime aconteceu por volta das 16h19, na Rua Adair de Paiva; vítima é irmão de um policial civil aposentado e autoria ainda é desconhecida",
+  "categoria": "santa-luzia",
+  "texto": "Um homem foi morto na tarde deste domingo (27) no bairro Palmital, em Santa Luzia, na Região Metropolitana de Belo Horizonte.\n\nO homicídio aconteceu por volta das 16h19, na Rua Adair de Paiva, altura do número 360. A vítima foi encontrada caída na via.\n\nAinda não há informações sobre os autores do crime nem sobre a motivação. A única informação apurada até o momento é que a vítima é irmão de um policial civil aposentado.\n\nO Portal ONE News segue apurando o caso e atualiza esta matéria assim que houver novas informações.\n\nDenúncias podem ser feitas de forma anônima pelo Disque-Denúncia 181 ou pelo 190.",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/200000_palmital_homicidio.jpg",
+  "credito_foto": "Foto: Portal ONE News",
+  "fonte": "Portal ONE News",
+  "resumos": "",
+  "tags": [
+   "homicídio",
+   "Palmital",
+   "Santa Luzia",
+   "polícia"
   ]
  }
 ]
