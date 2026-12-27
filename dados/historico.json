@@ -156541,5 +156541,47 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-26/012402_0.jpg",
   "media_id": "18085680257385107"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "22:31",
+  "id": "013017_214",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Congresso aprova 48 novos cargos de juiz federal; TRF da 1ª Região fica com 21",
+  "titulo_orig": "Congresso aprova criação de 48 cargos de juiz federal em cinco dos seis Tribunais Regionais Federais - Jornal O Sul",
+  "link": "https://www.osul.com.br/congresso-nacional-aprova-criacao-de-48-cargos-de-juiz-federal-em-cinco-dos-seis-tribunais-regionais-federais/",
+  "fonte": "Jornal O Sul",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "22:31",
+  "id": "013039_167",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Datafolha: 32% avaliam o Congresso como ruim ou péssimo; 20% aprovam",
+  "titulo_orig": "Avaliação do Congresso piora, aponta Datafolha - Jornal O Sul",
+  "link": "https://www.osul.com.br/avaliacao-do-congresso-piora-aponta-datafolha/",
+  "fonte": "Jornal O Sul",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "22:31",
+  "id": "013027_161",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Caminhão carregado de laranjas tomba na Fernão Dias, em Santo Antônio do Amparo",
+  "titulo_orig": "Caminhão carregado de laranjas tomba na Fernão Dias, próximo a Santo Antônio do Amparo",
+  "link": "https://lavras24horas.com.br/portal/caminhao-carregado-de-laranjas-tomba-na-fernao-dias-proximo-a-santo-antonio-do-amparo-2/",
+  "fonte": "Lavras24Horas",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
