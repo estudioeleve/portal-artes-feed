@@ -158529,5 +158529,47 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "17:21",
+  "id": "202000_12",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Investigado no STF, ex-chefe de gabinete de Lula vai à festa de aniversário de Gilmar Mendes",
+  "titulo_orig": "Investigado no STF, ex-assessor de Lula vai à festa de Gilmar",
+  "link": "https://pleno.news/brasil/politica-nacional/investigado-no-stf-ex-assessor-de-lula-vai-a-festa-de-gilmar.html",
+  "fonte": "Pleno.News",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "17:21",
+  "id": "202005_136",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "saude",
+  "titulo": "Sofrimento mental já prejudica jovens antes mesmo do diagnóstico, aponta estudo brasileiro",
+  "titulo_orig": "Sofrimento mental já prejudica jovens antes mesmo de um diagnóstico",
+  "link": "https://pordentrodetudo.com.br/sofrimento-mental-ja-prejudica-jovens-antes-mesmo-de-um-diagnostico/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "17:21",
+  "id": "202024_8",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "entretenimento",
+  "titulo": "Juliana Alves conta que foi parar na emergência com pressão alta e faz alerta sobre esgotamento",
+  "titulo_orig": "Juliana Alves vai parar na emergência e faz alerta: \"Fiquei assustada\"",
+  "link": "https://natelinha.uol.com.br/famosos/2026/12/27/juliana-alves-vai-parar-na-emergencia-e-faz-alerta-fiquei-assustada-252412.php",
+  "fonte": "NaTelinha",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
