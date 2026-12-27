@@ -158445,5 +158445,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-27/191845_34.jpg",
   "media_id": "18368212747219408"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "17:19",
+  "id": "201538_48",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Volta do Natal: BR-381 tem filas em Sabará e PRF restringe carretas até as 22h",
+  "titulo_orig": "BR-381: motoristas que vão para BH enfrentam filas na região de Sabará\n",
+  "link": "https://www.otempo.com.br/cidades/2026/12/27/br-381-motoristas-que-vao-para-bh-enfrentam-filas-na-regiao-de-sabara",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-27/201538_48.jpg",
+  "media_id": "18101882192246648"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "17:19",
+  "id": "201643_366",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "entretenimento",
+  "titulo": "Roupa Nova anuncia fim da carreira após 46 anos; mineiro Cleberson Horsth se despede dos palcos",
+  "titulo_orig": "Roupa Nova encerra carreira: mineiro Cleberson Horsth se despede",
+  "link": "https://conexao424.com.br/roupa-nova-conheca-a-historia-do-integrante-mineiro-que-ajudou-a-construir-a-trajetoria-do-grupo/",
+  "fonte": "Conexão 424",
+  "arte": "artes/2026-12-27/201643_366.jpg",
+  "media_id": "SITE"
  }
 ]
