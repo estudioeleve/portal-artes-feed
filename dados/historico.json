@@ -157409,5 +157409,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "10:25",
+  "id": "132028_66",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Homem de 40 anos salva criança de afogamento e morre no Rio Abaeté, em Minas",
+  "titulo_orig": "Homem morre afogado após salvar criança no Noroeste de Minas Gerais | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-morre-afogado-apos-salvar-crianca-no-noroeste-de-minas-gerais/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-27/132028_66.jpg",
+  "media_id": "17998737192082037"
  }
 ]
