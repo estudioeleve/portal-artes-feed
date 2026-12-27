@@ -158417,5 +158417,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "16:34",
+  "id": "191833_72",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Carro bate na lateral de ônibus e derruba poste de semáforo no Santa Efigênia, em BH",
+  "titulo_orig": "Acidente entre ônibus e carro derruba poste de semáforo no bairro Santa Efigênia, em BH",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/27/acidente-entre-onibus-carro-bairro-santa-efigenia-bh.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-27/191833_72.jpg",
+  "media_id": "17903942937399035"
  }
 ]
