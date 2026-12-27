@@ -1,24 +1,5 @@
 [
  {
-  "id": "261225_213546_88",
-  "data": "2026-12-25T18:36:02-03:00",
-  "titulo": "Incêndio atinge casa na zona norte de Lavras na tarde de Natal; Bombeiros controlam as chamas",
-  "linha_fina": "Fogo começou por volta das 16h na Rua Lourdes Lasmar Daher, entre os bairros Nova Era I e Cohab; causas são apuradas.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Um incêndio atingiu uma casa na zona norte de Lavras, no Sul de Minas, na tarde desta sexta-feira (25), feriado de Natal. O Corpo de Bombeiros foi acionado e conseguiu controlar as chamas.</p>\n<p>A ocorrência começou por volta das 16h, na Rua Lourdes Lasmar Daher, entre os bairros Nova Era I e Cohab Júlio Sidney Pinto, perto da Igreja São Judas Tadeu. Moradores da região registraram a fumaça e a movimentação das viaturas.</p>\n<p>Mesmo depois de conter o fogo, os militares continuaram no local para fazer o rescaldo, trabalho que evita que as chamas voltem a se espalhar, e para avaliar a segurança do imóvel.</p>\n<p>As causas do incêndio ainda são apuradas, assim como o tamanho dos prejuízos. Até a última atualização, não havia confirmação de feridos.</p>\n<p>Nas festas de fim de ano, os Bombeiros reforçam alguns cuidados para evitar incêndios em casa: não deixar velas acesas sem ninguém por perto, não sobrecarregar tomadas com pisca-piscas e outros aparelhos, desligar enfeites elétricos ao sair ou dormir e manter fogões e botijões de gás longe de materiais inflamáveis. Em caso de fogo, o telefone dos Bombeiros é o 193.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/213546_88.jpg",
-  "credito_foto": "Foto: Alex Gonçalves/Lavras24Horas",
-  "fonte": "Lavras24Horas",
-  "resumos": "",
-  "tags": [
-   "Lavras",
-   "Corpo de Bombeiros",
-   "Incêndio",
-   "Minas Gerais",
-   "Natal"
-  ]
- },
- {
   "id": "261225_222439_onte",
   "data": "2026-12-25T19:27:31-03:00",
   "titulo": "BH tem o Natal mais quente dos últimos dez anos, com 34,9 °C em Venda Nova",
@@ -7384,6 +7365,25 @@
    "Lula",
    "Economia",
    "Folha de S.Paulo"
+  ]
+ },
+ {
+  "id": "261227_222137_194",
+  "data": "2026-12-27T19:21:51-03:00",
+  "titulo": "Balão cai e provoca incêndio no telhado do Terminal São Mateus, em São Paulo",
+  "linha_fina": "Chamas atingiram a cobertura do terminal na manhã deste domingo; local foi evacuado e não houve relato de feridos.",
+  "categoria": "brasil",
+  "texto": "<p>Um incêndio de grandes proporções atingiu a cobertura do Terminal São Mateus, na Zona Leste de São Paulo, na manhã deste domingo (27). Segundo a apuração inicial do Corpo de Bombeiros, o fogo teria começado depois da queda de um balão sobre a estrutura.</p>\n<p>Vídeos que circularam nas redes sociais mostram chamas altas se espalhando pelo telhado do terminal e uma grossa coluna de fumaça preta que podia ser vista de longe, assustando moradores e passageiros da região.</p>\n<p>Cinco viaturas dos bombeiros foram enviadas ao local para combater o incêndio. Por segurança, o terminal foi totalmente evacuado. Até o registro da ocorrência, não havia informação de feridos nem confirmação de mudanças no funcionamento das linhas de ônibus que passam pelo local.</p>\n<p>As circunstâncias exatas do caso ainda serão investigadas. Soltar balão é crime ambiental no Brasil, previsto na Lei de Crimes Ambientais, com pena de detenção de um a três anos e multa, justamente pelo risco de incêndios em áreas urbanas, matas e redes elétricas.</p>\n<p>Os bombeiros lembram que balões podem cair acesos a quilômetros do ponto de soltura, atingindo casas, fábricas, terminais e até aeroportos. Quem presenciar a soltura pode denunciar à Polícia Militar pelo 190.</p>\n<p>O Terminal São Mateus é um dos mais movimentados da Zona Leste paulistana e liga linhas municipais e intermunicipais, além do corredor metropolitano de ônibus que atende cidades do ABC Paulista.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/222137_194.jpg",
+  "credito_foto": "Foto: Reprodução/Redes sociais",
+  "fonte": "Jornal da Cidade Online",
+  "resumos": "",
+  "tags": [
+   "São Paulo",
+   "Incêndio",
+   "Balão",
+   "Terminal de ônibus",
+   "Bombeiros"
   ]
  }
 ]
