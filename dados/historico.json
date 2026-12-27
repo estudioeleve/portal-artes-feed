@@ -157605,5 +157605,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-27/142619_133.jpg",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "11:38",
+  "id": "142147_88",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Salário de dezembro deve ser pago até 7 de janeiro; veja como contar o 5º dia útil",
+  "titulo_orig": "Quinto dia útil de janeiro de 2027 cai no dia 7 | SBT News",
+  "link": "https://sbtnews.sbt.com.br/noticia/economia/quinto-dia-util-de-janeiro-de-2027-cai-em-7-de-janeiro",
+  "fonte": "SBT News",
+  "arte": "artes/2026-12-27/142147_88.jpg",
+  "media_id": "18157764571515386"
  }
 ]
