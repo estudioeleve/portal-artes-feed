@@ -156373,5 +156373,19 @@
   "fonte": "Gazeta do Povo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "21:27",
+  "id": "002242_2",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Bombeiros buscam dois jovens que se afogaram na zona rural de João Monlevade",
+  "titulo_orig": "Bombeiros buscam dois jovens desaparecidos após afogamento em João Monlevade-MG | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/bombeiros-buscam-dois-jovens-desaparecidos-apos-afogamento-em-joao-monlevade-mg/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-26/002242_2.jpg",
+  "media_id": "17962831389313547"
  }
 ]
