@@ -157423,5 +157423,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-27/132028_66.jpg",
   "media_id": "17998737192082037"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "10:25",
+  "id": "132521_215",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "Nove policiais recém-empossados são presos no Ceará suspeitos de fraudar o próprio concurso",
+  "titulo_orig": "O que se sabe sobre a prisão de nove policiais suspeitos de fraudar concurso da Polícia Civil do Ceará",
+  "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/27/o-que-se-sabe-sobre-a-prisao-de-nove-policiais-suspeitos-de-fraudar-concurso-da-policia-civil-do-ceara.ghtml",
+  "fonte": "G1",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "10:25",
+  "id": "132526_161",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "Transmissora relata sabotagem em torre de energia na Bahia e pede proteção ao governo",
+  "titulo_orig": "Taesa diz que torre de energia foi sabotada na Bahia e pede proteção ao governo",
+  "link": "https://www.bra1.com.br/geral/id-760182/taesa_diz_que_torre_de_energia_foi_sabotada_na_bahia_e_pede_protecao_ao_governo",
+  "fonte": "bra1.com.br",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
