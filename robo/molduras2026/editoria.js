@@ -1,8 +1,12 @@
 // Converte a editoria escrita pelo robô numa das 18 molduras (16 + Belo Horizonte e Região Metropolitana, 21/12/2026) do Canva (padrão 21/12/2026).
 function editoria2026(ed, portal, ti){
-  const L=['santa_luzia','belo_horizonte','regiao_metropolitana','brasil','comercio','economia','educacao','entretenimento','esporte','gastro','minas_gerais','mundo','na_estrada','policia','politica','publicidade','saude','urgente'];
+  const L=['santa_luzia','belo_horizonte','regiao_metropolitana','brasil','comercio','economia','educacao','entretenimento','esporte','gastro','minas_gerais','mundo','na_estrada','policia','politica','publicidade','saude','urgente','luto'];
   const s=(ed||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
   const k=s.replace(/[^a-z]+/g,'_').replace(/^_|_$/g,'');
+  // PADRÃO 28/12/2026 (Israel): morreu alguém = moldura de LUTO, sempre.
+  const tt=(ti||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const MORTE=/\b(morre|morreu|morrem|morreram|falece|faleceu|falecem|faleceram|falecimento|obito|luto|velorio|velado|sepultad[oa]s?|sepultamento|enterro|enterrad[oa]s?)\b|\bmorte d[eoa]s?\b|\bmort[oa]s? (em|apos|no|na)\b|\bencontrad[oa] mort[oa]\b|\bsem vida\b/;
+  if(MORTE.test(s)||MORTE.test(tt))return 'luto';
   if(L.includes(k))return k;
   const R=[['urgente',/urgente|plantao|ultima hora/],['policia',/polici|crime|pres[oa]|assalt|homicid|apreens|delegacia|pm\b|bombeir|tiro|furto|roubo/],
    ['politica',/politic|camara|vereador|prefeit|eleic|deputad|senad|governo|stf|congresso/],['saude',/saude|hospital|upa\b|sus\b|vacina|medic|dengue|clinica/],

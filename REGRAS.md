@@ -30,6 +30,12 @@ Vale enquanto durar o conflito (ataque dos EUA ao porto de Havana na madrugada d
 # Robô de notícias do Portal ONE News: regras de cada rodada
 
 
+## 🖤 PADRÃO OBRIGATÓRIO — MORTE = MOLDURA DE LUTO (Israel, 28/12/2026)
+Morreu alguém e a matéria anuncia a morte → SEMPRE moldura de LUTO (feed, Reels e site), sem exceção e sem desculpa.
+- Use `"ed": "LUTO"` no lote e `"categoria": "luto"` no site. A moldura (robo/molduras2026/feed/luto.png e reels/luto.png) é a original do Canva.
+- O robô também troca sozinho para luto quando o título tiver morre/morreu/faleceu/falecimento/velório/sepultamento/enterro/"morte de"/"encontrado morto" etc. (editoria.js) — mas escreva LUTO de qualquer forma.
+- Legenda começa com 🖤 LUTO e termina com os sentimentos do Portal à família e aos amigos. Corpos, sangue e feridos sempre embaçados; em crime, sem nomes.
+
 ## ⛔ LISTA NEGRA DE FOTOS (Israel, 14/12/2026: o Instagram removeu nossa foto e restringiu a página)
 - Post removido: show de Henrique & Juliano no Maracanã (13/12), com foto de **Marcelo Sá Barretto/AgNews**. O Israel acredita que é a 2ª denúncia dessa agência.
 - **Gshow também está banido** (Israel, 14/12/2026 19h45: a matéria removida veio do Gshow): nenhuma matéria nem foto tirada do Gshow.
