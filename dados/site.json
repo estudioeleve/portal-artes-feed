@@ -1,24 +1,5 @@
 [
  {
-  "id": "261225_011937_346",
-  "data": "2026-12-25T22:23:06-03:00",
-  "titulo": "Almoço de Natal gratuito em BH tem Papai Noel, presentes e cardápio especial",
-  "linha_fina": "32ª edição do almoço dos restaurantes populares reuniu famílias no Santa Efigênia, com expectativa de atender mais de 3 mil pessoas.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Famílias em situação de vulnerabilidade e moradores que passaram o dia de Natal sozinhos tiveram um almoço especial e gratuito nesta sexta-feira (25) em Belo Horizonte. A 32ª edição do Almoço de Natal dos restaurantes populares foi realizada no Restaurante Popular II – Josué de Castro, no bairro Santa Efigênia, região Centro-Sul da capital.</p><p>Promovido pela Prefeitura de Belo Horizonte (PBH), o evento tinha a expectativa de atender mais de 3 mil pessoas ao longo do dia. A entrada foi livre e não era preciso fazer cadastro prévio.</p><p>O cardápio foi preparado especialmente para a data: arroz com uvas-passas, tutu de feijão, lombo assado ao molho de abacaxi e, para quem não come carne, omelete com tomate e almôndega de grão-de-bico. A refeição ainda teve saladas, suco natural e maçã de sobremesa.</p><p>Mas o almoço não se resumiu à comida. O restaurante recebeu atração musical, brinquedos infláveis para as crianças e distribuição de presentes. O ponto alto foi a chegada do Papai Noel em uma carruagem, que animou a criançada e rendeu muitas fotos.</p><p>Segundo a Prefeitura, a ação tem como objetivo garantir não só uma refeição de qualidade, mas também acolhimento e convivência em uma data que costuma ser difícil para quem vive em situação de rua, está desempregado ou longe da família.</p><p>Os restaurantes populares de Belo Horizonte funcionam ao longo do ano com refeições a preços reduzidos e gratuidade para pessoas em situação de rua cadastradas. A programação de funcionamento no fim de ano pode ser consultada nos canais oficiais da PBH.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/011937_346.jpg",
-  "credito_foto": "Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Natal",
-   "Restaurante Popular",
-   "PBH",
-   "Santa Efigênia"
-  ]
- },
- {
   "id": "261225_011814_3",
   "data": "2026-12-25T22:23:06-03:00",
   "titulo": "Posse de Lula: desfile no Rolls-Royce sai às 9h10 e subida da rampa será às 11h30",
@@ -7365,6 +7346,25 @@
    "Pedro Daniel",
    "Cidade do Galo",
    "Futebol"
+  ]
+ },
+ {
+  "id": "261227_013109_191",
+  "data": "2026-12-27T22:31:23-03:00",
+  "titulo": "Lula vai a Davos em janeiro, 20 anos depois da última participação; entenda o que é o fórum",
+  "linha_fina": "Fórum Econômico Mundial reúne chefes de Estado, empresários e investidores entre 18 e 22 de janeiro, nos Alpes suíços",
+  "categoria": "politica",
+  "texto": "<p>O presidente Luiz Inácio Lula da Silva confirmou que vai participar do Fórum Econômico Mundial de Davos, marcado para 18 a 22 de janeiro de 2027, na Suíça. O anúncio foi feito no sábado (26), durante transmissão ao vivo no canal do presidente no YouTube, ao lado do deputado federal André Janones (Rede-MG).</p>\n<p>A última participação de Lula no encontro foi em 2007, no segundo mandato, há quase 20 anos. Segundo o presidente, ele teria ido também em 2010, mas um problema de pressão alta impediu a viagem.</p>\n<p>\"Agora estou voltando a Davos, o Fórum Econômico Mundial, o fórum dos grã-finos. Eu estou indo porque quero falar a eles como está o mundo, quero falar dos efeitos das guerras no povo pobre, quero falar da falta de liderança para coordenar a paz no mundo e quero falar do que está acontecendo no Brasil\", disse Lula.</p>\n<p>Realizado todos os anos na cidade de Davos, nos Alpes suíços, em pleno inverno europeu, o fórum reúne chefes de Estado e de governo, ministros, empresários, investidores, pesquisadores e representantes da sociedade civil. Na pauta estão temas econômicos, políticos e sociais de alcance global.</p>\n<p>O evento é o principal encontro promovido pela organização Fórum Econômico Mundial, que diz buscar a cooperação entre os setores público e privado diante dos desafios mundiais. Na prática, funciona como espaço de debate e articulação entre lideranças políticas e empresariais, com painéis, reuniões bilaterais e anúncios de investimentos.</p>\n<p>A viagem será uma das primeiras agendas internacionais do quarto mandato de Lula, que toma posse em 1º de janeiro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/013109_191.jpg",
+  "credito_foto": "World Economic Forum/Harold Cunningham",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "Lula",
+   "Davos",
+   "Fórum Econômico Mundial",
+   "Política",
+   "Economia"
   ]
  }
 ]
