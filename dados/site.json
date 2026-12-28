@@ -1,24 +1,5 @@
 [
  {
-  "id": "261225_011809_10",
-  "data": "2026-12-25T22:23:06-03:00",
-  "titulo": "Plano de ataques leva PT e GDF a revisar a segurança da posse de Lula",
-  "linha_fina": "Operação da Polícia Civil do DF identificou 15 suspeitos de organizar ações violentas em Brasília; posse será em 5 de janeiro.",
-  "categoria": "politica",
-  "texto": "<p>A descoberta de um plano de ataques contra autoridades e instituições públicas em Brasília deve levar à revisão dos protocolos de segurança da posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro. Será a primeira posse presidencial na nova data definida pela Constituição.</p><p>O caso veio à tona com a Operação Ante Impetum, deflagrada pela Polícia Civil do Distrito Federal (PCDF) na quarta-feira (23). A investigação identificou 15 pessoas suspeitas de integrar uma estrutura organizada por meio de grupos de mensagens e redes sociais, com divisão de tarefas como mobilização, recrutamento, financiamento e organização de ações violentas. As diligências ocorreram em oito estados.</p><p>De acordo com os investigadores, as conversas citavam possíveis ataques ao Congresso Nacional, ao Senado e ao Palácio do Planalto, além de aeroportos e do metrô. Também havia referências a ameaças contra integrantes do Supremo Tribunal Federal (STF) e do Legislativo.</p><p>A polícia ressaltou, porém, que não havia elementos concretos para afirmar que o grupo preparava um ataque especificamente para o dia da posse. As ameaças foram classificadas como de baixo potencial de risco para a cerimônia.</p><p>Mesmo assim, a comissão do PT responsável pela logística do evento deve se reunir na próxima semana com representantes do Governo do Distrito Federal para reavaliar procedimentos e identificar possíveis falhas. A cartilha distribuída pelo partido aos militantes não trata de atentados e se concentra em cuidados individuais, como evitar golpes e não reagir a provocações.</p><p>A gestão da governadora Celina Leão (PP) promete intensificar o monitoramento de grupos extremistas e a triagem de acesso à Esplanada dos Ministérios. O aumento do efetivo policial também está em estudo. A lembrança dos atos de 8 de janeiro de 2023, quando as sedes dos Três Poderes foram invadidas, pesa no planejamento.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-25/011809_10.jpg",
-  "credito_foto": "Ricardo Stuckert/PR (posse de 2023)",
-  "fonte": "Folhapress / O Sul",
-  "resumos": "",
-  "tags": [
-   "Lula",
-   "Posse Presidencial",
-   "Brasília",
-   "Segurança",
-   "Polícia Civil do DF"
-  ]
- },
- {
   "id": "261225_011937_346",
   "data": "2026-12-25T22:23:06-03:00",
   "titulo": "Almoço de Natal gratuito em BH tem Papai Noel, presentes e cardápio especial",
@@ -7365,6 +7346,25 @@
    "Edson Fachin",
    "Política",
    "Supremo Tribunal Federal"
+  ]
+ },
+ {
+  "id": "261227_012008_87",
+  "data": "2026-12-27T22:21:25-03:00",
+  "titulo": "Atlético demite auxiliar Lucas Gonçalves e funcionário que estava no clube havia 50 anos",
+  "linha_fina": "Ligeirinho, Roberto Chiari, Marcelo Luchesi, a psicóloga Michelle Rios e o gerente de nutrição estão entre os dispensados na reestruturação do futebol",
+  "categoria": "atletico",
+  "texto": "<p>O Atlético demitiu neste sábado (26) vários profissionais da comissão técnica permanente e da área de saúde do clube, entre eles nomes com longa história na Cidade do Galo. A informação foi apurada pelo No Ataque, de O Tempo.</p>\n<p>Um dos dispensados é o auxiliar técnico Lucas Gonçalves, que estava no clube desde 2016 e assumiu o time como treinador interino em diversos momentos. Outra saída marcante é a de Rubens Pinheiro, o Ligeirinho, auxiliar de campo de 73 anos que somava 50 anos de trabalho no Atlético.</p>\n<p>Também deixam o clube o fisiologista Roberto Chiari, que estava no Galo havia 21 anos; a psicóloga Michelle Rios, em sua segunda passagem desde 2023; o preparador físico Marcelo Luchesi, com mais de 26 anos de serviços prestados; e o gerente de nutrição Evandro Vasconcelos, no clube desde 2007. Outros profissionais também foram desligados, mas os nomes não foram confirmados.</p>\n<p>Procurado, o Atlético confirmou que estão sendo feitos \"movimentos de readequação no departamento de futebol\" e afirmou que vai falar oficialmente sobre o assunto \"na hora certa\". Segundo o clube, o processo já estava previsto antes da chegada do novo diretor de futebol, Cadu Santoro, e de Felipe Rabelo, contratado para o novo cargo de gestor executivo de Saúde e Performance da SAF.</p>\n<p>A reestruturação é conduzida pelo CEO Pedro Daniel, que em 3 de dezembro já havia anunciado mudanças no elenco e no departamento de futebol para 2027. O processo começou com a demissão do diretor Paulo Bracks, no dia 8. O elenco principal se reapresenta nesta segunda-feira (28) para o início da pré-temporada.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/012008_87.jpg",
+  "credito_foto": "Pedro Souza/Atlético",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Atlético",
+   "Lucas Gonçalves",
+   "Pedro Daniel",
+   "Cidade do Galo",
+   "Futebol"
   ]
  }
 ]
