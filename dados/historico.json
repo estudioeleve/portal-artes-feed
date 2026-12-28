@@ -159243,5 +159243,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-27/001959_30.jpg",
   "media_id": "18394913653230041"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "21:51",
+  "id": "002037_10",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Carros importados podem ficar até 45% mais caros em 2027 com nova regra do governo",
+  "titulo_orig": "Nova regra pode encarecer carros importados em até 45%",
+  "link": "https://www.gazetadopovo.com.br/automoveis/carros-importados-regra-governo-lula-pode-encarecer-abeifa/",
+  "fonte": "Gazeta do Povo",
+  "arte": "artes/2026-12-27/002037_10.jpg",
+  "media_id": "18236171836336239"
  }
 ]
