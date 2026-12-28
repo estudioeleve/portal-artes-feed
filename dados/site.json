@@ -1,23 +1,5 @@
 [
  {
-  "id": "261226_222502_161",
-  "data": "2026-12-26T19:26:59-03:00",
-  "titulo": "Homem é preso suspeito de jogar bomba em cachorro, que ficou preso em lanças de portão no Natal",
-  "linha_fina": "Animal foi socorrido em estado grave por moradores de Várzea Paulista (SP); suspeito foi preso em flagrante por maus-tratos.",
-  "categoria": "brasil",
-  "texto": "<p>Um homem foi preso suspeito de jogar uma bomba em um cachorro no dia de Natal, sexta-feira (25), no bairro Jardim Paraíso, em Várzea Paulista, no interior de São Paulo. Assustado com a explosão, o animal tentou pular um portão e acabou preso entre as lanças de ferro.</p>\n<p>De acordo com a Polícia Militar, o suspeito teria arremessado contra o cão algum tipo de explosivo de fogos de artifício. O animal foi atingido e, no desespero para fugir, ficou cravado nas pontas do portão.</p>\n<p>Moradores da região socorreram o cachorro, que estava em estado grave, com ferimentos na barriga e órgãos expostos. Ele foi levado a um hospital veterinário. Até a última atualização, não havia informações sobre o estado de saúde do animal.</p>\n<p>A PM foi acionada, localizou o suspeito e o prendeu em flagrante por maus-tratos a animais. Segundo a corporação, ele já tem passagens pela Justiça por furto e roubo. O caso foi levado à delegacia de Várzea Paulista.</p>\n<p>Desde 2020, a lei prevê pena de dois a cinco anos de prisão, além de multa e proibição da guarda, para quem maltrata cães e gatos. Denúncias de maus-tratos podem ser feitas à polícia pelo 190 ou de forma anônima pelo 181.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/222502_161.jpg",
-  "credito_foto": "Reprodução/Google Street View",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Maus-tratos",
-   "Animais",
-   "São Paulo",
-   "Polícia Militar"
-  ]
- },
- {
   "id": "261226_222509_94",
   "data": "2026-12-26T19:27:00-03:00",
   "titulo": "México denuncia agressão sexual contra duas mulheres sob custódia da imigração dos EUA",
@@ -7372,6 +7354,25 @@
    "Estados Unidos",
    "Havana",
    "Donald Trump"
+  ]
+ },
+ {
+  "id": "261228_183000_bigodinho_mp_copasa",
+  "data": "2026-12-28T18:30:51-03:00",
+  "titulo": "Prefeito Paulo Bigodinho denuncia Copasa no Ministério Público por falta de água",
+  "linha_fina": "Segundo o prefeito, famílias de vários bairros ficaram sem água até para as necessidades essenciais",
+  "categoria": "santa-luzia",
+  "texto": "O prefeito de Santa Luzia, Paulo Bigodinho, gravou um vídeo na porta do Ministério Público nesta segunda-feira (28) e, segundo ele, fez uma denúncia contra a Copasa pela falta de abastecimento de água em vários bairros da cidade.\n\nDe acordo com o prefeito, ele se sensibilizou com a situação de várias famílias que estavam sem água até para as necessidades essenciais.\n\nSegundo Bigodinho, a denúncia foi feita e agora é aguardar os próximos desdobramentos.\n\nO Portal ONE News está aberto para o posicionamento da Copasa.",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/183000_bigodinho_mp_copasa.jpg",
+  "credito_foto": "Foto: reprodução/redes sociais",
+  "fonte": "",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Copasa",
+   "falta de água",
+   "Ministério Público",
+   "Paulo Bigodinho"
   ]
  }
 ]
