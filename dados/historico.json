@@ -160923,5 +160923,33 @@
   "fonte": "Metrópoles",
   "arte": "artes/2026-12-28/162304_102.jpg",
   "media_id": "18120916994600832"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "14:26",
+  "id": "172229_9",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Polícia investiga motorista de app que tentou atropelar duas mulheres em Sabará",
+  "titulo_orig": "Motorista tenta atropelar duas mulheres em Sabará",
+  "link": "https://www.em.com.br/gerais/2026/12/7560424-motorista-tenta-atropelar-duas-mulheres-em-sabara.html",
+  "fonte": "Estado de Minas",
+  "arte": "artes/2026-12-28/172229_9.jpg",
+  "media_id": "17968873827266859"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "14:27",
+  "id": "172237_39",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Brasil apoia reunião da ONU e diz que nenhum brasileiro foi ferido em Cuba",
+  "titulo_orig": "Ataque dos EUA a Cuba: Itamaraty diz que não há registros de brasileiros feridos e que embaixada em Havana funciona normalmente",
+  "link": "https://g1.globo.com/politica/noticia/2026/12/28/ataque-dos-eua-a-cuba-embaixada-do-brasil-em-havana-diz-nao-haver-registros-de-brasileiros-feridos.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-28/172237_39.jpg",
+  "media_id": "18064787612560065"
  }
 ]
