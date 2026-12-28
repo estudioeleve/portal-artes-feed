@@ -1,24 +1,5 @@
 [
  {
-  "id": "261226_091840_23",
-  "data": "2026-12-26T06:22:32-03:00",
-  "titulo": "STF mantém presos o \"Careca do INSS\" e o ex-presidente do instituto Alessandro Stefanutto",
-  "linha_fina": "André Mendonça soltou outros investigados da Operação Sem Desconto, mas manteve a prisão de quem é apontado como líder do esquema de descontos indevidos.",
-  "categoria": "politica",
-  "texto": "<p>O ministro André Mendonça, do Supremo Tribunal Federal (STF), mantém a prisão preventiva de dois dos principais investigados no esquema de descontos irregulares em aposentadorias e pensões do Instituto Nacional do Seguro Social (INSS), mesmo depois de mandar soltar outros envolvidos que estavam presos havia mais de um ano.</p><p>Continuam presos o lobista Antônio Carlos Camilo Antunes, conhecido como \"Careca do INSS\", e o ex-presidente do instituto Alessandro Stefanutto. Os dois estão detidos há mais de 400 dias e são apontados pelas investigações como figuras centrais no esquema de descontos feitos sem autorização dos beneficiários.</p><p>O entendimento que sustenta as prisões considera a possível liderança dos dois nas irregularidades, o risco de fuga e a possibilidade de interferência nas investigações. As defesas questionam a medida e alegam que outros investigados da Operação Sem Desconto tiveram tratamento mais favorável.</p><p>Antunes foi preso em 12 de setembro de 2025. Ainda não foi denunciado pela Procuradoria-Geral da República (PGR), mas foi indiciado três vezes pela Polícia Federal por suspeita de lavagem de dinheiro, organização criminosa e corrupção passiva. Stefanutto está preso desde 13 de novembro de 2025 e foi denunciado pela PGR no dia 4 deste mês por suspeita de inserção de dados falsos em sistemas, lavagem de dinheiro e organização criminosa. A defesa dele afirma que vai provar a inocência e que a denúncia não justifica a prisão.</p><p>No dia 22, Mendonça autorizou a soltura do ex-diretor de Benefícios do INSS André Fidelis e do dirigente da Conafer Tiago Abraão Ferreira Lopes, que passaram a cumprir medidas cautelares, como o uso de tornozeleira eletrônica.</p><p>O governo federal já devolveu aos aposentados e pensionistas os valores descontados indevidamente, mas ainda tenta recuperar o dinheiro desviado.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/091840_23.jpg",
-  "credito_foto": "Foto: Reprodução",
-  "fonte": "Grupo Ceres de Comunicação",
-  "resumos": "",
-  "tags": [
-   "STF",
-   "INSS",
-   "André Mendonça",
-   "Operação Sem Desconto",
-   "Política"
-  ]
- },
- {
   "id": "261226_101514_44",
   "data": "2026-12-26T07:18:53-03:00",
   "titulo": "Museu de Matozinhos muda horários e abre jardim com cantos de leitura ao público",
@@ -7360,6 +7341,25 @@
    "Incêndio",
    "Polícia Civil",
    "Brasil"
+  ]
+ },
+ {
+  "id": "261228_092245_59",
+  "data": "2026-12-28T06:23:04-03:00",
+  "titulo": "Recuperações judiciais no agro crescem 57,5% em um ano e chegam a 1.416 empresas",
+  "linha_fina": "Crise de crédito, juros altos e a abertura do instrumento ao produtor pessoa física explicam a alta, segundo monitor.",
+  "categoria": "comercio",
+  "texto": "<p>O número de empresas do agronegócio em recuperação judicial chegou a 1.416 no fim de setembro de 2026, 517 a mais do que um ano antes. A alta é de 57,5%, segundo o Monitor RGF-BIZDOC, citado pelo InfoMoney.</p><p>A incidência no setor é 6,4 vezes maior que a média nacional: para cada mil empresas ativas do agro, 2,01 estão em recuperação judicial. Considerando todos os segmentos, o Brasil tem 8.478 empresas nessa situação.</p><p>Além da crise de crédito, dos juros altos e de problemas de safra, a popularização do instrumento ajuda a explicar o salto. Desde a Lei 14.112, de 2020, o produtor rural pessoa física pode pedir recuperação judicial. Em março deste ano, a Corregedoria Nacional de Justiça padronizou as exigências: registro na junta comercial, mais de dois anos de atividade e documentos como balanço patrimonial.</p><p>Para o consultor Claudio Damasceno, da RGF Associados, o movimento é \"uma mistura de crise com remédio\". Segundo ele, cresceu um mercado de escritórios que oferecem o serviço, e o aumento de micro e pequenas empresas em recuperação comprova essa popularização.</p><p>O avanço se concentra nas lavouras e na pecuária de corte. O cultivo de soja responde por 675 das empresas do setor em recuperação (48% do grupo), e a criação de bovinos para corte, por 285. No terceiro trimestre, a agropecuária teve o maior aumento líquido entre os macrossetores analisados, com mais 113 empresas em recuperação.</p><p>Para o comerciante e o pequeno empresário da região, o dado é um alerta: fornecedores e clientes do agro em dificuldade podem atrasar pagamentos. Especialistas recomendam acompanhar a saúde financeira dos parceiros e evitar concentrar vendas a prazo em poucos clientes.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/092245_59.jpg",
+  "credito_foto": "Reprodução/InfoMoney",
+  "fonte": "InfoMoney",
+  "resumos": "",
+  "tags": [
+   "Agronegócio",
+   "Recuperação Judicial",
+   "Crédito",
+   "Economia",
+   "Comércio"
   ]
  }
 ]
