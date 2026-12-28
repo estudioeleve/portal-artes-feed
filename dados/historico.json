@@ -161371,5 +161371,33 @@
   "fonte": "www.otempo.com.br",
   "arte": "artes/2026-12-28/192156_-365.jpg",
   "media_id": "17923172322498024"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "16:27",
+  "id": "192127_0",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Democratas prometem limitar poderes de guerra de Trump após ataques dos EUA a Cuba",
+  "titulo_orig": "Ataques a Cuba levam democratas a buscar restrições aos poderes de guerra de Trump",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/28/ataques-a-cuba-levam-democratas-a-buscar-restricoes-aos-poderes-de-guerra-de-trump.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-28/192127_0.jpg",
+  "media_id": "18229298440353777"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "16:27",
+  "id": "192121_45",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "santa_luzia",
+  "titulo": "Guarda Civil de Santa Luzia reforça segurança na semifinal da Copa Itatiaia na Frimisa",
+  "titulo_orig": "Guarda Civil Municipal de Santa Luzia - Jornal Panorama",
+  "link": "https://jornalpanoramaminas.com.br/guarda-civil-municipal-de-santa-luzia-reforca-seguranca-durante-semifinal-da-copa-itatiaia/",
+  "fonte": "Jornal Panorama Minas",
+  "arte": "artes/2026-12-28/192121_45.jpg",
+  "media_id": "18125563241624983"
  }
 ]
