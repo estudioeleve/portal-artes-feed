@@ -161413,5 +161413,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-28/202318_3.jpg",
   "media_id": "18097998083218016"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "17:28",
+  "id": "202329_75",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Díaz-Canel vai a ato em frente à embaixada dos EUA e diz que Cuba nunca atacará",
+  "titulo_orig": "Após ataque dos EUA, presidente de Cuba participa de manifestação em frente à embaixada americana em Havana",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/28/apos-ataque-dos-eua-presidente-de-cuba-participa-de-manifestacao-em-frente-a-embaixada-americana-em-havana.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-28/202329_75.jpg",
+  "media_id": "17922443379497421"
  }
 ]
