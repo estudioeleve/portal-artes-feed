@@ -1,23 +1,5 @@
 [
  {
-  "id": "261226_012402_0",
-  "data": "2026-12-26T22:29:10-03:00",
-  "titulo": "Bebê de 17 dias engasgado chega sem respirar e é salvo por policiais em Betim",
-  "linha_fina": "Pai pediu socorro numa base da PM no bairro Dom Bosco; sargento fez as manobras no meio da rua e o recém-nascido voltou a respirar.",
-  "categoria": "betim",
-  "texto": "<p>Policiais militares salvaram um bebê de 17 dias que se engasgou na noite deste sábado (26) em Betim, na Grande BH. O recém-nascido chegou aos braços dos militares desacordado e sem respirar, e voltou a respirar depois das manobras feitas no meio da rua.</p>\n<p>Tudo começou quando o pai da criança procurou, chorando, uma base da Polícia Militar no bairro Dom Bosco. Ele contou que o filho tinha engasgado. Como a base não pode ser deixada sozinha, parte dos policiais saiu a pé com o pai em direção à casa da família.</p>\n<p>No caminho, a mãe apareceu na garupa de uma moto, levada por outra pessoa, com o bebê já desacordado e com a pele escurecida. Ela entregou o filho a um sargento, que começou na hora as manobras de desobstrução das vias aéreas. Uma viatura que passava pelo local parou e os outros militares ajudaram no atendimento.</p>\n<p>\"Ela entregou na minha mão e ali eu já comecei as manobras de ressuscitação no meio da rua mesmo, tentando desobstruir as vias aéreas\", contou o sargento J. Pinheiro, segundo a Rádio Itatiaia.</p>\n<p>Depois de alguns instantes, o bebê voltou a respirar. Ele foi levado para uma unidade de saúde no bairro Jardim das Alterosas, onde a equipe médica estabilizou o quadro.</p>\n<p>De acordo com a Polícia Militar, a criança passa bem. Os militares posaram para foto com a família depois do atendimento.</p>\n<p>O caso serve de alerta para os pais: em caso de engasgo de bebê, a orientação é chamar imediatamente o Samu (192) ou os Bombeiros (193), que também orientam as manobras por telefone enquanto o socorro chega.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/012402_0.jpg",
-  "credito_foto": "Divulgação/PMMG",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Betim",
-   "Polícia Militar",
-   "Salvamento",
-   "Grande BH"
-  ]
- },
- {
   "id": "261226_012423_14",
   "data": "2026-12-26T22:29:11-03:00",
   "titulo": "Atlético abre conversa com o centroavante colombiano Estupiñan, do Juárez",
@@ -7374,6 +7356,25 @@
    "Defesa Civil",
    "Cemig",
    "Sul de Minas"
+  ]
+ },
+ {
+  "id": "261228_232930_63",
+  "data": "2026-12-28T20:29:43-03:00",
+  "titulo": "Betim vai convocar 356 aprovados no concurso da Educação na primeira semana de janeiro",
+  "linha_fina": "Prefeito Heron Guimarães também anunciou redução de mais de 50% em parte da dívida previdenciária e mudança no pagamento do terço de férias.",
+  "categoria": "betim",
+  "texto": "<p>A Prefeitura de Betim vai convocar 356 aprovados no concurso público da Educação na primeira semana de janeiro de 2027. O anúncio foi feito nesta segunda-feira (28) pelo prefeito Heron Guimarães, em vídeo publicado nas redes sociais.</p><p>Segundo o prefeito, o município prevê chamar os aprovados para mais de 600 vagas ainda abertas, em duas etapas. Na primeira, serão convocados professores, pedagogos e técnicos, que têm prioridade. \"É mais um passo para fortalecer as nossas escolas, ampliar o quadro de servidores efetivos e reduzir a dependência de contratos temporários\", disse Heron.</p><p>No mesmo vídeo, o prefeito anunciou a redução de mais de 50% em três dos seis parcelamentos da dívida previdenciária do município. A queda, segundo ele, é resultado de negociações com o Ministério da Previdência Social, incluindo reuniões em Brasília, e ajuda no equilíbrio das contas do Instituto de Previdência Social do Município de Betim (Ipremb). \"Desde 2005, esse problema não era enfrentado pelo governo municipal\", afirmou.</p><p>Heron também explicou uma mudança no pagamento do adicional de um terço de férias dos servidores da Educação. O direito continua garantido, mas o valor passará a ser pago conforme o período de descanso de cada profissional. Até agora, a antecipação era feita inclusive para servidores que ainda não tinham completado o tempo necessário para ter direito às férias, o que, segundo a Prefeitura, contrariava a legislação.</p><p>Com a mudança, os profissionais da Educação seguem a mesma regra aplicada aos demais servidores públicos e aos trabalhadores com carteira assinada.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/232930_63.jpg",
+  "credito_foto": "Reprodução/Portal Agita",
+  "fonte": "Prefeitura de Betim",
+  "resumos": "",
+  "tags": [
+   "Betim",
+   "Heron Guimarães",
+   "Concurso público",
+   "Educação",
+   "Ipremb"
   ]
  }
 ]
