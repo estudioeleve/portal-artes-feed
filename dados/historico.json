@@ -160727,5 +160727,19 @@
   "fonte": "Terra do Mandu",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "12:33",
+  "id": "152202_44",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Bombeiros atendem chamado por dor abdominal e fazem parto em viatura em Ipatinga",
+  "titulo_orig": "Bombeiros recebem chamado de dor abdominal e acabam fazendo parto em MG",
+  "link": "https://www.metropoles.com/minas-gerais/bombeiros-recebem-chamado-de-dor-abdominal-e-acabam-fazendo-parto-em-mg",
+  "fonte": "Metrópoles",
+  "arte": "artes/2026-12-28/152202_44.jpg",
+  "media_id": "18121793713835253"
  }
 ]
