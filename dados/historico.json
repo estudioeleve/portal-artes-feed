@@ -161889,5 +161889,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-28/224139_75.jpg",
   "media_id": "17884313196634246"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "20:10",
+  "id": "224156_79",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "economia",
+  "titulo": "Banco Central cria regras para empréstimo oferecido na hora de pagar com Pix",
+  "titulo_orig": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2026-12-28/224156_79.jpg",
+  "media_id": "18195655237414139"
  }
 ]
