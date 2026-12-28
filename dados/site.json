@@ -1,24 +1,5 @@
 [
  {
-  "id": "261226_151821_0",
-  "data": "2026-12-26T12:22:53-03:00",
-  "titulo": "Fogo em loja de motos elétricas atinge 250 veículos no Padre Eustáquio, em BH",
-  "linha_fina": "Chamas começaram em uma bateria de lítio, segundo os bombeiros; Rua Perdizes foi interditada e não há feridos.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Um incêndio atingiu uma loja de motos elétricas na esquina da Rua Perdizes com a Avenida Pedro II, no bairro Padre Eustáquio, na região Noroeste de Belo Horizonte, na manhã deste sábado (26). Uma fumaça escura e densa tomou conta da região e pôde ser vista de vários pontos do bairro.</p>\n<p>Por volta das 11h30, equipes do Corpo de Bombeiros ainda trabalhavam para controlar as chamas. Os militares usaram mangueiras pela Rua Perdizes, que foi totalmente interditada durante o atendimento. Até a última atualização, não havia registro de feridos.</p>\n<p>De acordo com os bombeiros, o fogo teria começado em uma bateria de lítio, componente usado nesse tipo de veículo e que, em caso de pane ou superaquecimento, pode provocar incêndios de difícil controle. Ainda segundo a corporação, cerca de 250 veículos foram danificados pelas chamas.</p>\n<p>Por causa do volume de material atingido, o Corpo de Bombeiros pediu o apoio de maquinário da Defesa Civil de Belo Horizonte para retirar os restos da loja e facilitar o trabalho de rescaldo, etapa em que os militares eliminam focos que ainda possam reacender.</p>\n<p>A causa exata do incêndio e o tamanho do prejuízo ainda serão apurados. Motoristas que passam pela região da Avenida Pedro II devem ficar atentos às interdições e buscar caminhos alternativos enquanto durar o trabalho das equipes.</p>\n<p>Especialistas recomendam que donos de bicicletas, patinetes e motos elétricas usem sempre carregadores originais, evitem carregar as baterias durante a noite sem supervisão e não deixem o equipamento exposto ao sol ou perto de materiais inflamáveis.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/151821_0.jpg",
-  "credito_foto": "Foto: Reprodução/Redes sociais (via g1)",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Padre Eustáquio",
-   "Corpo de Bombeiros",
-   "Incêndio",
-   "Defesa Civil"
-  ]
- },
- {
   "id": "261226_151831_31",
   "data": "2026-12-26T12:22:53-03:00",
   "titulo": "Vaca fica presa de patas para cima em cerca e é salva por homem em Matozinhos",
@@ -7371,6 +7352,25 @@
    "Caeté",
    "Acidente",
    "Corpo de Bombeiros"
+  ]
+ },
+ {
+  "id": "261228_151901_iojo",
+  "data": "2026-12-28T12:19:36-03:00",
+  "titulo": "Moradores do Rosário I, em Sabará, estão sem água desde 15 de dezembro",
+  "linha_fina": "Famílias da parte alta do bairro relatam falta total de abastecimento há quase duas semanas; Copasa não respondeu sobre a previsão de normalização.",
+  "categoria": "sabara",
+  "texto": "<p>Moradores do bairro Rosário I, em Sabará, na Região Metropolitana de Belo Horizonte, afirmam que estão sem abastecimento de água desde 15 de dezembro. A falta já dura quase duas semanas e atinge principalmente a parte mais alta do bairro, segundo os relatos.</p>\n<p>A vendedora Anna França, de 32 anos, mora com os quatro filhos e uma irmã e diz que não sai nenhuma gota da torneira. Nos primeiros dias, a família usou a água de uma piscina que tinha enchido antes das férias escolares. Depois, passou a comprar água mineral, mas o estoque está acabando. \"Não tenho uma gota d'água nem para fazer um miojo para os meus filhos\", relatou ela ao jornal O Tempo.</p>\n<p>Segundo a moradora, louças e roupas estão acumuladas sem lavar, e a falta de água também prejudica os cuidados com uma vizinha em tratamento contra o câncer, que tem feridas abertas e precisa de higiene constante.</p>\n<p>Ainda de acordo com Anna, o abastecimento começou a ser normalizado na parte baixa do bairro. Um funcionário da Copasa teria passado pelo Rosário I na manhã desta segunda-feira (28/12) e informado que a água deve voltar durante a madrugada.</p>\n<p>A situação acontece em meio à onda de calor que atinge Minas Gerais. Belo Horizonte e centenas de cidades do estado estão sob alerta de calor extremo, e o consumo de água subiu na Grande BH, o que levou a Copasa a operar perto do limite e a usar caminhões-pipa em bairros afetados.</p>\n<p>A Copasa foi procurada pelo O Tempo para explicar a interrupção no Rosário I e informar a previsão de normalização, mas não havia respondido até a publicação da reportagem. O espaço segue aberto para manifestação da companhia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/151901_iojo.jpg",
+  "credito_foto": "Foto: Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Sabará",
+   "Rosário I",
+   "Copasa",
+   "Falta de Água",
+   "Calor"
   ]
  }
 ]
