@@ -159943,5 +159943,33 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-28/102217_11.jpg",
   "media_id": "17942498367412079"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "08:29",
+  "id": "112503_html",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Onda de calor põe 787 cidades de Minas em alerta máximo; Grande BH pode ter 37°C",
+  "titulo_orig": "Onda de calor em 90% de Minas Gerais; Grande BH pode chegar a 37°C",
+  "link": "https://www.em.com.br/gerais/2026/12/7560204-onda-de-calor-em-90-de-minas-gerais-grande-bh-pode-chegar-a-37-c.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-28/112503_html.jpg",
+  "media_id": "18131106448698593"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "08:29",
+  "id": "112501_e-bh",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "REGIÃO METROPOLITANA",
+  "titulo": "Calor faz Copasa operar no limite na Grande BH; Santa Luzia está no monitoramento",
+  "titulo_orig": "Calor intenso eleva consumo de água e leva Copasa a operar 'no limite' na Grande BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/28/calor-intenso-eleva-consumo-de-agua-e-leva-copasa-a-operar-no-limite-na-grande-bh",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-28/112501_e-bh.jpg",
+  "media_id": "SITE"
  }
 ]
