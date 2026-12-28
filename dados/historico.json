@@ -159915,5 +159915,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-28/102206_22.jpg",
   "media_id": "18103914065455113"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "07:51",
+  "id": "102210_59",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "Conta de luz por horário: energia pode custar o dobro no pico, aprova Aneel",
+  "titulo_orig": "Conta de luz terá nova cobrança e energia vai custar mais que o dobro dependendo do horário de consumo",
+  "link": "https://www.portaltemponovo.com.br/conta-de-luz-nova-cobranca-energia-horario/",
+  "fonte": "Portal Tempo Novo",
+  "arte": "artes/2026-12-28/102210_59.jpg",
+  "media_id": "17931403152201441"
  }
 ]
