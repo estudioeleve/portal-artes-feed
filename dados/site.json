@@ -1,23 +1,5 @@
 [
  {
-  "id": "261226_142301_32",
-  "data": "2026-12-26T11:23:35-03:00",
-  "titulo": "Projeto quer obrigar hospitais a registrar a hora exata do nascimento, sem arredondar",
-  "linha_fina": "Proposta do deputado Dr. Daniel Soranz (PSD-RJ) exige horas e minutos na Declaração de Nascido Vivo e na certidão.",
-  "categoria": "politica",
-  "texto": "<p>O horário de nascimento dos brasileiros pode passar a ser registrado obrigatoriamente em horas e minutos exatos, sem arredondamentos ou estimativas. É o que prevê um projeto de lei apresentado na Câmara pelo deputado federal Dr. Daniel Soranz (PSD-RJ).</p><p>O projeto de lei 6.487/2026 altera a Lei de Registros Públicos e as regras da Declaração de Nascido Vivo (DNV). Pelo texto, o horário exato terá de constar em três documentos: a Declaração de Nascido Vivo, o assento do registro civil e a certidão de nascimento.</p><p>Hospitais e maternidades, públicos e privados, e os profissionais que acompanham o parto deverão anotar a informação no momento do nascimento, usando relógios sincronizados com o horário oficial do local.</p><p>Hoje, a legislação ainda permite que o horário seja indicado de forma aproximada. Segundo o deputado, essa possibilidade vem de uma época em que havia menos recursos para medir o tempo com precisão, e a popularização de relógios digitais e sistemas informatizados tornou as estimativas desnecessárias.</p><p>Para Soranz, o horário de nascimento é uma informação importante para a história de cada cidadão e para a segurança jurídica dos registros, já que pode ser decisivo em casos como o de gêmeos ou de nascimentos perto da meia-noite, que mudam a data no documento.</p><p>A proposta ainda precisa passar pelas comissões da Câmara antes de seguir para o Senado.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/142301_32.jpg",
-  "credito_foto": "Reprodução/Congresso em Foco",
-  "fonte": "Congresso em Foco",
-  "resumos": "",
-  "tags": [
-   "Câmara dos Deputados",
-   "Registro Civil",
-   "Certidão de Nascimento",
-   "Política"
-  ]
- },
- {
   "id": "261226_151821_0",
   "data": "2026-12-26T12:22:53-03:00",
   "titulo": "Fogo em loja de motos elétricas atinge 250 veículos no Padre Eustáquio, em BH",
@@ -7370,6 +7352,25 @@
    "Gleisi Hoffmann",
    "Camilo Santana",
    "Política"
+  ]
+ },
+ {
+  "id": "261228_142722_58",
+  "data": "2026-12-28T11:28:00-03:00",
+  "titulo": "Acidente com capotamento mata uma pessoa e deixa sete feridos na BR-381, em Sabará",
+  "linha_fina": "Batida entre dois carros foi no km 424, no trevo de Caeté, sentido Vitória; feridos foram levados ao João XXIII e à Santa Casa de Caeté.",
+  "categoria": "sabara",
+  "texto": "<p>Uma pessoa morreu e outras sete ficaram feridas em um acidente entre dois carros na BR-381, em Sabará, na Região Metropolitana de Belo Horizonte, na manhã desta segunda-feira (28/12). A batida aconteceu por volta das 8h30, no km 424, na altura do trevo de Caeté, no sentido Vitória.</p>\n<p>Segundo o Corpo de Bombeiros, oito pessoas estavam envolvidas: três em um dos veículos e cinco no carro que capotou depois da colisão. Um dos ocupantes do carro capotado morreu ainda no local.</p>\n<p>Equipes do Samu e da concessionária que administra a rodovia fizeram o primeiro atendimento, com apoio de três guarnições dos bombeiros. Os sete sobreviventes foram levados ao Hospital João XXIII, em Belo Horizonte, e à Santa Casa de Caeté. O estado de saúde deles não foi informado.</p>\n<p>Durante o resgate, os militares estabilizaram o veículo capotado e contiveram uma mancha de óleo na pista, que oferecia risco de derrapagem. O tanque de combustível do carro também começou a vazar, e, pelo risco de incêndio, os bombeiros retiraram o corpo da vítima para um local seguro e contiveram parte do vazamento.</p>\n<p>A Polícia Rodoviária Federal e a concessionária permaneceram no local à espera da perícia da Polícia Civil. A identidade da vítima e as causas do acidente não foram divulgadas.</p>\n<p>O trecho da BR-381 entre Belo Horizonte, Sabará e Caeté tem movimento intenso nesta época do ano, com a volta dos motoristas do feriado de Natal. A orientação é redobrar a atenção, respeitar a velocidade e evitar ultrapassagens em locais proibidos.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/142722_58.jpg",
+  "credito_foto": "Foto: Reprodução/Record Minas",
+  "fonte": "R7",
+  "resumos": "",
+  "tags": [
+   "BR-381",
+   "Sabará",
+   "Caeté",
+   "Acidente",
+   "Corpo de Bombeiros"
   ]
  }
 ]
