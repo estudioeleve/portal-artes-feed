@@ -159257,5 +159257,19 @@
   "fonte": "Gazeta do Povo",
   "arte": "artes/2026-12-27/002037_10.jpg",
   "media_id": "18236171836336239"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "22:04",
+  "id": "002151_11",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Trump fala em \"libertar Cuba\" e governo cubano rebate: \"Temos o direito de nos defender\"",
+  "titulo_orig": "Cuba nega ameaça militar aos EUA e reivindica direito de defesa",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/27/cuba-nega-ameaca-militar-aos-eua-e-reivindica-direito-de-defesa.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-27/002151_11.jpg",
+  "media_id": "18513327202098716"
  }
 ]
