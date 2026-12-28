@@ -1,3 +1,11 @@
+# 🌎 COBERTURA ESPECIAL EUA x CUBA — TODO DIA (Israel, 28/12/2026 09h: "preciso de cobertura especial diária ao EUA x Cuba")
+Vale enquanto durar o conflito (ataque dos EUA ao porto de Havana na madrugada de 28/12/2026). Manda mais que a cota por hora e que o foco regional, mas NÃO passa na frente da fila do Israel nem do plantão de Santa Luzia.
+- **Cada fato novo** (novo ataque, resposta de Cuba, mortos/feridos, fala de Trump, Díaz-Canel, ONU, Brasil/Itamaraty, brasileiros em Cuba, preço do petróleo/voos) vira post no Instagram NA HORA, moldura `one` editoria `mundo` (ataque ou ameaça de ataque nas últimas horas: editoria `urgente`), com 🚨 no começo da legenda, e matéria no site (categoria `mundo`). Fora da cota. Só fato novo: conferir no historico.py que ainda não saiu.
+- **Foto**: só foto nítida e atual do fato, com crédito do veículo/agência (respeitar a lista negra). Foto pequena (menos de 1080 de largura) ou fora do assunto: NÃO usar; publicar só no site e anotar em dados/erros.txt "EUA x Cuba sem foto boa". Nunca foto antiga como se fosse de hoje.
+- **Resumo do dia em carrossel**: na rodada das 21h (ou a primeira depois das 21h), um carrossel "EUA x Cuba: o que aconteceu hoje" com 4 a 6 páginas (1ª com título; as outras com título novo de cada fato, nunca repetir título), um fato por página, fontes citadas na legenda. Um por dia só (trava `cuba-resumo-AAAA-MM-DD`).
+- **Imparcialidade**: atribuir toda acusação ("segundo Trump", "segundo o governo cubano"); mesmo tom para os dois lados; nada de opinião do Portal.
+- Vídeo diário: o Israel grava a narração; o robô não faz vídeo sozinho.
+
 # 🆕🔒 PADRÃO DE MOLDURAS 2026 — VALE A PARTIR DE 21/12/2026 07h (Israel, 20/12/2026 21h45–22h03). SUBSTITUI TODAS AS MOLDURAS ANTERIORES. (Troca automática: até 21/12 06h os arquivos ainda desenham o padrão antigo; a partir das 06h, só o novo.)
 - Molduras = Canvas do Israel: "Portal One News | Feed 4x5 | 16 editorias" e "… | Reels 9x16 | 16 editorias" (agora 18: + Belo Horizonte e Região Metropolitana, 21/12/2026), "… | Canal do leitor | Reels" e "… | Canal do leitor | Feed". PNGs em `robo/molduras2026/` (feed/, reels/, leitor_feed/, leitor_reels/).
 - **TEXTO SEMPRE ALINHADO À ESQUERDA** ("linhas direcionadas à esquerda vindo para a direita"), NUNCA centralizado — em TODAS: notícia, denúncia, sugestão, direito de resposta, feed e Reels.
