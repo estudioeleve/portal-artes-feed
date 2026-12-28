@@ -1,23 +1,5 @@
 [
  {
-  "id": "261226_181812_125",
-  "data": "2026-12-26T15:21:29-03:00",
-  "titulo": "Comédia \"Pouso forçado\" volta a BH em janeiro com ingresso promocional de R$ 30",
-  "linha_fina": "Peça fica em cartaz de 22 a 24 de janeiro no Teatro Raul Belém Machado, no Alípio de Melo, dentro da Campanha de Popularização.",
-  "categoria": "entretenimento",
-  "texto": "<p>A comédia \"Pouso forçado, uma história de amor\" volta aos palcos de Belo Horizonte em janeiro. A peça fica em cartaz de sexta-feira (22/1) a domingo (24/1) no Teatro Raul Belém Machado, no bairro Alípio de Melo, região Noroeste da capital, como parte da Campanha de Popularização do Teatro e da Dança.</p>\n<p>O espetáculo acompanha Flavio e Chantila em situações do dia a dia de um casal. Entre brigas e reconciliações, a montagem mistura humor, romance e emoção para falar sobre a vida a dois e os desafios do casamento.</p>\n<p>No elenco estão Thaina Chagas e Luciano de Lima. O texto e a direção são de Magdalena Rodrigues, e a produção é da Cia Kairos Produções. A peça tem 75 minutos de duração e classificação indicativa de 16 anos.</p>\n<p>Os ingressos promocionais, vendidos pela Campanha de Popularização, custam R$ 30. Na bilheteria, o valor é de R$ 70. As sessões serão na sexta e no sábado, às 20h, e no domingo, às 19h.</p>\n<p>O Teatro Raul Belém Machado fica na Rua Leonil Prata, 53, no Alípio de Melo, perto da divisa com Contagem, o que facilita o acesso de quem mora na Grande BH. A Campanha de Popularização é uma das principais oportunidades do ano para assistir a espetáculos com preços reduzidos na capital.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/181812_125.jpg",
-  "credito_foto": "Foto: Eliane Andrade/Divulgação",
-  "fonte": "Jornal Diário de Contagem",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Teatro",
-   "Campanha de Popularização",
-   "Cultura"
-  ]
- },
- {
   "id": "261226_181852_22",
   "data": "2026-12-26T15:21:29-03:00",
   "titulo": "Mega da Virada: governo pode ficar com R$ 428 milhões só de Imposto de Renda sobre o prêmio",
@@ -7375,6 +7357,25 @@
    "Polícia Militar",
    "Motocicletas",
    "Trânsito"
+  ]
+ },
+ {
+  "id": "261228_182731_50",
+  "data": "2026-12-28T15:31:30-03:00",
+  "titulo": "Ônibus elétricos de BH atrasam e só devem chegar entre março e abril de 2027",
+  "linha_fina": "Primeiro veículo ainda está na linha de montagem; contrato prevê 96 ônibus elétricos e 27 carregadores.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Os primeiros ônibus elétricos comprados para o transporte coletivo de Belo Horizonte, que tinham chegada prevista para dezembro, só devem começar a circular na capital entre o fim de março e o início de abril de 2027. A nova previsão foi repassada por uma fonte ligada à Prefeitura, que falou sob anonimato ao jornal O Tempo.</p>\n<p>O motivo do atraso, segundo essa fonte, é que o primeiro veículo, chamado de \"cabeça de série\", ainda está na linha de montagem. Ele serve como modelo para ser aprovado antes da produção em larga escala e deve ficar pronto entre os dias 8 e 10 de janeiro, na fábrica da Caio Induscar, em Botucatu, no interior de São Paulo.</p>\n<p>A expectativa é que o prefeito Álvaro Damião (União Brasil) seja convidado a visitar a fábrica entre 12 e 15 de janeiro para inspecionar e aprovar o ônibus já equipado. A liberação da produção dos outros 95 veículos depende desse aval.</p>\n<p>O projeto, anunciado em junho e viabilizado pelo PAC Seleções, previa inicialmente 100 ônibus elétricos. Na formalização do contrato, publicada no Diário Oficial do Município em setembro, o número caiu para 96. A Prefeitura justificou a mudança pelos limites do orçamento e pela atualização dos preços durante a contratação.</p>\n<p>A Secretaria Municipal de Mobilidade Urbana fechou contrato de R$ 307,6 milhões com a Caio Induscar, com vigência de 20 meses, para a compra dos ônibus e de 27 equipamentos de recarga. Um segundo contrato, de R$ 5,5 milhões, com a Nansen Instrumentos de Precisão, cuida da instalação dos carregadores e do treinamento dos operadores.</p>\n<p>Entre os motivos do atraso, a fonte citou dificuldades no fornecimento de chassis, o tempo necessário para a autorização formal da compra depois da licitação e as férias coletivas obrigatórias do setor automotivo, que interrompem a produção na virada do ano.</p>\n",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/182731_50.jpg",
+  "credito_foto": "Foto: Divulgação/PBH",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Ônibus Elétricos",
+   "Transporte Público",
+   "Álvaro Damião",
+   "MOVE"
   ]
  }
 ]
