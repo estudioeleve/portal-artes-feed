@@ -159383,5 +159383,19 @@
   "fonte": "Portal 98 FM Natal",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "22:31",
+  "id": "011442_2",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Por causa do calor, CBAt pede que a São Silvestre largue duas horas mais cedo",
+  "titulo_orig": "CBAt pede antecipação da largada da São Silvestre em duas horas devido à previsão de calor intenso",
+  "link": "https://ge.globo.com/atletismo/noticia/2026/12/27/por-conta-do-calor-cbat-solicita-antecipacao-da-largada-da-sao-silvestre-em-duas-horas.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "artes/2026-12-27/011442_2.jpg",
+  "media_id": "17953987902069461"
  }
 ]
