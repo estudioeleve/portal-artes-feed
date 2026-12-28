@@ -159271,5 +159271,19 @@
   "fonte": "g1.globo.com",
   "arte": "artes/2026-12-27/002151_11.jpg",
   "media_id": "18513327202098716"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "22:18",
+  "id": "011424_3",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Atirador de moto mata jovem de 28 anos no bairro Pedra Azul, em Contagem",
+  "titulo_orig": "Atirador de moto mata jovem de 28 anos em Contagem; vítima seria ligada ao TCP | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/atirador-de-moto-mata-jovem-de-28-anos-em-contagem-vitima-seria-ligada-ao-tcp/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-27/011424_3.jpg",
+  "media_id": "18022262312753020"
  }
 ]
