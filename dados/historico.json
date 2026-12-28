@@ -161539,5 +161539,19 @@
   "fonte": "Band",
   "arte": "artes/2026-12-28/202259_55.jpg",
   "media_id": "18114448640327330"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "18:05",
+  "id": "202303_52",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Homem é perseguido por atiradores de moto e morto dentro de casa no Barreiro",
+  "titulo_orig": "Homem é perseguido por criminosos de moto, tenta se esconder em casa e acaba morto em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/homem-e-perseguido-por-criminosos-de-moto-tenta-se-esconder-em-casa-e-acaba-morto-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-28/202303_52.jpg",
+  "media_id": "17999493912064980"
  }
 ]
