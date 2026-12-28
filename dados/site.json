@@ -1,24 +1,5 @@
 [
  {
-  "id": "261226_141845_89",
-  "data": "2026-12-26T11:22:37-03:00",
-  "titulo": "Scarpa pode deixar o Atlético em 2027; Vitória negocia empréstimo com salário dividido",
-  "linha_fina": "Meia começou no banco em 22 dos 35 jogos de 2026; não há confirmação oficial de acordo entre os clubes.",
-  "categoria": "atletico",
-  "texto": "<p>O meia-atacante Gustavo Scarpa pode não seguir no Atlético em 2027. Segundo informações publicadas pelo site baiano BNews e repercutidas pela imprensa mineira, o Vitória iniciou conversas para ter o jogador por empréstimo na próxima temporada.</p><p>Uma das possibilidades discutidas seria dividir o salário do atleta entre o clube baiano e o Galo. O modelo de empréstimo com salários compartilhados é visto como uma forma de facilitar o acordo, já que os vencimentos de Scarpa estão entre os mais altos do elenco alvinegro.</p><p>Até agora, não há confirmação oficial de negociação entre Vitória, Atlético e o jogador. O Vitória foi procurado, mas não respondeu até a publicação da informação original.</p><p>O possível movimento acontece depois de uma temporada de menor protagonismo. Em 2026, Scarpa entrou em campo 35 vezes pelo Atlético, mas começou no banco de reservas em 22 dessas partidas. Desde que chegou ao clube, ele soma 166 jogos, com 14 gols e 28 assistências.</p><p>A menor utilização colocou o meia entre os nomes que podem ser negociados pelo Galo para 2027, ano em que a diretoria busca reduzir a folha salarial e reformular o elenco.</p><p>Aos 32 anos, Scarpa tem currículo vitorioso. Revelado pelo Fluminense, viveu no Palmeiras a fase mais marcante da carreira, com dois títulos do Campeonato Brasileiro e conquistas da Libertadores, além de passagens pela Seleção Brasileira e pelo futebol inglês.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/141845_89.jpg",
-  "credito_foto": "Pedro Souza/Atlético-MG",
-  "fonte": "Atleticomg.net",
-  "resumos": "",
-  "tags": [
-   "Atlético",
-   "Gustavo Scarpa",
-   "Vitória",
-   "Mercado da Bola",
-   "Esporte"
-  ]
- },
- {
   "id": "261226_141858_34",
   "data": "2026-12-26T11:22:38-03:00",
   "titulo": "Sete Lagoas passa a dar aparelho auditivo; antes paciente viajava até Santa Luzia",
@@ -7369,6 +7350,25 @@
    "Embaixada",
    "Havana",
    "Mundo"
+  ]
+ },
+ {
+  "id": "261228_141823_e-bh",
+  "data": "2026-12-28T11:19:09-03:00",
+  "titulo": "Homem de 28 anos é morto a tiros por dupla de moto no Pedra Azul, em Contagem",
+  "linha_fina": "Vítima foi surpreendida por dois suspeitos em uma motocicleta e baleada pelo garupa; ninguém foi preso até agora.",
+  "categoria": "contagem",
+  "texto": "<p>Um homem de 28 anos foi morto a tiros na tarde deste domingo (27/12), no bairro Pedra Azul, em Contagem, na Região Metropolitana de Belo Horizonte. Até a publicação desta matéria, a autoria e a motivação do crime não haviam sido esclarecidas.</p>\n<p>De acordo com a Polícia Militar, a vítima foi abordada por dois suspeitos que chegaram em uma motocicleta. O homem ainda tentou correr, mas foi alcançado e atingido pelos disparos feitos pelo ocupante da garupa.</p>\n<p>O Serviço de Atendimento Móvel de Urgência (Samu) foi chamado, mas a equipe apenas confirmou a morte no local. A perícia da Polícia Civil constatou que o homem foi atingido no rosto, nos ombros e no pescoço. O corpo foi levado para o Instituto Médico Legal (IML).</p>\n<p>Militares fizeram buscas pela região para tentar localizar a dupla, mas ninguém foi preso até o momento. Segundo a PM, a vítima tinha passagens por ameaça, tráfico de drogas e porte ilegal de arma de fogo.</p>\n<p>O caso será investigado pela Polícia Civil de Minas Gerais, que deve ouvir testemunhas e analisar possíveis imagens de câmeras de segurança da região para identificar os autores dos disparos.</p>\n<p>Informações que ajudem a polícia podem ser passadas de forma anônima pelo Disque-Denúncia Unificado, no telefone 181.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/141823_e-bh.jpg",
+  "credito_foto": "Foto: Brandon Santos/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Contagem",
+   "Pedra Azul",
+   "Homicídio",
+   "PMMG",
+   "Segurança"
   ]
  }
 ]
