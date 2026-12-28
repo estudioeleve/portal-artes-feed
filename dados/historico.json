@@ -160587,5 +160587,19 @@
   "fonte": "Agência Brasil",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "11:37",
+  "id": "142722_58",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Acidente com capotamento mata uma pessoa e deixa sete feridos na BR-381, em Sabará",
+  "titulo_orig": "Uma pessoa morre e outras sete ficam feridas em acidente na BR-381, em Sabará (MG)",
+  "link": "https://noticias.r7.com/minas-gerais/uma-pessoa-morre-e-outras-sete-ficam-feridas-em-acidente-na-br-381-em-sabara-mg-28122026/",
+  "fonte": "R7",
+  "arte": "artes/2026-12-28/142722_58.jpg",
+  "media_id": "18137379094691028"
  }
 ]
