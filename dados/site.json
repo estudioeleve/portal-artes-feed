@@ -1,24 +1,5 @@
 [
  {
-  "id": "261226_232221_274",
-  "data": "2026-12-26T20:24:46-03:00",
-  "titulo": "\"Não foi acidente, foi covardia\", diz moradora que perdeu a casa em incêndio de galpão em Betim",
-  "linha_fina": "Fogo começou em material descartado na rua, segundo suspeita dos bombeiros; Defesa Civil avalia quatro imóveis e duas famílias recebem auxílio.",
-  "categoria": "betim",
-  "texto": "<p>\"Não foi acidente, não. Foi covardia mesmo.\" O desabafo é de uma moradora que teve a casa atingida pelo incêndio que destruiu um galpão de pneus no bairro Vila Bemge, em Betim, na Grande BH, na noite de Natal, sexta-feira (25). Duas pessoas foram hospitalizadas por inalar fumaça e passam bem, segundo a prefeitura.</p>\n<p>Vizinha do galpão, ela conta ter ouvido que um casal passava pelo local quando o homem usou um isqueiro para atear fogo a um colchão deixado na esquina. O Corpo de Bombeiros trabalha com a suspeita de que o fogo tenha começado em material descartado do lado de fora do galpão, mas ainda não confirma a causa. \"A gente não tem uma evidência concreta ainda. É só indício mesmo\", disse o capitão Sandro, responsável pela ocorrência. Moradores afirmam que o vento ajudou a espalhar as chamas.</p>\n<p>A moradora dormia quando o incêndio começou e acordou com falta de ar por causa da fumaça. Quando chegou à varanda, o fogo já atingia o imóvel. As chamas destruíram a cobertura e parte dos pertences da família. \"A minha casa acabou. Eu não sei para onde vou\", lamentou. Com o imóvel interditado, ela procura outra casa para alugar.</p>\n<p>A prefeitura informou que a Defesa Civil avalia quatro imóveis vizinhos ao galpão, na Rua Botumirim. Dois terão interdição total preventiva, por risco estrutural, e os outros dois podem ser interditados parcialmente para evitar a exposição dos moradores à fumaça. Duas famílias foram encaminhadas ao programa de auxílio habitacional do município, e novas vistorias estão previstas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/232221_274.jpg",
-  "credito_foto": "Foto: Reprodução/O Tempo Betim",
-  "fonte": "O Tempo Betim",
-  "resumos": "",
-  "tags": [
-   "Betim",
-   "incêndio",
-   "Vila Bemge",
-   "Defesa Civil",
-   "Corpo de Bombeiros"
-  ]
- },
- {
   "id": "261226_232456_60",
   "data": "2026-12-26T20:25:46-03:00",
   "titulo": "Menina de 6 anos vai de Grinch tirar foto com Papai Noel e viraliza em BH",
@@ -7367,6 +7348,24 @@
    "Copasa",
    "Trânsito",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "261228_224745_66",
+  "data": "2026-12-28T19:48:01-03:00",
+  "titulo": "Calor extremo: 953 cidades devem estar em alerta no Ano Novo, e Ministério da Saúde reforça cuidados",
+  "linha_fina": "Número de municípios em alerta quase dobra até o fim do ano; Sudeste concentra a maioria dos alertas severos. Veja como se proteger.",
+  "categoria": "saude",
+  "texto": "<p>O Ministério da Saúde divulgou nesta segunda-feira (28) um alerta para o calor excessivo previsto para o período de Ano Novo. Até o fim do ano, 953 municípios brasileiros devem estar em situação de alerta, quase o dobro (alta de 97%) dos 483 registrados nesta segunda.</p>\n<p>Dos 953 municípios, 10 devem chegar ao nível extremo, 721 ao nível severo e 222 ao nível baixo. A região Sudeste, que inclui Minas Gerais, concentrava 65% dos alertas severos nesta segunda e deve responder por 56% deles na virada do ano.</p>\n<p>\"O calor extremo não é apenas desconforto, é um problema de saúde pública\", afirmou o ministro da Saúde, Alexandre Padilha, que associou as ondas de calor à crise climática. Segundo a pasta, o fenômeno resulta da soma de aquecimento global, El Niño e bloqueios de alta pressão, agravada pela urbanização e pela pouca arborização das cidades.</p>\n<p>As orientações à população são simples: beber água com frequência, mesmo sem sede, usar roupas leves, evitar o sol nas horas mais quentes e ficar atento a sinais de alerta, como tontura, confusão, dor de cabeça forte e pele muito quente e seca, que exigem atendimento imediato. Idosos, principalmente acamados, bebês, crianças, gestantes, mulheres que amamentam e trabalhadores expostos ao sol devem redobrar os cuidados.</p>\n<p>O ministério mantém o Painel de Calor Extremo, ligado ao AdaptaSUS, com previsão diária para os 5.570 municípios do país para o dia atual e os quatro seguintes. A recomendação é acompanhar também os avisos da Defesa Civil e do Inmet.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/224745_66.jpg",
+  "credito_foto": "Foto: Rafael Nascimento/MS",
+  "fonte": "Secom/Governo Federal",
+  "resumos": "",
+  "tags": [
+   "Calor",
+   "Saúde",
+   "Ministério da Saúde",
+   "Ano Novo"
   ]
  }
 ]
