@@ -160755,5 +160755,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-28/152155_67.jpg",
   "media_id": "18122544959045572"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "12:59",
+  "id": "152206_322",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Compra básica de supermercado de família de classe média chega a R$ 1.014 em BH",
+  "titulo_orig": "Pesquisa calcula que compra básica da classe média chega a R$ 1.014 em supermercados de BH e região",
+  "link": "https://www.otempo.com.br/economia/2026/12/28/pesquisa-calcula-que-compra-basica-da-classe-media-chega-a-r-1-014-em-supermercados-de-bh-e-regiao",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-28/152206_322.jpg",
+  "media_id": "18137403919704424"
  }
 ]
