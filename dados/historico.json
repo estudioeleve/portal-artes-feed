@@ -160433,5 +160433,19 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-28/132320_220.jpg",
   "media_id": "17972137794228037"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "11:10",
+  "id": "132330_57",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "economia",
+  "titulo": "Focus: mercado reduz para 0,6% previsão do PIB de 2027 e vê inflação mais alta",
+  "titulo_orig": "Relatório Focus encerra 2026 com previsão de alta de apenas 0,6% do PIB em 2027",
+  "link": "https://economicnewsbrasil.com.br/2026/12/28/relatorio-focus-dezembro-2026/",
+  "fonte": "Economic News Brasil",
+  "arte": "artes/2026-12-28/132330_57.jpg",
+  "media_id": "18135077053895427"
  }
 ]
