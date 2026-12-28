@@ -1,23 +1,5 @@
 [
  {
-  "id": "261226_212218_20",
-  "data": "2026-12-26T18:24:21-03:00",
-  "titulo": "Pratto, maior artilheiro estrangeiro da história do Atlético, acerta com clube da Bolívia",
-  "linha_fina": "Centroavante argentino de 38 anos, autor de 42 gols pelo Galo, foi anunciado pelo Sport Boys neste sábado.",
-  "categoria": "atletico",
-  "texto": "<p>O centroavante argentino Lucas Pratto, maior artilheiro estrangeiro da história do Atlético, tem novo clube. O jogador de 38 anos foi anunciado neste sábado (26/12) pelo Sport Boys, da Bolívia. Ele estava livre no mercado desde que deixou o Sarmiento, de Junín, na Argentina.</p><p>Pratto defendeu o Galo entre 2015 e 2017 e marcou 42 gols com a camisa alvinegra, marca que nenhum outro estrangeiro alcançou no clube. Conhecido pela raça e pela presença de área, o atacante virou ídolo da torcida atleticana naquele período.</p><p>Depois de sair do Atlético, em 2017, Pratto foi para o São Paulo. Na sequência, teve passagens pelo River Plate, da Argentina, pelo Feyenoord, da Holanda, e por Vélez Sarsfield, Defensa y Justicia e Olimpia, do Paraguai, antes de assinar com o Sarmiento em junho deste ano.</p><p>No futebol boliviano, o argentino vai buscar mais uma temporada como profissional. Enquanto isso, o Atlético se prepara para 2027: o clube estreia no Campeonato Mineiro no dia 6 de janeiro, às 19h, na Arena MRV, contra o Minas do Sul.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/212218_20.jpg",
-  "credito_foto": "Bruno Cantini/Atlético (arquivo)",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Atlético",
-   "Lucas Pratto",
-   "Futebol",
-   "Esporte"
-  ]
- },
- {
   "id": "261226_212230_159",
   "data": "2026-12-26T18:24:21-03:00",
   "titulo": "\"Natal da cautela\": lojistas relatam vendas fracas e clientes pagando no Pix",
@@ -7380,6 +7362,24 @@
    "Saúde",
    "Estética",
    "Falsificação"
+  ]
+ },
+ {
+  "id": "261228_211758_e-bh",
+  "data": "2026-12-28T18:19:00-03:00",
+  "titulo": "Bombeiros resgatam homem que passou mal em trilha de cachoeira em Rio Acima",
+  "linha_fina": "Vítima tinha respiração irregular, dor de cabeça e enjoo e não conseguia caminhar na trilha da Cachoeira da Gaivota.",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>Um homem foi resgatado pelo Corpo de Bombeiros nesta segunda-feira (28/12) depois de passar mal na trilha da Cachoeira da Gaivota, em Rio Acima, na Região Metropolitana de Belo Horizonte. A informação foi divulgada pelo jornal O Tempo, com base em dados da corporação.</p><p>De acordo com o Corpo de Bombeiros Militar de Minas Gerais (CBMMG), a vítima apresentava respiração irregular, dor de cabeça e ânsia de vômito. Os sintomas impediam o homem de continuar a caminhada e de sair da trilha por conta própria.</p><p>Como ele estava em um ponto de difícil acesso, os militares precisaram usar técnicas de salvamento terrestre. O homem foi imobilizado em uma maca do tipo envelope, própria para retirar vítimas de terrenos acidentados, e carregado pela equipe até um local onde pudesse receber atendimento.</p><p>Depois do resgate, ele foi entregue aos cuidados do Serviço de Atendimento Móvel de Urgência (Samu) e encaminhado a um hospital. A idade e o estado de saúde da vítima não foram informados.</p><p>O resgate acontece em meio à onda de calor que atinge Minas Gerais, com alerta para temperaturas acima da média na Grande BH. Nessas condições, os Bombeiros costumam orientar quem vai a cachoeiras e trilhas a levar bastante água, usar protetor solar e roupas leves, evitar os horários mais quentes do dia, não fazer o passeio sozinho e avisar alguém sobre o roteiro.</p><p>Em caso de emergência, o telefone dos Bombeiros é o 193, e o do Samu, o 192.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/211758_e-bh.jpg",
+  "credito_foto": "CBMMG/Divulgação",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Rio Acima",
+   "Corpo de Bombeiros",
+   "Cachoeira",
+   "Samu"
   ]
  }
 ]
