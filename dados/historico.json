@@ -159537,5 +159537,33 @@
   "fonte": "Agitossp",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "23:25",
+  "id": "022504_75",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "PGR pede que Mendonça deixe a relatoria do caso Master ainda durante o recesso do STF",
+  "titulo_orig": "PGR quer tirar Mendonça do caso Master ainda no recesso - Times Brasil | CNBC",
+  "link": "https://timesbrasil.com.br/brasil/pgr-mendonca-relatoria-caso-master-recesso/",
+  "fonte": "Times Brasil | CNBC",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "23:25",
+  "id": "022508_108",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Bernard lamenta temporada sem títulos e deseja: \"Que 2027 seja o ano do Galo\"",
+  "titulo_orig": "Bernard lamenta temporada ruim e faz desejo: \"Que 2027 seja o ano do Galo\"",
+  "link": "https://www.metropoles.com/esportes/bernard-lamenta-temporada-ruim-e-faz-desejo-que-2027-seja-o-ano-do-galo",
+  "fonte": "Metrópoles",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
