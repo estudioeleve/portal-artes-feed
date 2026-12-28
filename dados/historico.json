@@ -160895,5 +160895,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "13:41",
+  "id": "162213_82",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Trump diz que Rubio conversará com cúpula de Cuba e não descarta novos ataques",
+  "titulo_orig": "Trump diz que Rubio terá conversas importantes com alto escalão de Cuba",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-diz-que-rubio-tera-conversas-importantes-com-autoridades-de-alto-escalao-de-cuba.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-28/162213_82.jpg",
+  "media_id": "18243214882321868"
  }
 ]
