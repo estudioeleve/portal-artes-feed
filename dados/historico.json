@@ -159719,5 +159719,19 @@
   "fonte": "G1",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "06:22",
+  "id": "091836_30",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "EUA atacam Cuba e Trump diz ter destruído programa de drones no Porto de Havana",
+  "titulo_orig": "De ameaças a cerco energético: como Trump aumentou a pressão sobre Cuba antes de operação militar",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/28/de-ameacas-a-cerco-energetico-como-trump-aumentou-a-pressao-sobre-cuba-antes-de-operacao-militar.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-28/091836_30.jpg",
+  "media_id": "18016798923003251"
  }
 ]
