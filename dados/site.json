@@ -1,24 +1,5 @@
 [
  {
-  "id": "261226_141858_34",
-  "data": "2026-12-26T11:22:38-03:00",
-  "titulo": "Sete Lagoas passa a dar aparelho auditivo; antes paciente viajava até Santa Luzia",
-  "linha_fina": "Prefeitura diz que há moradores na fila desde 2019 e espera reduzir a espera em até 50% nesta primeira etapa, priorizando idosos.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Moradores de Sete Lagoas que precisam de reabilitação auditiva não vão mais ter de viajar até Santa Luzia para conseguir atendimento. A Prefeitura anunciou que o serviço, com consultas especializadas e fornecimento de aparelhos auditivos, passa a ser oferecido no próprio município.</p><p>O anúncio foi feito pelo prefeito Douglas Melo, em reunião com o secretário municipal de Saúde, Jean Barrado, e vereadores da base do governo, entre eles integrantes da Comissão de Saúde da Câmara Municipal.</p><p>Até então, os pacientes eram encaminhados para Santa Luzia, na Grande BH, o que dificultava o acompanhamento, principalmente para os idosos. De acordo com a Prefeitura, há moradores aguardando atendimento desde 2019. A expectativa é reduzir em até 50% a fila de espera nesta primeira etapa, com prioridade para a terceira idade.</p><p>\"Antes, esse serviço era oferecido em Santa Luzia. Agora, aquelas pessoas idosas que tinham que ir para Santa Luzia terão esse atendimento em Sete Lagoas. Temos pessoas aguardando desde 2019 e esperamos reduzir a fila em até 50%\", declarou o prefeito.</p><p>Segundo o secretário Jean Barrado, a implantação foi possível com planejamento da Secretaria de Saúde, em parceria com a Comissão de Saúde da Câmara e a equipe de saúde auditiva, e com recursos de uma resolução estadual de financiamento voltada às pessoas com deficiência. A administração diz ter feito ajustes e economias para viabilizar o atendimento.</p><p>A Prefeitura não informou quando os primeiros pacientes serão chamados nem quantos aparelhos serão entregues nesta etapa.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-26/141858_34.jpg",
-  "credito_foto": "Divulgação/Prefeitura de Sete Lagoas",
-  "fonte": "Prefeitura de Sete Lagoas",
-  "resumos": "",
-  "tags": [
-   "Sete Lagoas",
-   "Santa Luzia",
-   "Saúde",
-   "Saúde Auditiva",
-   "Douglas Melo"
-  ]
- },
- {
   "id": "261226_141905_74",
   "data": "2026-12-26T11:22:38-03:00",
   "titulo": "Covid puxa alta de casos graves de doenças respiratórias em Minas e BH, aponta Fiocruz",
@@ -7369,6 +7350,25 @@
    "Homicídio",
    "PMMG",
    "Segurança"
+  ]
+ },
+ {
+  "id": "261228_142125_366",
+  "data": "2026-12-28T11:22:16-03:00",
+  "titulo": "Cuba rompe relações diplomáticas com os EUA e suspende voos de repatriação",
+  "linha_fina": "Chanceler Bruno Rodríguez anunciou a decisão e a suspensão dos voos de repatriação de migrantes; Havana diz que ataque violou a Carta da ONU.",
+  "categoria": "mundo",
+  "texto": "<p>O governo de Cuba anunciou nesta segunda-feira (28/12) o rompimento das relações diplomáticas com os Estados Unidos, horas depois do ataque militar americano contra instalações no porto de Havana. A decisão foi comunicada pelo ministro das Relações Exteriores cubano, Bruno Rodríguez, em entrevista coletiva.</p>\n<p>Segundo o chanceler, além do rompimento, Cuba vai suspender os voos de repatriação de migrantes cubanos que saem dos Estados Unidos dentro dos acordos migratórios entre os dois países. De acordo com agências internacionais, os diplomatas americanos terão um prazo para deixar a ilha.</p>\n<p>Havana afirma que o ataque violou a Carta das Nações Unidas e diz que vai responder a qualquer nova agressão. O governo cubano também nega a versão do presidente Donald Trump de que havia armas ofensivas no local atingido.</p>\n<p>Segundo Trump, a operação, feita com caças F-35, teve como alvo um programa cubano de drones e mísseis e destruiu uma instalação militar e um estaleiro naval no porto da capital. O presidente americano ameaçou uma ofensiva maior caso Cuba reaja. Segundo o presidente cubano, Miguel Díaz-Canel, uma pessoa ficou ferida.</p>\n<p>O ataque provocou reações em vários países. O governo brasileiro condenou a ofensiva e cobrou o fim do bloqueio econômico à ilha, enquanto China, Rússia e Irã também criticaram a ação. Nos Estados Unidos, o ataque dividiu o Congresso, com críticas de democratas e de parte dos republicanos pela falta de autorização do Legislativo.</p>\n<p>O Portal ONE News acompanha os desdobramentos do conflito ao longo do dia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/142125_366.jpg",
+  "credito_foto": "Foto: Reuters",
+  "fonte": "Jornal Opção",
+  "resumos": "",
+  "tags": [
+   "Cuba",
+   "Estados Unidos",
+   "Donald Trump",
+   "Havana",
+   "Mundo"
   ]
  }
 ]
