@@ -159761,5 +159761,19 @@
   "fonte": "Conexão 424",
   "arte": "artes/2026-12-28/091740_163.jpg",
   "media_id": "18121402135835261"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "06:45",
+  "id": "091800_145",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Cabeça d’água deixa seis jovens ilhados em cachoeira e Bombeiros resgatam grupo",
+  "titulo_orig": "Bombeiros resgatam seis jovens ilhados após cabeça d'água em cachoeira de Andradas (MG)",
+  "link": "https://portalriopardo.com.br/bombeiros-resgatam-seis-jovens-ilhados-apos-cabeca-dagua-em-cachoeira-de-andradas-mg/",
+  "fonte": "Notícias de São José do Rio Pardo",
+  "arte": "artes/2026-12-28/091800_145.jpg",
+  "media_id": "17969980731246853"
  }
 ]
