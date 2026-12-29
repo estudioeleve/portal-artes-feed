@@ -1195,3 +1195,4 @@
 28/12/2026 15:57 EUA x Cuba sem foto boa: Díaz-Canel diz que EUA buscam 'exterminar' Cuba (182905_30) - foto da matéria era de Trump em Mar-a-Lago; saiu só no site.
 29/12/2026 13:30 rodada denúncias 12h52: 23691, 23688 e 23686 já postadas por outro robô. 23334 (reels, 3 vídeos) pronta em dados/reels/den-23334.mp4 (commit d1f0f03e, placas tratadas, 89 s, legenda padrão), mas a publicação foi bloqueada pela permissão desta sessão; trava solta, sai na próxima rodada.
 29/12/2026 13:51 rodada denúncias 13h22: 23334 (reels pronto, commit d1f0f03e) não publicada: painel deu 'too many actions' do Instagram em 2 tentativas e o Windsor foi bloqueado pela permissão desta sessão; trava solta, tenta na próxima rodada.
+29/12/2026 14:05 rodada denúncias 13h52: 23334 (reels pronto, commit d1f0f03e) não publicada: jsDelivr 403, painel deu 'too many actions' do Instagram (4 tentativas) e o Windsor foi bloqueado pela permissão desta sessão; trava solta, tenta na próxima rodada.
