@@ -164833,6 +164833,7 @@
  {
   "data": "2026-12-29",
   "hora": "19:30",
+<<<<<<< Updated upstream
   "id": "222936_238",
   "bloco": "minas",
   "portal": "one",
@@ -164857,5 +164858,17 @@
   "fonte": "GZH",
   "arte": "",
   "media_id": "SITE"
+=======
+  "id": "213938_5",
+  "bloco": "bh",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "PT de BH vai apurar fala de Pedro Rousseff a favor da redução da maioridade penal",
+  "titulo_orig": "PT de BH abre comissão para apurar fala de Pedro Rousseff sobre maioridade penal | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/politica/pt-de-bh-abre-comissao-para-apurar-fala-de-pedro-rousseff-sobre-maioridade-penal/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-29/213938_5.jpg",
+  "media_id": "18029855999942596"
+>>>>>>> Stashed changes
  }
 ]
