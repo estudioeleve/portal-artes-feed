@@ -1,24 +1,5 @@
 [
  {
-  "id": "261227_161845_153",
-  "data": "2026-12-27T13:22:29-03:00",
-  "titulo": "MEI com dívida no INSS terá débito perdoado em janeiro, sem precisar fazer pedido",
-  "linha_fina": "Perdão da PGFN começa em 1º de janeiro e pode alcançar 4 milhões de empreendedores; é preciso pagar o DAS em dia até junho.",
-  "categoria": "comercio",
-  "texto": "<p>Os microempreendedores individuais (MEIs) com dívidas previdenciárias vão ter os débitos perdoados de forma automática e gratuita a partir de janeiro, sem precisar fazer nenhum pedido. A medida foi anunciada pela Procuradoria-Geral da Fazenda Nacional (PGFN).</p>\n<p>Segundo o órgão, o cancelamento começa em 1º de janeiro de 2027 e deve alcançar cerca de 4 milhões de contribuintes. Serão zerados os débitos do empreendedor com o Instituto Nacional do Seguro Social (INSS) vencidos até 13 de outubro de 2026, com abatimento também de juros e multas.</p>\n<p>O perdão vale tanto para as dívidas inscritas na Dívida Ativa da União quanto para as que ainda estão sob administração da Receita Federal. No caso da Dívida Ativa, o empreendedor pode acessar o portal Regularize e verificar se o código de receita 1573 aparece no extrato detalhado. A PGFN recomenda esperar até 10 de janeiro para conferir se o saldo foi zerado.</p>\n<p>Há uma condição importante: quem continuar com o MEI ativo precisa pagar em dia as guias do DAS-MEI de janeiro a junho de 2027. Se houver atraso, o benefício é perdido e as dívidas voltam a ser cobradas.</p>\n<p>As dívidas que estão em discussão na Justiça não serão perdoadas automaticamente. Nesses casos, o contribuinte precisa desistir do processo, sem pagar honorários advocatícios.</p>\n<p>A PGFN também alerta para golpes em nome do órgão. A orientação é não clicar em links recebidos por mensagem ou e-mail e consultar a situação apenas nos canais oficiais.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/161845_153.jpg",
-  "credito_foto": "Rafa Neddermeyer/Agência Brasil",
-  "fonte": "Paralelo 29 / PGFN",
-  "resumos": "",
-  "tags": [
-   "MEI",
-   "PGFN",
-   "INSS",
-   "Dívidas",
-   "Empreendedorismo"
-  ]
- },
- {
   "id": "261227_161853_7",
   "data": "2026-12-27T13:22:29-03:00",
   "titulo": "Homem pula em córrego para salvar companheira e casal é resgatado em BH",
@@ -7411,6 +7392,24 @@
    "Hollywood",
    "Luto",
    "Entretenimento"
+  ]
+ },
+ {
+  "id": "261229_132504_125",
+  "data": "2026-12-29T10:25:14-03:00",
+  "titulo": "Esplanada dos Ministérios será fechada de quarta até 6 de janeiro para Réveillon e posse de Lula",
+  "linha_fina": "Medida foi sugerida após mochila suspeita perto do Ministério da Saúde; área ficará livre para varreduras antes da posse de 5 de janeiro.",
+  "categoria": "politica",
+  "texto": "<p>A Esplanada dos Ministérios, em Brasília, ficará fechada a partir das 23h desta quarta-feira (30) até 6 de janeiro de 2027. O anúncio foi feito pelo secretário de Segurança Pública do Distrito Federal, Alexandre Paturi, nas redes sociais.</p>\n<p>Segundo o secretário, a medida foi sugerida depois que uma mochila suspeita foi abandonada perto do Ministério da Saúde. O esquadrão antibombas foi acionado, mas não havia explosivos. Mesmo assim, a governadora Celina Leão aceitou a recomendação como prevenção.</p>\n<p>\"Nesse intervalo, nós teremos shows de Réveillon, no dia 31, no dia 1º, teremos shows também do governo federal nos preparativos para a posse, e precisaremos daquela área livre para poder fazer varredura\", explicou Paturi, ao falar da integração entre as forças do Distrito Federal e do governo federal.</p>\n<p>A posse presidencial está marcada para 5 de janeiro, primeira vez na nova data aprovada em 2021. A segurança da cerimônia já estava no radar da Polícia Civil do DF: no dia 23, uma operação em oito estados mirou uma rede suspeita de planejar ataques violentos na capital. No sábado (26), um advogado foi preso por incitar violência contra o presidente Lula e apoiadores durante a posse. Ele foi afastado do cargo que ocupava na Secretaria de Educação do DF e deve responder a processo disciplinar.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/132504_125.jpg",
+  "credito_foto": "Foto: Arquivo/Agência Brasil",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "Brasília",
+   "Posse Presidencial",
+   "Lula",
+   "Segurança"
   ]
  }
 ]
