@@ -1,24 +1,5 @@
 [
  {
-  "id": "261227_111654_74",
-  "data": "2026-12-27T08:21:24-03:00",
-  "titulo": "Eleitos para a Câmara em 2026 gastaram sete vezes mais que os candidatos derrotados",
-  "linha_fina": "Levantamento com dados do TSE mostra que os 10% que mais gastaram ficaram com 401 das 513 cadeiras; dinheiro público bancou 86,6% das campanhas vitoriosas.",
-  "categoria": "politica",
-  "texto": "<p>Os candidatos eleitos para a Câmara dos Deputados em 2026 gastaram, em média, sete vezes mais em campanha do que os que ficaram de fora. É o que mostra um levantamento do Congresso em Foco feito com dados do Tribunal Superior Eleitoral (TSE).</p>\n<p>Segundo o estudo, os eleitos gastaram em média R$ 2,33 milhões, enquanto os derrotados declararam cerca de R$ 324,4 mil. Os 10% de candidatos que mais gastaram, um grupo de 740 pessoas, concentraram 55,6% das despesas e conquistaram 401 das 513 cadeiras, ou 78,2% das vagas.</p>\n<p>Dentro desse grupo, 54,2% dos candidatos foram eleitos. Entre os outros 6.653 concorrentes, a taxa de sucesso foi de apenas 1,7%. Dos 3.788 candidatos que declararam menos de R$ 100 mil em despesas, só um conseguiu uma vaga.</p>\n<p>A disputa pela Câmara concentrou 50,8% de tudo o que foi gasto nas eleições de 2026: R$ 3,43 bilhões. Desse total, R$ 1,19 bilhão foi para campanhas vitoriosas e R$ 2,23 bilhões para as que não deram certo.</p>\n<p>O dinheiro público foi a principal fonte das campanhas vencedoras. Dos R$ 1,21 bilhão arrecadados pelos 513 futuros deputados, R$ 1,04 bilhão, ou 86,6%, saiu dos fundos Eleitoral e Partidário.</p>\n<p>Entre os 190 candidatos que gastaram R$ 3 milhões ou mais, 126 foram eleitos, o equivalente a 66,3%. O levantamento ressalta, porém, que o dinheiro não garante a vitória: houve candidatos com gastos altos que não conseguiram votos suficientes.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/111654_74.jpg",
-  "credito_foto": "Reprodução/Congresso em Foco",
-  "fonte": "Congresso em Foco",
-  "resumos": "",
-  "tags": [
-   "eleições 2026",
-   "Câmara dos Deputados",
-   "campanha",
-   "TSE",
-   "fundo eleitoral"
-  ]
- },
- {
   "id": "261227_111657_27",
   "data": "2026-12-27T08:21:24-03:00",
   "titulo": "Reino Unido quer acabar com a Câmara dos Lordes, que tem quase 700 anos de história",
@@ -7396,6 +7377,24 @@
    "Turismo",
    "Gastronomia",
    "Belotur"
+  ]
+ },
+ {
+  "id": "261229_092839_78",
+  "data": "2026-12-29T06:28:54-03:00",
+  "titulo": "Cruzeiro recua, Santos melhora proposta e Gabigol fica perto de novo empréstimo",
+  "linha_fina": "Santos aceita pagar 100% do salário do atacante; acordo deve ter compra obrigatória de 5 milhões de euros se ele jogar 60% das partidas.",
+  "categoria": "cruzeiro",
+  "texto": "<p>A negociação entre Cruzeiro e Santos por Gabigol avançou, e a permanência do atacante no clube paulista em 2027 depende agora de detalhes. Os dois clubes discutem um novo empréstimo, com cláusula de compra obrigatória e participação do Cruzeiro numa venda futura.</p>\n<p>O que destravou a conversa foi uma mudança dos dois lados. No começo do mês, o dono da SAF celeste, Pedro Lourenço, tinha descartado em público um novo empréstimo, mas nesta semana o Cruzeiro voltou atrás. Já o Santos melhorou a oferta e aceitou pagar 100% do salário do jogador, principal exigência do clube mineiro, que gastou cerca de R$ 18 milhões com o atacante só em 2026.</p>\n<p>Os clubes discutem uma meta que obrigaria o Santos a comprar Gabigol ao fim do empréstimo: 5 milhões de euros, cerca de R$ 30,3 milhões, caso ele jogue pelo menos 60% das partidas da temporada. O Cruzeiro também tenta receber alguma compensação pelo novo empréstimo, o que o Santos quer evitar.</p>\n<p>Se outro clube quiser comprar o atacante na próxima janela, o Santos terá prioridade para igualar a proposta. Se abrir mão, poderá liberar o jogador e ficar com parte do valor, a chamada taxa de vitrine, que vem sendo negociada em 20%. Gabigol foi o artilheiro do Santos em 2026, com 26 gols.</p>\n<p>Se o acordo não for oficializado antes, o atacante terá de se reapresentar ao Cruzeiro no sábado (2). Pelo lado santista, quem conduz a conversa é o diretor Alexandre Mattos, que era CEO do Cruzeiro quando o clube contratou Gabigol.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/092839_78.jpg",
+  "credito_foto": "Foto: Jota Erre/AGIF",
+  "fonte": "ge",
+  "resumos": "",
+  "tags": [
+   "Cruzeiro",
+   "Gabigol",
+   "Santos",
+   "Futebol"
   ]
  }
 ]
