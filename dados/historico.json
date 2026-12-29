@@ -162211,5 +162211,19 @@
   "fonte": "g1",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "21:30",
+  "id": "002804_24",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Moraes nega pedido de Silas Malafaia para visitar Bolsonaro na prisão domiciliar",
+  "titulo_orig": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar",
+  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2026-12-28/002804_24.jpg",
+  "media_id": "18088885085723869"
  }
 ]
