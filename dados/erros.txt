@@ -1193,3 +1193,4 @@
 26/12/2026 12:50 rodada notícias: trailer pegou fogo na Av. Brasília (Cristina, Santa Luzia, noite de 25/12) ficou fora do Instagram e do site: a única foto da matéria de origem é imagem gerada por IA e os bombeiros não divulgaram imagens.
 26/12/2026 13:45 rodada-noticias: trailer pegou fogo na Av. Brasília, bairro Cristina, Santa Luzia (noite de 25/12, CBMMG) ficou fora do Instagram e do site: a única foto da matéria é gerada por IA e não achei foto real do fato.
 28/12/2026 15:57 EUA x Cuba sem foto boa: Díaz-Canel diz que EUA buscam 'exterminar' Cuba (182905_30) - foto da matéria era de Trump em Mar-a-Lago; saiu só no site.
+29/12/2026 13:30 rodada denúncias 12h52: 23691, 23688 e 23686 já postadas por outro robô. 23334 (reels, 3 vídeos) pronta em dados/reels/den-23334.mp4 (commit d1f0f03e, placas tratadas, 89 s, legenda padrão), mas a publicação foi bloqueada pela permissão desta sessão; trava solta, sai na próxima rodada.
