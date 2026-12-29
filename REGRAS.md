@@ -30,6 +30,10 @@ Vale enquanto durar o conflito (ataque dos EUA ao porto de Havana na madrugada d
 # Robô de notícias do Portal ONE News: regras de cada rodada
 
 
+## ⛔ NÃO REPETIR — reajuste de 7,88% dos ônibus metropolitanos da Grande BH (Israel, 29/12/2026)
+Já publicado em 29/12 às 06h28 (id 092327_6, fonte O Tempo; R$ 8,95 → R$ 9,65 a partir de 9/1/2027, Resolução Seinfra nº 80).
+Se qualquer fonte (NC News, O Tempo, Estado de Minas, BHAZ, Itatiaia, Agência Minas etc.) mandar de novo, NÃO postar nem no Instagram nem no site. Só fato novo (ex.: Justiça suspende o reajuste).
+
 ## ⚠️ FONTE SOB SUSPEITA — CONEXÃO 424 (conexao424.com.br) (Israel, 29/12/2026)
 O Conexão 424 já publicou matéria FALSA (ex.: Matozinhos, 29/12). Matéria vinda dele NUNCA sai direto:
 - Só publique se o fato for confirmado em fonte oficial (prefeitura, Copasa, Cemig, PM, Bombeiros, órgão citado) ou em outro veículo confiável. Cite essa confirmação, não o Conexão 424.
