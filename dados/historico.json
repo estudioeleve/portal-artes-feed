@@ -164521,5 +164521,33 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-29/201859_3.jpg",
   "media_id": "17895344793468706"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "17:24",
+  "id": "202415_49",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Skilinho, personagem do muralista Skilo, de Betim, ganha vinheta especial da Globo Minas",
+  "titulo_orig": "Muralista da cidade é destaque da vinheta da Globo Minas com personagem Skilinho ",
+  "link": "https://www.otempobetim.com.br/cidades/2026/12/29/muralista-da-cidade-e-destaque-da-vinheta-da-globo-minas-com-personagem-skilinho",
+  "fonte": "O TEMPO Betim",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "17:24",
+  "id": "202436_170",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Max, o chow-chow dado ao papa Leão 14, causa polêmica no Vaticano, que proíbe animais desde 1976",
+  "titulo_orig": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/29/por-que-cachorro-dado-de-presente-ao-papa-causa-controversia-no-vaticano.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
