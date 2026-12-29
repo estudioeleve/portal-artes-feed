@@ -1,24 +1,5 @@
 [
  {
-  "id": "261227_191838_48",
-  "data": "2026-12-27T16:20:24-03:00",
-  "titulo": "Casa pega fogo no bairro Joana Darc, em Pedro Leopoldo; moradores saem a tempo",
-  "linha_fina": "Incêndio atingiu o segundo andar de uma casa geminada; Defesa Civil aponta problema na parte elétrica.",
-  "categoria": "pedro-leopoldo",
-  "texto": "<p>Uma casa geminada pegou fogo na manhã deste domingo (27) no bairro Joana Darc, em Pedro Leopoldo, no Vetor Norte da Grande BH. O incêndio aconteceu na Rua Alpino de Assis, perto da Escola Alice Lobato, e atingiu o segundo andar do imóvel.</p>\n<p>Moradores e vizinhos deixaram as casas em segurança. Segundo as informações repassadas pelo Corpo de Bombeiros e pela Defesa Civil, ninguém se feriu e as perdas foram apenas materiais.</p>\n<p>Os bombeiros foram acionados logo cedo e conseguiram controlar as chamas. O trabalho de rescaldo começou por volta das 8h50 e o fogo foi totalmente apagado em torno das 10h15. Como o imóvel é geminado, havia preocupação de que as chamas passassem para a casa vizinha, o que não aconteceu.</p>\n<p>A ocorrência chamou a atenção de moradores da região, que acompanharam o trabalho das equipes na rua durante a manhã.</p>\n<p>De acordo com a Defesa Civil de Pedro Leopoldo, que atuou junto com o Corpo de Bombeiros, tudo indica que o fogo começou na parte elétrica da residência. O local ficou sob os cuidados da Defesa Civil depois do combate.</p>\n<p>A causa exata do incêndio ainda será confirmada. Em caso de fogo em casa, a orientação é sair do imóvel e ligar para o Corpo de Bombeiros, no 193.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/191838_48.jpg",
-  "credito_foto": "Rádio PLFM",
-  "fonte": "Corpo de Bombeiros e Defesa Civil de Pedro Leopoldo",
-  "resumos": "",
-  "tags": [
-   "Pedro Leopoldo",
-   "Joana Darc",
-   "Corpo de Bombeiros",
-   "Defesa Civil",
-   "Incêndio"
-  ]
- },
- {
   "id": "261227_191833_72",
   "data": "2026-12-27T16:20:25-03:00",
   "titulo": "Carro bate na lateral de ônibus e derruba poste de semáforo no Santa Efigênia, em BH",
@@ -7429,6 +7410,25 @@
    "Meio Ambiente",
    "Turismo",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "261229_163029_260",
+  "data": "2026-12-29T13:30:45-03:00",
+  "titulo": "EUA x Cuba: Trump cita ameaça às exportações de petróleo para justificar ataque, mas setor contesta",
+  "linha_fina": "Segundo a Casa Branca, as duas rotas de saída do Golfo do México passam por Cuba; analistas dizem que a ilha nunca foi vista como risco aos navios",
+  "categoria": "mundo",
+  "texto": "<p>O presidente dos Estados Unidos, Donald Trump, apontou uma suposta ameaça às exportações americanas de petróleo e gás natural como uma das justificativas para o ataque militar a Cuba, feito na segunda-feira (28). Especialistas do setor, porém, questionam o argumento.</p>\n<p>Em pronunciamento em Mar-a-Lago, na Flórida, Trump disse que o acúmulo de armas \"inacreditavelmente sofisticadas\" na ilha era uma \"ameaça direta\" aos EUA e que, cedo ou tarde, o governo cubano \"provavelmente teria tentado\" usá-las para atacar navios e interromper o tráfego marítimo na região. Havana nega ter armas de caráter ofensivo.</p>\n<p>Os EUA são os maiores produtores de petróleo do mundo. Grande parte das refinarias fica no Texas e na Louisiana, e os carregamentos saem pelo Golfo do México. Segundo o governo americano, a maior parte do gás natural liquefeito vendido à Europa também passa por ali. \"Duas rotas de saída do Golfo do México. Ambas passam por Cuba\", escreveu Jarrod Agen, assessor de energia da Casa Branca.</p>\n<p>A avaliação não é compartilhada por boa parte do setor. \"A maioria dos operadores não via Cuba como ameaça aos carregamentos americanos\", disse à AFP o analista Andy Lipow, da Lipow Oil Associates. O analista Rory Johnston, da Commodity Context, também duvidou da capacidade cubana de interromper o tráfego, lembrando que as rotas da região são muito mais largas que o Estreito de Ormuz.</p>\n<p>Trump não detalhou nenhum plano de ataque que teria sido preparado por Cuba. Ele afirmou apenas que os EUA tinham \"informações muito sólidas\" de que algo aconteceria a qualquer momento.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/163029_260.jpg",
+  "credito_foto": "Foto: AFP",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "EUA x Cuba",
+   "Donald Trump",
+   "Petróleo",
+   "Golfo do México",
+   "Mundo"
   ]
  }
 ]
