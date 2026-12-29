@@ -1,24 +1,5 @@
 [
  {
-  "id": "261227_201545_138",
-  "data": "2026-12-27T17:18:35-03:00",
-  "titulo": "Homem cai de 18 metros em cachoeira de Itabirito e é resgatado de helicóptero",
-  "linha_fina": "Vítima, de 36 anos, teve suspeita de fraturas na pelve e nas pernas; resgate na Cachoeira da Borboleta durou cerca de cinco horas.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Um homem de 36 anos ficou ferido depois de cair de uma altura de cerca de 18 metros na Cachoeira da Borboleta, em Itabirito, na Região Central de Minas Gerais, na manhã deste domingo (27).</p><p>O Corpo de Bombeiros foi chamado por volta das 9h40. Segundo a corporação, ele caiu num patamar intermediário da cachoeira, entre o ponto mais alto e o poço.</p><p>Como o acesso é difícil, os militares tiveram de caminhar cerca de uma hora, a partir do ponto onde deixaram as viaturas, até chegar à vítima. O homem estava consciente e orientado, mas com suspeita de fraturas na pelve, no fêmur e na tíbia.</p><p>Os bombeiros imobilizaram a vítima numa maca e a levaram até o poço da cachoeira. De lá, um helicóptero da corporação transportou o homem para o Hospital João XXIII, em Belo Horizonte. A operação, que teve o apoio da Brigada Municipal de Itabirito, durou aproximadamente cinco horas.</p><p>Com o calor intenso deste fim de ano, cachoeiras da região têm recebido muitos visitantes. Os bombeiros recomendam não se aproximar de bordas e pedras molhadas, respeitar as áreas sinalizadas e evitar trilhas sem conhecer o caminho.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/201545_138.jpg",
-  "credito_foto": "Foto: CBMMG/Divulgação",
-  "fonte": "g1 Minas",
-  "resumos": "",
-  "tags": [
-   "Itabirito",
-   "Corpo de Bombeiros",
-   "Cachoeira da Borboleta",
-   "Resgate",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "261227_201643_366",
   "data": "2026-12-27T17:18:35-03:00",
   "titulo": "Roupa Nova anuncia fim da carreira após 46 anos; mineiro Cleberson Horsth se despede dos palcos",
@@ -7430,6 +7411,24 @@
    "Divinópolis",
    "Saúde",
    "São João de Deus"
+  ]
+ },
+ {
+  "id": "261229_172903_196",
+  "data": "2026-12-29T14:29:17-03:00",
+  "titulo": "Cleitinho responde crítica nas redes: \"Daqui a quatro anos, mostre como governar\"",
+  "linha_fina": "Governador eleito de Minas rebateu internauta que criticou a equipe econômica e as negociações com investidores estrangeiros.",
+  "categoria": "politica",
+  "texto": "<p>O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), respondeu nas redes sociais a um internauta que criticou as articulações para o futuro governo. A troca aconteceu nos comentários de uma publicação no Instagram de uma coluna do jornal Estado de Minas.</p>\n<p>\"Com toda humildade, daqui a quatro anos você coloca seu nome à disposição e mostre como administrar e governar. Estarei aqui para aprender com você! Abraço\", escreveu Cleitinho.</p>\n<p>O internauta tinha questionado o pragmatismo atribuído ao governador eleito e criticado tanto a composição da equipe econômica quanto as negociações para atrair investimentos estrangeiros para o estado. Na mensagem, ele ironizou a imagem de renovação política do senador, que ganhou projeção nacional com vídeos nas redes sociais, e citou estradas esburacadas e serviços públicos precarizados.</p>\n<p>A coluna que motivou o debate avalia que os primeiros passos de Cleitinho na transição contrariam a expectativa de quem duvidava da capacidade administrativa dele por causa do perfil antissistema. Entre os pontos citados estão a aproximação institucional com o presidente Lula, que permitiu retomar a negociação com a União sobre os ativos que podem amortizar 20% da dívida de Minas, e a conversa com a montadora chinesa BYD para a instalação de uma fábrica de baterias para carros elétricos no estado, com investimento estimado em US$ 2 bilhões.</p>\n<p>Cleitinho e o vice, Falcão, tomam posse no Governo de Minas em 6 de janeiro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/172903_196.jpg",
+  "credito_foto": "Alexandre Guzanshe/EM/D.A Press",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Cleitinho",
+   "Governo de Minas",
+   "Minas Gerais",
+   "Política"
   ]
  }
 ]
