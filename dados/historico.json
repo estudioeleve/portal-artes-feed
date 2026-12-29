@@ -165011,5 +165011,19 @@
   "fonte": "A Gazeta",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "20:40",
+  "id": "232252_5",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Polícia confirma desaparecimento do goleiro Diógenes, do Santos, em Búzios",
+  "titulo_orig": "Goleiro Diógenes, do Santos, está desaparecido após acidente de lancha em Búzios",
+  "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/goleiro-diogenes-do-santos-esta-desaparecido-apos-acidente-de-lancha-em-buzios.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "artes/2026-12-29/232252_5.jpg",
+  "media_id": "17918501778575256"
  }
 ]
