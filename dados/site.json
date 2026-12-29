@@ -1,23 +1,5 @@
 [
  {
-  "id": "261227_181959_46",
-  "data": "2026-12-27T15:21:57-03:00",
-  "titulo": "Arroyo responde a torcedor e garante que fica no Cruzeiro em 2027: \"Vou ficar\"",
-  "linha_fina": "Um dia depois de desconversar sobre propostas, o atacante equatoriano tranquilizou a torcida na reapresentação do elenco.",
-  "categoria": "cruzeiro",
-  "texto": "<p>O atacante Keny Arroyo deu um recado direto à torcida do Cruzeiro neste domingo (27), na reapresentação do elenco na Toca da Raposa II. Abordado por um torcedor que perguntou se ele ficaria no clube, o equatoriano respondeu sem hesitar: \"Vou, vou ficar\".</p><p>A frase chega um dia depois de uma pequena polêmica. No sábado (26), antes de embarcar de volta ao Brasil, Arroyo deu entrevista a uma rádio do Equador e desconversou sobre possíveis propostas. \"Tudo o que se fala está sendo tratado pelo meu empresário. Por enquanto, sou jogador do Cruzeiro\", disse na ocasião, o que deixou parte da torcida preocupada.</p><p>Contratado junto ao Besiktas, da Turquia, por cerca de R$ 45 milhões, Arroyo teve boa temporada sob o comando de Artur Jorge, com oito gols e oito assistências. O desempenho também o levou a começar o ciclo da Copa do Mundo como titular da seleção equatoriana. O contrato com o clube mineiro vai até 2029.</p><p>Na última quarta-feira, o dono da SAF celeste, Pedro Lourenço, afirmou que o Cruzeiro não recebeu nenhuma proposta oficial pelo jogador, mas não descartou vendas no futuro. \"Todo mundo fala que tem proposta, mas, na nossa mesa, não chegou nenhuma. Todas que chegarem, nós vamos estudar\", declarou.</p><p>O Cruzeiro começa a temporada de 2027 pelo Campeonato Mineiro, em janeiro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/181959_46.jpg",
-  "credito_foto": "Foto: Gustavo Aleixo/Cruzeiro",
-  "fonte": "365Scores",
-  "resumos": "",
-  "tags": [
-   "Cruzeiro",
-   "Arroyo",
-   "Toca da Raposa",
-   "Mercado da Bola"
-  ]
- },
- {
   "id": "261227_181933_11",
   "data": "2026-12-27T15:21:58-03:00",
   "titulo": "Datafolha: Lula termina terceiro mandato com a pior avaliação de seus governos",
@@ -7420,6 +7402,25 @@
    "Vantuir Antônio da Silva",
    "Vereadores",
    "Política"
+  ]
+ },
+ {
+  "id": "261229_162221_html",
+  "data": "2026-12-29T13:23:04-03:00",
+  "titulo": "Incêndio atinge depósito de colchões do Hotel Ouro Minas, em BH; ninguém se feriu",
+  "linha_fina": "Brigada do próprio hotel controlou as chamas antes da chegada dos bombeiros; causa ainda não foi divulgada",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Um incêndio atingiu o depósito de colchões do Hotel Ouro Minas, um dos mais conhecidos de Belo Horizonte, na manhã desta terça-feira (29/12). Segundo as primeiras informações, ninguém ficou ferido.</p>\n<p>As chamas foram controladas pela brigada de incêndio do próprio hotel. O fogo ficou restrito ao depósito e não chegou a outras áreas do prédio, o que permitiu que a equipe interna agisse rápido.</p>\n<p>O Corpo de Bombeiros foi acionado e esteve no local. Como o incêndio já estava controlado quando os militares chegaram, eles fizeram apenas a vistoria da área atingida para garantir que não havia risco de o fogo voltar.</p>\n<p>A Defesa Civil também deve ir ao hotel para avaliar a estrutura do depósito e as condições do espaço depois do incêndio.</p>\n<p>A causa do fogo ainda não foi divulgada. Até a última atualização, a assessoria do hotel não havia se manifestado sobre o caso.</p>\n<p>O Portal ONE News acompanha a ocorrência e atualiza a informação assim que houver novidades.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/162221_html.jpg",
+  "credito_foto": "Foto: Leandro Couri/Estado de Minas",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Hotel Ouro Minas",
+   "Incêndio",
+   "Corpo de Bombeiros",
+   "Defesa Civil"
   ]
  }
 ]
