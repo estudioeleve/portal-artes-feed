@@ -162911,5 +162911,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-29/101624_11.jpg",
   "media_id": "17897074089619826"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:20",
+  "id": "111908_tina",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Carreta bate em casa no Anel Rodoviário e fecha acesso à Avenida Teresa Cristina",
+  "titulo_orig": "Carreta atinge casa no Anel Rodoviário e interdita acesso da Teresa Cristina",
+  "link": "https://www.otempo.com.br/cidades/2026/12/29/carreta-atinge-casa-no-anel-rodoviario-e-interdita-acesso-da-teresa-cristina",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-29/111908_tina.jpg",
+  "media_id": "18291701479292638"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:21",
+  "id": "111907_ista",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Motorista morre em incêndio de caminhão-tanque e BR-381 é fechada no Vale do Aço",
+  "titulo_orig": "BR-381 é interditada após incêndio de caminhão-tanque e morte de motorista   \n",
+  "link": "https://www.otempo.com.br/cidades/2026/12/29/br-381-e-interditada-apos-incendio-de-caminhao-tanque-e-morte-de-motorista",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-29/111907_ista.jpg",
+  "media_id": "18142852048632318"
  }
 ]
