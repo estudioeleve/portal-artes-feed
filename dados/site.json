@@ -1,23 +1,5 @@
 [
  {
-  "id": "261227_181929_23",
-  "data": "2026-12-27T15:21:57-03:00",
-  "titulo": "Atleta brasileira presa na Rússia por haxixe volta ao Brasil após acordo",
-  "linha_fina": "Letícia Villar chegou a Brasília com outros cinco brasileiros; em contrapartida, um russo preso no Brasil foi extraditado.",
-  "categoria": "brasil",
-  "texto": "<p>A jogadora brasileira de futebol de areia Letícia Villar, de 33 anos, voltou ao Brasil na manhã deste domingo (27), depois de passar quase um ano e meio presa na Rússia. Ela desembarcou em Brasília acompanhada de outros cinco brasileiros que também estavam detidos naquele país.</p><p>O retorno foi informado em nota conjunta dos ministérios das Relações Exteriores e da Justiça e Segurança Pública. Segundo o comunicado, os seis brasileiros deixaram a Rússia por meio de medidas de expulsão determinadas pelas autoridades russas, depois da análise dos casos e de negociações diplomáticas entre os dois governos.</p><p>A mesma nota confirmou a extradição de um cidadão russo que cumpria pena no Brasil. De acordo com o governo, a entrega cumpriu uma decisão definitiva do Supremo Tribunal Federal (STF), com base em um tratado bilateral de 2002, e o homem será julgado na Rússia por tráfico de drogas e formação de quadrilha.</p><p>Letícia foi detida em 23 de julho de 2025, ao cruzar a fronteira entre a Estônia e a Rússia. Segundo as autoridades russas, ela levava cerca de seis gramas de haxixe. Em janeiro de 2026, foi condenada a cinco anos e dois meses de prisão por contrabando e posse de drogas e transferida para uma colônia penal na República da Mordóvia, a cerca de 500 quilômetros de Moscou.</p><p>A atleta havia sido convidada pelo Lokomotiv Moscou para disputar um torneio em São Petersburgo. Em novembro, ela escreveu uma carta ao presidente Luiz Inácio Lula da Silva pedindo ajuda para voltar ao país e relatando trabalho exaustivo na prisão.</p><p>O governo brasileiro informou que a Embaixada do Brasil em Moscou prestou assistência consular aos detidos durante todo o período.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/181929_23.jpg",
-  "credito_foto": "Foto: Reprodução/Redes sociais",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Letícia Villar",
-   "Rússia",
-   "Itamaraty",
-   "Extradição"
-  ]
- },
- {
   "id": "261227_181959_46",
   "data": "2026-12-27T15:21:57-03:00",
   "titulo": "Arroyo responde a torcedor e garante que fica no Cruzeiro em 2027: \"Vou ficar\"",
@@ -7419,6 +7401,25 @@
    "PCC",
    "Fuzil",
    "Segurança"
+  ]
+ },
+ {
+  "id": "261229_152410_119",
+  "data": "2026-12-29T12:24:21-03:00",
+  "titulo": "Vereador de Ouro Preto só poderá falar em nome da Câmara com autorização da Presidência",
+  "linha_fina": "Portaria 37/2026 também limita o uso do nome, do brasão e da identidade visual do Legislativo em eventos e compromissos externos",
+  "categoria": "politica",
+  "texto": "<p>Os vereadores de Ouro Preto, na Região Central de Minas, não poderão mais se apresentar como representantes oficiais da Câmara Municipal em eventos, solenidades, reuniões e inaugurações sem autorização prévia da Presidência. A regra está na Portaria nº 37/2026, assinada na semana passada pelo presidente da Casa, Vantuir Antônio da Silva.</p><p>A norma trata do uso do nome, do brasão e da identidade visual do Legislativo em compromissos externos e separa a participação individual de um parlamentar da representação institucional. Segundo o texto, ocupar uma das 15 cadeiras da Câmara não dá, por si só, o direito de falar em nome da instituição.</p><p>O artigo 4º determina que nenhum vereador poderá se apresentar, ser anunciado ou se manifestar como representante da Câmara sem designação formal. A regra vale também para convites enviados de forma genérica à Câmara, à Presidência ou ao conjunto dos vereadores: nesses casos, cabe ao presidente, ou ao substituto previsto no Regimento Interno, escolher quem vai representar a Casa.</p><p>A portaria não proíbe os parlamentares de irem a compromissos públicos, sentarem à mesa de autoridades, discursarem ou darem opinião no exercício do mandato. A exigência é sobre a forma de identificação: sem designação, o parlamentar deve se apresentar como \"vereador do Município de Ouro Preto\", sem dizer que fala pelo Poder Legislativo.</p><p>O nome da Câmara, o brasão e os demais símbolos oficiais só poderão ser usados por quem estiver na condição de representante institucional autorizado.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/152410_119.jpg",
+  "credito_foto": "Foto: CMOP/YouTube",
+  "fonte": "Rádio Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Ouro Preto",
+   "Câmara de Ouro Preto",
+   "Vantuir Antônio da Silva",
+   "Vereadores",
+   "Política"
   ]
  }
 ]
