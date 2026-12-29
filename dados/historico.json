@@ -163751,5 +163751,19 @@
   "fonte": "Globo",
   "arte": "artes/2026-12-29/151837_47.jpg",
   "media_id": "18086945675773758"
+ },
+ {
+  "id": "denuncia_23691",
+  "data": "2026-12-29",
+  "hora": "12:57",
+  "media_id": "18596186977075209",
+  "titulo": "Denúncia do leitor 23691",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:23691",
+  "arte": ""
  }
 ]
