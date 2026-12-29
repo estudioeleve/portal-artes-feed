@@ -1,24 +1,5 @@
 [
  {
-  "id": "261227_122228_6",
-  "data": "2026-12-27T09:25:22-03:00",
-  "titulo": "Lula diz que ministros do centrão deixarão o governo se seus partidos votarem contra o Planalto",
-  "linha_fina": "Em live, presidente condicionou os cargos no primeiro escalão ao apoio das bancadas no Congresso a partir de 2027.",
-  "categoria": "politica",
-  "texto": "<p>O presidente Luiz Inácio Lula da Silva afirmou neste sábado (26) que ministros indicados por partidos do centrão serão convidados a deixar o governo caso suas bancadas no Congresso votem contra as pautas do Planalto a partir de 2027. A declaração foi feita durante uma transmissão ao vivo nas redes sociais.</p>\n<p>\"Se um partido que está no governo não votar com o governo, simplesmente, os ministros estão convidados a sair do governo e votar para ser oposição. É simples assim\", disse Lula. Na mesma live, ele anunciou Gilberto Kassab, presidente nacional do PSD, para o Ministério das Cidades e sinalizou a indicação do deputado Domingos Neto (PSD-CE) para a Agricultura.</p>\n<p>A cobrança mira um problema que marcou o terceiro mandato: partidos como União Brasil, PP e Republicanos ocuparam ministérios, mas votaram contra o governo em diversas ocasiões no Legislativo. Ao tornar o alinhamento uma condição antes mesmo da posse, Lula tenta amarrar o espaço na Esplanada ao apoio efetivo à sua agenda.</p>\n<p>O recado vem enquanto o Planalto fecha a equipe para o novo mandato. Além das duas pastas do PSD, as negociações podem garantir outros dez ministérios a partidos de centro, com projeção de três para o MDB, dois para o PP, dois para o União Brasil, dois para o Republicanos e um para o Podemos.</p>\n<p>A posse do presidente para o quarto mandato está marcada para 1º de janeiro de 2027, em Brasília. Até lá, novos nomes devem ser anunciados.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/122228_6.jpg",
-  "credito_foto": "Ricardo Stuckert/PR",
-  "fonte": "Revista Fórum",
-  "resumos": "",
-  "tags": [
-   "Lula",
-   "Centrão",
-   "Congresso Nacional",
-   "Ministérios",
-   "Política"
-  ]
- },
- {
   "id": "261227_122238_4",
   "data": "2026-12-27T09:25:22-03:00",
   "titulo": "Família Bolsonaro fecha 2026 entre condenações, derrota de Flávio nas urnas e investigações",
@@ -7402,6 +7383,25 @@
    "BR-365",
    "Rodovias",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "261229_102151_31",
+  "data": "2026-12-29T07:22:02-03:00",
+  "titulo": "Governo oferece quase 10 mil km de ferrovias paradas à iniciativa privada; Minas tem trechos na lista",
+  "linha_fina": "Plataforma com a B3 fica aberta até dezembro de 2027 para empresas indicarem interesse em 61 trechos; 50 estão em condição ruim ou péssima",
+  "categoria": "brasil",
+  "texto": "<p>O governo federal abriu uma oferta de quase 10 mil quilômetros de ferrovias ociosas, com pouca ou nenhuma operação, para medir o interesse da iniciativa privada na reativação dos trilhos. A iniciativa é do Ministério dos Transportes, em parceria com a B3.</p><p>Batizada de Prospecção Permanente de Projetos Ferroviários, a plataforma permite que empresas e investidores indiquem quais trechos têm potencial de exploração e apresentem propostas preliminares de uso. Regulada pelo Edital 001/2026, publicado no Diário Oficial da União em 22 de dezembro, ela fica aberta até 22 de dezembro de 2027.</p><p>A carteira reúne 61 trechos, que somam 9.845 quilômetros em 17 unidades da Federação, divididos entre as malhas Centro-Leste, Sul e Nordeste. Segundo o estudo de pré-viabilidade da estatal Infra S.A., feito com o BID, a Malha Centro-Leste tem 26 trechos e 3.576,5 km; a Sul, 22 trechos e 3.283,9 km; e a Nordeste, 13 trechos e 2.984,2 km.</p><p>Minas Gerais aparece na lista, com o ramal entre Aguaí, em São Paulo, e Poços de Caldas, no Sul de Minas, entre outros trechos da malha Centro-Leste. A carteira também inclui ligações com portos como Vitória, Angra dos Reis, Suape e Porto Alegre.</p><p>O diagnóstico, feito principalmente com imagens de satélite e documentos técnicos, mostra o tamanho do desafio: dos 61 trechos, 50 foram classificados em condição física ruim ou péssima e só 11 receberam avaliação boa ou ótima.</p><p>Segundo o ministro dos Transportes, George Santoro, a medida faz parte da agenda de redução de custos logísticos para aumentar a competitividade da produção brasileira.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/102151_31.jpg",
+  "credito_foto": "Foto: Reprodução/A Tribuna",
+  "fonte": "A Tribuna",
+  "resumos": "",
+  "tags": [
+   "Ferrovias",
+   "Ministério dos Transportes",
+   "B3",
+   "Minas Gerais",
+   "Brasil"
   ]
  }
 ]
