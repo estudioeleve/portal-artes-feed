@@ -1199,3 +1199,4 @@
 29/12/2026 14:40 rodada denúncias 14h22: 23334 painel deu 'too many actions' de novo (jsDelivr 403); publicada pelo Windsor (Reel, media 18188655883443007).
 2026-12-29 18:02 rodada 17h: pauta Santa Luzia 'ônibus municipal passa a R$ 2,60 em 2027' (Por Dentro de Tudo, cita Prefeitura) não saiu: só imagem gerada por IA e sem confirmação em outra fonte/foto real. Plantão 'passagens de Contagem' barrado pela trava REPETIDO.
 29/12/2026 18:55 213753_52: API Meta deu 'too many actions' na 1ª tentativa (jsDelivr); saiu na 2ª (raw).
+29/12/2026 20:51 rodada noticias: pauta Santa Luzia 'onibus municipal passa a R$ 2,60 em 2027' (Por Dentro de Tudo, citando @prefeiturasantaluzia) NAO publicada: sem confirmacao em fonte oficial lida e so com imagem gerada por IA. Israel decide.
