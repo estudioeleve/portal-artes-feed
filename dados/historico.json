@@ -162393,5 +162393,19 @@
   "fonte": "Conexão 424",
   "arte": "artes/2026-12-28/012423_126.jpg",
   "media_id": "17902524543613793"
+ },
+ {
+  "data": "2026-12-28",
+  "hora": "23:00",
+  "id": "012413_129",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Caminhão perde o controle em manobra e derruba muro de casa no Barreiro, em BH",
+  "titulo_orig": "Caminhão atinge muro de residência durante manobra no Barreiro, em Belo Horizonte - BH 24 Horas",
+  "link": "https://bh24horas.com.br/minas-gerais/caminhao-atinge-muro-de-residencia-durante-manobra-no-barreiro-em-belo-horizonte/",
+  "fonte": "BH 24 Horas",
+  "arte": "artes/2026-12-28/012413_129.jpg",
+  "media_id": "17973033792237862"
  }
 ]
