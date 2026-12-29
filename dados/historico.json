@@ -162939,5 +162939,61 @@
   "fonte": "www.otempo.com.br",
   "arte": "artes/2026-12-29/111907_ista.jpg",
   "media_id": "18142852048632318"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:26",
+  "id": "112313_151",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "TJMG mantém condenação de cliente por injúria racial contra funcionária da Rodoviária de BH",
+  "titulo_orig": "Cliente é condenada por injúria racial contra funcionária da Rodoviária de Belo Horizonte",
+  "link": "https://www.gazetadevarginha.com.br/post/cliente-%C3%A9-condenada-por-inj%C3%BAria-racial-contra-funcion%C3%A1ria-da-rodovi%C3%A1ria-de-belo-horizonte",
+  "fonte": "Gazeta De Varginha",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:26",
+  "id": "112321_66",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Morre homem atingido por mistura de água quente, óleo e soda cáustica jogada por vizinha em Salinas",
+  "titulo_orig": "Morre homem atacado por vizinha com mistura de água quente, óleo e soda cáustica em MG   | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/morre-homem-atacado-por-vizinha-com-mistura-de-agua-quente-oleo-e-soda-caustica-em-mg/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:26",
+  "id": "112326_123",
+  "bloco": "rmbh",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Ricardo Faria diz que fica no PSD e não crava reeleição em Contagem em 2028",
+  "titulo_orig": "Prefeito de Contagem diz estar bem no PSD e condiciona reeleição à viabilidade política",
+  "link": "https://www.otempo.com.br/politica/2026/12/29/prefeito-de-contagem-diz-estar-bem-no-psd-e-condiciona-reeleicao-a-viabilidade-politica",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:26",
+  "id": "112355_160",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Juiz de Fora terá R$ 86,4 milhões do FGTS para requalificar a estrada Engenheiro Gentil Forn",
+  "titulo_orig": "Governo federal oficializa seleção de projeto de mobilidade urbana em Juiz de Fora",
+  "link": "https://www.otempo.com.br/politica/2026/12/29/governo-federal-oficializa-selecao-de-projeto-de-mobilidade-urbana-em-juiz-de-fora",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
