@@ -1,18 +1,5 @@
 [
  {
-  "id": "261227_142252_pl",
-  "data": "2026-12-27T11:25:08-03:00",
-  "titulo": "Jovem de 21 anos é morto a tiros no bairro Morro Alto, em Vespasiano, na madrugada",
-  "linha_fina": "Vítima foi atingida por vários disparos; segundo o pai, ele estava proibido por criminosos de frequentar o bairro e voltou para as festas.",
-  "categoria": "vespasiano",
-  "texto": "<p>Um jovem de 21 anos foi morto a tiros na madrugada deste domingo (27/12) no bairro Morro Alto, em Vespasiano, na Região Metropolitana de Belo Horizonte. De acordo com a Polícia Militar, a vítima foi atingida por vários disparos, na cabeça, no braço esquerdo, no tórax e na região lombar.</p>\n<p>Os militares foram acionados e, ao chegar ao local, encontraram o rapaz já sem vida. A área foi isolada para o trabalho da perícia.</p>\n<p>Em conversa com os policiais, o pai da vítima, de 53 anos, relatou que o filho já tinha sido preso por tráfico de drogas e que estava proibido de frequentar o Morro Alto por determinação de criminosos que atuam no bairro. Por causa disso, segundo ele, o jovem havia se mudado há cerca de três anos para o bairro Paulo VI, na região Nordeste de Belo Horizonte.</p>\n<p>Ainda conforme o relato do pai, o rapaz tinha voltado a Vespasiano para passar as festas de fim de ano com os familiares. O ponto onde o crime aconteceu fica no trajeto entre as casas de parentes. O pai contou que chegou a encontrar o filho no domingo e pediu que ele voltasse para casa, mas o pedido não foi atendido.</p>\n<p>Até a última atualização desta matéria, ninguém havia sido preso. A Polícia Civil deve investigar a autoria e a motivação do homicídio.</p>\n<p>Quem tiver informações que ajudem a polícia pode ligar para o Disque-Denúncia Unificado, no 181. A ligação é gratuita e o anonimato é garantido.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/142252_pl.jpg",
-  "credito_foto": "Foto: Arquivo/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": []
- },
- {
   "id": "261227_142147_88",
   "data": "2026-12-27T11:25:08-03:00",
   "titulo": "Salário de dezembro deve ser pago até 7 de janeiro; veja como contar o 5º dia útil",
@@ -7408,6 +7395,25 @@
    "Filipe Catira",
    "Sabará",
    "Luto"
+  ]
+ },
+ {
+  "id": "261229_122233_10",
+  "data": "2026-12-29T09:23:34-03:00",
+  "titulo": "Opositor cubano Manuel Cuesta é detido em Havana logo após ataque dos EUA, diz entidade",
+  "linha_fina": "Conselho para a Transição Democrática em Cuba diz que não sabe onde o dissidente de 63 anos está desde a madrugada de segunda-feira.",
+  "categoria": "mundo",
+  "texto": "<p>O dissidente cubano Manuel Cuesta, de 63 anos, um dos nomes mais conhecidos da oposição em Cuba, foi detido na madrugada de segunda-feira (28/12) em Havana, pouco depois do ataque dos Estados Unidos ao porto da capital. A denúncia foi feita nesta terça-feira (29) pelo Conselho para a Transição Democrática em Cuba (CTDC), organização presidida por ele, segundo a agência AFP.</p><p>De acordo com a entidade, agentes da segurança do Estado levaram Cuesta de casa, no bairro de Alamar, no leste de Havana, por volta das 5h, no horário local. \"Estamos preocupados porque já se passaram 24 horas\", afirmou à AFP Eugenia Gutiérrez, diretora de comunicação do conselho, que vive na Espanha.</p><p>Segundo ela, a organização não tem informação sobre a situação do opositor nem sobre o local para onde ele foi levado. O conselho diz considerá-lo desaparecido e pede a libertação imediata, além de respeito aos direitos e à integridade física dele. Ainda de acordo com a entidade, Cuesta já tinha dito que estava sendo vigiado e que temia ser preso.</p><p>O governo cubano não comentou a detenção até a publicação desta matéria. Em Cuba, governada pelo Partido Comunista, a oposição política é ilegal. Dissidentes costumam ser acusados pelo governo de receber dinheiro dos Estados Unidos e, em momentos de tensão, são impedidos de sair de casa e têm a internet cortada, segundo organizações de direitos humanos.</p><p>A detenção ocorre no momento mais tenso entre Washington e Havana em décadas. O ataque americano ao porto da capital, ordenado pelo presidente Donald Trump, foi condenado por governos como o do Brasil e o da China, e é debatido no Conselho de Segurança da ONU. O Portal ONE News segue acompanhando o conflito.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/122233_10.jpg",
+  "credito_foto": "Reprodução/TV Globo",
+  "fonte": "g1, com AFP",
+  "resumos": "",
+  "tags": [
+   "Cuba",
+   "Estados Unidos",
+   "Havana",
+   "Manuel Cuesta",
+   "Mundo"
   ]
  }
 ]
