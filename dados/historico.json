@@ -163065,5 +163065,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:45",
+  "id": "112255_35",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Supermercados de BH mudam horário na véspera de Ano-Novo e fecham no dia 1º",
+  "titulo_orig": "Veja os horários de funcionamento dos supermercados de BH na véspera de Ano-Novo (31/12)",
+  "link": "https://www.otempo.com.br/economia/2026/12/29/veja-os-horarios-de-funcionamento-dos-supermercados-de-bh-na-vespera-de-ano-novo-31-12",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-29/112255_35.jpg",
+  "media_id": "17916863721579601"
  }
 ]
