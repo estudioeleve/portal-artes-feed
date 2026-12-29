@@ -163009,5 +163009,61 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-29/112251_104.jpg",
   "media_id": "18100792337268409"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:35",
+  "id": "113336_86",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "Justiça mantém preso vendedor que cobrou quase R$ 80 mil de turista por amendoim em Copacabana",
+  "titulo_orig": "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim",
+  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:35",
+  "id": "113339_68",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Rússia e Ucrânia devem trocar 700 prisioneiros de guerra antes da trégua de Ano-Novo",
+  "titulo_orig": "\nRússia e Ucrânia devem trocar 700 prisioneiros de guerra em meio a alerta de novo ataque russo",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/29/russia-e-ucrania-devem-trocar-700-prisioneiros-de-guerra-em-meio-a-alerta-de-novo-ataque-russo.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:35",
+  "id": "113425_121",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Sada/Cruzeiro perde Wallace por pelo menos quatro meses após cirurgia no ombro",
+  "titulo_orig": "Sada/Cruzeiro: Wallace fora da temporada",
+  "link": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/blogs/blog-do-voloch/2026/12/29/sada-cruzeiro-wallace-fora-da-temporada.html",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "08:35",
+  "id": "113429_46",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "entretenimento",
+  "titulo": "Globo aposta em Avenida Brasil 2 para dominar a audiência no início de 2027",
+  "titulo_orig": "Globo mira em fracassos da Record e do SBT para fazer Avenida Brasil 2 explodir",
+  "link": "https://www.otempo.com.br/super-noticia/famosos/2026/12/29/globo-mira-em-fracassos-da-record-e-do-sbt-para-fazer-avenida-brasil-2-explodir",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
