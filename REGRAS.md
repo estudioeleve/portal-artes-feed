@@ -30,6 +30,13 @@ Vale enquanto durar o conflito (ataque dos EUA ao porto de Havana na madrugada d
 # Robô de notícias do Portal ONE News: regras de cada rodada
 
 
+## 🔎 ACOMPANHAR — goleiro Diógenes (Santos) desaparecido após acidente de lancha em Búzios-RJ (Israel, 29/12/2026)
+Primeiro post: 29/12 às 20h (id 200000_diogenes_buzios). Informações ainda preliminares (jornalista Thiago Asmar; salva-vidas locais).
+A cada rodada, procurar novidade em fonte confiável (ge/Globo, Santos FC, Marinha, Corpo de Bombeiros do RJ, Prefeitura de Búzios, g1, UOL, ESPN). Postar SÓ fato novo e confirmado: nota oficial do Santos/Marinha/Bombeiros, retomada das buscas, pessoa encontrada, confirmação de vítimas.
+- Sempre atribuir a fonte. Nunca dar morte como certa sem confirmação oficial.
+- Se confirmar morte de alguém: moldura de LUTO (padrão).
+- Não repetir a mesma informação já postada.
+
 ## ⛔ NÃO REPETIR — reajuste de 7,88% dos ônibus metropolitanos da Grande BH (Israel, 29/12/2026)
 Já publicado em 29/12 às 06h28 (id 092327_6, fonte O Tempo; R$ 8,95 → R$ 9,65 a partir de 9/1/2027, Resolução Seinfra nº 80).
 Se qualquer fonte (NC News, O Tempo, Estado de Minas, BHAZ, Itatiaia, Agência Minas etc.) mandar de novo, NÃO postar nem no Instagram nem no site. Só fato novo (ex.: Justiça suspende o reajuste).
