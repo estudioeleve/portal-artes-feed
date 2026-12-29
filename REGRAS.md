@@ -30,6 +30,11 @@ Vale enquanto durar o conflito (ataque dos EUA ao porto de Havana na madrugada d
 # Robô de notícias do Portal ONE News: regras de cada rodada
 
 
+## ⚠️ FONTE SOB SUSPEITA — CONEXÃO 424 (conexao424.com.br) (Israel, 29/12/2026)
+O Conexão 424 já publicou matéria FALSA (ex.: Matozinhos, 29/12). Matéria vinda dele NUNCA sai direto:
+- Só publique se o fato for confirmado em fonte oficial (prefeitura, Copasa, Cemig, PM, Bombeiros, órgão citado) ou em outro veículo confiável. Cite essa confirmação, não o Conexão 424.
+- Sem confirmação = não posta. Na dúvida, não posta.
+
 ## 🖤 PADRÃO OBRIGATÓRIO — MORTE = MOLDURA DE LUTO (Israel, 28/12/2026)
 Morreu alguém e a matéria anuncia a morte → SEMPRE moldura de LUTO (feed, Reels e site), sem exceção e sem desculpa.
 - Use `"ed": "LUTO"` no lote e `"categoria": "luto"` no site. A moldura (robo/molduras2026/feed/luto.png e reels/luto.png) é a original do Canva.
