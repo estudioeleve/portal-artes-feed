@@ -1,23 +1,5 @@
 [
  {
-  "id": "261227_002213_52",
-  "data": "2026-12-27T21:25:53-03:00",
-  "titulo": "Gusttavo Lima, Zé Felipe e Henrique Fogaça trocam festa pela família no Réveillon",
-  "linha_fina": "Pela primeira vez em 28 anos de carreira, Gusttavo Lima não fará show na virada; outros famosos também vão ficar em casa",
-  "categoria": "entretenimento",
-  "texto": "<p>Nem todo famoso vai virar o ano em festa na praia. Uma turma de artistas decidiu receber 2027 em casa, ao lado da família, longe dos palcos e das festas lotadas.</p>\n<p>O caso que mais chama atenção é o de Gusttavo Lima. O cantor não fez shows no Natal e também não vai se apresentar na virada, algo que não acontecia havia 28 anos. Ele vai passar o Réveillon com o pai, os irmãos, a esposa Andressa Suita e os filhos Gabriel e Samuel. A pausa antecipa a redução da agenda: depois de quase 170 shows em 2026, ele pretende fazer cerca de 20 apresentações em 2027.</p>\n<p>Zé Felipe vai passar a virada em Goiânia com os três filhos que teve com Virginia Fonseca, Maria Alice, Maria Flor e José Leonardo, depois de o ex-casal comemorar o Natal junto. A influenciadora viajou para Alagoas.</p>\n<p>O chef Henrique Fogaça também escolheu ficar em casa com os filhos. Ele disse que quer encerrar o ano perto da família, com saúde e gratidão. Em janeiro, viaja com a esposa para o Japão.</p>\n<p>A atriz Cris Vianna, que está gravando a nova novela da Globo, é outra que vai trocar a festa pelo descanso. A lista mostra uma tendência entre famosos de preferir o Réveillon mais tranquilo, com mesa posta e crianças em casa.</p>\n",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/002213_52.jpg",
-  "credito_foto": "Reprodução/NaTelinha",
-  "fonte": "NaTelinha",
-  "resumos": "",
-  "tags": [
-   "Gusttavo Lima",
-   "Zé Felipe",
-   "Réveillon",
-   "Famosos"
-  ]
- },
- {
   "id": "261227_002217_14",
   "data": "2026-12-27T21:25:54-03:00",
   "titulo": "Milei diz que apoiar a \"libertação\" de Cuba é obrigação moral em meio à tensão com os EUA",
@@ -7447,6 +7429,25 @@
    "Júnior Santos",
    "Juventude",
    "Futebol"
+  ]
+ },
+ {
+  "id": "261229_200000_diogenes_buzios",
+  "data": "2026-12-29T20:01:10-03:00",
+  "titulo": "Goleiro Diógenes, do Santos, estaria desaparecido após acidente de lancha em Búzios",
+  "linha_fina": "Informação é preliminar; buscas foram interrompidas à noite e devem ser retomadas nesta quarta (30)",
+  "categoria": "esporte",
+  "texto": "O goleiro Diógenes, do Santos, estaria entre as pessoas desaparecidas após um acidente com uma lancha nesta terça-feira (29), na região da Praia de João Fernandes, em Búzios, no litoral do Rio de Janeiro. A informação foi divulgada pelo jornalista Thiago Asmar e replicada por outros veículos.\n\nSegundo relatos preliminares, a embarcação virou e o acidente deixou três pessoas desaparecidas no mar. Familiares e amigos do jogador estariam no passeio.\n\nEquipes do Corpo de Bombeiros e guarda-vidas fizeram buscas na região. Os trabalhos foram interrompidos ao anoitecer e devem ser retomados nas primeiras horas desta quarta-feira (30).\n\nAté o momento, as informações são preliminares e baseadas em relatos de salva-vidas à imprensa. Não há nota oficial do Santos, da Marinha ou do Corpo de Bombeiros confirmando a identidade das vítimas.\n\nO Portal ONE News segue acompanhando o caso.",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/200000_diogenes_buzios.jpg",
+  "credito_foto": "Foto: reprodução",
+  "fonte": "",
+  "resumos": "",
+  "tags": [
+   "Santos",
+   "Diógenes",
+   "Búzios",
+   "acidente",
+   "futebol"
   ]
  }
 ]
