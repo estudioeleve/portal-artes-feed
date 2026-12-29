@@ -162827,5 +162827,47 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "07:20",
+  "id": "101502_9",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Falta d'água: Arsae aperta fiscalização da Copasa em BH, Santa Luzia e região",
+  "titulo_orig": "Arsae aumenta fiscalização da Copasa após relatos de falta de água durante calorão\n",
+  "link": "https://www.otempo.com.br/cidades/2026/12/29/arsae-aumenta-fiscalizacao-da-copasa-apos-relatos-de-falta-de-agua-durante-calorao",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-29/101502_9.jpg",
+  "media_id": "18026054999728226"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "07:21",
+  "id": "101505_16",
+  "bloco": "rmbh",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Ricardo Faria rebate Damião: atender paciente de Contagem não é favor de BH",
+  "titulo_orig": "Prefeito rebate Damião e diz que BH não faz favor ao atender pacientes de Contagem",
+  "link": "https://www.otempo.com.br/politica/2026/12/29/prefeito-rebate-damiao-e-diz-que-bh-nao-faz-favor-ao-atender-pacientes-de-contagem",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-29/101505_16.jpg",
+  "media_id": "18138017767667045"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "07:21",
+  "id": "101523_28",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Senador convoca Marco Rubio a explicar ataque a Cuba feito sem aval do Congresso",
+  "titulo_orig": "Senador dos EUA convoca Marco Rubio a depor sobre ataque a Cuba e questiona ofensivas militares sem aval do Congresso - Times Brasil | CNBC",
+  "link": "https://timesbrasil.com.br/mundo/senador-dos-eua-convoca-marco-rubio-a-depor-sobre-ataque-a-cuba-e-questiona-ofensivas-militares-sem-aval-do-congresso/",
+  "fonte": "Times Brasil | CNBC",
+  "arte": "artes/2026-12-29/101523_28.jpg",
+  "media_id": "18101385626665979"
  }
 ]
