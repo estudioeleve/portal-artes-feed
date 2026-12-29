@@ -164101,5 +164101,19 @@
   "fonte": "Hoje em Dia",
   "arte": "artes/2026-12-29/172355_118.jpg",
   "media_id": "18066730448804294"
+ },
+ {
+  "id": "denuncia_23334",
+  "data": "2026-12-29",
+  "hora": "14:35",
+  "media_id": "18188655883443007",
+  "titulo": "Denúncia do leitor 23334",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:23334",
+  "arte": ""
  }
 ]
