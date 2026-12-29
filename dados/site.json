@@ -1,24 +1,5 @@
 [
  {
-  "id": "261227_132526_161",
-  "data": "2026-12-27T10:25:49-03:00",
-  "titulo": "Transmissora relata sabotagem em torre de energia na Bahia e pede proteção ao governo",
-  "linha_fina": "Taesa diz que encontrou sinais de corte em peça de sustentação de torre da linha de 500 kV em Casa Nova; não houve apagão.",
-  "categoria": "brasil",
-  "texto": "<p>A transmissora de energia Taesa informou ao Ministério de Minas e Energia (MME) que encontrou sinais de sabotagem em uma torre de transmissão em Casa Nova, na Bahia, na manhã de 24 de dezembro, véspera de Natal. Segundo a empresa, a linha não chegou a ser desligada e não houve falta de energia.</p>\n<p>A torre faz parte da linha de 500 quilovolts (kV) Sobradinho–São João do Piauí C2, que integra o Sistema Interligado Nacional (SIN), responsável por levar energia para todo o país.</p>\n<p>Em carta enviada ao ministério no mesmo dia, com cópia ao Operador Nacional do Sistema Elétrico (ONS) e à Agência Nacional de Energia Elétrica (Aneel), a Taesa classificou a ocorrência como de extrema gravidade, com risco para a segurança das pessoas, para o fornecimento de energia e para as instalações.</p>\n<p>De acordo com o documento, o centro de operação da empresa recebeu o alerta de um proprietário rural da região às 8h18. Uma equipe foi enviada e encontrou danos que, na avaliação da transmissora, indicam ação intencional de terceiros, como sinais de corte em uma peça de sustentação da estrutura.</p>\n<p>A empresa pediu investigação policial e mais proteção para as linhas de transmissão. O caso deve ser apurado pelas autoridades.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/132526_161.jpg",
-  "credito_foto": "Foto: Reprodução/bra1",
-  "fonte": "bra1 / Taesa",
-  "resumos": "",
-  "tags": [
-   "Taesa",
-   "Energia Elétrica",
-   "Bahia",
-   "Ministério de Minas e Energia",
-   "Brasil"
-  ]
- },
- {
   "id": "261227_142252_pl",
   "data": "2026-12-27T11:25:08-03:00",
   "titulo": "Jovem de 21 anos é morto a tiros no bairro Morro Alto, em Vespasiano, na madrugada",
@@ -7409,6 +7390,24 @@
    "Novela",
    "Entretenimento",
    "Audiência"
+  ]
+ },
+ {
+  "id": "261229_122017_e-bh",
+  "data": "2026-12-29T09:20:51-03:00",
+  "titulo": "Filipe Catira, influenciador de Santa Luzia, é velado e enterrado nesta terça em Sabará",
+  "linha_fina": "Velório está marcado para as 13h e o sepultamento para as 17h desta terça-feira (29/12), em um cemitério de Sabará.",
+  "categoria": "luto",
+  "texto": "<p>O corpo do influenciador digital Filipe Catira, de 35 anos, que morava em Santa Luzia, será velado e sepultado nesta terça-feira (29/12) em um cemitério de Sabará, na Região Metropolitana de Belo Horizonte. Segundo o jornal O Tempo, o velório está marcado para as 13h e o enterro deve acontecer por volta das 17h.</p><p>Ainda não há informação se a cerimônia será aberta ao público ou se haverá momentos reservados apenas para a família e os amigos mais próximos.</p><p>A morte de Filipe Souza de Oliveira, nome de registro do influenciador, foi comunicada pela equipe dele na segunda-feira (28/12), no perfil que reúne quase 2 milhões de seguidores. \"Hoje nos despedimos de você com o coração apertado e uma dor que palavras não conseguem explicar\", diz um trecho da homenagem, que também agradeceu as orações e o apoio recebidos nos últimos dias.</p><p>Catira estava internado desde 22 de dezembro no Hospital João XXIII, em Belo Horizonte. Ele foi encontrado ferido com um tiro na cabeça em Santa Luzia, socorrido primeiro ao Hospital Municipal Madalena Calixto e levado de helicóptero para a capital por causa da gravidade do quadro. A causa da morte não foi divulgada, e as circunstâncias do disparo seguem sob apuração.</p><p>Nas redes, Filipe ficou conhecido por vídeos de humor, mensagens de fé e motivação e pela rotina com familiares e amigos. Ele também fazia sorteios de veículos e de dinheiro. Em entrevista a um podcast, contou que o apelido Catira veio das negociações e trocas que fazia para quitar dívidas.</p><p>O Portal ONE News se solidariza com a família, os amigos e os seguidores de Filipe Catira.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/122017_e-bh.jpg",
+  "credito_foto": "Reprodução/Instagram",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Filipe Catira",
+   "Sabará",
+   "Luto"
   ]
  }
 ]
