@@ -1,23 +1,5 @@
 [
  {
-  "id": "261227_232632_142",
-  "data": "2026-12-27T20:28:26-03:00",
-  "titulo": "Tony Bellotto diz que \"cada dia é uma vitória\" contra o câncer e anuncia turnê dos Titãs",
-  "linha_fina": "Guitarrista fez balanço de 2026 e confirmou a turnê dos 30 anos do Acústico MTV, que começa em agosto de 2027.",
-  "categoria": "entretenimento",
-  "texto": "<p>O guitarrista Tony Bellotto, dos Titãs, fez um balanço de 2026 em vídeo publicado no Instagram na noite de sexta-feira (25) e disse que \"cada dia é uma vitória\" desde que recebeu o diagnóstico de câncer.</p>\n<p>Bellotto foi diagnosticado com câncer de pâncreas em março de 2025, passou por cirurgia e sessões de quimioterapia e retomou as atividades profissionais. \"Foi um ano de luta. Desde que eu fui diagnosticado com câncer, cada dia é uma vitória. A ideia é viver um dia de cada vez. E o dia, hoje, está ótimo\", afirmou.</p>\n<p>No vídeo, o músico também falou dos planos da banda para 2027. A turnê Titãs Encontro Acústico 30 Anos, que celebra o disco mais vendido da história do grupo, começa em 7 de agosto de 2027, em São Paulo, e vai passar por dez cidades brasileiras, com orquestra no palco.</p>\n<p>Ao lado de Bellotto estarão Branco Mello, Charles Gavin, Nando Reis, Paulo Miklos e Sérgio Britto, com arranjos próximos aos da época do acústico. \"É positivo ver que sua música está conseguindo se comunicar com gente mais jovem\", disse.</p>\n<p>Na mensagem de fim de ano, o guitarrista desejou aos fãs \"um 2027 com muita felicidade, muita luta. Porque é isso que vale: a coragem e a luta\".</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-27/232632_142.jpg",
-  "credito_foto": "Foto: Reprodução/Instagram",
-  "fonte": "Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Tony Bellotto",
-   "Titãs",
-   "Câncer",
-   "Música"
-  ]
- },
- {
   "id": "261227_232936_136",
   "data": "2026-12-27T20:29:46-03:00",
   "titulo": "Lyanco deixa futuro no Atlético em aberto: \"Vamos ver o que vai acontecer\"",
@@ -7445,6 +7427,24 @@
    "Clima",
    "Calor",
    "Inmet"
+  ]
+ },
+ {
+  "id": "261229_214801_196",
+  "data": "2026-12-29T18:48:12-03:00",
+  "titulo": "Réveillon de Copacabana terá 3,5 mil policiais, reconhecimento facial e drones",
+  "linha_fina": "Rio espera 2,5 milhões de pessoas na orla; Bombeiros terão 176 militares em 20 postos para evitar afogamentos",
+  "categoria": "brasil",
+  "texto": "<p>Com expectativa de receber 2,5 milhões de pessoas, a festa de Ano-Novo na Praia de Copacabana, no Rio de Janeiro, terá um esquema reforçado de segurança. A orla contará com 3.545 policiais militares, 182 viaturas, 78 torres de observação e 17 pontos de revista com detectores de metal e reconhecimento facial.</p><p>O planejamento foi divulgado nesta terça-feira (29) pelo governo do Rio. Equipes especializadas em coibir roubos e furtos e prevenir confusões vão circular no meio do público e poderão ser identificadas pelos capacetes brancos.</p><p>O esquema prevê ainda o uso de drones, helicópteros, motos, quadriciclos e embarcações para monitorar a orla. As torres de observação ficarão no canteiro central, no calçadão, no espelho d'água e no entorno dos três palcos montados na areia. Duas lanchas do policiamento ambiental e um carro-comando móvel completam a estrutura.</p><p>Outros pontos de festa na capital, como Barra e Recreio, Leblon e Ipanema, Aterro do Flamengo, Penha, Piscinão de Ramos, Ilha do Governador, Paquetá, Realengo, Parque Madureira e Sepetiba, também terão reforço. Fora da capital, o efetivo será ampliado em Niterói, Maricá, Região dos Lagos e Costa Verde.</p><p>Para evitar afogamentos, o Corpo de Bombeiros terá 176 militares em 20 postos em Copacabana, com sete embarcações e 14 viaturas. No mar, drones vão emitir alertas sonoros, principalmente à noite. Ao todo, 1,5 mil bombeiros foram convocados no estado para o fim de ano. Segundo o governo, a intenção é garantir que a virada aconteça em clima de paz.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/214801_196.jpg",
+  "credito_foto": "Agência SRCOM/Divulgação",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "Réveillon",
+   "Copacabana",
+   "Rio de Janeiro",
+   "Segurança"
   ]
  }
 ]
