@@ -163359,5 +163359,19 @@
   "fonte": "Metrópoles",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "10:24",
+  "id": "132131_146",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Satélite mostra galpões destruídos no porto de Havana após ataque dos EUA",
+  "titulo_orig": "Imagens de satélite mostram estragos de ataque dos EUA em Cuba; veja ANTES E DEPOIS",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/29/imagens-satelite-estragos-ataque-eua-cuba.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-29/132131_146.jpg",
+  "media_id": "17878748592601920"
  }
 ]
