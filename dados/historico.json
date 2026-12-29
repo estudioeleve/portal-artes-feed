@@ -164255,5 +164255,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-29/183707_19.jpg",
   "media_id": "17971992678217634"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "15:54",
+  "id": "183725_51",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Prova da CNH em Minas muda: Detran-MG adota banco nacional com 1.510 perguntas",
+  "titulo_orig": "Detran-MG adota banco nacional com 1.510 perguntas para exame teórico da CNH - BH 24 Horas",
+  "link": "https://bh24horas.com.br/minas-gerais/detran-mg-adota-banco-nacional-com-1-510-perguntas-para-exame-teorico-da-cnh/",
+  "fonte": "BH 24 Horas",
+  "arte": "artes/2026-12-29/183725_51.jpg",
+  "media_id": "17919667995662357"
  }
 ]
