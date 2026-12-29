@@ -163793,5 +163793,19 @@
   "fonte": "Faça sua denúncia",
   "link": "denuncia:23686",
   "arte": ""
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "13:23",
+  "id": "162221_html",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Incêndio atinge depósito de colchões do Hotel Ouro Minas, em BH; ninguém se feriu",
+  "titulo_orig": "Incêndio atinge hotel Ouro Minas, em BH ",
+  "link": "https://www.em.com.br/gerais/2026/12/7560877-incendio-atinge-hotel-ouro-minas-em-bh.html",
+  "fonte": "www.em.com.br",
+  "arte": "artes/2026-12-29/162221_html.jpg",
+  "media_id": "18114259790218236"
  }
 ]
