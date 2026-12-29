@@ -164395,5 +164395,33 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "16:20",
+  "id": "192024_265",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Supermercados BH, de Pedro Lourenço, chega a 568 lojas e projeta R$ 34,6 bilhões em vendas",
+  "titulo_orig": "Dono do Cruzeiro amplia rede de supermercados e projeta R$ 34,6 bi em vendas",
+  "link": "https://exame.com/esporte/dono-do-cruzeiro-amplia-rede-de-supermercados-e-projeta-r-346-bi-em-vendas/",
+  "fonte": "Exame",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "16:20",
+  "id": "192031_248",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Governo de Minas e Serviço Geológico do Brasil firmam acordo para pesquisa e dados da mineração",
+  "titulo_orig": "Governo de Minas firma acordo para promover o desenvolvimento sustentável da mineração",
+  "link": "https://desenvolvimento.mg.gov.br/noticias/governo-de-minas-firma-acordo-para-promover-o-desenvolvimento-sustentavel-da-mineracao",
+  "fonte": "Secretaria de Estado de Desenvolvimento Econômico - SEDE",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
