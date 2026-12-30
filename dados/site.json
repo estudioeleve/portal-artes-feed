@@ -1,24 +1,5 @@
 [
  {
-  "id": "261228_182731_50",
-  "data": "2026-12-28T15:31:30-03:00",
-  "titulo": "Ônibus elétricos de BH atrasam e só devem chegar entre março e abril de 2027",
-  "linha_fina": "Primeiro veículo ainda está na linha de montagem; contrato prevê 96 ônibus elétricos e 27 carregadores.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Os primeiros ônibus elétricos comprados para o transporte coletivo de Belo Horizonte, que tinham chegada prevista para dezembro, só devem começar a circular na capital entre o fim de março e o início de abril de 2027. A nova previsão foi repassada por uma fonte ligada à Prefeitura, que falou sob anonimato ao jornal O Tempo.</p>\n<p>O motivo do atraso, segundo essa fonte, é que o primeiro veículo, chamado de \"cabeça de série\", ainda está na linha de montagem. Ele serve como modelo para ser aprovado antes da produção em larga escala e deve ficar pronto entre os dias 8 e 10 de janeiro, na fábrica da Caio Induscar, em Botucatu, no interior de São Paulo.</p>\n<p>A expectativa é que o prefeito Álvaro Damião (União Brasil) seja convidado a visitar a fábrica entre 12 e 15 de janeiro para inspecionar e aprovar o ônibus já equipado. A liberação da produção dos outros 95 veículos depende desse aval.</p>\n<p>O projeto, anunciado em junho e viabilizado pelo PAC Seleções, previa inicialmente 100 ônibus elétricos. Na formalização do contrato, publicada no Diário Oficial do Município em setembro, o número caiu para 96. A Prefeitura justificou a mudança pelos limites do orçamento e pela atualização dos preços durante a contratação.</p>\n<p>A Secretaria Municipal de Mobilidade Urbana fechou contrato de R$ 307,6 milhões com a Caio Induscar, com vigência de 20 meses, para a compra dos ônibus e de 27 equipamentos de recarga. Um segundo contrato, de R$ 5,5 milhões, com a Nansen Instrumentos de Precisão, cuida da instalação dos carregadores e do treinamento dos operadores.</p>\n<p>Entre os motivos do atraso, a fonte citou dificuldades no fornecimento de chassis, o tempo necessário para a autorização formal da compra depois da licitação e as férias coletivas obrigatórias do setor automotivo, que interrompem a produção na virada do ano.</p>\n",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/182731_50.jpg",
-  "credito_foto": "Foto: Divulgação/PBH",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Ônibus Elétricos",
-   "Transporte Público",
-   "Álvaro Damião",
-   "MOVE"
-  ]
- },
- {
   "id": "261228_183013_32",
   "data": "2026-12-28T15:34:27-03:00",
   "titulo": "Cruzeiro aceita novo empréstimo de Gabigol ao Santos até dezembro de 2027",
@@ -7442,6 +7423,24 @@
    "Trabalhador rural",
    "Safra",
    "Lei"
+  ]
+ },
+ {
+  "id": "261230_162722_244",
+  "data": "2026-12-30T13:27:38-03:00",
+  "titulo": "Café raro cultivado em Varginha pode chegar a R$ 30 mil a saca, diz produtor",
+  "linha_fina": "Fazenda dos Tachos, no Sul de Minas, aposta nas variedades Starmaya e Purpurácea para o mercado de cafés especiais.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Uma fazenda de Varginha, no Sul de Minas, aposta em variedades raras de café para ganhar espaço no mercado de bebidas especiais e aumentar a rentabilidade. Na Fazenda dos Tachos, uma das apostas é o Starmaya, cuja saca de 60 quilos pode valer até R$ 30 mil, segundo estimativa do produtor.</p><p>O valor é muitas vezes maior que o do café comum negociado no mercado. Mas o plantio do Starmaya ainda está em fase inicial, e a previsão é de que a fazenda só tenha volume comercial mais consistente em cerca de quatro anos.</p><p>A propriedade também cultiva a Purpurácea, variedade de folhas arroxeadas, que pode chegar ao mercado nos próximos dois anos. A estratégia, de acordo com a fazenda, é atender primeiro os consumidores brasileiros antes de buscar compradores no exterior.</p><p>Os cafés especiais são avaliados por características como aroma, doçura, acidez e corpo da bebida, além da forma de cultivo e de colheita. Lotes raros e bem pontuados costumam ser vendidos em leilões e para cafeterias que pagam mais pela exclusividade.</p><p>O Sul de Minas é a principal região produtora de café do país, e Minas Gerais responde por cerca de metade da produção nacional. A busca por variedades diferentes e por cafés de maior valor tem sido uma das saídas encontradas por produtores para escapar da oscilação de preços do café commodity.</p><p>Para o consumidor, a tendência já aparece nas prateleiras, com mais marcas de cafés especiais e microlotes vendidos por supermercados e cafeterias da Grande BH.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/162722_244.jpg",
+  "credito_foto": "Marcello Casal Jr/Agência Brasil",
+  "fonte": "Itatiaia / Diário do Comércio",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "Café",
+   "Varginha",
+   "Agronegócio"
   ]
  }
 ]
