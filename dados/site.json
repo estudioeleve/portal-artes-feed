@@ -1,24 +1,5 @@
 [
  {
-  "id": "261228_232429_84",
-  "data": "2026-12-28T20:27:30-03:00",
-  "titulo": "Bairros mais quentes de BH: falta de árvores pode explicar diferença de temperatura entre regiões",
-  "linha_fina": "Capital não tem levantamento completo das árvores; plantios caíram de 51 mil em 2025 para 32 mil em 2026, segundo o Arvorômetro da PBH.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Com o verão de temperaturas altas em Belo Horizonte, uma pergunta volta à tona: por que algumas regiões da cidade parecem mais quentes que outras? Entre vários fatores, a quantidade de árvores em cada bairro pode ajudar a explicar a diferença.</p><p>Um relatório de 2025 da engenheira ambiental Larissa Guarany Ramalho Elias aponta que a capital não tem dados completos sobre sua vegetação. Não existe um banco de dados com a quantidade estimada de árvores e arbustos, as espécies plantadas ou a distribuição da cobertura verde entre bairros e regionais. Ainda assim, é possível fazer estimativas e cruzar com as temperaturas registradas.</p><p>Os números do Arvorômetro, da Prefeitura de Belo Horizonte, mostram queda no ritmo de plantio. Em 2026, a cidade recebeu 32.594 árvores, abaixo das 51.168 plantadas em 2025 e das 40.917 de 2024.</p><p>Especialistas lembram que as árvores fazem sombra, reduzem o calor acumulado no asfalto e no concreto e ajudam a umidade do ar. Áreas com pouca vegetação e muita construção formam as chamadas ilhas de calor, onde a temperatura pode ficar alguns graus acima da média.</p><p>A discussão ganha força num momento em que BH enfrenta mais de dez dias seguidos com máximas acima de 32 °C, e a região de Venda Nova registrou algumas das temperaturas mais altas do mês.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/232429_84.jpg",
-  "credito_foto": "@estev4m/Esp. EM",
-  "fonte": "Estado de Minas",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Calor",
-   "Arborização",
-   "Meio Ambiente",
-   "Prefeitura de Belo Horizonte"
-  ]
- },
- {
   "id": "261228_232434_195",
   "data": "2026-12-28T20:27:31-03:00",
   "titulo": "Prefeito de Itatiaiuçu critica Copasa por falta de água e aciona a Arsae-MG",
@@ -7452,6 +7433,25 @@
    "Transporte Público",
    "Educação",
    "Nunes Marques"
+  ]
+ },
+ {
+  "id": "261230_232449_html",
+  "data": "2026-12-30T20:25:28-03:00",
+  "titulo": "Santa Luzia aciona o Ministério Público para cobrar a volta da água em 25 bairros",
+  "linha_fina": "Prefeitura diz que a Copasa não respondeu à notificação de 48 horas e pede ajuda do MPMG e da Arsae para normalizar o abastecimento.",
+  "categoria": "santa-luzia",
+  "texto": "<p>A Prefeitura de Santa Luzia acionou o Ministério Público de Minas Gerais (MPMG) para cobrar da Companhia de Saneamento de Minas Gerais (Copasa) a volta integral do abastecimento de água na cidade. De acordo com o município, 25 bairros ficaram com as torneiras secas no começo desta semana.</p>\n<p>A lista divulgada pela Prefeitura inclui Adeodato, Asteca, Barreiro do Amaral, Bela Vista, Bom Jesus, Bonanza, Chácaras Del Rey, Chácaras Santa Inês, Cristina A, Duquesa I, Duquesa II, Esplanada, Imperial, Industrial Americano, Liberdade, Londrina, Nova Conquista, Novo Centro, Palmital, Petrópolis I, Petrópolis II, Recanto do Olária, São Benedito, São João Batista e Três Corações.</p>\n<p>Segundo o Executivo, a cidade enviou uma notificação à Copasa na segunda-feira (28/12), com prazo de 48 horas para que o serviço fosse normalizado. Como a companhia, de acordo com a Prefeitura, não respondeu dentro do prazo, o caso foi levado ao MPMG. A Agência Reguladora de Serviços de Abastecimento de Água e de Esgotamento Sanitário de Minas Gerais (Arsae-MG) também foi acionada para prestar esclarecimentos.</p>\n<p>A Prefeitura informou ainda que pretende abrir um processo administrativo para apurar possíveis descumprimentos do contrato. As sanções previstas vão de multas até, em situações graves, a rescisão contratual. O município diz que seguirá adotando as medidas administrativas e judiciais necessárias para garantir o restabelecimento da distribuição.</p>\n<p>A Copasa tem atribuído os problemas ao consumo elevado. Segundo a empresa, o uso de água na Grande Belo Horizonte está, em média, 50% acima do normal, puxado pelo calor intenso, pelas festas de fim de ano e pelas férias escolares, o que obriga as estruturas de tratamento, bombeamento e distribuição a operar no limite, mesmo com os reservatórios em níveis altos.</p>\n<p>Moradores que estiverem sem água podem registrar a reclamação nos canais de atendimento da Copasa, pelo telefone 115, pelo site ou pelo aplicativo da companhia. O Portal ONE News segue acompanhando o caso.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/232449_html.jpg",
+  "credito_foto": "Leandro Couri/EM/D.A Press",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Santa Luzia",
+   "Copasa",
+   "falta de água",
+   "MPMG",
+   "Arsae"
   ]
  }
 ]
