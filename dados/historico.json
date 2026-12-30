@@ -166635,5 +166635,19 @@
   "fonte": "Terra Brasil Notícias",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "12:21",
+  "id": "151716_506",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Barbeiro e cliente morrem baleados em barbearia no Céu Azul, em BH",
+  "titulo_orig": "Barbeiro e cliente morrem baleados em barbearia no bairro Céu Azul, em BH",
+  "link": "https://noticias.r7.com/minas-gerais/barbeiro-e-cliente-morrem-baleados-em-barbearia-no-bairro-ceu-azul-em-bh-30122026/",
+  "fonte": "R7",
+  "arte": "artes/2026-12-30/151716_506.jpg",
+  "media_id": "17956567608358768"
  }
 ]
