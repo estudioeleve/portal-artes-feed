@@ -1,24 +1,5 @@
 [
  {
-  "id": "261228_192244_26",
-  "data": "2026-12-28T16:25:12-03:00",
-  "titulo": "Médicos cubanos que trabalham no Brasil temem pela família após ataque dos EUA a Cuba",
-  "linha_fina": "Cerca de 1.674 profissionais cubanos atuam em programas federais no país; muitos têm pais idosos na ilha.",
-  "categoria": "mundo",
-  "texto": "<p>Médicos cubanos que vivem e trabalham no Brasil acompanham com apreensão os desdobramentos do ataque militar dos Estados Unidos contra Cuba, feito na madrugada desta segunda-feira (28) contra instalações militares no porto de Havana.</p><p>Segundo dados do governo federal citados pelo g1, 1.674 profissionais de nacionalidade cubana integram hoje programas federais de provimento médico no Brasil, cerca de 1.500 deles no Mais Médicos. Eles estão espalhados pelos 26 estados e pelo Distrito Federal e formam o maior grupo de médicos estrangeiros no país.</p><p>Parte desses profissionais chegou pelo acordo de cooperação com Cuba, que vigorou de 2013 a 2018. Alguns ficaram no Brasil depois do fim do acordo; outros voltaram por conta própria ou por outros programas do Ministério da Saúde.</p><p>Médicos que atuam no Acre e em São Paulo relataram a angústia de acompanhar as notícias à distância e o medo pela segurança de parentes na ilha, principalmente dos pais idosos. A comunicação com Cuba, que já enfrenta apagões frequentes, é outra preocupação.</p><p>Segundo os Estados Unidos, 32 bombas foram lançadas por caças F-35 contra um programa cubano de drones e mísseis. O governo cubano diz que uma pessoa ficou ferida e nega que houvesse armas ofensivas no local. O presidente Donald Trump ameaçou um ataque \"devastador\" em caso de retaliação, e o presidente cubano, Miguel Díaz-Canel, afirmou que os EUA querem \"exterminar\" o país. O Itamaraty informou que nenhum brasileiro ficou ferido.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/192244_26.jpg",
-  "credito_foto": "Foto: Arquivo pessoal (via g1)",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Cuba",
-   "Estados Unidos",
-   "Mais Médicos",
-   "Saúde",
-   "Mundo"
-  ]
- },
- {
   "id": "261228_192121_45",
   "data": "2026-12-28T16:25:12-03:00",
   "titulo": "Guarda Civil de Santa Luzia reforça segurança na semifinal da Copa Itatiaia na Frimisa",
@@ -7434,6 +7415,25 @@
    "Mineração",
    "Terras Raras",
    "Lítio"
+  ]
+ },
+ {
+  "id": "261230_150000_asa_banana_1",
+  "data": "2026-12-30T14:43:29-03:00",
+  "titulo": "Bloco Asa de Banana completa 10 anos e abre temporada do Carnaval 2027 em BH",
+  "linha_fina": "Temporada começa em 8 de janeiro, no Pré-Carnaval do Balaio, e o desfile oficial será em 6 de fevereiro, na Avenida Augusto de Lima",
+  "categoria": "entretenimento",
+  "texto": "O Bloco Asa de Banana, referência em axé retrô dos anos 1990 e 2000, completa 10 anos em 2027 e prepara uma temporada especial para os foliões de Belo Horizonte.\n\nCriado em 2017 por um grupo de amigos, o bloco nasceu como homenagem ao Asa de Águia e ao Chiclete com Banana, dois pilares da música baiana, e desfila pelas ruas da capital desde 2018. Ao longo da trajetória, somou mais de 400 shows e passou por mais de 50 cidades, entre Belo Horizonte e o interior de Minas.\n\n\"Chegar aos 10 anos é a prova de que a escolha pelo axé retrô dos anos 1990 e 2000 acertou\", disse Pedro Lusz, fundador e vocalista do bloco.\n\nA temporada começa em 8 de janeiro, às 20h, com show no Pré-Carnaval do Balaio, na Autêntica (Rua Álvares Maciel, 312, Santa Efigênia), ao lado do Batuque Coletivo. Os ingressos custam a partir de R$ 20 (1º lote) e estão à venda pelo Shotgun. A classificação é de 18 anos.\n\nNo dia 9 de janeiro, às 10h, o bloco faz o ensaio completo no Mister Rock (Avenida Tereza Cristina, 295, Prado). Em 23 de janeiro, também às 10h, acontece o aquecimento oficial na Praça Prof. José Americano (Praça da Rosinha Sigaud), no Caiçara. O desfile oficial será em 6 de fevereiro, às 12h, na Avenida Augusto de Lima, no Centro.\n\nO Asa de Banana sai às ruas com a Bateria Voadora, formada por mais de 150 ritmistas, e a ala de dança Bota Pra Ferver, com cerca de 30 integrantes.",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/150000_asa_banana_1.jpg",
+  "credito_foto": "André Souza / Divulgação",
+  "fonte": "",
+  "resumos": "",
+  "tags": [
+   "Carnaval 2027",
+   "Carnaval de BH",
+   "Asa de Banana",
+   "Blocos de rua",
+   "Belo Horizonte"
   ]
  }
 ]
