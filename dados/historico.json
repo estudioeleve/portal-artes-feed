@@ -165305,5 +165305,33 @@
   "fonte": "Folha de S.Paulo",
   "arte": "artes/2026-12-29/011858_40.jpg",
   "media_id": "18132806941803978"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "22:25",
+  "id": "012452_563",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "MEI: dívidas com o INSS vencidas até 13 de outubro serão perdoadas a partir de 1º de janeiro; veja como manter o benefício",
+  "titulo_orig": "MEI: medida prevê cancelamento de débitos com o INSS em 2027",
+  "link": "https://www.radioclubedecanoinhas.com.br/mei-medida-preve-cancelamento-de-debitos-com-o-inss-em-2027",
+  "fonte": "Rádio Clube de Canoinhas",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "22:25",
+  "id": "012458_549",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Quem abre MEI perde o Bolsa Família? Entenda as regras para 2027",
+  "titulo_orig": "Quem tem MEI poderá continuar recebendo Bolsa Família em 2027?",
+  "link": "https://gcmais.com.br/noticias/2026/12/29/quem-tem-mei-podera-continuar-recebendo-bolsa-familia-em-2027",
+  "fonte": "GCMais",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
