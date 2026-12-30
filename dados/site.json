@@ -1,24 +1,5 @@
 [
  {
-  "id": "261228_172237_39",
-  "data": "2026-12-28T14:26:07-03:00",
-  "titulo": "Brasil apoia reunião da ONU e diz que nenhum brasileiro foi ferido em Cuba",
-  "linha_fina": "Itamaraty afirma que embaixada em Havana funciona normalmente; governo apoia pedido cubano de reunião do Conselho de Segurança.",
-  "categoria": "mundo",
-  "texto": "<p>O Ministério das Relações Exteriores informou nesta segunda-feira (28) que não há registro de cidadãos brasileiros atingidos pelo ataque militar dos Estados Unidos contra alvos em Havana, capital de Cuba. Segundo o Itamaraty, a embaixada do Brasil na ilha não teve a rotina afetada e funciona normalmente.</p>\n<p>No mesmo dia, o governo Luiz Inácio Lula da Silva passou a apoiar a realização de uma reunião de emergência do Conselho de Segurança da ONU para discutir a ofensiva. O pedido foi feito pelo ministro das Relações Exteriores de Cuba, Bruno Rodríguez, que também defendeu a convocação da Assembleia Geral das Nações Unidas.</p>\n<p>De acordo com o Poder360, o Brasil chegou a avaliar a apresentação de um pedido próprio de reunião, tema discutido pelo presidente com o assessor especial Celso Amorim e com o diplomata indicado para comandar o Itamaraty em 2027. A decisão, porém, foi não formalizar o endosso à solicitação cubana. A reunião ainda não tem data marcada.</p>\n<p>Segundo a Casa Branca, caças F-35 lançaram 32 bombas em ataques aéreos contra uma instalação militar e um estaleiro naval no porto de Havana. O presidente Donald Trump afirmou que o objetivo foi eliminar o programa cubano de drones e mísseis e ameaçou uma ofensiva maior em caso de retaliação.</p>\n<p>Segundo o governo cubano, o bombardeio deixou uma pessoa ferida. O presidente Miguel Díaz-Canel classificou a ação como uma \"agressão covarde\" e uma violação do direito internacional, e Cuba anunciou o rompimento das relações diplomáticas com os Estados Unidos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/172237_39.jpg",
-  "credito_foto": "Foto: Norlys Perez/Reuters",
-  "fonte": "g1 e Poder360",
-  "resumos": "",
-  "tags": [
-   "Cuba",
-   "Estados Unidos",
-   "Itamaraty",
-   "ONU",
-   "Lula"
-  ]
- },
- {
   "id": "261228_172244_14",
   "data": "2026-12-28T14:26:07-03:00",
   "titulo": "Passagem de ônibus em BH fica em R$ 6,25 em 2027 e alimentadoras caem para R$ 3",
@@ -7445,6 +7426,25 @@
    "Belo Horizonte",
    "Maioridade penal",
    "Política"
+  ]
+ },
+ {
+  "id": "261230_152142_37",
+  "data": "2026-12-30T12:22:20-03:00",
+  "titulo": "Polícia investiga se bebê de Diógenes caiu no mar e vítimas pularam para salvá-lo",
+  "linha_fina": "Piloto da lancha segue preso; advogado diz que ele era habilitado, prestou socorro e que havia coletes para todos.",
+  "categoria": "luto",
+  "texto": "<p>A Polícia Civil do Rio de Janeiro investiga se o bebê do goleiro Diógenes, do Santos, caiu no mar durante o acidente de lancha em Búzios e se as outras vítimas se atiraram na água para tentar resgatar a criança. A linha de investigação foi divulgada pelo ge nesta quarta-feira (30).</p><p>O piloto da lancha, Eliado Paes, foi preso em flagrante. Segundo a Prefeitura de Búzios, ele não tinha habilitação para transportar pessoas na cidade. A polícia também apura quem é o dono da embarcação em que estavam as vítimas.</p><p>À GloboNews, o advogado do piloto, Syllas Cabral, afirmou que o cliente era habilitado e negou que ele tenha deixado o local sem prestar ajuda. Segundo a defesa, quando a embarcação tombou para o lado direito, o piloto saltou na água, socorreu algumas pessoas e lançou boia. O advogado disse ainda que havia coletes para todos os passageiros e que o cliente ainda não prestou esclarecimentos à polícia.</p><p>Morreram no acidente o goleiro Diógenes Vinicius da Silva, de 25 anos, titular do Santos na temporada, que faria aniversário em 6 de janeiro; o filho dele, Miguel Vinicius, que completaria um ano em janeiro; a mãe do jogador, Vilma Maria Silva, de 46 anos; e a babá Katia Regina Nunes Pereira, de 45 anos. A esposa do goleiro, Maria Clara Coutinho, de 26 anos, sobreviveu.</p><p>A família havia alugado duas lanchas para um passeio, e uma delas virou. O caso segue sob investigação da Polícia Civil do Rio de Janeiro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/152142_37.jpg",
+  "credito_foto": "Foto: Reprodução/Instagram",
+  "fonte": "ge",
+  "resumos": "",
+  "tags": [
+   "Diógenes",
+   "Santos",
+   "Búzios",
+   "Polícia Civil do RJ",
+   "Acidente de lancha"
   ]
  }
 ]
