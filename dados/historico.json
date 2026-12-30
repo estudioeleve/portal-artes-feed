@@ -166327,5 +166327,33 @@
   "fonte": "diariodotransporte.com.br",
   "arte": "artes/2026-12-30/132252_028.jpg",
   "media_id": "17899944306653802"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "10:26",
+  "id": "132611_13",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Moradores e bombeiro de folga ajudam a conter incêndio em floricultura de Bom Despacho",
+  "titulo_orig": "Bombeiros combatem incêndio em floricultura em Bom Despacho",
+  "link": "https://portalgerais.com/bombeiros-combatem-incendio-em-floricultura-em-bom-despacho/",
+  "fonte": "Portal Gerais",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "10:26",
+  "id": "132625_56",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "STF derruba auxílio escolar pago a servidores da Alerj com filhos em escola particular",
+  "titulo_orig": "STF invalida auxílio escolar para filhos de servidores da Alerj",
+  "link": "https://conjur.com.br/2026-dez-30/stf-invalida-auxilio-escolar-para-filhos-de-servidores-da-alerj/",
+  "fonte": "Consultor Jurídico",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
