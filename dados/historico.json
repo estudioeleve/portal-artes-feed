@@ -166201,5 +166201,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-30/122434_27.jpg",
   "media_id": "18161194231524646"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "09:56",
+  "id": "122537_40",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "MEIs com dívida no INSS terão perdão automático a partir de 1º de janeiro",
+  "titulo_orig": "MEI's terão R$ 12,5 bi em dívidas zerados a partir de janeiro, diz Fazenda - Rádio Guaíba",
+  "link": "https://guaiba.com.br/meis-terao-r-125-bi-em-dividas-zerados-a-partir-de-janeiro-diz-fazenda-7/",
+  "fonte": "Rádio Guaíba",
+  "arte": "artes/2026-12-30/122537_40.jpg",
+  "media_id": "18000940178844018"
  }
 ]
