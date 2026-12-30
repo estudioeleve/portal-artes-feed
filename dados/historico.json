@@ -166831,5 +166831,19 @@
   "fonte": "Movimento Econômico",
   "arte": "artes/2026-12-30/162208_91.jpg",
   "media_id": "18131651749936013"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "13:47",
+  "id": "162219_7",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Ônibus quente? BH passa a medir temperatura dos ônibus em 20 corredores da cidade",
+  "titulo_orig": "PBH amplia locais de fiscalização da temperatura interna dos ônibus",
+  "link": "https://prefeitura.pbh.gov.br/noticias/pbh-amplia-locais-de-fiscalizacao-da-temperatura-interna-dos-onibus",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "artes/2026-12-30/162219_7.jpg",
+  "media_id": "18664764370020658"
  }
 ]
