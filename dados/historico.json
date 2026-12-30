@@ -167785,5 +167785,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-30/221807_25.jpg",
   "media_id": "17895402240620307"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "19:36",
+  "id": "221903_144",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Kassab diz que tarifa zero no transporte será prioridade no Ministério das Cidades",
+  "titulo_orig": "Kassab diz que tarifa zero será prioridade no Ministério das Cidades | Coluna do Iander | SBT News",
+  "link": "https://sbtnews.sbt.com.br/colunas/coluna-do-iander/kassab-diz-que-tarifa-zero-sera-prioridade-no-ministerio-das-cidades",
+  "fonte": "SBT News",
+  "arte": "artes/2026-12-30/221903_144.jpg",
+  "media_id": "18369185887301771"
  }
 ]
