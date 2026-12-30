@@ -1,24 +1,5 @@
 [
  {
-  "id": "261228_172244_14",
-  "data": "2026-12-28T14:26:07-03:00",
-  "titulo": "Passagem de ônibus em BH fica em R$ 6,25 em 2027 e alimentadoras caem para R$ 3",
-  "linha_fina": "Prefeitura confirma congelamento da tarifa principal; nova tarifa das linhas alimentadoras vale a partir de 2 de janeiro.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A Prefeitura de Belo Horizonte confirmou nesta segunda-feira (28) que a tarifa principal do transporte coletivo municipal vai continuar em R$ 6,25 durante todo o ano de 2027, sem reajuste.</p>\n<p>O congelamento já havia sido anunciado pelo prefeito Álvaro Damião em entrevista coletiva na semana passada. Agora, a medida foi confirmada oficialmente pela PBH. \"A Prefeitura vai congelar a tarifa do transporte coletivo municipal, mantendo o valor da passagem principal em R$ 6,25, sem reajuste no próximo ano\", informou o comunicado.</p>\n<p>Além disso, a passagem das linhas alimentadoras, que levam os passageiros dos bairros até as estações e os corredores principais, vai cair de R$ 6 para R$ 3. O novo valor passa a valer no dia 2 de janeiro.</p>\n<p>A redução nas alimentadoras deve beneficiar principalmente moradores de regiões mais afastadas, como Venda Nova, Norte e Barreiro, que dependem dessas linhas para chegar às estações do MOVE e do metrô.</p>\n<p>O anúncio acontece no mesmo período em que os ônibus de BH passaram a rodar com o quadro de horários de férias, com redução de viagens até o começo de 2027. A orientação é que o passageiro confira os horários da sua linha antes de sair de casa.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/172244_14.jpg",
-  "credito_foto": "Foto: Claudio Rabello/CMBH",
-  "fonte": "Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Ônibus",
-   "Transporte Público",
-   "Álvaro Damião",
-   "Tarifa"
-  ]
- },
- {
   "id": "261228_172431_341",
   "data": "2026-12-28T14:26:07-03:00",
   "titulo": "Receita divulga agenda fiscal de janeiro; veja os prazos para MEI e Simples",
@@ -7445,6 +7426,25 @@
    "Búzios",
    "Polícia Civil do RJ",
    "Acidente de lancha"
+  ]
+ },
+ {
+  "id": "261230_152248_26",
+  "data": "2026-12-30T12:23:03-03:00",
+  "titulo": "BH é a 3ª cidade do país que mais revelou jogadores para a Seleção desde 2003",
+  "linha_fina": "Levantamento da Pluri aponta oito convocados nascidos na capital, empatada com Porto Alegre e atrás só de SP e Rio.",
+  "categoria": "esporte",
+  "texto": "<p>Belo Horizonte é a terceira cidade do Brasil onde mais nasceram jogadores convocados para a Seleção Brasileira principal entre 2003 e 2025. A capital mineira divide a posição com Porto Alegre, com oito representantes cada, segundo levantamento da Pluri Intelligence divulgado pela Itatiaia.</p><p>Só São Paulo, com 34 jogadores, e Rio de Janeiro, com 32, aparecem à frente. BH supera capitais como Curitiba (7), Fortaleza (5), Brasília (5), Salvador (4) e Recife (3).</p><p>Os oito nascidos na capital mineira são Afonso Alves, Arthur, Bernard, Bruno Henrique, Fred, Juan Jesus, Matheus Pereira e Vitinho. A lista inclui nomes ligados aos dois grandes do estado: Bernard e Fred, do Atlético, e Matheus Pereira, do Cruzeiro.</p><p>BH responde por um terço dos 24 mineiros que chegaram à Seleção no período. Os outros 16 nasceram no interior, com destaque para a região de Ipatinga, com três representantes, e para Juiz de Fora, Uberaba e Varginha, com dois cada.</p><p>Proporcionalmente, a capital tem um jogador da Seleção para cada 289 mil moradores, o equivalente a 3,5 por milhão de habitantes, bem acima da média nacional (1,4) e da mineira (1,1). O estudo \"Mapa dos Craques\" analisou a naturalidade de 300 jogadores convocados entre 2003 e 2025.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/152248_26.jpg",
+  "credito_foto": "Foto: Secopa MG",
+  "fonte": "Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Seleção Brasileira",
+   "Futebol",
+   "Atlético",
+   "Cruzeiro"
   ]
  }
 ]
