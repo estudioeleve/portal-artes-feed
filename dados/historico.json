@@ -166677,5 +166677,33 @@
   "fonte": "Tecle Mídia",
   "arte": "artes/2026-12-30/151723_85.jpg",
   "media_id": "17995215198001543"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "12:45",
+  "id": "152142_37",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Polícia investiga se bebê de Diógenes caiu no mar e vítimas pularam para salvá-lo",
+  "titulo_orig": "Investigação apura se bebê de Diógenes caiu no mar e vítimas pularam para resgatá-lo",
+  "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/investigacao-indica-que-bebe-de-diogenes-caiu-no-mar-e-vitimas-pularam-para-resgata-lo.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "artes/2026-12-30/152142_37.jpg",
+  "media_id": "18115467557458679"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "12:45",
+  "id": "152142_37",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Polícia investiga se bebê de Diógenes caiu no mar e vítimas pularam para salvá-lo",
+  "titulo_orig": "Investigação apura se bebê de Diógenes caiu no mar e vítimas pularam para resgatá-lo",
+  "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/investigacao-indica-que-bebe-de-diogenes-caiu-no-mar-e-vitimas-pularam-para-resgata-lo.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "artes/2026-12-30/152142_37.jpg",
+  "media_id": "SITE"
  }
 ]
