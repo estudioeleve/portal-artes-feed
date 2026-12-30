@@ -1200,3 +1200,6 @@
 2026-12-29 18:02 rodada 17h: pauta Santa Luzia 'ônibus municipal passa a R$ 2,60 em 2027' (Por Dentro de Tudo, cita Prefeitura) não saiu: só imagem gerada por IA e sem confirmação em outra fonte/foto real. Plantão 'passagens de Contagem' barrado pela trava REPETIDO.
 29/12/2026 18:55 213753_52: API Meta deu 'too many actions' na 1ª tentativa (jsDelivr); saiu na 2ª (raw).
 29/12/2026 20:51 rodada noticias: pauta Santa Luzia 'onibus municipal passa a R$ 2,60 em 2027' (Por Dentro de Tudo, citando @prefeiturasantaluzia) NAO publicada: sem confirmacao em fonte oficial lida e so com imagem gerada por IA. Israel decide.
+2026-12-29 21:36 (robô notícias) Resumo EUA x Cuba 29/12 NÃO postado: a trava repetido.py barrou o carrossel (os fatos do resumo já saíram hoje). Artes prontas em artes/2026-12-29/cuba_resumo_1..4.jpg (ONU/EUA, Brasil "ficção", opositor Manuel Cuesta). Israel decide se posta.
+2026-12-29 21:36 (robô notícias) Diógenes/Búzios: fato novo (Bombeiros: 25 vítimas, 2 mortes; Prefeitura: 3) barrado como REPETIDO do post das 20h40 (232252_5). Não postado.
+2026-12-29 21:36 (robô notícias) Ônibus municipal de Santa Luzia a R$ 2,60 em 2027 (Por Dentro de Tudo, cita Instagram da Prefeitura): sem confirmação em outra fonte e foto gerada por IA. Não postado; conferir com a Prefeitura.
