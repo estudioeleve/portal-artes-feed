@@ -167631,5 +167631,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "18:39",
+  "id": "212121_10",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Moraes nega pedidos e mantém penas de Bolsonaro e do núcleo central do golpe",
+  "titulo_orig": "STF mantém penas de Jair Bolsonaro e demais integrantes do Núcleo Crucial da tentativa de golpe de Estado",
+  "link": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-penas-de-jair-bolsonaro-e-demais-integrantes-do-nucleo-crucial-da-tentativa-de-golpe-de-estado/",
+  "fonte": "stf noticias",
+  "arte": "artes/2026-12-30/212121_10.jpg",
+  "media_id": "17978888703194748"
  }
 ]
