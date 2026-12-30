@@ -165963,5 +165963,33 @@
   "fonte": "BH 24 Horas",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "08:28",
+  "id": "112821_36",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "entretenimento",
+  "titulo": "Boca de Heloísa Périssé vira assunto após chamada de Avenida Brasil 2; entenda",
+  "titulo_orig": "O que aconteceu com a boca de Heloísa Périssé? Atriz vira assunto após chamada de Avenida Brasil 2",
+  "link": "https://www.otempo.com.br/super-noticia/famosos/2026/12/30/o-que-aconteceu-com-a-boca-de-heloisa-perisse-atriz-vira-assunto-apos-chamada-de-avenida-brasil-2",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "08:28",
+  "id": "112825_29",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Ministério das Mulheres teve o terceiro menor orçamento do governo federal em 2026",
+  "titulo_orig": "Ministério das Mulheres teve o terceiro menor orçamento do governo Lula em 2026",
+  "link": "https://rede98.com.br/noticias/politica/ministerio-das-mulheres-teve-o-terceiro-menor-orcamento-do-governo-lula-em-2026/",
+  "fonte": "Rede 98",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
