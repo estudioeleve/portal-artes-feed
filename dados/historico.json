@@ -165473,5 +165473,19 @@
   "fonte": "Metrópoles",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "23:23",
+  "id": "021811_m-bh",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Dois homens são mortos a tiros em frente a barbearia no Céu Azul, em Venda Nova",
+  "titulo_orig": "Dois homens são mortos a tiros em frente a barbearia no bairro Céu Azul, em BH",
+  "link": "https://www.otempo.com.br/cidades/2026/12/29/dois-homens-sao-mortos-a-tiros-em-frente-a-barbearia-no-bairro-ceu-azul-em-bh",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2026-12-29/021811_m-bh.jpg",
+  "media_id": "18147687913620990"
  }
 ]
