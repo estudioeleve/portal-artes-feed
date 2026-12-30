@@ -167645,5 +167645,19 @@
   "fonte": "stf noticias",
   "arte": "artes/2026-12-30/212121_10.jpg",
   "media_id": "17978888703194748"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "18:53",
+  "id": "212129_45",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "COMÉRCIO",
+  "titulo": "BH suspende emissão de guias de tributos nesta quinta; sistema volta no feriado",
+  "titulo_orig": "Emissão de guias para pagamento de tributos a BH será suspensa nesta quinta-feira (31)",
+  "link": "https://www.otempo.com.br/cidades/2026/12/30/emissao-de-guias-para-pagamento-de-tributos-a-bh-sera-suspensa-nesta-quinta-feira-31",
+  "fonte": "O Tempo",
+  "arte": "artes/2026-12-30/212129_45.jpg",
+  "media_id": "17984714889150175"
  }
 ]
