@@ -1203,3 +1203,4 @@
 2026-12-29 21:36 (robô notícias) Resumo EUA x Cuba 29/12 NÃO postado: a trava repetido.py barrou o carrossel (os fatos do resumo já saíram hoje). Artes prontas em artes/2026-12-29/cuba_resumo_1..4.jpg (ONU/EUA, Brasil "ficção", opositor Manuel Cuesta). Israel decide se posta.
 2026-12-29 21:36 (robô notícias) Diógenes/Búzios: fato novo (Bombeiros: 25 vítimas, 2 mortes; Prefeitura: 3) barrado como REPETIDO do post das 20h40 (232252_5). Não postado.
 2026-12-29 21:36 (robô notícias) Ônibus municipal de Santa Luzia a R$ 2,60 em 2027 (Por Dentro de Tudo, cita Instagram da Prefeitura): sem confirmação em outra fonte e foto gerada por IA. Não postado; conferir com a Prefeitura.
+2026-12-29 22:24 (robô notícias) Santa Luzia: ônibus municipal a R$ 2,60 em 2027 (Lei 5.062/2026, fonte Prefeitura via Por Dentro de Tudo) NÃO publicado: só havia foto gerada por IA e não achei confirmação com foto em outra fonte. Israel decide.

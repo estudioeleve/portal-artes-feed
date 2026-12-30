@@ -165291,5 +165291,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-29",
+  "hora": "22:24",
+  "id": "011858_40",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Lula liga para Díaz-Canel, presta solidariedade a Cuba e critica omissão da ONU",
+  "titulo_orig": "Lula presta solidariedade a líder de Cuba e cita outras intervenções dos EUA em telefonema",
+  "link": "https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml",
+  "fonte": "Folha de S.Paulo",
+  "arte": "artes/2026-12-29/011858_40.jpg",
+  "media_id": "18132806941803978"
  }
 ]
