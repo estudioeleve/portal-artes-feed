@@ -1,24 +1,5 @@
 [
  {
-  "id": "261228_192121_45",
-  "data": "2026-12-28T16:25:12-03:00",
-  "titulo": "Guarda Civil de Santa Luzia reforça segurança na semifinal da Copa Itatiaia na Frimisa",
-  "linha_fina": "Equipes da GCM atuaram na Arena Frimisa com foco em prevenção e na segurança de torcedores e famílias.",
-  "categoria": "santa-luzia",
-  "texto": "<p>A Guarda Civil Municipal (GCM) de Santa Luzia fez o apoio de segurança durante a semifinal da Copa Itatiaia disputada no Estádio Arena Frimisa, segundo informações divulgadas pela Prefeitura.</p><p>As equipes atuaram de forma preventiva antes, durante e depois da partida, com apoio à organização do evento e atenção à segurança dos torcedores e das famílias que foram ao estádio acompanhar o jogo.</p><p>De acordo com a Prefeitura, o objetivo foi garantir a tranquilidade do público e evitar ocorrências em um evento que reúne grande número de pessoas. A presença da GCM em jogos e espaços de lazer também faz parte das ações de aproximação com a comunidade.</p><p>A Copa Itatiaia é a maior competição de futebol amador de Minas Gerais e mobiliza bairros inteiros da Grande BH, com torcidas numerosas nas fases finais.</p><p>A corporação lembra que os moradores podem acionar a Guarda Civil Municipal pelo telefone 153 em caso de necessidade.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/192121_45.jpg",
-  "credito_foto": "Foto: Prefeitura de Santa Luzia/Divulgação",
-  "fonte": "Prefeitura de Santa Luzia",
-  "resumos": "",
-  "tags": [
-   "Santa Luzia",
-   "Guarda Civil Municipal",
-   "Copa Itatiaia",
-   "Frimisa",
-   "Segurança"
-  ]
- },
- {
   "id": "261228_192127_0",
   "data": "2026-12-28T16:25:13-03:00",
   "titulo": "Democratas prometem limitar poderes de guerra de Trump após ataques dos EUA a Cuba",
@@ -7434,6 +7415,27 @@
    "Asa de Banana",
    "Blocos de rua",
    "Belo Horizonte"
+  ]
+ },
+ {
+  "id": "261230_152000_escarpas",
+  "data": "2026-12-30T14:59:28-03:00",
+  "titulo": "Nattan, Henrique & Juliano e Grelo confirmam shows na Semana Santa Escarpas 2027",
+  "linha_fina": "Festival ocupa a Prainha de Capitólio, no Lago de Furnas, nos dias 26 e 27 de março; vendas abrem em 12 de janeiro",
+  "categoria": "entretenimento",
+  "texto": "A Semana Santa Escarpas 2027 vai reunir, na Prainha de Capitólio, à beira do Lago de Furnas, quatro grandes nomes da música brasileira: a dupla Henrique & Juliano, o cantor Grelo, a dupla Felipe & Rodrigo e o forrozeiro Nattan.\n\nO evento acontece nos dias 26 e 27 de março. Como a Páscoa de 2027 cai em 28 de março, o feriado terá três dias seguidos.\n\nNa sexta-feira, 26, Sexta-feira Santa, sobem ao palco Felipe & Rodrigo, que estão no topo do Billboard Brasil Hot 100 com \"Pós\", e Nattan, cantor de Sobral (CE) que se tornou um dos principais nomes do forró atual. No sábado, 27, Sábado de Aleluia, é a vez de Henrique & Juliano, dupla de hits como \"Cuida Bem Dela\" e \"Na Hora da Raiva\", e de Grelo, que estourou nacionalmente com \"Só Fé\".\n\nEm sua terceira edição, o festival é apresentado pela organização como a maior Semana Santa do Brasil e mobiliza pousadas, restaurantes, marinas e o comércio de Capitólio durante os dias de festa.\n\nAs vendas gerais abrem em 12 de janeiro de 2027, exclusivamente pela Guicheweb. Antes disso, o público pode fazer um cadastro gratuito no site oficial do evento para receber informações e ter acesso à pré-venda.\n\nA realização é da GB Promoções, 314 Produtora, Meeting Fun, Agency Exc, FS Produtora e Somos BW.",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/152000_escarpas.jpg",
+  "credito_foto": "João Flauzino / Divulgação",
+  "fonte": "",
+  "resumos": "",
+  "tags": [
+   "Semana Santa Escarpas",
+   "Capitólio",
+   "Nattan",
+   "Henrique & Juliano",
+   "Grelo",
+   "Felipe & Rodrigo",
+   "Lago de Furnas"
   ]
  }
 ]
