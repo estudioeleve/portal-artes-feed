@@ -1,24 +1,5 @@
 [
  {
-  "id": "261228_192156_-365",
-  "data": "2026-12-28T16:25:12-03:00",
-  "titulo": "Carro capota na BR-365, em Jequitaí, motorista morre e duas passageiras ficam feridas",
-  "linha_fina": "Família viajava do Paraná para Recife; adolescente de 14 anos foi arremessada do carro e levada para Montes Claros.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Um motorista de 56 anos morreu e duas passageiras ficaram feridas depois que o carro em que estavam capotou na manhã desta segunda-feira (28) na BR-365, em Jequitaí, no Norte de Minas. O grupo viajava do Paraná com destino a Recife, em Pernambuco.</p><p>De acordo com o Serviço de Atendimento Móvel de Urgência (Samu), o veículo capotou e parou às margens da rodovia. O motorista ficou preso às ferragens, teve várias fraturas e morreu ainda no local.</p><p>Uma adolescente de 14 anos foi arremessada para fora do carro com o impacto. Ela sofreu traumatismo craniano, fraturas na clavícula, no punho e no tornozelo, além de ferimentos no rosto. A terceira ocupante, uma mulher de 57 anos, fraturou o braço esquerdo.</p><p>Equipes do Samu de Montes Claros e de Jequitaí fizeram o primeiro atendimento. As duas sobreviventes foram levadas para a Santa Casa de Montes Claros. O Corpo de Bombeiros e a Polícia também estiveram no local.</p><p>As causas do acidente ainda não foram informadas. O movimento nas rodovias mineiras é intenso nesta semana de festas de fim de ano, e as autoridades reforçam o pedido de atenção redobrada, respeito aos limites de velocidade e paradas para descanso em viagens longas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/192156_-365.jpg",
-  "credito_foto": "Foto: Divulgação/Samu (via O Tempo)",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Jequitaí",
-   "BR-365",
-   "Norte de Minas",
-   "Acidente",
-   "Samu"
-  ]
- },
- {
   "id": "261228_192244_26",
   "data": "2026-12-28T16:25:12-03:00",
   "titulo": "Médicos cubanos que trabalham no Brasil temem pela família após ataque dos EUA a Cuba",
@@ -7434,6 +7415,25 @@
    "Búzios",
    "Itaúna",
    "Luto"
+  ]
+ },
+ {
+  "id": "261230_172442_29",
+  "data": "2026-12-30T14:24:55-03:00",
+  "titulo": "Minas cria lista de minerais críticos, como lítio e terras raras, e dá 90 dias para plano de industrialização",
+  "linha_fina": "Decreto do governador Mateus Simões, publicado nesta quarta (30), também cria comitê para priorizar projetos estratégicos.",
+  "categoria": "minas-gerais",
+  "texto": "<p>O governo de Minas Gerais criou uma lista estadual de minerais críticos e estratégicos e determinou que a Secretaria de Estado de Desenvolvimento Econômico (Sede) elabore, em até 90 dias, um plano de ação para industrializar e agregar valor às cadeias produtivas desses recursos. O decreto, assinado pelo governador Mateus Simões (PSD), foi publicado no Diário Oficial do Estado nesta quarta-feira (30), segundo a CNN Brasil.</p><p>A lista reúne nove categorias: lítio, grafita, nióbio, terras raras, manganês, níquel, cobalto, titânio e quartzo de alta pureza, além de produtos ligados à cadeia do silício. A relação poderá ser ampliada por resolução da secretaria.</p><p>Entre os objetivos estão atrair investimentos nacionais e estrangeiros e estimular a instalação e a ampliação de empresas de beneficiamento, processamento, refino e transformação desses minerais dentro do estado. O plano deverá trazer prioridades, metas, indicadores e formas de acompanhamento dos resultados.</p><p>O decreto também cria o Comitê Estadual de Minerais Críticos e Estratégicos, de caráter consultivo, coordenado pela Sede e com representantes de outros seis órgãos estaduais. O grupo vai identificar empreendimentos com potencial para o setor, propor o reconhecimento deles como estratégicos, acompanhar a implantação e ajudar a destravar entraves.</p><p>Os critérios de escolha dos projetos ainda serão definidos e deverão considerar a agregação de valor em Minas, o desenvolvimento tecnológico, a geração de empregos qualificados e o desenvolvimento regional. A medida acontece em meio à disputa mundial por esses minerais, essenciais para baterias, energia limpa, tecnologia e defesa, e Minas concentra alguns dos principais projetos de lítio e terras raras do país.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/172442_29.jpg",
+  "credito_foto": "Fiemg/Divulgação",
+  "fonte": "CNN Brasil",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "Mateus Simões",
+   "Mineração",
+   "Terras Raras",
+   "Lítio"
   ]
  }
 ]
