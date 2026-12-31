@@ -170669,5 +170669,19 @@
   "fonte": "Faça sua denúncia",
   "link": "denuncia:24678",
   "arte": "dados/reels/den-24678.mp4"
+ },
+ {
+  "id": "denuncia_24634",
+  "data": "2026-12-31",
+  "hora": "18:51",
+  "media_id": "17949923217090174",
+  "titulo": "Denúncia do leitor OC-2026-24634",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:24634",
+  "arte": "dados/reels/den-24634.mp4"
  }
 ]
