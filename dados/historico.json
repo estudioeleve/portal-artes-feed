@@ -170627,5 +170627,19 @@
   "fonte": "Brasil 247",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "18:22",
+  "id": "211700_7",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "De Sydney a Dubai, o mundo já começa a receber 2027 com shows de fogos",
+  "titulo_orig": "AO VIVO: De Sydney a Tóquio, o mundo começa a receber 2027 com espetáculos de luzes e multidões nas ruas; acompanhe a jornada da virada global",
+  "link": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-31/211700_7.jpg",
+  "media_id": "18126669926284272"
  }
 ]
