@@ -2,6 +2,8 @@
 
 Esta rodada faz SÓ as denúncias do leitor e os envios do leitor aprovados pelo Israel; não faça notícias. As chaves (CHAVE e ROBO_CHAVE) vêm no prompt da tarefa — nunca grave as chaves neste repositório, que é público.
 
+INTERCALAR (Israel, 31/12/2026 13h23: "aprovei mais de 10 denúncias... intercala ela entre posts normal e denúncia"): quando houver várias denúncias aprovadas na lista, publique NO MÁXIMO 2 por rodada, com 8 a 10 minutos entre elas, e deixe o resto para as próximas rodadas (minutos 22, 37 e 52), para o feed ficar alternando com as notícias. Comece pelas mais antigas. Se houver só 1 ou 2, publique na hora, como sempre. Nunca segure uma denúncia por mais de 2 horas por causa desta regra.
+
 REGRA DO TEMPO (Israel, 06/12/2026 13h20): denúncia e o que o Israel manda têm que sair NA HORA. Esta rodada roda 3 vezes por hora (minutos 22, 37 e 52); desde 11/12/2026 o robô de notícias (minuto 07) não faz mais denúncias, para não sair repetido. Denúncia aprovada sai na primeira rodada, sem esperar nada. Denúncias e pedidos do Israel NÃO contam no teto de 4 notícias por hora (só contam nos 100 posts em 24h, onde ficam 10 vagas guardadas para eles).
 
 Comandos: nunca junte `if`, `git clone` e `git config` num comando só; nunca use `cd`; use `git -C /home/claude/portal-artes-feed ...` e caminhos absolutos.
