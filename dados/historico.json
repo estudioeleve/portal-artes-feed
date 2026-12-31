@@ -170473,5 +170473,19 @@
   "fonte": "Faça sua denúncia",
   "link": "denuncia:22453",
   "arte": "dados/reels/den-22453.mp4"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "17:38",
+  "id": "202133_59",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Gleisi Hoffmann revela que retirou tumor no intestino e concluiu quimioterapia",
+  "titulo_orig": "Gleisi diz que tirou tumor do intestino e que encerrou quimioterapia",
+  "link": "https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml",
+  "fonte": "Folha de S.Paulo",
+  "arte": "artes/2026-12-31/202133_59.jpg",
+  "media_id": "18505776736104691"
  }
 ]
