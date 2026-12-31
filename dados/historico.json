@@ -169689,5 +169689,33 @@
   "fonte": "Estado de Minas",
   "arte": "artes/2026-12-31/161734_97.jpg",
   "media_id": "18138078319839116"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "13:23",
+  "id": "162243_31",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Marina rebate Lula: \"Concordar que estou cansada seria concordar que cansei de viver\"",
+  "titulo_orig": "Marina rebate Lula: 'Concordar que estou cansada seria concordar que cansei de viver'",
+  "link": "https://www.infomoney.com.br/politica/marina-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver/",
+  "fonte": "InfoMoney",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "13:23",
+  "id": "162247_30",
+  "bloco": "minas",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Câmara de Mariana aprova orçamento de 2027 com R$ 31,4 milhões a menos que 2026",
+  "titulo_orig": "Câmara Municipal de Mariana aprova Lei Orçamentária Anual  de 2027 com R$31,4 milhões a menos que 2026 | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/politica/camara-municipal-de-mariana-aprova-lei-orcamentaria-anual-de-2027-com-r314-milhoes-a-menos-que-2026/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
