@@ -168541,5 +168541,19 @@
   "fonte": "g1.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "06:22",
+  "id": "091754_98",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Ônibus de turismo cai em ravina de 50 metros e deixa 23 mortos na Turquia",
+  "titulo_orig": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/31/onibus-cai-de-penhasco-na-turquia.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-31/091754_98.jpg",
+  "media_id": "18190255870431309"
  }
 ]
