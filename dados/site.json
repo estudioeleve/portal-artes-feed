@@ -1,24 +1,5 @@
 [
  {
-  "id": "261229_183707_19",
-  "data": "2026-12-29T15:40:38-03:00",
-  "titulo": "Ônibus quebrou na viagem de Ano-Novo? Empresa tem até 3 horas para seguir viagem",
-  "linha_fina": "Passado o prazo, o passageiro pode pedir o dinheiro de volta; alimentação e hospedagem ficam por conta da empresa",
-  "categoria": "brasil",
-  "texto": "<p>Quem vai viajar de ônibus no Réveillon, época de rodoviárias cheias, não precisa ficar esperando sem prazo se o veículo quebrar no caminho. A Lei 11.975, de 2009, dá à empresa no máximo três horas para garantir a continuação da viagem quando ela é interrompida por defeito, falha ou outro problema de responsabilidade da transportadora.</p>\n<p>Se a empresa não resolver dentro desse prazo, o passageiro tem direito à devolução do valor da passagem. A mesma lei determina que a alimentação e, quando for preciso, a hospedagem dos passageiros sejam pagas pela transportadora.</p>\n<p>Os direitos começam antes das três horas. Quando o ônibus atrasa mais de uma hora na saída ou em uma das paradas previstas, a empresa deve colocar o passageiro em outra transportadora com serviço equivalente. Se preferir, o passageiro pode pedir o dinheiro de volta na hora. A Agência Nacional de Transportes Terrestres (ANTT) confirma essas regras para as linhas interestaduais regulares.</p>\n<p>Na hora do problema, a orientação é guardar o bilhete e anotar o horário em que o ônibus parou, já que o prazo conta a partir da interrupção. Fotos, vídeos e recibos de gastos ajudam a comprovar o que aconteceu. O primeiro passo é procurar o atendimento da empresa ou o site Consumidor.gov.br.</p>\n<p>Sem solução, a reclamação pode ser feita à ouvidoria da ANTT pelo telefone 166, ligação gratuita, pelo WhatsApp (61) 99688-4306 ou pela plataforma Fala.BR. Esses canais tratam do transporte interestadual.</p>\n<p>Viagem fretada e excursão seguem outras regras. Antes de contratar, a ANTT recomenda conferir se a placa do ônibus é a mesma informada na compra e pedir a Licença de Viagem, documento com os dados do veículo, do motorista e do seguro. No transporte clandestino, o passageiro fica sem ter a quem recorrer se algo der errado.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/183707_19.jpg",
-  "credito_foto": "Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Réveillon",
-   "Transporte",
-   "ANTT",
-   "Direito do Consumidor",
-   "Rodoviária"
-  ]
- },
- {
   "id": "261229_183725_51",
   "data": "2026-12-29T15:40:39-03:00",
   "titulo": "Prova da CNH em Minas muda: Detran-MG adota banco nacional com 1.510 perguntas",
@@ -7433,6 +7414,25 @@
    "Minas Gerais",
    "Agricultura familiar",
    "Tecnologia"
+  ]
+ },
+ {
+  "id": "261231_181632_html",
+  "data": "2026-12-31T15:17:16-03:00",
+  "titulo": "Lei da Tarifa Zero aos domingos e feriados nos ônibus da Grande BH é promulgada",
+  "linha_fina": "Texto saiu no Diário Oficial nesta quinta (31); gratuidade ainda depende de regulamento do Governo de Minas para começar a valer.",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>O governador de Minas Gerais, Mateus Simões (PSD), promulgou nesta quinta-feira (31/12) a lei que cria a gratuidade nos ônibus metropolitanos aos domingos e feriados na Região Metropolitana de Belo Horizonte (RMBH) e na Região Metropolitana do Vale do Aço (RMVA). O texto foi publicado no Diário Oficial do Estado, mas a passagem grátis ainda não começa a valer: a data de início será fixada em regulamento do Governo de Minas.</p>\n<p>Pela nova lei, cabe à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias (Seinfra) formular, coordenar e avaliar a política de gratuidade. Para bancar o benefício, o Estado poderá repassar recursos às empresas que operam o transporte coletivo metropolitano. O valor dessa compensação ainda não foi calculado e deve levar em conta a quilometragem rodada nos dias de ônibus gratuito.</p>\n<p>Os pagamentos às concessionárias serão mensais, até o dia 20 do mês seguinte ao da apuração. A lei também permite que a gratuidade seja implantada de forma escalonada, por rede de transporte, por conjunto de linhas ou por período, conforme definição do Executivo estadual.</p>\n<p>Aos domingos e feriados, a gratuidade vale para toda a população. Além disso, a lei institui passe livre todos os dias para estudantes que moram em uma cidade e estudam em outra da mesma região metropolitana, para acompanhantes de estudantes menores de 18 anos, para pessoas com deficiência e seus acompanhantes e para profissionais dos órgãos estaduais de segurança pública.</p>\n<p>No caso dos estudantes, o benefício é dividido em duas modalidades: educação básica, para alunos da rede estadual, e ensino superior, para alunos de graduação que cumpram critérios de renda que ainda serão definidos. A comprovação deve considerar, de preferência, a inscrição no Cadastro Único (CadÚnico) ou a participação em programas de acesso ao ensino superior. O passe livre não vale para cursos totalmente a distância nem para viagens durante férias e recessos escolares.</p>\n<p>Para moradores de Santa Luzia, Vespasiano, Ribeirão das Neves e demais cidades da Grande BH que dependem dos ônibus metropolitanos, a medida pode representar economia importante, especialmente nos fins de semana. A promulgação acontece poucos dias antes do reajuste de 7,88% nas tarifas metropolitanas, previsto para 9 de janeiro.</p>\n<p>Agora, o próximo passo é a publicação do regulamento, que vai definir a data de início, as regras de cadastro e os critérios de cada benefício.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-31/181632_html.jpg",
+  "credito_foto": "Jair Amaral/EM/D.A. Press",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "tarifa zero",
+   "ônibus metropolitano",
+   "Grande BH",
+   "gratuidade",
+   "transporte público"
   ]
  }
 ]
