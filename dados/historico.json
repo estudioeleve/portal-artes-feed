@@ -168135,5 +168135,33 @@
   "fonte": "No Ataque",
   "arte": "artes/2026-12-30/001952_15.jpg",
   "media_id": "18122405093595285"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "21:27",
+  "id": "002645_54",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Renan Filho volta ao Ministério dos Transportes no novo governo Lula",
+  "titulo_orig": "Planalto confirma retorno de Renan Filho no Ministério dos Transportes",
+  "link": "https://agenciainfra.com/blog/planalto-confirma-retorno-de-renan-filho-no-ministerio-dos-transportes/",
+  "fonte": "Agência iNFRA",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-30",
+  "hora": "21:27",
+  "id": "002649_89",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Rejeitado pelo Senado para o STF, Jorge Messias é mantido na AGU por Lula",
+  "titulo_orig": "Após ter indicação ao STF rejeitada pelo Senado, Jorge Messias segue na AGU",
+  "link": "https://jovempan.com.br/politica/apos-ter-indicacao-ao-stf-rejeitada-pelo-senado-jorge-messias-segue-na-agu/",
+  "fonte": "Jovem Pan",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
