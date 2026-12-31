@@ -1,23 +1,5 @@
 [
  {
-  "id": "261228_012455_12",
-  "data": "2026-12-28T22:28:45-03:00",
-  "titulo": "Cantor Vando Lipert, ex-The Voice+, morre atropelado ao tentar ajudar vítimas de acidente no RS",
-  "linha_fina": "Músico voltava de show em Torres quando a van bateu em dois carros na Freeway, em Gravataí; ao descer para socorrer, foi atingido por uma caminhonete.",
-  "categoria": "luto",
-  "texto": "<p>O cantor Vando Lipert, conhecido nacionalmente pela participação no The Voice+, da TV Globo, morreu na madrugada desta segunda-feira (28) em um acidente na Freeway (BR-290), em Gravataí, na Grande Porto Alegre. Ele voltava de um show em Torres, no litoral gaúcho.</p>\n<p>Segundo a Polícia Rodoviária Federal, o acidente foi por volta das 2h, no km 59, perto da praça de pedágio, no sentido Litoral–Capital. A van Peugeot Expert dirigida pelo músico atingiu a traseira de um Chevrolet Onix que rebocava um Renault Scénic. Os dois carros saíram da pista e caíram em um barranco.</p>\n<p>De acordo com as informações divulgadas, Vando desceu da van para prestar socorro aos ocupantes dos outros veículos e foi atropelado por uma caminhonete Mitsubishi L200 Triton. Ele morreu no local. O motorista da caminhonete perdeu o controle e capotou, mas os ocupantes não se feriram.</p>\n<p>Vando Lipert ganhou projeção nacional em 2022, quando participou do The Voice+. Na audição, cantou \"Dust in the Wind\", da banda Kansas, virou as quatro cadeiras dos técnicos e integrou o time da cantora Ludmilla.</p>\n<p>Nas redes sociais, amigos, fãs e colegas de profissão lamentaram a morte do artista, lembrado como showman, músico completo e pai e avô dedicado. O Portal ONE News se solidariza com a família e os amigos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/012455_12.jpg",
-  "credito_foto": "Reprodução/Redes sociais",
-  "fonte": "GZH e PRF",
-  "resumos": "",
-  "tags": [
-   "Vando Lipert",
-   "The Voice+",
-   "Rio Grande do Sul",
-   "Luto"
-  ]
- },
- {
   "id": "261228_012530_55",
   "data": "2026-12-28T22:28:45-03:00",
   "titulo": "Cleitinho teria convidado Kim Kataguiri para comandar a Controladoria-Geral de Minas",
@@ -7457,6 +7439,25 @@
    "Donald Trump",
    "Estados Unidos",
    "Política"
+  ]
+ },
+ {
+  "id": "261230_cuba_resumo30_1",
+  "data": "2026-12-30T21:26:28-03:00",
+  "titulo": "Carta de Trump ao Congresso, avaliação da inteligência e reação de especialistas marcam a quarta na crise com Cuba",
+  "linha_fina": "Trump notificou o Congresso e reuniu aliados; inteligência americana vê regime firme; especialistas e parlamentares brasileiros contestam o ataque.",
+  "categoria": "mundo",
+  "texto": "<p>O quarto dia depois do ataque dos Estados Unidos ao Porto de Havana foi marcado por movimentos políticos dos dois lados. O presidente Donald Trump notificou formalmente o Congresso americano sobre a ofensiva, enquanto especialistas, parlamentares e governos contestaram a legalidade da ação.</p><p>Segundo a NBC News, a carta de Trump foi enviada ao senador Chuck Grassley dentro do prazo legal de 48 horas. No texto, o presidente diz que os ataques foram \"limitados\" e que nenhuma tropa terrestre participou. Na Flórida, Trump recebeu uma declaração assinada por 13 presidentes latino-americanos do chamado \"Escudo das Américas\", que \"reconhecem\" as preocupações de segurança dos EUA em relação ao alegado programa de drones e mísseis de Cuba, segundo a Casa Branca.</p><p>Ao mesmo tempo, a CNN informou que agências de inteligência americanas avaliam que o governo cubano segue firme e não dá sinais de que possa cair, o que torna improvável que o ataque leve a uma troca de comando na ilha.</p><p>Mais de 100 especialistas em direito internacional baseados nos Estados Unidos, de universidades como Stanford, Yale e Columbia, assinaram uma carta aberta classificando o ataque como ilegal e contrário à Carta das Nações Unidas, segundo a Agência Brasil.</p><p>No Brasil, 67 parlamentares de partidos como PT, PCdoB, PSOL, Rede e PSB enviaram carta ao Congresso americano pedindo uma resolução que barre novas ofensivas sem autorização do Legislativo. Em transmissão ao vivo, o presidente Lula comparou a justificativa americana à usada para invadir o Iraque em 2003 e disse que os drones cubanos não ameaçavam os EUA.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/cuba_resumo30_1.jpg",
+  "credito_foto": "Joe Raedle/Getty Images",
+  "fonte": "NBC News, Casa Branca, CNN, Agência Brasil e Poder360",
+  "resumos": "",
+  "tags": [
+   "Cuba",
+   "Estados Unidos",
+   "Donald Trump",
+   "Lula",
+   "Mundo"
   ]
  }
 ]
