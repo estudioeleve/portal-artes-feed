@@ -170095,5 +170095,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "15:29",
+  "id": "181827_35",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "REGIÃO METROPOLITANA",
+  "titulo": "Anvisa suspende todos os cosméticos de fábrica de Contagem; veja o que fazer",
+  "titulo_orig": "Anvisa suspende todos os cosméticos da Nutriminas, de Contagem",
+  "link": "https://tvsimbrasil.com.br/mg/contagem/beleza-lifestyle/noticia/2026/12/31/anvisa-suspende-todos-cosmeticos-nutriminas-contagem",
+  "fonte": "TV Sim Brasil",
+  "arte": "artes/2026-12-31/181827_35.jpg",
+  "media_id": "18129683219293122"
  }
 ]
