@@ -170067,5 +170067,33 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "15:23",
+  "id": "182255_37",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Fachin suspende pagamento de R$ 1,2 bilhão em precatórios a pedido da AGU e da Funai",
+  "titulo_orig": "Fachin atende pedido do governo Lula e suspende R$ 1,2 bilhão em precatórios",
+  "link": "https://www.goias246.com.br/noticia/36448/politica/fachin-atende-pedido-do-governo-lula-e-suspende-r-1-2-bilhao-em-precatorios.html",
+  "fonte": "Goiás 246",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "15:23",
+  "id": "182300_120",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Trump terá Congresso controlado pela oposição democrata a partir deste domingo",
+  "titulo_orig": "Trump enfrentará Congresso democrata a partir de domingo e terá dois anos de oposição",
+  "link": "https://www.otempo.com.br/mundo/2026/12/31/trump-enfrentara-congresso-democrata-a-partir-de-domingo-e-tera-dois-anos-de-oposicao",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
