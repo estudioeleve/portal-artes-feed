@@ -169913,5 +169913,19 @@
   "fonte": "Faça sua denúncia",
   "link": "denuncia:21204",
   "arte": "artes/denuncias/2026-12-31/denuncia_21204.jpg"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "14:49",
+  "id": "171850_143",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Viagem no tempo: 37 voos vão decolar em 2027 e pousar ainda em 2026; entenda",
+  "titulo_orig": "'Viagem no tempo': 37 voos vão decolar em 2027 e pousar em 2026; entenda",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/31/viagem-no-tempo-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-31/171850_143.jpg",
+  "media_id": "18130010449940386"
  }
 ]
