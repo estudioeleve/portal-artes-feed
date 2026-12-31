@@ -168877,5 +168877,19 @@
   "fonte": "Fato Real",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "08:23",
+  "id": "111918_24",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Temporal no RS mata grávida atingida por árvore e mulher sob telhado de galpão",
+  "titulo_orig": "Mulher que morreu durante tempestade no RS estava grávida; vítima era passageira de carro atingido por árvore",
+  "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/31/mulher-gravida-morre-arvore-carro-temporal-rs.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2026-12-31/111918_24.jpg",
+  "media_id": "18038077478872494"
  }
 ]
