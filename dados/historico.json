@@ -170277,5 +170277,19 @@
   "fonte": "Terra",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "16:33",
+  "id": "191747_39",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "LUTO",
+  "titulo": "Reboquista morto na MG-010 em Santa Luzia é velado com cortejo de guinchos",
+  "titulo_orig": "Familiares e amigos se despedem de reboquista que morreu atropelado na Grande BH",
+  "link": "https://noticias.r7.com/minas-gerais/familiares-e-amigos-se-despedem-de-reboquista-que-morreu-enquanto-trabalhava-em-bh-31122026/",
+  "fonte": "R7",
+  "arte": "artes/2026-12-31/191747_39.jpg",
+  "media_id": "18124006268609845"
  }
 ]
