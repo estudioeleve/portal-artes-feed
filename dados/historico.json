@@ -168583,5 +168583,19 @@
   "fonte": "Super Rádio Tupi",
   "arte": "artes/2026-12-31/091802_146.jpg",
   "media_id": "18040221527885326"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "07:00",
+  "id": "091729_0",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Cubana que vive em BH chorou com ataque dos EUA, mas família na ilha está bem",
+  "titulo_orig": "'Não é hora de chorar': cubana que vive em Minas relata medo após ataque dos EUA",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/31/nao-e-hora-de-chorar-cubana-que-vive-em-minas-relata-medo-apos-ataque-dos-eua.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-31/091729_0.jpg",
+  "media_id": "SITE"
  }
 ]
