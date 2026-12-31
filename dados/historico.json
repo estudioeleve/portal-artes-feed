@@ -170501,5 +170501,19 @@
   "fonte": "RCWTV",
   "arte": "artes/2026-12-31/202127_6.jpg",
   "media_id": "18131581625314861"
+ },
+ {
+  "id": "denuncia_24631",
+  "data": "2026-12-31",
+  "hora": "18:05",
+  "media_id": "18201694849403877",
+  "titulo": "Denúncia do leitor OC-2026-24631",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:24631",
+  "arte": "dados/reels/den-24631.mp4"
  }
 ]
