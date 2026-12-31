@@ -170655,5 +170655,19 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2026-12-31/211817_25.jpg",
   "media_id": "17929844382451612"
+ },
+ {
+  "id": "denuncia_24678",
+  "data": "2026-12-31",
+  "hora": "18:44",
+  "media_id": "17935619802280935",
+  "titulo": "Denúncia do leitor OC-2026-24678",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:24678",
+  "arte": "dados/reels/den-24678.mp4"
  }
 ]
