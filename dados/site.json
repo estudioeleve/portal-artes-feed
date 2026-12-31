@@ -1,22 +1,5 @@
 [
  {
-  "id": "261228_002832_4",
-  "data": "2026-12-28T21:30:05-03:00",
-  "titulo": "Prefeito de Pedro Leopoldo visita o P.A. Central e acompanha atendimento de urgência",
-  "linha_fina": "Emiliano Santos esteve na unidade, que funciona junto ao Hospital Municipal, ao lado do diretor clínico.",
-  "categoria": "pedro-leopoldo",
-  "texto": "<p>O prefeito de Pedro Leopoldo, Emiliano Santos, visitou nesta segunda-feira (28) o P.A. Central do município para acompanhar o atendimento prestado à população.</p>\n<p>Segundo o prefeito, a visita faz parte da rotina de trabalho da gestão. Nas redes sociais, ele afirmou que acompanhar de perto o funcionamento da unidade reforça o compromisso da administração com a saúde.</p>\n<p>Emiliano esteve acompanhado do diretor clínico do P.A. Central, o médico Pedro Garrido.</p>\n<p>O P.A. Central é a porta de entrada do atendimento de urgência e emergência de Pedro Leopoldo. A unidade funciona junto ao Hospital Municipal e recebe moradores de toda a cidade que precisam de atendimento imediato.</p>\n<p>A movimentação nas unidades de urgência costuma crescer no fim de ano, com o calor, as viagens e as festas. A orientação é procurar o P.A. em casos de urgência e deixar consultas de rotina para as unidades básicas de saúde.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/002832_4.jpg",
-  "credito_foto": "Emiliano Santos/Instagram",
-  "fonte": "Prefeitura de Pedro Leopoldo",
-  "resumos": "",
-  "tags": [
-   "Pedro Leopoldo",
-   "Emiliano Santos",
-   "Saúde"
-  ]
- },
- {
   "id": "261228_212500_cuba_resumo",
   "data": "2026-12-28T21:30:05-03:00",
   "titulo": "EUA x Cuba: o que aconteceu nesta segunda-feira, do ataque em Havana à reação do mundo",
@@ -7456,6 +7439,25 @@
    "comércio",
    "Minas Gerais",
    "fim de ano"
+  ]
+ },
+ {
+  "id": "261230_001741_peba",
+  "data": "2026-12-30T21:18:21-03:00",
+  "titulo": "Batida entre moto e caminhonete mata dois homens na MG-231, em Paraopeba",
+  "linha_fina": "Motociclista de 45 anos e passageiro de 76 anos da caminhonete morreram no local, no km 53 da rodovia; motorista teve ferimentos leves.",
+  "categoria": "luto",
+  "texto": "<p>Um acidente entre uma motocicleta e uma caminhonete deixou dois homens mortos e um ferido na tarde desta quarta-feira (30), na MG-231, em Paraopeba, na região Central de Minas Gerais. A batida aconteceu na altura do km 53, perto do Hotel Fazenda Casa Grande e da Estância do Lago, no sentido da BR-040.</p>\n<p>Segundo o Corpo de Bombeiros, a motocicleta, uma Kawasaki Ninja, bateu na lateral direita de uma Fiat Toro. Com a força do impacto, o motociclista foi arremessado contra a caminhonete, atravessou o vidro lateral e ficou preso dentro do veículo.</p>\n<p>Morreram no local o motociclista, de 45 anos, natural de Peçanha, e um passageiro da caminhonete, de 76 anos, natural de Araçaí. Os dois ficaram presos às ferragens.</p>\n<p>O motorista da Fiat Toro, de 39 anos, natural de Sete Lagoas, teve ferimentos leves e foi atendido pelo Serviço de Atendimento Móvel de Urgência (Samu). Uma mulher que estava no banco de trás da caminhonete não se feriu.</p>\n<p>De acordo com relatos de testemunhas, a caminhonete fazia uma manobra para atravessar a rodovia e entrar em uma estrada de terra quando aconteceu a colisão. A Polícia Civil fez a perícia no local, e as causas do acidente serão investigadas.</p>\n<p>O Portal ONE News se solidariza com as famílias e os amigos das vítimas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/001741_peba.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Paraopeba",
+   "MG-231",
+   "Acidente",
+   "Corpo de Bombeiros",
+   "Minas Gerais"
   ]
  }
 ]
