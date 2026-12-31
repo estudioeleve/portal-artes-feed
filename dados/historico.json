@@ -170459,5 +170459,19 @@
   "fonte": "DeFato Online",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "id": "denuncia_22453",
+  "data": "2026-12-31",
+  "hora": "17:08",
+  "media_id": "18099150812189487",
+  "titulo": "Denúncia do leitor OC-2026-22453",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:22453",
+  "arte": "dados/reels/den-22453.mp4"
  }
 ]
