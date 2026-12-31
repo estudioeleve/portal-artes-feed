@@ -168723,5 +168723,19 @@
   "fonte": "G1",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "07:30",
+  "id": "102428_17",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Quenianos vencem a São Silvestre e Núbia Oliveira é 3ª pelo terceiro ano seguido",
+  "titulo_orig": "Quenianos dominam São Silvestre 2026, e Núbia Oliveira leva o Brasil ao pódio",
+  "link": "https://ge.globo.com/atletismo/noticia/2026/12/31/quenianos-sao-campeoes-da-sao-silvestre-2026-nubia-oliveira-completa-o-podio-pelo-3o-ano-seguido.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "artes/2026-12-31/102428_17.jpg",
+  "media_id": "18106374338443593"
  }
 ]
