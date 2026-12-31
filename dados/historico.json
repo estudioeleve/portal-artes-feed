@@ -169857,5 +169857,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2026-12-31/171722_6.jpg",
   "media_id": "18109127747368899"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "14:24",
+  "id": "172326_139",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Cerca de 240 alunos da Guarda Municipal de BH fazem mutirão de doação de sangue no Hemominas",
+  "titulo_orig": "Alunos da Guarda Municipal de BH se mobilizam para doar sangue",
+  "link": "https://prefeitura.pbh.gov.br/noticias/alunos-da-guarda-municipal-de-bh-se-mobilizam-para-doar-sangue",
+  "fonte": "Prefeitura de Belo Horizonte",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "14:24",
+  "id": "172400_13",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Emater-MG investe R$ 10 milhões em carros, computadores e digitalização do atendimento ao produtor",
+  "titulo_orig": "Emater-MG investe cerca de R$ 10 milhões em infraestrutura e tecnologia",
+  "link": "https://www.agenciaminas.mg.gov.br/noticia/emater-mg-investe-cerca-de-r-10-milhoes-em-infraestrutura-e-tecnologia",
+  "fonte": "www.agenciaminas.mg.gov.br",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
