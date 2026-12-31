@@ -1,24 +1,5 @@
 [
  {
-  "id": "261229_151814_14",
-  "data": "2026-12-29T12:22:31-03:00",
-  "titulo": "Irmãos são detidos com armas durante investigação de homicídio em Betim",
-  "linha_fina": "Leonardo Henrique Santos, de 33 anos, foi morto no Campos Elíseos; irmãos de 25 e 23 anos negam o crime e foram autuados por posse de arma",
-  "categoria": "betim",
-  "texto": "<p>Dois irmãos, de 25 e 23 anos, foram detidos nesta terça-feira (29) com armas de fogo durante a investigação do assassinato de Leonardo Henrique Santos, de 33 anos, em Betim, na Região Metropolitana de Belo Horizonte. O crime aconteceu na noite de domingo (27), no bairro Campos Elíseos.</p><p>Segundo a Polícia Militar, os dois foram apontados como possíveis autores do homicídio. Na casa deles, no mesmo bairro, os policiais encontraram uma pistola e um revólver. Os irmãos foram levados à Delegacia de Plantão de Betim.</p><p>Na delegacia, eles negaram participação na morte de Leonardo. Os dois foram autuados por posse ilegal de arma de fogo, com fiança fixada em R$ 20 mil, e a expectativa era de que fossem liberados depois do pagamento.</p><p>Uma das hipóteses levantadas no início da apuração é de motivação passional: a vítima teria se envolvido com a irmã dos suspeitos, uma adolescente de 15 anos. A PM também apurou que Leonardo teria histórico de envolvimento com o tráfico de drogas.</p><p>Até agora não há confirmação de que os irmãos tenham participado do homicídio. A motivação e a autoria do crime continuam sob investigação da Polícia Civil. Leonardo deixa um filho de 16 anos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/151814_14.jpg",
-  "credito_foto": "Foto: Imagens cedidas/Rádio Itatiaia",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Betim",
-   "Campos Elíseos",
-   "PMMG",
-   "Homicídio",
-   "Segurança"
-  ]
- },
- {
   "id": "261229_151824_62",
   "data": "2026-12-29T12:22:31-03:00",
   "titulo": "CRAS e CREAS de Pedro Leopoldo fecham no Ano-Novo; veja os telefones de plantão",
@@ -7436,6 +7417,25 @@
    "Câmara dos Deputados",
    "Polícia Federal",
    "Política"
+  ]
+ },
+ {
+  "id": "261231_151604_s-bh",
+  "data": "2026-12-31T12:16:39-03:00",
+  "titulo": "Funcionário de 72 anos morre prensado por elevador em supermercado de Varginha",
+  "linha_fina": "Idoso trabalhava no açougue da unidade do Supermercados BH; elevador teve falha mecânica e ele foi prensado ao tentar sair, segundo os Bombeiros.",
+  "categoria": "luto",
+  "texto": "<p>Um funcionário de 72 anos morreu na manhã desta quinta-feira (31/12) depois de ser prensado pelo mecanismo de um elevador em uma unidade do Supermercados BH na Avenida Benjamin Constant, na região central de Varginha, no Sul de Minas. O idoso trabalhava no açougue da loja.</p><p>De acordo com o Corpo de Bombeiros, o elevador apresentou uma falha mecânica e deixou pessoas presas dentro dele. Durante uma tentativa de sair do equipamento, o trabalhador acabou prensado entre o mecanismo do elevador e a estrutura do poço.</p><p>Quando os bombeiros chegaram, a vítima estava inconsciente e em parada cardiorrespiratória. As equipes começaram as manobras de reanimação, que continuaram com o apoio do Samu, mas o funcionário não resistiu. A Polícia Militar também foi acionada para a ocorrência.</p><p>Durante o atendimento, as portas do supermercado ficaram fechadas: novos clientes não puderam entrar e quem estava fazendo compras precisou aguardar até a liberação da saída. Até a publicação desta matéria, não havia detalhes sobre o que causou a falha no elevador.</p><p>Em nota, o Supermercados BH disse lamentar profundamente a morte do colaborador e informou que as autoridades foram acionadas imediatamente. A empresa afirmou que acompanha os desdobramentos, colabora com as investigações e presta apoio à família, além de manifestar solidariedade aos familiares, amigos e colegas de trabalho.</p><p>O caso deve ser apurado pelas autoridades, que vão investigar as condições do equipamento e as circunstâncias do acidente. O Portal ONE News se solidariza com a família e os amigos da vítima.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-31/151604_s-bh.jpg",
+  "credito_foto": "Foto: Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Varginha",
+   "Supermercados BH",
+   "Corpo de Bombeiros",
+   "Acidente de Trabalho",
+   "Minas Gerais"
   ]
  }
 ]
