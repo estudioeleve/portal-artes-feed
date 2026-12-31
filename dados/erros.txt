@@ -1212,3 +1212,4 @@
 31/12/2026 07:30 rodada de notícias: EUA x Cuba sem foto boa (embaixada dos EUA orienta americanos a deixar Cuba, g1; só havia card do vídeo do g1). Já estava só no site.
 31/12/2026 10:29 rodada-noticias: matéria de Santa Luzia 111744_233 (consumo de água/falta d'água) está só no site; trava REPETIDO barrou o Instagram. Israel decide.
 2026-12-31 19:52 UTC denúncia 21948: painel bloqueado pelo Instagram (too many actions); publicada pelo Windsor (sem collab automática).
+2026-12-31 20:09 UTC denúncia 22453 (OC-2026-22453): painel bloqueado (too many actions); Windsor create_video_post deu timeout de 180s e o resultado é desconhecido (pode ter saído). NÃO marcada como postada; trava denuncia-22453 mantida (180 min). Próxima rodada: conferir no Instagram/Windsor se o Reel com 'OC-2026-22453' já está no ar antes de repostar; se estiver, só marcar postada (B4).
