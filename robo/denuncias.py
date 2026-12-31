@@ -139,7 +139,9 @@ def preparar(url):
   feitas={str(x) for x in load(FEITAS,[])}
   fila=[];itens=lista(url)
   tmp=f'{R}/fotos/denuncias';os.makedirs(tmp,exist_ok=True)
+  MAX=int(os.environ.get('DEN_MAX','2'))  # Israel 31/12/2026: preparar no máximo 2 por rodada (preparar todas estourava o tempo e nada saía)
   for d in itens:
+    if len(fila)>=MAX: print('limite de',MAX,'por rodada: o resto fica para a próxima');break
     i=str(d.get('id'))
     if i in feitas: print(i,'já postada (denuncias_postadas.json): pulando');continue
     # instagram_formato: 'feed' (só foto) ou 'reels' (tem vídeo). midia_tipo fica como reserva.
@@ -189,7 +191,7 @@ def preparar(url):
         vf=("[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30[b];"
             "[1:v]scale=1080:1920,format=rgba[o];[b][o]overlay=0:0:format=auto,format=yuv420p[v]")
         cmd=['ffmpeg','-y','-loglevel','error','-i',v,'-loop','1','-i',a,'-filter_complex',vf,
-             '-map','[v]','-map','0:a?','-shortest','-c:v','libx264','-preset','medium','-crf','20','-r','30',
+             '-map','[v]','-map','0:a?','-shortest','-c:v','libx264','-preset','veryfast','-crf','20','-r','30',
              '-c:a','aac','-b:a','128k','-ar','44100','-movflags','+faststart',f'{R}/{out}']
         subprocess.run(cmd,check=True)
         it['arquivo']=out
