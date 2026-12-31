@@ -1,23 +1,5 @@
 [
  {
-  "id": "261228_012417_100",
-  "data": "2026-12-28T22:28:45-03:00",
-  "titulo": "Suspeito de tráfico é preso no Morro do Papagaio após oferecer arma a policiais para não ser levado",
-  "linha_fina": "Segundo a PM, homem foi abordado com maconha na Vila Santa Rita de Cássia; cocaína foi achada em um beco próximo.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A Polícia Militar prendeu nesta segunda-feira (28) um homem suspeito de tráfico de drogas no Morro do Papagaio, na região Centro-Sul de Belo Horizonte. Segundo a corporação, além das drogas, ele teria oferecido uma arma de fogo aos policiais para não ser preso e também vai responder por corrupção ativa.</p>\n<p>A abordagem aconteceu durante patrulhamento na Rua São Tomás de Aquino, na Vila Santa Rita de Cássia, que faz parte do aglomerado. Na revista, os militares encontraram três buchas de maconha com o suspeito.</p>\n<p>Em seguida, a equipe fez buscas em um beco próximo ao local da abordagem e, de acordo com a PM, localizou pinos de cocaína e outras porções da droga. O material foi apreendido.</p>\n<p>Segundo o relato da Polícia Militar, ao perceber que seria levado, o homem tentou negociar a própria liberdade e ofereceu uma arma aos militares em troca de não ser conduzido. A conduta foi registrada como suspeita de corrupção ativa, crime de oferecer vantagem indevida a agente público.</p>\n<p>O suspeito foi encaminhado à delegacia, onde o caso será registrado pela Polícia Civil. A identidade dele não foi divulgada. Denúncias sobre tráfico podem ser feitas de forma anônima pelo Disque-Denúncia 181.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-28/012417_100.jpg",
-  "credito_foto": "Divulgação/PMMG",
-  "fonte": "BH 24 Horas",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Morro do Papagaio",
-   "PMMG",
-   "Segurança"
-  ]
- },
- {
   "id": "261228_012455_12",
   "data": "2026-12-28T22:28:45-03:00",
   "titulo": "Cantor Vando Lipert, ex-The Voice+, morre atropelado ao tentar ajudar vítimas de acidente no RS",
@@ -7455,6 +7437,25 @@
    "Marcelo Freixo",
    "Lula",
    "Direitos Humanos",
+   "Política"
+  ]
+ },
+ {
+  "id": "261230_001945_14",
+  "data": "2026-12-30T21:23:00-03:00",
+  "titulo": "Lula compara ataque a Cuba à invasão do Iraque e diz que EUA inventaram mentira",
+  "linha_fina": "Em live, presidente comparou a justificativa americana à usada para invadir o Iraque em 2003 e disse que drones cubanos não ameaçavam os EUA.",
+  "categoria": "mundo",
+  "texto": "<p>O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta quarta-feira (30) que os Estados Unidos inventaram uma mentira para justificar o ataque militar a Cuba. A declaração foi feita durante a última transmissão ao vivo do presidente neste ano, ao lado do deputado federal André Janones (Rede-MG).</p><p>Segundo Lula, os drones cubanos citados pelo governo de Donald Trump não representavam ameaça ao território americano. Ele disse que os equipamentos seriam parecidos com drones vendidos comercialmente por cerca de R$ 2 mil e comparou a justificativa à usada pelos EUA para invadir o Iraque em 2003, com a alegação de armas químicas.</p><p>\"É impressionante a capacidade de inventar história que os Estados Unidos têm para tentar enganar o mundo\", afirmou o presidente. \"Cuba nunca pensou invadir Miami porque Cuba conhece o seu tamanho\", completou.</p><p>Lula também relacionou o momento da ofensiva à posse dos novos congressistas americanos, quando o Partido Democrata assume a maioria na Câmara e no Senado. Ele contou ter conversado por cerca de 40 minutos por telefone com o presidente cubano, Miguel Díaz-Canel, na terça-feira (29).</p><p>O governo Trump sustenta que o ataque ao Porto de Havana, na madrugada de 28 de dezembro, destruiu um programa de drones e mísseis que, segundo a Casa Branca, ameaçava a segurança dos Estados Unidos.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/001945_14.jpg",
+  "credito_foto": "Reprodução/Poder360",
+  "fonte": "Poder360",
+  "resumos": "",
+  "tags": [
+   "Lula",
+   "Cuba",
+   "Donald Trump",
+   "Estados Unidos",
    "Política"
   ]
  }
