@@ -169283,5 +169283,19 @@
   "fonte": "Estado de Minas",
   "arte": "artes/2026-12-31/142448_60.jpg",
   "media_id": "17904158745611801"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "11:29",
+  "id": "142505_28",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "EUA x Cuba: inteligência americana não vê indício de mísseis citados por Trump",
+  "titulo_orig": "EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump, diz agência",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/31/inteligencia-eua-nao-tem-indicios-cuba-desenvolvendo-misseis-diz-agencia.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2026-12-31/142505_28.jpg",
+  "media_id": "18110466440457799"
  }
 ]
