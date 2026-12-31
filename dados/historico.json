@@ -169437,5 +169437,33 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-31/151604_s-bh.jpg",
   "media_id": "18113204495216819"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "12:20",
+  "id": "151824_25",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "EUA x Cuba: soldados e blindados são posicionados em pontos estratégicos de Havana",
+  "titulo_orig": "EUA x Cuba: veículos militares e soldados são posicionados em Havana",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/31/veiculos-militares-armados-e-soldados-sao-posicionados-na-capital-de-cuba.ghtml",
+  "fonte": "g1",
+  "arte": "artes/2026-12-31/151824_25.jpg",
+  "media_id": "17911919619416031"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "12:21",
+  "id": "151833_0",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "POLÍCIA",
+  "titulo": "Homem é preso após agredir companheira e manter filha de 4 anos refém em BH",
+  "titulo_orig": "Homem é preso após fazer filha de 4 anos refém e agredir companheira em BH; veja vídeo do resgate",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/31/homem-e-preso-apos-fazer-filha-de-4-anos-refem-e-agredir-mae-da-crianca-em-bh.ghtml",
+  "fonte": "g1",
+  "arte": "artes/2026-12-31/151833_0.jpg",
+  "media_id": "17923078614259189"
  }
 ]
