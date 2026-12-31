@@ -169899,5 +169899,19 @@
   "fonte": "agenciabrasil.ebc.com.br",
   "arte": "artes/2026-12-31/171847_49.jpg",
   "media_id": "18061828085583051"
+ },
+ {
+  "id": "denuncia_21204",
+  "data": "2026-12-31",
+  "hora": "14:43",
+  "media_id": "17929265577449318",
+  "titulo": "Denúncia do leitor OC-2026-21204",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:21204",
+  "arte": "artes/denuncias/2026-12-31/denuncia_21204.jpg"
  }
 ]
