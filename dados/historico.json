@@ -169675,5 +169675,19 @@
   "fonte": "G1",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "13:22",
+  "id": "161734_97",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "EDUCAÇÃO",
+  "titulo": "Minas autoriza 30 novos Colégios Tiradentes, com unidades em Santa Luzia e região",
+  "titulo_orig": "Governo de Minas autoriza a criação de mais 30 Colégios Tiradentes",
+  "link": "https://www.em.com.br/gerais/2026/12/7561826-governo-de-minas-autoriza-a-criacao-de-mais-30-colegios-tiradentes.html",
+  "fonte": "Estado de Minas",
+  "arte": "artes/2026-12-31/161734_97.jpg",
+  "media_id": "18138078319839116"
  }
 ]
