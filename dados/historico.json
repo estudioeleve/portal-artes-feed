@@ -170305,5 +170305,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-31/191551_20.jpg",
   "media_id": "17909179017674493"
+ },
+ {
+  "id": "denuncia_21948",
+  "data": "2026-12-31",
+  "hora": "16:52",
+  "media_id": "18165101425507292",
+  "titulo": "Denúncia do leitor OC-2026-21948",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "Portal Luziense",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:21948",
+  "arte": "dados/reels/den-21948.mp4"
  }
 ]
