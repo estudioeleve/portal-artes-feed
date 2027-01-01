@@ -1,24 +1,5 @@
 [
  {
-  "id": "261229_021956_6",
-  "data": "2026-12-29T23:22:17-03:00",
-  "titulo": "Indicação ao STF adiada trava 43 vagas em agências reguladoras e órgãos federais",
-  "linha_fina": "Acordo entre Lula e Alcolumbre deixa nomeações em 16 instituições para depois da escolha do novo ministro do Supremo.",
-  "categoria": "politica",
-  "texto": "<p>O adiamento para 2027 da escolha de um novo ministro do Supremo Tribunal Federal (STF) também deixou paradas as indicações para cargos de direção em agências reguladoras e outros órgãos federais. São 43 vagas abertas em 16 instituições.</p>\n<p>As definições só devem sair depois de resolvido quem será o 11º integrante do Supremo, conforme acordo entre o presidente Lula (PT) e o presidente do Senado, Davi Alcolumbre (União Brasil-AP).</p>\n<p>A demora afeta órgãos que fiscalizam setores importantes da economia, como as agências de energia elétrica, petróleo, planos de saúde, telecomunicações e proteção de dados. Em parte deles, os cargos de direção estão sendo ocupados por interinos; em outros, as cadeiras seguem vazias.</p>\n<p>Legalmente, as vagas nas agências não dependem da escolha para o STF. Mas a negociação dos nomes e a aprovação passam pelo mesmo ambiente de articulação entre o Palácio do Planalto e o Senado, que precisa sabatinar e aprovar os indicados.</p>\n<p>O impasse se agravou depois da rejeição, em abril, do nome de Jorge Messias para o Supremo, a primeira vez desde 1894 que o Senado negou uma indicação para a corte. A derrota aumentou a crise entre Lula e Alcolumbre e atrapalhou as negociações para outros cargos.</p>\n<p>O governo pretendia acelerar as indicações antes do fim do ano, aproveitando a atual composição do Congresso, mas os nomes ficaram para o próximo ano.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/021956_6.jpg",
-  "credito_foto": "Mateus Bonomi/Reuters",
-  "fonte": "Folha de S.Paulo",
-  "resumos": "",
-  "tags": [
-   "STF",
-   "Agências reguladoras",
-   "Lula",
-   "Alcolumbre",
-   "Senado"
-  ]
- },
- {
   "id": "261229_022000_79",
   "data": "2026-12-29T23:22:18-03:00",
   "titulo": "Zoo de BH comemora 20 nascimentos em 2026 e prepara programação gratuita para as férias",
@@ -7447,6 +7428,24 @@
    "BRB",
    "Brasília",
    "Política"
+  ]
+ },
+ {
+  "id": "261231_023601_146",
+  "data": "2026-12-31T23:36:38-03:00",
+  "titulo": "Betim recria a Funarbe, que volta a comandar a cultura da cidade a partir desta sexta",
+  "linha_fina": "Fundação desativada desde 2020 substitui a Secretaria de Cultura e terá orçamento próprio; concurso público deve ser anunciado.",
+  "categoria": "betim",
+  "texto": "<p>A Fundação Artístico-Cultural de Betim (Funarbe) está de volta. O retorno foi anunciado nesta quinta-feira (31 de dezembro) pelo secretário municipal de Cultura, Thiago Flores, e passa a valer nesta sexta-feira, 1º de janeiro de 2027.</p>\n<p>A recriação da fundação foi aprovada pela Câmara Municipal em julho e promulgada pelo prefeito. Desativada desde 2020, a Funarbe nunca deixou de existir oficialmente: o CNPJ da instituição continuou ativo na Receita Federal durante todo esse período.</p>\n<p>Com a reativação, a fundação reassume a gestão das políticas culturais do município, que estava com a Secretaria Municipal de Cultura (Secult). A secretaria será extinta, e as atribuições passam para a Funarbe, que terá mais autonomia administrativa, orçamento próprio e independência na gestão.</p>\n<p>Os recursos do Fundo Municipal de Cultura, hoje ligados à Secult, também passarão a ser administrados diretamente pela fundação. A expectativa é que a Prefeitura anuncie em breve um concurso público para a Funarbe.</p>\n<p>No passado, a instituição foi responsável por iniciativas conhecidas dos moradores, como os Centros Populares de Cultura (CPCs), espalhados pelas regionais da cidade, e o projeto Sexta Melhor.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-31/023601_146.jpg",
+  "credito_foto": "Anselmo UBL/Portal Agita",
+  "fonte": "Portal Agita",
+  "resumos": "",
+  "tags": [
+   "Betim",
+   "Funarbe",
+   "Cultura",
+   "Região Metropolitana"
   ]
  }
 ]

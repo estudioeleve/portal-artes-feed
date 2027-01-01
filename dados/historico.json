@@ -171425,5 +171425,33 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-31/022026_119.jpg",
   "media_id": "17950620852383856"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "23:36",
+  "id": "023601_146",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Betim recria a Funarbe, que volta a comandar a cultura da cidade a partir desta sexta",
+  "titulo_orig": "Secretário anuncia retorno da Fundação Artístico-Cultural de Betim (Funarbe), que assume a gestão cultural da cidade",
+  "link": "https://portalagita.com.br/secretario-anuncia-retorno-da-fundacao-artistico-cultural-de-betim-funarbe-que-assume-a-gestao-cultural-da-cidade/",
+  "fonte": "Portal Agita",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "23:36",
+  "id": "023606_65",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "Réveillon de Copacabana tem mais de 3,5 mil policiais, drones e 20 mil litros de água grátis",
+  "titulo_orig": "Governo do Estado realiza esquema especial para receber público no Réveillon de Copacabana - TV Prefeito",
+  "link": "https://tvprefeito.com/governo-do-estado-realiza-esquema-especial-para-receber-publico-no-reveillon-de-copacabana/",
+  "fonte": "TV Prefeito",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
