@@ -173693,5 +173693,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "20:23",
+  "id": "232101_oc=5",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "urgente",
+  "titulo": "EUA e Israel voltam a atacar o Irã; explosões são ouvidas em Teerã e Mashhad",
+  "titulo_orig": "EUA e Israel lançam novos ataques aéreos contra o Irã, dizem fontes | CNN Brasil",
+  "link": "https://www.cnnbrasil.com.br/internacional/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-dizem-fontes/",
+  "fonte": "CNN Brasil",
+  "arte": "artes/2027-01-01/232101_oc=5.jpg",
+  "media_id": "18000382976845549"
  }
 ]
