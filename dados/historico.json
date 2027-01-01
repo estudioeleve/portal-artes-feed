@@ -173119,5 +173119,19 @@
   "fonte": "www.otempo.com.br",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "16:30",
+  "id": "192630_-eua",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Cuba admite que fábrica bombardeada pelos EUA produzia drones militares",
+  "titulo_orig": "Cuba admite fabricação de drones militares após bombardeio dos EUA",
+  "link": "https://www.otempo.com.br/mundo/2027/1/1/cuba-admite-fabricacao-de-drones-militares-apos-bombardeio-dos-eua",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2027-01-01/192630_-eua.jpg",
+  "media_id": "18022194998993485"
  }
 ]
