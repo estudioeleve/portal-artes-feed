@@ -172181,5 +172181,33 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "10:23",
+  "id": "132314_81",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Primeiro bebê de 2027 no Sofia Feldman nasce 23 minutos depois da virada, na região Norte de BH",
+  "titulo_orig": "Primeiro bebê do ano em BH nasce 23 minutos após a virada, no Sofia Feldman",
+  "link": "https://rede98.com.br/noticias/bh-regiao/primeiro-bebe-do-ano-em-bh-nasce-23-minutos-apos-a-virada-no-sofia-feldman/",
+  "fonte": "Rede 98",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "10:23",
+  "id": "132319_266",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Família oferece recompensa por cadelinha Kiara, desaparecida em Sete Lagoas",
+  "titulo_orig": "Família oferece recompensa por cadelinha desaparecida em Sete Lagoas",
+  "link": "https://pordentrodetudo.com.br/familia-oferece-recompensa-por-cadelinha-desaparecida-em-sete-lagoas/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
