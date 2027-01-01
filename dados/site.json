@@ -1,24 +1,5 @@
 [
  {
-  "id": "261229_002839_28",
-  "data": "2026-12-29T21:35:25-03:00",
-  "titulo": "Dois caças F-16 dos EUA colidem em pista de aeroporto no Arizona e pegam fogo",
-  "linha_fina": "Batida aconteceu durante o taxiamento em Tucson; os dois pilotos escaparam sem ferimentos aparentes e a FAA investiga.",
-  "categoria": "mundo",
-  "texto": "<p>Dois caças F-16 da Força Aérea dos Estados Unidos colidiram nesta terça-feira (29) no Aeroporto Internacional de Tucson, no estado do Arizona. As duas aeronaves pegaram fogo depois da batida, mas os pilotos conseguiram sair a tempo.</p><p>De acordo com a Administração Federal de Aviação dos Estados Unidos (FAA), o acidente aconteceu em solo, enquanto os caças se deslocavam por uma pista de taxiamento do aeroporto.</p><p>Segundo a agência, um controlador de tráfego aéreo orientou o primeiro F-16 a parar para permitir a passagem de outra aeronave. Nesse momento, o segundo caça, que vinha logo atrás, atingiu a parte traseira do primeiro.</p><p>As equipes de emergência do aeroporto foram acionadas e apagaram o incêndio. Imagens que circulam nas redes sociais mostram os dois aviões cobertos pelo que parece ser espuma usada no combate às chamas.</p><p>Os pilotos passaram por avaliação médica. Um porta-voz da Força Aérea informou que nenhum deles apresentava ferimentos aparentes.</p><p>A FAA abriu uma investigação para apurar as causas da colisão e informou que um relatório preliminar poderá ser divulgado já nesta quarta-feira (30).</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/002839_28.jpg",
-  "credito_foto": "Reuters",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Estados Unidos",
-   "F-16",
-   "Força Aérea dos EUA",
-   "Arizona",
-   "Mundo"
-  ]
- },
- {
   "id": "261229_002943_70",
   "data": "2026-12-29T21:35:25-03:00",
   "titulo": "Ar-condicionado dos ônibus de BH passa a ser fiscalizado também nos corredores",
@@ -7452,5 +7433,18 @@
    "MSC Virtuosa",
    "Corpo de Bombeiros"
   ]
+ },
+ {
+  "id": "261231_001641_anja",
+  "data": "2026-12-31T21:18:36-03:00",
+  "titulo": "Réveillon volta à Pampulha depois de seis anos e começa com homenagem a Iemanjá",
+  "linha_fina": "Festa com o tema \"Água que move\" tem shows, espetáculo de águas e fogos de baixo ruído até 0h30 na orla da lagoa.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Depois de seis anos, a Lagoa da Pampulha voltou a ser o palco do Réveillon de Belo Horizonte nesta quinta-feira (31). Com o tema \"Água que move\", a festa tem shows, espetáculo de águas e luzes e queima de fogos de baixo ruído até 0h30, num dos principais cartões-postais da capital. A programação é apresentada pela Copasa, com apoio do Governo de Minas.</p>\n<p>A abertura foi uma homenagem a Iemanjá, divindade ligada às águas nas religiões de matriz africana. Batizada de \"Flores para as águas\", a atividade teve como proposta celebrar a ancestralidade, a fé, a diversidade religiosa e a esperança de um novo ciclo, segundo a Secretaria de Estado de Cultura e Turismo de Minas Gerais.</p>\n<p>A homenagem foi conduzida por Mãe Andréa de Oyá, ialorixá da casa de Candomblé Ilê Àṣẹ Omi Ogunsadê. Ela explicou que Iemanjá reina sobre as águas e que, no Brasil, ficou conhecida popularmente como \"Rainha do Mar\". Um cesto com flores e frutas, decorado com laços, foi levado até a lagoa. Antes da entrega, os materiais que não se decompõem, como a imagem, as conchas e os tecidos, foram retirados.</p>\n<p>Minas Gerais não tem mar, mas a orla da Pampulha é, há muitos anos, ponto de homenagens a Iemanjá e Oxum. Fiéis costumam levar flores, entoar cânticos e fazer celebrações às margens da lagoa, principalmente perto do Portal da Memória, escultura do artista Jorge dos Anjos que representa Iemanjá. Desta vez, a homenagem aconteceu perto do palco principal, na Praça Geralda Damata Pimentel.</p>\n<p>A tradição de lembrar Iemanjá na virada do ano vai além do Candomblé e da Umbanda: muita gente, de diferentes crenças, usa roupa branca, entrega flores e faz pedidos de proteção para o novo ano.</p>\n<p>A festa segue pela noite na orla da lagoa, com a contagem regressiva para 2027 e os fogos de baixo ruído, escolhidos para reduzir o impacto em animais e em pessoas sensíveis ao barulho.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-31/001641_anja.jpg",
+  "credito_foto": "Rodney Costa/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": []
  }
 ]
