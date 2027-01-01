@@ -1,23 +1,5 @@
 [
  {
-  "id": "261230_221827_21",
-  "data": "2026-12-30T19:23:00-03:00",
-  "titulo": "Uber tira 20 modelos de carro do Comfort e do Black a partir de 11 de janeiro",
-  "linha_fina": "Argo, Polo, Cruze e Duster estão na lista; carros excluídos podem continuar rodando no UberX ou no Comfort, conforme a categoria.",
-  "categoria": "brasil",
-  "texto": "<p>A Uber vai excluir 20 modelos de carros das categorias Comfort e Black a partir de 11 de janeiro de 2027. Entre os veículos que saem estão Fiat Argo, Volkswagen Polo, Chevrolet Cruze e Renault Duster. A mudança vale independentemente do ano de fabricação dos carros listados.</p>\n<p>Segundo a empresa, a atualização levou em conta pesquisas com passageiros e critérios como espaço interno, acabamento e conforto durante as viagens. A medida não impede que os motoristas continuem trabalhando com esses carros em outras modalidades do aplicativo.</p>\n<p>Deixam o Uber Comfort: Chevrolet Joy Plus, Chevrolet Prisma, Fiat Argo, JAC iEV 40, JAC J3 Turin, Kia Rio, Peugeot 208, Renault Zoe, Toyota Yaris Hatch, Volkswagen Polo e Volkswagen Voyage. Esses carros poderão seguir rodando no UberX.</p>\n<p>Saem do Uber Black: Audi A3, Caoa Chery Arrizo 5, Chevrolet Cruze, Citroën C4 Cactus, Citroën C4 Lounge, Hyundai Ioniq, Renault Duster, Toyota Prius, Volkswagen Nivus e Volkswagen Virtus. Eles poderão operar no Comfort, desde que atendam às exigências da categoria.</p>\n<p>O Virtus tem regra diferente: será retirado do Black só em 5 de julho de 2027, e até lá apenas unidades fabricadas a partir de 2025 poderão rodar na categoria. O BYD Dolphin também terá permanência limitada no Black: o cadastro do modelo será aceito até 31 de dezembro de 2026, e os carros já registrados poderão circular até 31 de dezembro de 2027.</p>\n<p>A Uber também atualizou o ano mínimo de fabricação exigido para outros veículos, que varia de acordo com a cidade de cadastro. Motoristas devem conferir as regras no próprio aplicativo.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/221827_21.jpg",
-  "credito_foto": "Divulgação/Uber",
-  "fonte": "TechTudo",
-  "resumos": "",
-  "tags": [
-   "Uber",
-   "Motoristas de aplicativo",
-   "Transporte",
-   "Carros"
-  ]
- },
- {
   "id": "261230_221949_15",
   "data": "2026-12-30T19:23:01-03:00",
   "titulo": "Lula escolhe governador do Piauí, Rafael Fonteles, para comandar o Ministério da Educação",
@@ -7455,6 +7437,25 @@
    "Senado",
    "Anvisa",
    "Aneel"
+  ]
+ },
+ {
+  "id": "270101_222711_355",
+  "data": "2027-01-01T19:27:25-03:00",
+  "titulo": "Novo foi o partido que menos votou com o governo Lula na Câmara entre 2023 e 2026",
+  "linha_fina": "Deputados do Novo seguiram a orientação do governo em só 16,3% das votações; no PL, maior partido de oposição, o índice foi de 24,8%.",
+  "categoria": "politica",
+  "texto": "<p>Os deputados do Partido Novo foram os que menos votaram com o governo Lula durante o terceiro mandato do presidente, entre 2023 e 2026. Segundo levantamento da coluna de Andreza Matais, do Metrópoles, feito com base nos Dados Abertos da Câmara, os integrantes do partido seguiram a orientação do líder do governo em apenas 16,3% das votações.</p>\n<p>O índice é bem menor que o do PL, maior partido de oposição, cujos deputados votaram de forma governista em 24,8% das ocasiões.</p>\n<p>Logo depois do Novo aparece o partido Missão, ligado ao MBL. O único representante da sigla na Câmara, o deputado Kim Kataguiri (SP), acompanhou a liderança do governo em 21,2% das votações.</p>\n<p>De acordo com o levantamento, apenas seis partidos votaram com o governo em menos da metade das vezes ao longo do terceiro mandato: Novo, Missão, PL, PRD, Cidadania e Patriota. Todos os demais acompanharam o governo na maioria das votações.</p>\n<p>Os números ajudam a mostrar o desafio do presidente na relação com o Congresso no quarto mandato, que começa com a posse na terça-feira (5). A nova composição da Câmara e do Senado, eleita em 2026, toma posse em 1º de fevereiro, quando também serão escolhidos os presidentes das duas Casas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/222711_355.jpg",
+  "credito_foto": "Kebec Nogueira/Metrópoles",
+  "fonte": "Metrópoles",
+  "resumos": "",
+  "tags": [
+   "Câmara dos Deputados",
+   "Partido Novo",
+   "PL",
+   "Lula",
+   "Política"
   ]
  }
 ]
