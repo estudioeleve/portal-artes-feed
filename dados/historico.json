@@ -171887,5 +171887,19 @@
   "fonte": "G1",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "08:26",
+  "id": "112340_53",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Teto do MEI sobe hoje para R$ 110 mil e o microempreendedor pode ter 2 empregados",
+  "titulo_orig": "Novo limite de faturamento do MEI entra em vigor nesta sexta-feira (1º); veja o que muda",
+  "link": "https://jovempan.com.br/economia/novo-limite-de-faturamento-do-mei-entra-em-vigor-nesta-sexta-feira-1o-veja-o-que-muda/",
+  "fonte": "Jovem Pan",
+  "arte": "artes/2027-01-01/112340_53.jpg",
+  "media_id": "17947794429101010"
  }
 ]
