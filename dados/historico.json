@@ -173357,5 +173357,19 @@
   "fonte": "Portal Tempo Novo",
   "arte": "artes/2027-01-01/202452_23.jpg",
   "media_id": "18032642585866384"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "18:20",
+  "id": "211823_agua",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Copasa admite falha na água em Santa Luzia e mais 4 cidades e pede economia",
+  "titulo_orig": "Copasa admite falhas no abastecimento na Grande BH e pede economia de água",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/copasa-admite-falhas-no-abastecimento-na-grande-bh-e-pede-economia-de-agua",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2027-01-01/211823_agua.jpg",
+  "media_id": "18137313176514144"
  }
 ]
