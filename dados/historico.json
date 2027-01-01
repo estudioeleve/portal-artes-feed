@@ -173021,5 +173021,19 @@
   "fonte": "Faça sua denúncia",
   "link": "denuncia:24903",
   "arte": ""
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "16:23",
+  "id": "192151_m-bh",
+  "bloco": "bh",
+  "portal": "one",
+  "ed": "BELO HORIZONTE",
+  "titulo": "Incêndio atinge mata no bairro Serra, em BH, e chamas chegam perto de imóveis",
+  "titulo_orig": "Bombeiros combatem incêndio em área de mata em BH",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/bombeiros-combatem-incendio-em-area-de-mata-em-bh",
+  "fonte": "www.otempo.com.br",
+  "arte": "artes/2027-01-01/192151_m-bh.jpg",
+  "media_id": "18634611733066389"
  }
 ]
