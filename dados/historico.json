@@ -171621,5 +171621,19 @@
   "fonte": "G1",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "06:40",
+  "id": "092146_141",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Queima de fogos dura só três minutos e frustra o público na Praça da Liberdade",
+  "titulo_orig": "Público lamenta queima de fogos curta na Praça da Liberdade",
+  "link": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/cidades/2027/1/1/publico-lamenta-queima-de-fogos-curta-na-praca-da-liberdade.html",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-01/092146_141.jpg",
+  "media_id": "18002306831837857"
  }
 ]
