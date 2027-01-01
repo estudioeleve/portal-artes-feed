@@ -171761,5 +171761,19 @@
   "fonte": "Rádio Tucunaré",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "07:28",
+  "id": "102332_102",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Simples Nacional: regime de caixa acaba hoje e CBS e IBS ficam só para março",
+  "titulo_orig": "Simples Nacional: regime de caixa acaba em 1º de janeiro; CBS e IBS ficam para março",
+  "link": "https://espacodopovo.com.br/simples-nacional-2027-novas-regras/",
+  "fonte": "Espaço do Povo",
+  "arte": "artes/2027-01-01/102332_102.jpg",
+  "media_id": "18125380745072236"
  }
 ]
