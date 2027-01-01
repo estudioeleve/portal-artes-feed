@@ -171131,5 +171131,33 @@
   "fonte": "g1.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "21:32",
+  "id": "001623_4",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Ladrões levam cofre com armas e joias da casa de capitão da PM na Pampulha, em BH",
+  "titulo_orig": "Polícia procura suspeitos de roubarem armas e joias da casa de capitão da PM na Pampulha, em BH | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/policia-procura-suspeitos-de-roubarem-armas-e-joias-da-casa-de-capitao-da-pm-na-pampulha-em-bh/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2026-12-31/001623_4.jpg",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "21:33",
+  "id": "001639_19",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Shoppings vendem R$ 6,8 bilhões na semana do Natal e batem recorde no Brasil",
+  "titulo_orig": "Shoppings batem recorde no País; CDL criticou Natal apagado na Capital - A Crítica de Campo Grande",
+  "link": "https://acritica.net/economia/natal-2026-shoppings-recorde-cdl-critica-decoracao-centro-campo-grande/",
+  "fonte": "Abrasce",
+  "arte": "artes/2026-12-31/001639_19.jpg",
+  "media_id": "18141609284500545"
  }
 ]
