@@ -171649,5 +171649,19 @@
   "fonte": "Diário do Transporte",
   "arte": "artes/2027-01-01/092119_8.jpg",
   "media_id": "18365419042169626"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "07:04",
+  "id": "092139_17",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Cruzeiro começa 2027 sem nenhum reforço e busca zagueiro e lateral-esquerdo",
+  "titulo_orig": "Cruzeiro inicia o ano de 2027 sem nenhum reforço anunciado",
+  "link": "https://www.otempo.com.br/sports/cruzeiro/2027/1/1/cruzeiro-inicia-o-ano-de-2027-sem-nenhum-reforco-anunciado",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-01/092139_17.jpg",
+  "media_id": "17922285456492071"
  }
 ]
