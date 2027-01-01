@@ -173651,5 +173651,47 @@
   "fonte": "O Tempo",
   "arte": "artes/2027-01-01/221906_12.jpg",
   "media_id": "18002397702029007"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "20:18",
+  "id": "231542_3",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "santa_luzia",
+  "titulo": "Falha elétrica na Copasa afeta a água em bairros de Santa Luzia, BH e Sabará",
+  "titulo_orig": "Falha elétrica no Sistema Produtor Rio das Velhas afeta abastecimento de água em Belo Horizonte, Santa Luzia e Sabará - Notícias Copasa",
+  "link": "https://news.copasa.com.br/falha-eletrica-no-sistema-produtor-rio-das-velhas-afeta-abastecimento-de-agua-em-belo-horizonte-santa-luzia-e-sabara/",
+  "fonte": "Notícias Copasa",
+  "arte": "artes/2027-01-01/231542_3.jpg",
+  "media_id": "18124009696787032"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "20:18",
+  "id": "231546_47",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Sem água há quase 3 semanas, moradores de Esmeraldas fecham a MG-432 com fogo",
+  "titulo_orig": "Sem água há quase três semanas, moradores de Esmeraldas fecham rodovia e queimam pneus em protesto",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/sem-agua-ha-quase-tres-semanas-moradores-de-esmeraldas-fecham-rodovia-e-queimam-pneus-em-protesto",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-01/231546_47.jpg",
+  "media_id": "18143284798737632"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "20:18",
+  "id": "231549_42",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "IPTU, cartórios, taxas do Detran e ônibus: veja o que fica mais caro em BH no começo de 2027",
+  "titulo_orig": "Impostos, taxas e tarifas: saiba o que sobe em BH no início deste ano",
+  "link": "https://www.otempo.com.br/economia/2027/1/1/impostos-taxas-e-tarifas-saiba-o-que-sobe-em-bh-no-inicio-deste-ano",
+  "fonte": "O Tempo",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
