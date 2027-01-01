@@ -172643,5 +172643,19 @@
   "fonte": "O Tempo",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "13:31",
+  "id": "162444_45",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Atacante brasileiro Arthur Sales, ex-Vasco, morre após choque de cabeça em treino",
+  "titulo_orig": "Jogador brasileiro Arthur Sales, do Mamelodi Sundowns, morre após choque de cabeça em treino",
+  "link": "https://g1.globo.com/mundo/noticia/2027/01/01/jogador-brasileiro-arthur-sales-do-mamelodi-sundonws-morre.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2027-01-01/162444_45.jpg",
+  "media_id": "17922551526472352"
  }
 ]
