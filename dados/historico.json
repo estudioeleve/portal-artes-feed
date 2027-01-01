@@ -172811,5 +172811,19 @@
   "fonte": "G1",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "14:34",
+  "id": "171634_12",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Criança de 5 anos morre após caminhão com cimento tombar na BR-230, na Paraíba",
+  "titulo_orig": "Criança de 5 anos morre após caminhão tombar na Serra de Santa Luzia - Diamante Online",
+  "link": "https://www.diamanteonline.com.br/noticia/paraiba/2027/01/01/crianca-de-5-anos-morre-apos-caminhao-tombar-na-serra-de-santa-luzia/51861.html",
+  "fonte": "Diamante Online",
+  "arte": "artes/2027-01-01/171634_12.jpg",
+  "media_id": "18113933789248913"
  }
 ]
