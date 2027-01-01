@@ -1,24 +1,5 @@
 [
  {
-  "id": "261230_202715_55",
-  "data": "2026-12-30T17:32:01-03:00",
-  "titulo": "Natal fraco: 46% dos lojistas mineiros dizem ter vendido menos que no ano passado",
-  "linha_fina": "Pesquisa da Fecomércio MG aponta consumidor cauteloso, pouco movimento e endividamento como motivos da queda nas vendas",
-  "categoria": "comercio",
-  "texto": "<p>O Natal de 2026 ficou abaixo do esperado para quase metade do comércio de Minas Gerais. Segundo o Monitor de Vendas de Natal, feito pela Fecomércio MG e divulgado nesta quarta-feira (30), 46,2% das empresas ouvidas avaliaram que venderam menos do que no ano anterior. Para 33,2%, o resultado foi parecido, e apenas 20,7% registraram vendas melhores.</p>\n<p>O consumidor mais cauteloso foi o principal motivo citado pelos empresários que tiveram resultado pior, lembrado por 40,7% deles. Em seguida aparecem o baixo movimento de pessoas nas lojas (17,4%), o endividamento das famílias e a mudança de governo, ambos com 12,8%. Entre as empresas que venderam menos, 25,9% estimam uma queda entre 10,1% e 20%.</p>\n<p>Para a economista da Fecomércio MG Gabriela Martins, o resultado mostra como as condições de consumo pesam mesmo numa data marcada pela emoção e pela vontade de presentear. Segundo ela, o comportamento de compra depende da situação financeira das famílias e da confiança para assumir novas dívidas, o que torna o planejamento das compras e a gestão das despesas ainda mais importantes.</p>\n<p>A pesquisa também mostra o que funcionou para quem vendeu mais. O valor afetivo da data e a visibilidade da loja foram citados por 21,1% dessas empresas, as ações feitas dentro do próprio estabelecimento por 18,4%, e as promoções por 13,2%.</p>\n<p>O calendário de pagamentos também ditou o ritmo. Para 38,6% dos empresários, os clientes deixaram as compras para a véspera do Natal, depois do pagamento da segunda parcela do 13º salário, que vai até 20 de dezembro.</p>\n<p>Para o pequeno lojista, o recado é olhar para janeiro com planejamento: ajustar o estoque, negociar prazos com fornecedores, organizar as trocas e preparar liquidações e ações na loja para atrair o cliente que ainda tem dinheiro do 13º ou do salário novo.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/202715_55.jpg",
-  "credito_foto": "Foto: Divulgação/Fecomércio MG",
-  "fonte": "Fecomércio MG",
-  "resumos": "",
-  "tags": [
-   "Comércio",
-   "Natal",
-   "Fecomércio MG",
-   "Minas Gerais",
-   "Vendas"
-  ]
- },
- {
   "id": "261230_202842_49",
   "data": "2026-12-30T17:32:01-03:00",
   "titulo": "Lei sancionada por Mateus Simões abre caminho para Tarifa Zero nos ônibus de Minas",
@@ -7449,6 +7430,24 @@
    "Venezuela",
    "María Corina Machado",
    "Eleições"
+  ]
+ },
+ {
+  "id": "270101_193044_-mes",
+  "data": "2027-01-01T16:30:58-03:00",
+  "titulo": "Chuva de meteoros, superlua e cometa: veja os cinco principais eventos astronômicos de janeiro",
+  "linha_fina": "Quadrântidas têm pico na madrugada de 4 de janeiro; primeira superlua de 2027, a Lua do Lobo, será no dia 22.",
+  "categoria": "brasil",
+  "texto": "<p>Janeiro de 2027 reserva uma série de fenômenos para quem gosta de olhar o céu. Entre os destaques estão o pico da chuva de meteoros Quadrântidas, um bom período para observar Vênus, o aumento do brilho do cometa Encke e a primeira superlua do ano. Alguns eventos podem ser vistos a olho nu.</p><p>Entre os dias 2 e 4, Vênus, a Lua minguante e Antares, estrela avermelhada da constelação de Escorpião, formam um triângulo no céu. No dia 3, Vênus atinge sua maior distância aparente do Sol, o que facilita a observação nas horas antes do amanhecer.</p><p>A chuva de meteoros Quadrântidas, uma das mais intensas do ano, tem pico por volta de 0h25 do dia 4 (horário de Brasília). No Hemisfério Sul, porém, a visibilidade é apenas parcial. A Lua minguante ajuda a deixar o céu mais escuro.</p><p>Entre os dias 15 e 25, o cometa Encke ganha brilho e pode ser procurado depois do pôr do sol, de preferência com telescópio e longe das luzes da cidade. Nos dias 19 e 20, a Lua forma um triângulo com as estrelas Aldebaran e Betelgeuse, visível a olho nu.</p><p>A primeira Lua cheia do ano, também a primeira superlua de 2027, acontece às 9h17 do dia 22. Tradicionalmente chamada de Lua do Lobo, ela aparece perto do Aglomerado do Presépio, na constelação de Câncer. A dica é escolher um lugar alto e com pouca iluminação para observar.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/193044_-mes.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Astronomia",
+   "Superlua",
+   "Chuva de Meteoros",
+   "Vênus"
   ]
  }
 ]
