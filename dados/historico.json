@@ -173301,5 +173301,19 @@
   "fonte": "Jornal Voz Ativa",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "17:39",
+  "id": "202520_30",
+  "bloco": "bh",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Diego Sanches assume a Câmara de BH e promete menos briga e mais projetos",
+  "titulo_orig": "Novo presidente da Câmara de BH defende foco em projetos para a cidade e recuo de polarização política | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/politica/novo-presidente-da-camara-de-bh-defende-foco-em-projetos-para-a-cidade-e-recuo-de-polarizacao-politica/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2027-01-01/202520_30.jpg",
+  "media_id": "17974389663198058"
  }
 ]
