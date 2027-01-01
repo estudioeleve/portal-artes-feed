@@ -1,24 +1,5 @@
 [
  {
-  "id": "261229_002943_70",
-  "data": "2026-12-29T21:35:25-03:00",
-  "titulo": "Ar-condicionado dos ônibus de BH passa a ser fiscalizado também nos corredores",
-  "linha_fina": "Portaria da Sumob amplia os pontos de conferência; temperatura interna pode chegar a 25ºC, com regra especial nos dias acima de 34ºC.",
-  "categoria": "belo-horizonte",
-  "texto": "<p>A Superintendência de Mobilidade de Belo Horizonte (Sumob) ampliou os locais e as formas de fiscalização do ar-condicionado dos ônibus do transporte coletivo da capital. A mudança está em portaria publicada nesta terça-feira (29) no Diário Oficial do Município, em meio à onda de calor que atinge a cidade.</p><p>Com a nova regra, a temperatura dentro dos veículos poderá ser conferida pelo próprio medidor do sistema de climatização e, quando necessário, com termômetro.</p><p>A medição poderá ser feita na área central, dentro do perímetro da Avenida do Contorno, nos corredores estruturantes listados na portaria, ao fim das viagens ou nos pontos de retorno das linhas dentro das estações de integração. Antes, a fiscalização era restrita à Contorno, ao fim dos trajetos e às estações. A inclusão dos corredores permite verificar o funcionamento do ar em mais momentos da operação.</p><p>A referência segue sendo de 22ºC, mas a norma admite que a temperatura interna chegue a 25ºC. Nos dias em que a temperatura externa for igual ou superior a 34ºC, será aceita uma diferença de 8ºC em relação à temperatura medida dentro do ônibus. A portaria cita 20 vias classificadas como corredores estruturantes.</p><p>No mesmo dia, a Sumob publicou outra portaria, que muda os critérios de validação dos itinerários e de cálculo da remuneração das viagens feitas pelo Quadro de Referência Provisório (QRP), com base nos dados de localização dos ônibus.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-29/002943_70.jpg",
-  "credito_foto": "Reprodução/BH 24 Horas",
-  "fonte": "BH 24 Horas",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Sumob",
-   "Ônibus",
-   "Calor",
-   "Transporte"
-  ]
- },
- {
   "id": "261229_002857_104",
   "data": "2026-12-29T21:35:26-03:00",
   "titulo": "Passagem do ônibus municipal de Contagem sobe 7,4% e vai a R$ 7,25 a partir de 1º de janeiro",
@@ -7446,5 +7427,24 @@
   "fonte": "O Tempo",
   "resumos": "",
   "tags": []
+ },
+ {
+  "id": "261231_cuba_resumo31_1",
+  "data": "2026-12-31T21:19:49-03:00",
+  "titulo": "EUA x Cuba: o que aconteceu nesta quinta-feira, o último dia de 2026",
+  "linha_fina": "Blindados nas ruas de Havana, fala de Trump sobre drones, relatório de inteligência e o relato de uma cubana que vive em BH.",
+  "categoria": "mundo",
+  "texto": "<p>A crise entre Estados Unidos e Cuba chegou ao último dia de 2026 com tropas nas ruas de Havana, novas declarações do presidente Donald Trump e dúvidas sobre as acusações americanas contra a ilha. O ataque dos EUA ao porto da capital cubana aconteceu na madrugada de segunda-feira (28).</p>\n<p>Nesta quinta-feira (31), soldados com fuzis e veículos blindados foram posicionados em pontos estratégicos de Havana, segundo a agência Reuters. Alguns moradores disseram à agência que não viam tanques em locais públicos havia décadas, desde os primeiros anos da revolução liderada por Fidel Castro, em 1959.</p>\n<p>Em entrevista à NBC News, Trump afirmou ter sido informado, com base na inteligência israelense, de que drones vindos de Cuba poderiam ter como alvo a propriedade dele no sul da Flórida. Ele minimizou o risco: \"Não é perigoso, desde que saibamos disso. Temos uma excelente defesa\", disse. Segundo a emissora, Trump também afirmou que o governo trabalha para retirar norte-americanos que estão retidos em Cuba.</p>\n<p>Ao mesmo tempo, as agências de inteligência dos Estados Unidos não concluíram que Cuba tenha um programa de desenvolvimento de mísseis, segundo três pessoas que conhecem as avaliações e falaram com a Reuters. Especialistas ouvidos pelo g1 e pela agência disseram que os equipamentos mostrados pelo governo americano não parecem sofisticados nem uma ameaça imediata.</p>\n<p>Analistas também lembram que o poder em Cuba não está nas mãos de uma só pessoa. Segundo a professora Regiane Bressan, da Unifesp, o presidente Miguel Díaz-Canel governa apoiado numa aliança entre o Partido Comunista, a cúpula militar e a família Castro.</p>\n<p>Em Minas Gerais, uma cubana que mora em Belo Horizonte contou ao g1 que chorou ao saber do ataque, mas se acalmou depois que a família avisou que todos estavam bem, inclusive vizinhos e amigos. A crise segue sendo acompanhada diariamente pelo Portal ONE News.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-31/cuba_resumo31_1.jpg",
+  "credito_foto": "Norlys Perez/Reuters",
+  "fonte": "g1, Reuters e NBC News",
+  "resumos": "",
+  "tags": [
+   "EUA x Cuba",
+   "Cuba",
+   "Estados Unidos",
+   "Donald Trump",
+   "Havana"
+  ]
  }
 ]
