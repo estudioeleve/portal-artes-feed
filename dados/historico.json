@@ -171089,5 +171089,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "21:23",
+  "id": "002323_76",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "esporte",
+  "titulo": "Artur Jorge diz que tirar o Cruzeiro da lanterna foi o maior desafio da carreira",
+  "titulo_orig": "Artur Jorge elege 'arrancada' com o Cruzeiro no Brasileiro como maior desafio da carreira - Central da Toca",
+  "link": "https://www.centraldatoca.com.br/entrevistas/2026/12/31/artur-jorge-elege-arrancada-com-o-cruzeiro-no-brasileiro-como-maior-desafio-da-carreira/",
+  "fonte": "Central da Toca",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2026-12-31",
+  "hora": "21:23",
+  "id": "002327_185",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Lentilha, uva e louro na carteira: moradores de Betim mantêm simpatias para o Ano-Novo",
+  "titulo_orig": "Moradores de Betim mantêm tradições e superstições para atrair prosperidade no Ano-Novo",
+  "link": "https://www.otempobetim.com.br/cidades/2026/12/31/moradores-de-betim-mantem-tradicoes-e-supersticoes-para-atrair-prosperidade-no-ano-novo",
+  "fonte": "O TEMPO Betim",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
