@@ -171593,5 +171593,19 @@
   "fonte": "G1",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "06:27",
+  "id": "092128_113",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Guia do MEI sobe em 2027: DAS vai a R$ 89,15 no comércio e R$ 93,15 nos serviços",
+  "titulo_orig": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
+  "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
+  "fonte": "G1",
+  "arte": "artes/2027-01-01/092128_113.jpg",
+  "media_id": "18493263655114690"
  }
 ]
