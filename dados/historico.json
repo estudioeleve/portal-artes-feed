@@ -172363,5 +172363,33 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2027-01-01/141739_55.jpg",
   "media_id": "17974666812238250"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "11:35",
+  "id": "143413_170",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "MUNDO",
+  "titulo": "Ano de eleições decisivas na Europa, com a França no centro, pode mudar o rumo da União Europeia",
+  "titulo_orig": "\nAno de eleições decisivas pode ter profundo impacto na União Europeia",
+  "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "11:35",
+  "id": "143429_113",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "ENTRETENIMENTO",
+  "titulo": "Ana Castela reúne multidão na Beira-Mar Norte e faz a contagem regressiva com o governador de SC",
+  "titulo_orig": "VÍDEO: Ana Castela reúne multidão em Florianópolis e faz contagem regressiva ao lado do governador de SC",
+  "link": "https://scc10.com.br/cotidiano/entretenimento/video-ana-castela-reune-multidao-em-florianopolis-e-faz-contagem-regressiva-ao-lado-do-governador-de-sc/",
+  "fonte": "SCC10",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
