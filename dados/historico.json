@@ -173455,5 +173455,19 @@
   "fonte": "Dia a Dia Notícia",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "18:24",
+  "id": "212405_119",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Vorcaro tem alta do hospital e passa a virada do ano de volta à Papudinha",
+  "titulo_orig": "Após alta hospitalar, Vorcaro passa Ano Novo na Papudinha",
+  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2027-01/apos-alta-hospitalar-vorcaro-passa-ano-novo-na-papudinha",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

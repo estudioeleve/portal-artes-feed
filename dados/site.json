@@ -1,23 +1,5 @@
 [
  {
-  "id": "261230_212738_33",
-  "data": "2026-12-30T18:28:55-03:00",
-  "titulo": "Filhote de macaco-prego resgatado agarrado a urso de pelúcia é tratado em Patos de Minas",
-  "linha_fina": "Bento, de cerca de 2 meses, perdeu a mãe num ataque de cães em Lagoa Formosa e passará por reabilitação para voltar à natureza.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Um filhote de macaco-prego resgatado agarrado a um urso de pelúcia está recebendo cuidados no Centro de Triagem e Reabilitação de Animais Silvestres (Cetras) de Patos de Minas, administrado pelo Instituto Estadual de Florestas (IEF). Batizado de Bento, ele chegou à unidade na terça-feira (29).</p>\n<p>O resgate foi feito pelo Corpo de Bombeiros em Lagoa Formosa, no Alto Paranaíba, depois que a mãe do filhote morreu atacada por cães. Bento tem cerca de 2 meses e pesa aproximadamente 400 gramas.</p>\n<p>Segundo o veterinário do IEF Keniker Borges, a alimentação é a prioridade nesta fase. O filhote já começa a aceitar alimentos sólidos, mas, como ainda estaria mamando, recebe complemento para atender às necessidades do desenvolvimento.</p>\n<p>O urso de pelúcia continua com ele. De acordo com a bióloga Mayara de Souza Ribeiro, do Instituto Waita, parceiro do IEF, os filhotes de macaco-prego costumam ficar agarrados ao pelo da mãe e de outros membros do grupo, e o brinquedo ajuda o animal a se sentir seguro.</p>\n<p>A equipe vai aplicar um protocolo de bem-estar com estímulos e enriquecimento ambiental para que Bento mantenha comportamentos naturais. A devolução à natureza depende da evolução dele e de uma avaliação clínica, física e comportamental.</p>\n<p>Os Cetras de Minas recebem animais vítimas de acidentes, maus-tratos e tráfico. Quem encontrar um animal silvestre ferido ou em risco deve acionar o Corpo de Bombeiros (193) ou a Polícia Militar de Meio Ambiente.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/212738_33.jpg",
-  "credito_foto": "IEF/Divulgação",
-  "fonte": "Agência Minas",
-  "resumos": "",
-  "tags": [
-   "Patos de Minas",
-   "IEF",
-   "Animais silvestres",
-   "Corpo de Bombeiros"
-  ]
- },
- {
   "id": "261230_212754_66",
   "data": "2026-12-30T18:28:55-03:00",
   "titulo": "Jornada 5x2 no comércio: sindicatos de Varginha fecham regras de transição para lojistas",
@@ -7456,6 +7438,25 @@
    "Incêndio",
    "Corpo de Bombeiros",
    "Sul de Minas"
+  ]
+ },
+ {
+  "id": "270101_212405_119",
+  "data": "2027-01-01T18:24:25-03:00",
+  "titulo": "Vorcaro tem alta do hospital e passa a virada do ano de volta à Papudinha",
+  "linha_fina": "Ex-dono do Banco Master passou mal na terça, ficou dois dias internado e aguarda resultado de biópsia.",
+  "categoria": "politica",
+  "texto": "<p>O ex-banqueiro Daniel Vorcaro, ex-dono do Banco Master, voltou à Papudinha, em Brasília, depois de receber alta hospitalar na quinta-feira (31). Ele passou a virada do ano na unidade prisional, onde está preso desde março.</p>\n<p>Segundo o Hospital DF Star, Vorcaro vai continuar o tratamento clínico na prisão e ainda aguarda o resultado de uma biópsia.</p>\n<p>De acordo com os advogados, ele sentiu fortes dores abdominais na terça-feira (29) e foi levado por policiais militares ao hospital, onde ficou internado por dois dias.</p>\n<p>Vorcaro e outros 14 investigados já foram indiciados pela Polícia Federal nas investigações sobre as fraudes financeiras ligadas ao Banco Master, que envolvem a tentativa de venda do banco ao Banco de Brasília (BRB).</p>\n<p>O caso é apurado na Operação Compliance Zero. As defesas dos investigados negam irregularidades. A investigação segue sob acompanhamento do Supremo Tribunal Federal.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/212405_119.jpg",
+  "credito_foto": "Foto: Wilson Dias/Agência Brasil",
+  "fonte": "Agência Brasil",
+  "resumos": "",
+  "tags": [
+   "Daniel Vorcaro",
+   "Banco Master",
+   "Polícia Federal",
+   "Brasília",
+   "Política"
   ]
  }
 ]
