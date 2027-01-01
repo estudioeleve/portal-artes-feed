@@ -171775,5 +171775,19 @@
   "fonte": "Espaço do Povo",
   "arte": "artes/2027-01-01/102332_102.jpg",
   "media_id": "18125380745072236"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "07:40",
+  "id": "102321_17",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Eleição para a ALMG abre vagas e suplentes assumem em seis Câmaras de Minas",
+  "titulo_orig": "Veja quem assume vagas nas Câmaras de Minas após eleição de vereadores para a ALMG | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/politica/veja-quem-assume-vagas-nas-camaras-de-minas-apos-eleicao-de-vereadores-para-a-almg/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2027-01-01/102321_17.jpg",
+  "media_id": "18228190270346528"
  }
 ]
