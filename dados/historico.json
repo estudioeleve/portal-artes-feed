@@ -171453,5 +171453,33 @@
   "fonte": "O Tempo",
   "arte": "artes/2026-12-31/022014_1.jpg",
   "media_id": "18201762211397826"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "00:06",
+  "id": "030527_12",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Multidão sobe a Serra de Santa Helena para ver a chegada de 2027 do alto de Sete Lagoas",
+  "titulo_orig": "Multidão sobe a Serra de Santa Helena para passar a virada do ano em Sete Lagoas | Tecle Mídia",
+  "link": "https://teclemidia.com/2026/12/31/multidao-sobe-a-serra-de-santa-helena-para-passar-a-virada-do-ano-em-sete-lagoas/",
+  "fonte": "Tecle Mídia",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "00:06",
+  "id": "030531_4",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Trump nomeia Lee Zeldin como embaixador interino dos Estados Unidos na ONU",
+  "titulo_orig": "Trump nomeia Lee Zeldin como embaixador interino dos EUA na ONU",
+  "link": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
