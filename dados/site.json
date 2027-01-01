@@ -1,24 +1,5 @@
 [
  {
-  "id": "261230_150000_asa_banana_1",
-  "data": "2026-12-30T14:43:29-03:00",
-  "titulo": "Bloco Asa de Banana completa 10 anos e abre temporada do Carnaval 2027 em BH",
-  "linha_fina": "Temporada começa em 8 de janeiro, no Pré-Carnaval do Balaio, e o desfile oficial será em 6 de fevereiro, na Avenida Augusto de Lima",
-  "categoria": "entretenimento",
-  "texto": "O Bloco Asa de Banana, referência em axé retrô dos anos 1990 e 2000, completa 10 anos em 2027 e prepara uma temporada especial para os foliões de Belo Horizonte.\n\nCriado em 2017 por um grupo de amigos, o bloco nasceu como homenagem ao Asa de Águia e ao Chiclete com Banana, dois pilares da música baiana, e desfila pelas ruas da capital desde 2018. Ao longo da trajetória, somou mais de 400 shows e passou por mais de 50 cidades, entre Belo Horizonte e o interior de Minas.\n\n\"Chegar aos 10 anos é a prova de que a escolha pelo axé retrô dos anos 1990 e 2000 acertou\", disse Pedro Lusz, fundador e vocalista do bloco.\n\nA temporada começa em 8 de janeiro, às 20h, com show no Pré-Carnaval do Balaio, na Autêntica (Rua Álvares Maciel, 312, Santa Efigênia), ao lado do Batuque Coletivo. Os ingressos custam a partir de R$ 20 (1º lote) e estão à venda pelo Shotgun. A classificação é de 18 anos.\n\nNo dia 9 de janeiro, às 10h, o bloco faz o ensaio completo no Mister Rock (Avenida Tereza Cristina, 295, Prado). Em 23 de janeiro, também às 10h, acontece o aquecimento oficial na Praça Prof. José Americano (Praça da Rosinha Sigaud), no Caiçara. O desfile oficial será em 6 de fevereiro, às 12h, na Avenida Augusto de Lima, no Centro.\n\nO Asa de Banana sai às ruas com a Bateria Voadora, formada por mais de 150 ritmistas, e a ala de dança Bota Pra Ferver, com cerca de 30 integrantes.",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/150000_asa_banana_1.jpg",
-  "credito_foto": "André Souza / Divulgação",
-  "fonte": "",
-  "resumos": "",
-  "tags": [
-   "Carnaval 2027",
-   "Carnaval de BH",
-   "Asa de Banana",
-   "Blocos de rua",
-   "Belo Horizonte"
-  ]
- },
- {
   "id": "261230_152000_escarpas",
   "data": "2026-12-30T14:59:28-03:00",
   "titulo": "Nattan, Henrique & Juliano e Grelo confirmam shows na Semana Santa Escarpas 2027",
@@ -7465,6 +7446,25 @@
    "desabamento",
    "Rio Vermelho",
    "Bahia"
+  ]
+ },
+ {
+  "id": "270101_182036_inas",
+  "data": "2027-01-01T15:21:32-03:00",
+  "titulo": "BR-040: batida entre caminhonete e carro mata três pessoas em Ressaquinha",
+  "linha_fina": "Vítimas estavam em um Ford Ka que capotou após bater em uma caminhonete no km 690; quatro ocupantes da S10 ficaram feridos.",
+  "categoria": "luto",
+  "texto": "<p>Três pessoas morreram e outras quatro ficaram feridas em um acidente entre uma caminhonete e um carro na BR-040, na altura do km 690, em Ressaquinha, na Região Central de Minas Gerais, nesta sexta-feira (1º de janeiro). A ocorrência foi registrada por volta das 11h27, no sentido Belo Horizonte.</p>\n<p>A batida envolveu uma caminhonete GM S10, com placa de Goiás, e um Ford Ka. De acordo com o Corpo de Bombeiros, as três mortes foram confirmadas ainda no local. Todas as vítimas estavam no Ford Ka, que capotou com a força do impacto. Um homem foi arremessado para fora do veículo e encontrado sem vida. Os outros dois ocupantes, um homem e uma mulher, ficaram presos dentro do carro e também não resistiram.</p>\n<p>Na caminhonete viajavam quatro pessoas: dois adultos e duas crianças. Segundo a concessionária EPR Via Mineira, todos ficaram feridos, mas estavam estáveis e sem lesões graves. Duas pessoas tiveram ferimentos leves e duas, moderados.</p>\n<p>Um adulto e as duas crianças foram levados pelo Samu para a Santa Casa de Misericórdia de Barbacena. A avó das crianças foi encaminhada pelo Corpo de Bombeiros ao Hospital Regional de Barbacena. Os militares da equipe de Barbacena foram acionados para apoiar o Samu e a concessionária, que atuou com viaturas de inspeção, guincho e ambulância.</p>\n<p>A Polícia Rodoviária Federal (PRF) e a perícia da Polícia Civil também foram ao local para apurar as circunstâncias do acidente. Por causa da ocorrência, a faixa 2 da rodovia ficou bloqueada nos dois sentidos. Os veículos foram retirados da pista e deixados na faixa de domínio, um de cada lado.</p>\n<p>Até a última atualização, a situação do tráfego e a previsão de liberação total do trecho seguiam em avaliação pelas equipes da concessionária. A orientação para quem vai pegar a estrada no feriado de Ano-Novo é redobrar a atenção, respeitar os limites de velocidade e evitar ultrapassagens arriscadas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/182036_inas.jpg",
+  "credito_foto": "Foto: Corpo de Bombeiros/Divulgação",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "BR-040",
+   "Ressaquinha",
+   "Acidente",
+   "Corpo de Bombeiros",
+   "Minas Gerais"
   ]
  }
 ]
