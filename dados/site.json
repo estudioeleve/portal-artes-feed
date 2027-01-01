@@ -1,24 +1,5 @@
 [
  {
-  "id": "261230_232924_192",
-  "data": "2026-12-30T20:33:03-03:00",
-  "titulo": "Calor e férias: Bombeiros de Minas alertam para risco de afogamento em rios, piscinas e cachoeiras",
-  "linha_fina": "Corporação orienta escolher locais com guarda-vidas, vigiar crianças o tempo todo e ficar atento às cabeças d’água nas cachoeiras.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Com o calor forte e as férias de fim de ano, rios, lagos, piscinas e cachoeiras viram opção de lazer em Minas Gerais, e o Corpo de Bombeiros Militar de Minas Gerais (CBMMG) reforçou as orientações para evitar afogamentos.</p>\n<p>A principal recomendação é escolher locais conhecidos e, sempre que possível, com guarda-vidas. A corporação lembra que saber nadar não elimina o risco: é preciso respeitar os próprios limites, não nadar sozinho e seguir as placas de segurança. Também não se deve entrar na água depois de beber ou de tomar remédios que afetem os reflexos.</p>\n<p>Com crianças, a atenção deve ser dobrada. Elas precisam de supervisão direta e contínua de um adulto, mesmo usando boias. Banheiras, baldes e caixas d’água também oferecem risco e devem ficar fora do alcance dos pequenos ou bem tampados.</p>\n<p>Em rios e cachoeiras, a orientação é evitar trechos com correnteza, profundidade desconhecida ou sinalização de perigo. Chuvas nas cabeceiras podem fazer a água subir de repente, mesmo quando não chove no local, formando as chamadas cabeças d’água. Em embarcações, o colete salva-vidas é indispensável.</p>\n<p>Se alguém estiver se afogando, quem não tem preparo não deve entrar na água para o resgate. O certo é jogar um objeto que flutue, como boia, corda ou galho, e chamar os Bombeiros imediatamente pelo telefone 193.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/232924_192.jpg",
-  "credito_foto": "Reprodução/Portal Onda Sul",
-  "fonte": "Corpo de Bombeiros Militar de Minas Gerais",
-  "resumos": "",
-  "tags": [
-   "afogamento",
-   "Corpo de Bombeiros",
-   "verão",
-   "cachoeiras",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "261230_233143_142",
   "data": "2026-12-30T20:33:03-03:00",
   "titulo": "Minas fecha quase 13 mil vagas em novembro, pior saldo do país; comércio é o único setor que contrata",
@@ -7451,6 +7432,25 @@
    "Violência Doméstica",
    "ALMG",
    "Lei Maria da Penha"
+  ]
+ },
+ {
+  "id": "270101_232536_19",
+  "data": "2027-01-01T20:26:00-03:00",
+  "titulo": "MEI que faturou entre R$ 97,2 mil e R$ 110 mil em 2026 tem até 29 de janeiro para pedir a volta ao regime",
+  "linha_fina": "Com o novo teto de R$ 110 mil, quem ficou até R$ 97,2 mil segue no MEI automaticamente; acima de R$ 110 mil, não pode voltar em 2027.",
+  "categoria": "comercio",
+  "texto": "<p>O novo teto de faturamento do microempreendedor individual (MEI), de R$ 110 mil por ano, passou a valer nesta sexta-feira (1º) e traz uma regra de transição que exige atenção de quem estourou o limite em 2026. Parte desses empreendedores continua no MEI sem fazer nada; outra parte precisa pedir a volta ao regime ainda em janeiro.</p>\n<p>O limite antigo era de R$ 81 mil, valor que estava em vigor desde 2018. Com a mudança, prevista na Lei Complementar 238/2026 e regulamentada pela Resolução CGSN 198, o faturamento médio permitido sobe para R$ 9.166,67 por mês. O novo teto vale para a receita de 2027 e não retroage.</p>\n<p>A resolução divide quem passou do limite em 2026 em três grupos. Quem faturou até R$ 97.200, que é o teto antigo somado à tolerância de 20%, segue enquadrado no MEI automaticamente desde 1º de janeiro, sem precisar de pedido. O imposto sobre o que passou dos R$ 81 mil, porém, continua devido.</p>\n<p>Quem faturou entre R$ 97.200,01 e R$ 110 mil foi desenquadrado, mas pode voltar. Para isso, precisa fazer um novo pedido de opção pelo Simei no Portal do Simples Nacional até 29 de janeiro, último dia útil do mês. Quem perder o prazo só terá nova chance em janeiro do ano que vem. Já quem faturou mais de R$ 110 mil não pode optar pelo MEI em 2027 e segue como microempresa.</p>\n<p>A volta só vale para quem saiu do MEI por excesso de receita. Empreendedores excluídos pela Receita por outro motivo ficam de fora da regra.</p>\n<p>Para quem abrir o CNPJ ao longo de 2027, o teto é proporcional aos meses de atividade. Outra novidade que começou a valer nesta sexta é a possibilidade de o MEI ter até dois empregados, cada um recebendo um salário mínimo ou o piso da categoria. A dica para o pequeno empreendedor é somar as notas emitidas em 2026, conferir em qual faixa se encaixa e, se for o caso, fazer o pedido no Portal do Simples Nacional antes do fim do mês.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/232536_19.jpg",
+  "credito_foto": "Reprodução/Melhor Investimento",
+  "fonte": "Melhor Investimento",
+  "resumos": "",
+  "tags": [
+   "MEI",
+   "Simples Nacional",
+   "Comércio",
+   "Empreendedorismo",
+   "Sebrae"
   ]
  }
 ]
