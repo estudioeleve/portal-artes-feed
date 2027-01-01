@@ -172069,5 +172069,33 @@
   "fonte": "Por Dentro de Tudo",
   "arte": "artes/2027-01-01/122742_84.jpg",
   "media_id": "18345061756275143"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "10:18",
+  "id": "131541_15",
+  "bloco": "rmbh",
+  "portal": "luziense",
+  "ed": "SANTA LUZIA",
+  "titulo": "Passagem do verdinho em Santa Luzia sobe para R$ 2,60; cobrança começa no sábado",
+  "titulo_orig": "Tarifa de ônibus aumenta em três cidades da Grande BH a partir de hoje\n",
+  "link": "https://www.otempo.com.br/cidades/2027/1/1/tarifa-de-onibus-aumenta-em-tres-cidades-da-grande-bh-a-partir-de-hoje",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-01/131541_15.jpg",
+  "media_id": "18181957585455367"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "10:19",
+  "id": "131544_59",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "EUA x Cuba: Raúl Castro diz que cubanos vão vencer \"todos os obstáculos\" em 2027",
+  "titulo_orig": "Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' em sua primeira mensagem após ataque dos EUA",
+  "link": "https://g1.globo.com/mundo/noticia/2027/01/01/raul-castro-afirma-que-cuba-vencera-todos-os-obstaculos-em-sua-primeira-mensagem-apos-ataque-dos-eua.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2027-01-01/131544_59.jpg",
+  "media_id": "18125427560591276"
  }
 ]
