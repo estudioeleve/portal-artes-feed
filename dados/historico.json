@@ -173805,5 +173805,19 @@
   "fonte": "melhorinvestimento.net",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "20:35",
+  "id": "232106_oc=5",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "policia",
+  "titulo": "Condenado pelo caso Eloá é recapturado em Bertioga após deixar Santo André",
+  "titulo_orig": "Condenado pelo caso Eloá é recapturado em Bertioga após descumprir saída temporária - Agência SP, a agência de notícias de São Paulo",
+  "link": "https://www.agenciasp.sp.gov.br/seguranca-publica/condenado-pelo-caso-eloa-e-recapturado-em-bertioga-apos-descumprir-saida-temporaria/",
+  "fonte": "Agência SP",
+  "arte": "artes/2027-01-01/232106_oc=5.jpg",
+  "media_id": "18043371254855804"
  }
 ]
