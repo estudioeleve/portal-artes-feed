@@ -173315,5 +173315,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2027-01-01/202520_30.jpg",
   "media_id": "17974389663198058"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "17:40",
+  "id": "203958_63",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "ESPORTE",
+  "titulo": "Brasileiro de 17 anos estreia no MMA com nocaute em 42 segundos contra ex-UFC no Japão",
+  "titulo_orig": "Brasileiro de 17 anos estreia no MMA com nocaute em 42 segundos",
+  "link": "https://ge.globo.com/combate/noticia/2027/01/01/brasileiro-de-17-anos-estreia-no-mma-com-nocaute-em-42-segundos.ghtml",
+  "fonte": "ge.globo.com",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

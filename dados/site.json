@@ -1,23 +1,5 @@
 [
  {
-  "id": "261230_202802_165",
-  "data": "2026-12-30T17:32:02-03:00",
-  "titulo": "Mais de 1 milhão de famílias deixam o Bolsa Família em janeiro, a maioria por aumento de renda",
-  "linha_fina": "Segundo o MDS, 748,8 mil famílias passaram do limite de renda; cruzamento com dados do INSS identificou as mudanças",
-  "categoria": "brasil",
-  "texto": "<p>Cerca de 1,09 milhão de famílias vão deixar o Bolsa Família em janeiro de 2027, segundo o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS). Desse total, 748,8 mil famílias, o equivalente a 68,4%, saem do programa porque a renda subiu acima do limite de permanência.</p>\n<p>De acordo com o ministério, o aumento de renda foi identificado principalmente pelas novas regras que integram os dados do Cadastro Nacional de Informações Sociais (CNIS) ao Cadastro Único. O CNIS é a base do governo federal, administrada pelo INSS, que reúne informações sobre empregos com carteira assinada, salários e benefícios previdenciários e assistenciais.</p>\n<p>Com o cruzamento automático entre a renda declarada pelas famílias no Cadastro Único e os registros oficiais de trabalho, o governo diz que consegue reduzir erros de preenchimento e atualizar mais rápido a situação de cada família, sem exigir novos comprovantes a cada mudança formal de renda.</p>\n<p>Segundo o MDS, ao longo de 2026 o governo reforçou o acompanhamento das condicionalidades, a recomposição dos benefícios e a qualificação do cadastro para que os recursos cheguem a quem mais precisa.</p>\n<p>Quem teve aumento de renda pode, em muitos casos, contar com a Regra de Proteção, que permite continuar recebendo metade do benefício por um período, desde que a renda por pessoa não passe do limite previsto. A orientação é que as famílias mantenham os dados do Cadastro Único sempre atualizados no Cras do município.</p>\n<p>Dúvidas sobre o benefício podem ser tiradas pelo telefone 121, do MDS, pelo aplicativo Bolsa Família ou no Cras mais próximo de casa.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/202802_165.jpg",
-  "credito_foto": "Foto: Roberta Aline/MDS",
-  "fonte": "Ministério do Desenvolvimento e Assistência Social",
-  "resumos": "",
-  "tags": [
-   "Bolsa Família",
-   "MDS",
-   "Cadastro Único",
-   "INSS"
-  ]
- },
- {
   "id": "261230_212116_27",
   "data": "2026-12-30T18:23:24-03:00",
   "titulo": "Motociclista acha idosa perdida embaixo de viaduto no Anel e a leva até a família",
@@ -7448,6 +7430,24 @@
    "Mariana",
    "Congonhas",
    "Conselheiro Lafaiete"
+  ]
+ },
+ {
+  "id": "270101_203958_63",
+  "data": "2027-01-01T17:40:31-03:00",
+  "titulo": "Brasileiro de 17 anos estreia no MMA com nocaute em 42 segundos contra ex-UFC no Japão",
+  "linha_fina": "Enzo Iamazato bateu o americano Jose Torres no Rizin de Ano-Novo; Kleber Koike e Alan Yamaniha também venceram.",
+  "categoria": "esporte",
+  "texto": "<p>O brasileiro Enzo Iamazato, de apenas 17 anos, fez uma estreia arrasadora no MMA profissional. No tradicional evento de Ano-Novo do Rizin, realizado em Nagoya, no Japão, o peso-mosca venceu o americano Jose Torres, ex-lutador do UFC de 34 anos, por nocaute técnico aos 42 segundos do primeiro round.</p><p>Sem se intimidar com a experiência do adversário, Enzo trocou golpes, derrubou Torres com um knockdown e emendou uma sequência de socos, joelhadas e chutes com o rival no chão, golpe permitido pelas regras do Japão. O árbitro interrompeu a luta e decretou o nocaute técnico.</p><p>A noite foi toda positiva para o Brasil: os três representantes do país venceram. O veterano Kleber Koike, ex-campeão do Rizin, derrotou Hyuma Yasui por nocaute técnico no terceiro round, e Alan Yamaniha finalizou Arihito Yamamoto com um mata-leão no segundo assalto.</p><p>O evento também marcou a despedida do japonês Shinya Aoki, lenda do MMA no país, que venceu Taisei Sakuraba, filho de Kazushi Sakuraba, por decisão unânime. Na luta principal, Razhabali Shaydullaev finalizou Kyoma Akimoto com um mata-leão no terceiro round.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/203958_63.jpg",
+  "credito_foto": "Foto: Rizin FF (via ge)",
+  "fonte": "ge",
+  "resumos": "",
+  "tags": [
+   "MMA",
+   "Rizin",
+   "Enzo Iamazato",
+   "Japão"
   ]
  }
 ]
