@@ -1,24 +1,5 @@
 [
  {
-  "id": "261230_202842_49",
-  "data": "2026-12-30T17:32:01-03:00",
-  "titulo": "Lei sancionada por Mateus Simões abre caminho para Tarifa Zero nos ônibus de Minas",
-  "linha_fina": "Nova política estadual cria subsídios para o transporte público e prevê bilhete único e integração entre cidades",
-  "categoria": "minas-gerais",
-  "texto": "<p>O governador de Minas Gerais, Mateus Simões (PSD), sancionou a lei que cria a política estadual de subsídios para o transporte público de passageiros. A norma foi publicada no Diário Oficial do Estado nesta quarta-feira (30), já está em vigor e é vista como um passo para financiar a Tarifa Zero no transporte coletivo mineiro.</p>\n<p>O projeto, de autoria do deputado estadual Leleco Pimentel (PT), foi aprovado pela Assembleia Legislativa de Minas Gerais em novembro. O objetivo é garantir recursos do Estado para subsidiar o transporte público e a mobilidade urbana e rural, além de promover o direito de acesso à cidade.</p>\n<p>Pelo texto, a política deve seguir princípios como a universalização e a segurança do transporte público, a sustentabilidade ambiental e social, a qualidade dos veículos e das vias e a participação popular na gestão e na fiscalização. A lei também prevê serviço integrado entre os municípios, com bilhete único e atendimento em todas as regiões do estado, além de inovação tecnológica na informação ao usuário.</p>\n<p>A norma determina ainda que o Estado deverá disponibilizar informações claras sobre os recursos aplicados e os resultados da política, permitindo o acompanhamento pela população.</p>\n<p>Apesar de abrir caminho para a gratuidade, a lei não torna a passagem de graça de forma automática. A forma de repasse do dinheiro às cidades e os critérios para que os municípios tenham acesso aos subsídios ainda precisam ser definidos na regulamentação.</p>\n<p>O tema ganhou força na Grande BH neste fim de ano, com o reajuste das passagens dos ônibus metropolitanos e as mudanças nas tarifas de Belo Horizonte e Contagem, que passam a valer em janeiro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/202842_49.jpg",
-  "credito_foto": "Foto: Redes sociais/Divulgação",
-  "fonte": "Estado de Minas",
-  "resumos": "",
-  "tags": [
-   "Tarifa Zero",
-   "Mateus Simões",
-   "Transporte Público",
-   "ALMG",
-   "Minas Gerais"
-  ]
- },
- {
   "id": "261230_202719_212",
   "data": "2026-12-30T17:32:01-03:00",
   "titulo": "Carro, ônibus ou aplicativo: veja quanto custa chegar a Confins nas férias",
@@ -7448,6 +7429,26 @@
    "Superlua",
    "Chuva de Meteoros",
    "Vênus"
+  ]
+ },
+ {
+  "id": "270101_202414_html",
+  "data": "2027-01-01T17:27:10-03:00",
+  "titulo": "Sem água há até 15 dias, moradores da Grande BH guardam baldes e pedem solução",
+  "linha_fina": "No Barreiro e em Sabará, famílias relatam torneiras secas, caminhão-pipa insuficiente e água guardada em baldes em plena onda de calor.",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>Torneiras secas ou com pouca água, baldes e bacias cheios pela casa e olho no registro o dia inteiro. É assim a rotina de moradores de bairros de Belo Horizonte e da Região Metropolitana que enfrentam falta ou instabilidade no abastecimento de água em meio à onda de calor que atinge Minas Gerais desde a antevéspera do Natal. Os relatos foram ouvidos pelo jornal Estado de Minas nesta sexta-feira (1º).</p><p>No Bairro Castanheira, na Região do Barreiro, em BH, uma moradora de 50 anos conta que, na semana passada, ficou dias sem água na torneira. O abastecimento voltou, mas continua inconstante: em alguns dias a água some durante todo o dia e só retorna à noite. Por precaução, ela mantém baldes embaixo da pia, galões de água mineral e bacias cheias, usados para beber, cozinhar e até tomar banho. \"Isso aqui pra gente virou ouro\", disse, mostrando um balde de água.</p><p>Segundo a moradora, roupas só são lavadas quando o abastecimento se normaliza, a descarga deixa de ser usada e a casa fica sem limpeza nos dias mais críticos. Ela avalia comprar uma caixa-d'água reserva e afirma que a falta de água no bairro é antiga, não apenas resultado do aumento de consumo no calor.</p><p>Em Sabará, na Grande BH, o drama é ainda maior no Bairro Rosário 1. Nas partes mais altas da região, as torneiras estão secas há cerca de 15 dias, segundo um aposentado de 56 anos. De acordo com os moradores, a Copasa envia caminhões-pipa diariamente, mas a quantidade não é suficiente para todas as casas, e quem mora no alto é o mais prejudicado.</p><p>Um pedreiro de 46 anos, vizinho da região, conta que só ao chegar do trabalho descobre se há água e que reserva o máximo possível para beber, tomar banho, lavar vasilhas e cozinhar. Quem tem carro desce até o centro da cidade para encher baldes em uma bica de água corrente.</p><p>Nos últimos dias, a Copasa tem atribuído as falhas ao aumento do consumo provocado pelo calor intenso, que chegou a elevar a demanda em cerca de 50% na Grande BH, e orienta o uso consciente da água. Moradores sem abastecimento podem registrar a reclamação pelo telefone 115 ou pelos canais digitais da companhia.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/202414_html.jpg",
+  "credito_foto": "Foto: Edésio Ferreira/EM/D.A.Press",
+  "fonte": "Estado de Minas",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Sabará",
+   "Barreiro",
+   "Copasa",
+   "Falta de Água",
+   "Calor"
   ]
  }
 ]
