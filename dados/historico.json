@@ -172671,5 +172671,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2027-01-01/162453_1.jpg",
   "media_id": "17974413789246671"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "13:57",
+  "id": "162711_101",
+  "bloco": "comercio",
+  "portal": "comercio",
+  "ed": "comercio",
+  "titulo": "Cartão de crédito muda hoje e quem vive no rotativo pode ter o limite cortado",
+  "titulo_orig": "Cartões de crédito terão novas regras a partir de janeiro",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
+  "fonte": "agenciabrasil.ebc.com.br",
+  "arte": "artes/2027-01-01/162711_101.jpg",
+  "media_id": "17948282358391910"
  }
 ]
