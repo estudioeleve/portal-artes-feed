@@ -173343,5 +173343,19 @@
   "fonte": "Faça sua denúncia",
   "link": "denuncia:25209",
   "arte": ""
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "17:53",
+  "id": "202452_23",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "MINAS GERAIS",
+  "titulo": "Exame toxicológico trava a CNH de 18 mil aprovados na prova prática em Minas",
+  "titulo_orig": "Nova regra do Detran impede 40 mil motoristas aprovados na prova prática de receber a CNH",
+  "link": "https://www.portaltemponovo.com.br/nova-regra-do-detran-impede-40-mil-motoristas-de-receber-a-cnh/",
+  "fonte": "Portal Tempo Novo",
+  "arte": "artes/2027-01-01/202452_23.jpg",
+  "media_id": "18032642585866384"
  }
 ]
