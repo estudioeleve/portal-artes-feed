@@ -1,24 +1,5 @@
 [
  {
-  "id": "261230_102353_26",
-  "data": "2026-12-30T07:28:20-03:00",
-  "titulo": "Mulher do goleiro Diógenes, do Santos, é mineira de Itaúna e já chefiou o Procon",
-  "linha_fina": "Maria Clara Coutinho, de 26 anos, é formada em Direito; vídeo de escuna mostra a lancha inclinando antes do acidente em Búzios.",
-  "categoria": "brasil",
-  "texto": "<p>Maria Clara Coutinho, mulher do goleiro Diógenes, do Santos, é mineira de Itaúna, na região Central de Minas Gerais. O atleta está desaparecido desde a tarde de terça-feira (29), quando a lancha em que estava com a família virou em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro.</p>\n<p>No acidente morreram o filho do casal, de 11 meses, a mãe do goleiro e a babá da criança, segundo a Polícia Civil. O Corpo de Bombeiros do Rio de Janeiro informou que as buscas pelo jogador, a única vítima desaparecida, seguem na região. O condutor da embarcação foi preso.</p>\n<p>Hoje com 26 anos, Maria Clara se formou em Direito pela Universidade de Itaúna em 2023. Depois de estágios na Apac feminina da cidade e na prefeitura, ela chefiou o setor de proteção e defesa do consumidor do Procon de Itaúna. Nas redes sociais, ela se apresenta como “uma mineira morando em Santos”, e costuma voltar com frequência à cidade natal.</p>\n<p>Nos stories do Instagram, Maria Clara havia publicado fotos com o filho, a sogra e a babá, as três vítimas. Em algumas imagens Diógenes aparece com colete salva-vidas, mas na mais recente ele está sem o equipamento.</p>\n<p>Um vídeo feito pelo sistema de câmeras de uma escuna que navegava perto do local pode ajudar a esclarecer o acidente. As imagens, divulgadas pelo jornal Folha de Búzios e reproduzidas pelo ge, mostram a lancha perdendo a estabilidade e inclinando de lado, movimento chamado de adernamento. O responsável pela escuna afirmou que o barco seguia em alta velocidade.</p>\n<p>O caso é investigado pelas autoridades responsáveis pela apuração de acidentes marítimos. O Portal ONE News segue acompanhando as buscas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/102353_26.jpg",
-  "credito_foto": "Reprodução/Instagram",
-  "fonte": "O Tempo e ge",
-  "resumos": "",
-  "tags": [
-   "Diógenes",
-   "Santos",
-   "Búzios",
-   "Itaúna",
-   "Acidente de lancha"
-  ]
- },
- {
   "id": "261230_102525_2",
   "data": "2026-12-30T07:28:20-03:00",
   "titulo": "Revisão criminal de Anderson Torres é vista com mais chances de avançar no STF do que a de Bolsonaro",
@@ -7443,6 +7424,25 @@
    "Corpo de Bombeiros",
    "Paraná",
    "Brasil"
+  ]
+ },
+ {
+  "id": "270101_092800_135",
+  "data": "2027-01-01T06:28:15-03:00",
+  "titulo": "BRB começa 2027 com plano de socorro aprovado, mas ainda endividado e sem divulgar balanços",
+  "linha_fina": "Acordo entre o governo do DF e a União prevê empresa pública para absorver o rombo ligado ao Banco Master, que ainda não foi criada.",
+  "categoria": "brasil",
+  "texto": "<p>Depois de atravessar em 2026 a maior crise de sua história, com investigações, incertezas e rumores de liquidação, o Banco de Brasília (BRB) começa 2027 com um plano de recuperação em andamento, mas ainda endividado e sem divulgar seus balanços. O cenário foi detalhado em reportagem do g1.</p>\n<p>A crise tem origem nas operações com o Banco Master, que vieram à tona em 2025 com a primeira fase da Operação Compliance Zero e a prisão do ex-banqueiro Daniel Vorcaro. Desde então, o BRB não informou nem o tamanho do rombo deixado pelas transações sob suspeita.</p>\n<p>Em dezembro, depois de meses de negociações sem sucesso, o governo do Distrito Federal, acionista majoritário do banco, e o governo federal fecharam um acordo para evitar a quebra. Em 23 de dezembro, a Câmara Legislativa aprovou, por 17 votos a 7, em sessão extraordinária durante o recesso, o projeto que autoriza a criação de uma empresa pública para assumir parte das obrigações financeiras do banco. No dia seguinte, a governadora Celina Leão (PP) sancionou a lei.</p>\n<p>A nova estrutura deve receber os ativos ligados às operações com o Banco Master e as obrigações referentes a depósitos judiciais e administrativos hoje mantidos no BRB, separando esses valores das demais operações da instituição. Do lado federal, o governo Lula editou uma medida provisória que já está em vigor, mas precisa ser votada e aprovada pelo Congresso em 2027.</p>\n<p>O problema é que a empresa pública ainda não foi criada. Quando sair do papel, ela e a Caixa passarão a receber fatias importantes do orçamento do Distrito Federal para cobrir o rombo, o que pode pressionar investimentos e serviços públicos na capital federal.</p>\n<p>Em entrevista no dia 24 de dezembro, a governadora chegou a dizer que o problema do BRB estava resolvido, mas o otimismo não foi compartilhado pelos demais envolvidos nas negociações. A divulgação dos balanços atrasados e a aprovação da medida provisória estão entre os principais desafios do banco neste ano.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/092800_135.jpg",
+  "credito_foto": "Reprodução/Jornal Nacional",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "BRB",
+   "Banco Master",
+   "Distrito Federal",
+   "Daniel Vorcaro",
+   "Economia"
   ]
  }
 ]

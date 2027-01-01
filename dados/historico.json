@@ -171607,5 +171607,19 @@
   "fonte": "G1",
   "arte": "artes/2027-01-01/092128_113.jpg",
   "media_id": "18493263655114690"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "06:28",
+  "id": "092800_135",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "economia",
+  "titulo": "BRB começa 2027 com plano de socorro aprovado, mas ainda endividado e sem divulgar balanços",
+  "titulo_orig": "BRB começa 2027 com 'luz no fim do túnel', mas ainda endividado e sem divulgar balanços; entenda",
+  "link": "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/brb-comeca-2027-com-luz-no-fim-do-tunel-mas-ainda-endividado-e-sem-divulgar-balancos-entenda.ghtml",
+  "fonte": "G1",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
