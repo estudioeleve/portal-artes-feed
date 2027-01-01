@@ -1,24 +1,5 @@
 [
  {
-  "id": "261230_221904_40",
-  "data": "2026-12-30T19:23:00-03:00",
-  "titulo": "EUA x Cuba: mais de 100 especialistas americanos dizem que ataque foi ilegal",
-  "linha_fina": "Carta aberta de juristas de universidades como Stanford, Yale e Columbia afirma que a ação viola a Carta da ONU e pede ao Congresso que impeça novos ataques.",
-  "categoria": "mundo",
-  "texto": "<p>Mais de 100 especialistas em direito internacional baseados nos Estados Unidos assinaram uma carta aberta em que classificam como \"ilegal\" o ataque militar do governo Donald Trump contra Cuba, realizado na segunda-feira (28/12). Segundo eles, a ação viola a Carta das Nações Unidas. A informação foi divulgada pela Agência Brasil.</p>\n<p>Entre os signatários estão professores de universidades como Stanford, Boston, Oxford, Yale e Columbia, além de dirigentes de associações de direito internacional, organizações não governamentais, escritórios jurídicos, ex-consultores do governo e ex-advogados militares. \"Após os ataques ilegais contra a Venezuela e o Irã, esta é a terceira agressão dos EUA neste ano\", afirma o texto.</p>\n<p>A carta lembra que a Carta da ONU só admite o uso da força entre países com autorização do Conselho de Segurança ou em legítima defesa contra um ataque armado em curso ou iminente. Para os especialistas, Cuba não está envolvida em nenhum ataque contra os EUA, e \"não há indicação de que tal ataque armado fosse iminente\".</p>\n<p>Os juristas rejeitam o argumento do governo americano de que Cuba estaria desenvolvendo um programa de drones e mísseis que \"poderia ameaçar diretamente os EUA\". Segundo o documento, ter ou desenvolver armas não justifica um ataque. \"Se esse fosse o padrão, os países do mundo todo poderiam atacar uns aos outros à vontade\", escreveram. O grupo pede ao Congresso americano que aja com \"a máxima urgência\" para impedir novos ataques.</p>\n<p>Segundo a Agência Brasil, a ofensiva foi condenada por vários países, como França, Reino Unido, Brasil, México e Canadá, enquanto Colômbia e Argentina apoiaram a ação. O governo Trump sustenta que agiu para proteger os Estados Unidos.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/221904_40.jpg",
-  "credito_foto": "Marcelo Camargo/Agência Brasil",
-  "fonte": "Agência Brasil",
-  "resumos": "",
-  "tags": [
-   "EUA x Cuba",
-   "Donald Trump",
-   "Cuba",
-   "Direito Internacional",
-   "Mundo"
-  ]
- },
- {
   "id": "261230_221827_21",
   "data": "2026-12-30T19:23:00-03:00",
   "titulo": "Uber tira 20 modelos de carro do Comfort e do Black a partir de 11 de janeiro",
@@ -7455,6 +7436,25 @@
    "Posse presidencial",
    "Brasília",
    "Política"
+  ]
+ },
+ {
+  "id": "270101_222637_307",
+  "data": "2027-01-01T19:26:56-03:00",
+  "titulo": "Lula poderá indicar 33 dos 59 diretores das agências reguladoras em 2027",
+  "linha_fina": "Ano começa com 25 cadeiras vagas nas 12 agências federais, e outros 8 mandatos terminam até dezembro; Senado precisa aprovar os nomes.",
+  "categoria": "politica",
+  "texto": "<p>O presidente Luiz Inácio Lula da Silva (PT) poderá indicar 33 dos 59 diretores das 12 agências reguladoras federais ao longo de 2027, o equivalente a 56% das cadeiras. O levantamento é do Poder360. O petista começa o quarto mandato com 25 vagas já em aberto, e outros 8 dirigentes terão os mandatos encerrados durante o ano.</p>\n<p>Entre os diretores que deixam os cargos em 2027 estão Felipe Fernandes Queiroz (ANTT) e Wilson Pereira de Lima Filho (Antaq), em 18 de fevereiro; Symone Araújo (ANP), em 27 de março; Paulo Alcoforado (Ancine), em junho; Daniel Meirelles Fernandes Pereira (Anvisa), em julho; Sandoval Feitosa (Aneel), em agosto; Alexandre Freire (Anatel), em novembro; e Caio César Farias Leôncio (Antaq), em dezembro.</p>\n<p>O preenchimento das vagas depende do Senado. Os nomes indicados pelo presidente passam por sabatina na comissão responsável pelo setor e precisam ser aprovados pelo plenário, em votação secreta, antes da nomeação. Por isso, a recomposição das diretorias deve ser um dos pontos de negociação entre o governo e a nova composição da Casa, que toma posse em fevereiro.</p>\n<p>As indicações também ocorrem em meio à discussão, no Congresso, de um projeto que flexibiliza as restrições à nomeação de pessoas com atuação político-partidária recente. Se aprovado, o texto pode colocar políticos sem mandato na lista de cotados para as diretorias.</p>\n<p>As agências reguladoras fiscalizam e definem regras para setores que afetam diretamente o dia a dia do consumidor, como energia elétrica (Aneel), telefonia e internet (Anatel), combustíveis (ANP), transporte rodoviário (ANTT) e medicamentos e alimentos (Anvisa).</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/222637_307.jpg",
+  "credito_foto": "Reprodução/Poder360",
+  "fonte": "Poder360",
+  "resumos": "",
+  "tags": [
+   "Lula",
+   "Agências reguladoras",
+   "Senado",
+   "Anvisa",
+   "Aneel"
   ]
  }
 ]
