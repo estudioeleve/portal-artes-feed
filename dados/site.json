@@ -1,43 +1,5 @@
 [
  {
-  "id": "261230_202719_212",
-  "data": "2026-12-30T17:32:01-03:00",
-  "titulo": "Carro, ônibus ou aplicativo: veja quanto custa chegar a Confins nas férias",
-  "linha_fina": "Comparação para uma viagem de dez dias mostra que o estacionamento do aeroporto pode custar R$ 600; ônibus sai mais barato para quem vai sozinho",
-  "categoria": "regiao-metropolitana",
-  "texto": "<p>Com as férias escolares de janeiro, muita gente vai sair de Belo Horizonte pelo Aeroporto Internacional de Confins. Mas, além da passagem, vale fazer a conta de quanto custa chegar ao terminal, que fica a cerca de 40 quilômetros do Centro da capital. Um levantamento publicado pelo Estado de Minas comparou as opções para uma viagem de dez dias.</p>\n<p>A primeira opção é deixar o carro no estacionamento oficial. O pátio mais barato dentro do aeroporto, o Econômico, aparece com diária de R$ 60 no balcão. Em dez dias, são R$ 600 só de vaga, sem contar o combustível de ida e volta.</p>\n<p>Nos estacionamentos particulares fora do aeroporto, que levam o passageiro de van até o terminal, uma comparação de 13 empresas encontrou diárias entre R$ 18,49 e R$ 49, com valor médio de R$ 34,90. Pelo preço do meio, dez dias saem por cerca de R$ 350, mas é preciso chegar mais cedo por causa do tempo da van.</p>\n<p>No aplicativo, não existe preço fixo para Confins. Corridas entre o aeroporto e a região central ficaram entre R$ 75 e R$ 113 neste ano, já com a taxa do aeroporto. Ida e volta, o gasto fica entre R$ 150 e R$ 230, podendo subir de madrugada ou em dias de chuva.</p>\n<p>Já o ônibus da Conexão Aeroporto custa R$ 22,75 no serviço convencional, que vai até a rodoviária, e R$ 49,50 no executivo, que para no Terminal Álvares Cabral, em Lourdes. Ida e volta, o gasto vai de R$ 45,50 a R$ 99 por pessoa.</p>\n<p>O que muda a conta é o número de passageiros. Para quem viaja sozinho, o ônibus é de longe a opção mais barata. Para casais e famílias, o aplicativo ou o estacionamento particular podem sair mais em conta do que várias passagens de ônibus. A dica é calcular antes de sair de casa.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/202719_212.jpg",
-  "credito_foto": "Foto: Gladyston Rodrigues/EM/D.A Press",
-  "fonte": "Estado de Minas",
-  "resumos": "",
-  "tags": [
-   "Confins",
-   "Aeroporto",
-   "Férias",
-   "Conexão Aeroporto",
-   "Belo Horizonte"
-  ]
- },
- {
-  "id": "261230_202749_-eua",
-  "data": "2026-12-30T17:32:01-03:00",
-  "titulo": "Brasil alerta Trump que tarifa sobre aviões da Embraer pode encarecer passagens nos EUA",
-  "linha_fina": "Governo pede que os Estados Unidos desistam da tarifa extra de 10% e lembra que metade do valor do jato E175 vem de peças americanas",
-  "categoria": "brasil",
-  "texto": "<p>O governo brasileiro enviou nesta quarta-feira (30) um documento aos Estados Unidos alertando que a proposta de aplicar uma tarifa adicional de 10% sobre aviões fabricados no Brasil pode prejudicar a própria indústria americana e deixar as passagens aéreas mais caras no país de Donald Trump.</p>\n<p>A manifestação responde à proposta do Escritório do Representante Comercial dos Estados Unidos (USTR), que pretende ampliar as medidas tarifárias contra produtos brasileiros. O Brasil pede que a iniciativa seja abandonada por completo e também contesta as mudanças previstas para a importação de açúcar. O prazo para manifestações terminava justamente nesta quarta.</p>\n<p>A proposta americana foi anunciada em novembro e prevê, entre outros pontos, o fim da isenção concedida em julho às aeronaves brasileiras, que tinham ficado de fora do tarifaço.</p>\n<p>Um dos principais argumentos do governo é que mais da metade do valor do E175, jato regional da Embraer muito usado por companhias americanas, corresponde a peças e componentes comprados de fornecedores dos próprios Estados Unidos. Como a tarifa incidiria sobre o valor total do avião, a cobrança também atingiria esses itens fabricados em território americano.</p>\n<p>Na avaliação de Brasília, o aumento de custos pode levar as companhias aéreas a adiar encomendas, o que reduziria as vendas de motores, equipamentos e serviços de empresas americanas. A Embraer informou ao governo que mantém uma rede de mais de mil fornecedores nos Estados Unidos.</p>\n<p>O governo brasileiro sustenta ainda que a medida pode encarecer as passagens para os próprios americanos, já que os jatos regionais atendem rotas menores em todo o país. A decisão final cabe agora ao governo Trump.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/202749_-eua.jpg",
-  "credito_foto": "Foto: Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Embraer",
-   "Donald Trump",
-   "Tarifaço",
-   "Estados Unidos",
-   "Economia"
-  ]
- },
- {
   "id": "261230_202754_22",
   "data": "2026-12-30T17:32:02-03:00",
   "titulo": "Servidor natural de Ribeirão das Neves é destaque em premiação nacional da Rede HU Brasil",
@@ -7449,6 +7411,43 @@
    "Copasa",
    "Falta de Água",
    "Calor"
+  ]
+ },
+ {
+  "id": "270101_202520_30",
+  "data": "2027-01-01T17:29:15-03:00",
+  "titulo": "Diego Sanches assume a Câmara de BH e promete menos briga e mais projetos",
+  "linha_fina": "Novo presidente da Câmara Municipal diz que a polarização tem tirado qualidade dos debates e quer foco em propostas de impacto para a população.",
+  "categoria": "politica",
+  "texto": "<p>O vereador Diego Sanches (Solidariedade) tomou posse nesta sexta-feira (1º) como presidente da Câmara Municipal de Belo Horizonte para o biênio 2027-2028. Em entrevista logo após a solenidade, ele afirmou que uma das prioridades da gestão será concentrar os debates da Casa em projetos de impacto direto para a capital, afastando o Legislativo das disputas marcadas pela polarização política.</p><p>Para Sanches, o antagonismo político tem reduzido a profundidade das discussões e transformado debates públicos em embates passionais. \"Essa polarização ou discussões que não são funções legítimas da Casa talvez não tenham trazido qualidade nas entregas que queremos para a cidade\", declarou, em entrevista à Rádio Itatiaia.</p><p>O novo presidente disse que há um esforço conjunto da Mesa Diretora e de outros vereadores para aproveitar melhor o tempo de trabalho no plenário. Segundo ele, o Legislativo precisa voltar a ter importância para a sociedade, entregando propostas que tenham efeito social concreto.</p><p>Além de Sanches, tomaram posse os demais integrantes da Mesa: Helinho da Farmácia (PSD) na primeira vice-presidência, Janaína Cardoso (União Brasil) na segunda vice-presidência, Loíde Gonçalves (MDB) como secretária-geral, Cláudio do Mundo Novo (PL) como primeiro secretário e Edmar Branco (PCdoB) como segundo secretário.</p><p>A nova direção assume em um momento de trabalhos intensos na Câmara, com comissões parlamentares de inquérito em andamento, entre elas a CPI da Educação. O prefeito Álvaro Damião (União) esteve na cerimônia de posse. Os trabalhos legislativos ordinários devem ser retomados em fevereiro, após o recesso.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/202520_30.jpg",
+  "credito_foto": "Foto: Bernardo Estillac/Itatiaia",
+  "fonte": "Rádio Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Câmara de BH",
+   "Diego Sanches",
+   "Política"
+  ]
+ },
+ {
+  "id": "270101_202452_23",
+  "data": "2027-01-01T17:29:15-03:00",
+  "titulo": "Exame toxicológico trava a CNH de 18 mil aprovados na prova prática em Minas",
+  "linha_fina": "Levantamento em oito estados aponta quase 41 mil candidatos aprovados na prova prática que ainda não podem receber a habilitação.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Passar na prova prática de direção deixou de ser suficiente para milhares de candidatos conseguirem a primeira Carteira Nacional de Habilitação (CNH). Um levantamento feito em dezembro de 2026 identificou 40.992 pessoas, em oito estados, que já foram aprovadas nas avaliações, mas ainda não podem receber o documento por causa da exigência do exame toxicológico.</p><p>Minas Gerais é o estado com mais candidatos nessa situação: 18.435. Em seguida aparecem São Paulo (12.705), Pará (3.032), Espírito Santo (1.881), Paraná (1.776), Rio Grande do Sul (1.705), Piauí (893) e Rondônia (565). Somente Minas e São Paulo concentram mais de 75% dos processos pendentes.</p><p>A exigência vale para quem tenta tirar a habilitação nas categorias A e B, usadas para conduzir motocicletas e automóveis. Com a regra, mesmo quem concluiu todas as outras etapas precisa apresentar resultado negativo no exame toxicológico para que o Detran libere a carteira.</p><p>A falta do laudo, porém, não significa necessariamente resultado positivo. No Espírito Santo, por exemplo, 1.791 dos 1.881 processos afetados são de pessoas que ainda não fizeram o exame; apenas 90 tiveram resultado positivo. No Rio Grande do Sul, foram 1.524 candidatos sem laudo válido e 181 positivos. No Pará, 21 dos 3.032 candidatos com pendência apresentaram resultado positivo.</p><p>Como o levantamento não inclui todos os departamentos de trânsito do país, o número de candidatos afetados pode ser maior. Quem foi aprovado e ainda não recebeu a CNH deve procurar um laboratório credenciado para fazer o exame e regularizar o processo junto ao Detran do seu estado.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/202452_23.jpg",
+  "credito_foto": "Foto: Divulgação/Portal Tempo Novo",
+  "fonte": "Portal Tempo Novo",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "Detran",
+   "CNH",
+   "Exame Toxicológico",
+   "Trânsito"
   ]
  }
 ]
