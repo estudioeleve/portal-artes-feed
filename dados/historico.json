@@ -171481,5 +171481,19 @@
   "fonte": "g1.globo.com",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "00:07",
+  "id": "030521_3",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Volta do Réveillon: ônibus municipais de BH são de graça neste feriado de 1º de janeiro",
+  "titulo_orig": "Ônibus de graça na volta do Réveillon em BH!",
+  "link": "https://pordentrodetudo.com.br/onibus-de-graca-na-volta-do-reveillon-em-bh/",
+  "fonte": "Por Dentro de Tudo",
+  "arte": "artes/2027-01-01/030521_3.jpg",
+  "media_id": "18117390242271762"
  }
 ]
