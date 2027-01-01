@@ -172657,5 +172657,19 @@
   "fonte": "g1.globo.com",
   "arte": "artes/2027-01-01/162444_45.jpg",
   "media_id": "17922551526472352"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "13:44",
+  "id": "162453_1",
+  "bloco": "esporte",
+  "portal": "one",
+  "ed": "CRUZEIRO",
+  "titulo": "Artur Jorge confirma sondagem do Flamengo, mas diz estar satisfeito no Cruzeiro",
+  "titulo_orig": "Artur Jorge revela procura do Flamengo, mas ressalta 'satisfação plena' com o Cruzeiro | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/cruzeiro/artur-jorge-revela-procura-do-flamengo-mas-ressalta-satisfacao-plena-com-o-cruzeiro/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2027-01-01/162453_1.jpg",
+  "media_id": "17974413789246671"
  }
 ]
