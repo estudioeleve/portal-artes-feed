@@ -1,169 +1,5 @@
 [
  {
-  "id": "261230_112401_58",
-  "data": "2026-12-30T08:27:10-03:00",
-  "titulo": "Piloto da lancha de Búzios é preso e pode responder por homicídio, diz polícia",
-  "linha_fina": "Segundo testemunhas, condutor nadou para longe sem ajudar os passageiros; goleiro Diógenes, do Santos, segue desaparecido.",
-  "categoria": "brasil",
-  "texto": "<p>O condutor de uma das lanchas envolvidas no acidente na Praia dos Ossos, em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro, foi preso em flagrante e vai responder por homicídio doloso ou omissão de socorro, segundo a Polícia Civil. O caso é investigado pela 127ª Delegacia de Polícia (Búzios).</p>\n<p>De acordo com o delegado Lauro Coelho Ferreira Neto, responsável pela investigação, testemunhas relataram que o piloto também foi lançado ao mar quando a embarcação tombou, mas, por saber nadar bem, se afastou do grupo e não prestou socorro aos passageiros.</p>\n<p>Ainda segundo os relatos colhidos pela polícia, nem todos os ocupantes teriam recebido coletes salva-vidas. Para o delegado, o condutor tinha a responsabilidade de orientar os passageiros sobre as regras de segurança e zelar pela integridade de quem estava a bordo.</p>\n<p>Ouvido pela polícia, o piloto afirmou que tentou socorrer as vítimas, mas não conseguiu. Mesmo assim, a prisão em flagrante foi mantida. O advogado dele nega que tenha havido omissão de socorro.</p>\n<p>Três pessoas morreram no acidente desta terça-feira (29): Miguel Vinicius, de 11 meses, filho do goleiro Diógenes Vinicius da Silva, do Santos; Vilma Maria da Silva, de 46 anos, mãe do jogador; e Katia Regina Nunes Pereira, de 45 anos, babá da criança. A esposa do goleiro, Maria Clara Coutinho, sobreviveu. Segundo o Corpo de Bombeiros, 25 pessoas foram resgatadas e atendidas.</p>\n<p>Diógenes, de 25 anos, continua desaparecido. As buscas foram retomadas nesta quarta-feira (30). As informações foram divulgadas pela Rádio Itatiaia.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/112401_58.jpg",
-  "credito_foto": "Foto: Celo Gil/Santos",
-  "fonte": "Rádio Itatiaia",
-  "resumos": "",
-  "tags": [
-   "Diógenes",
-   "Santos",
-   "Búzios",
-   "Polícia Civil"
-  ]
- },
- {
-  "id": "261230_112408_16",
-  "data": "2026-12-30T08:27:10-03:00",
-  "titulo": "Entregador corre dois quarteirões para fugir de tiros e é baleado em Contagem",
-  "linha_fina": "Ataque no Jardim Laguna foi gravado por câmeras; três suspeitos desceram de um carro branco e seguem foragidos.",
-  "categoria": "contagem",
-  "texto": "<p>A polícia procura três suspeitos de tentar matar um entregador de 25 anos em frente a uma hamburgueria no bairro Jardim Laguna, em Contagem, na Grande BH. O ataque foi na noite desta terça-feira (29), na esquina das ruas Acácias e Sequóia.</p>\n<p>Câmeras de segurança da região registraram a ação. As imagens mostram o rapaz sentado em frente ao estabelecimento onde trabalha quando um carro branco se aproxima. Assim que a porta do veículo é aberta, ele começa a correr em direção à Rua Sequóia.</p>\n<p>Os três ocupantes descem do carro e atiram contra a vítima. Em um dos trechos, um dos suspeitos aparece carregando um galão branco. O entregador correu cerca de dois quarteirões, mas foi atingido em um dos braços e em um dos ombros.</p>\n<p>Ele foi socorrido por pessoas que estavam no local e levado à UPA Ressaca. Depois, foi transferido para o Hospital Municipal de Contagem, onde segue internado.</p>\n<p>Segundo o registro da ocorrência, a vítima tem passagens pela polícia por tráfico de drogas e receptação. Até o momento, não há informações sobre a motivação nem sobre quem fez os disparos. A perícia da Polícia Civil esteve no local e recolheu as cápsulas.</p>\n<p>Informações sobre os suspeitos podem ser repassadas de forma anônima pelo Disque-Denúncia 181. As informações foram publicadas pelo jornal O Tempo.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/112408_16.jpg",
-  "credito_foto": "Foto: Reprodução/O Tempo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Contagem",
-   "Jardim Laguna",
-   "Polícia Civil",
-   "Segurança"
-  ]
- },
- {
-  "id": "261230_112411_12",
-  "data": "2026-12-30T08:27:10-03:00",
-  "titulo": "Google diz que hacker invadiu ambiente de testes e copiou códigos de dois modelos de IA",
-  "linha_fina": "Invasão ocorreu no Natal e atingiu os modelos Gemini 4 Hydrogen e Carbon; empresa diz que dados de usuários não foram acessados.",
-  "categoria": "mundo",
-  "texto": "<p>O Google informou nesta terça-feira (29) que um hacker ainda não identificado acessou e copiou os códigos de dois modelos de inteligência artificial do Gemini. Segundo a empresa, a invasão ocorreu nos dias 24 e 25 de dezembro, em um ambiente de testes hospedado na nuvem.</p>\n<p>Foram atingidos os modelos Gemini 4 Hydrogen e Carbon. Este último é descrito pelo próprio Google como o seu modelo de raciocínio mais potente, voltado a tarefas como engenharia de software, pesquisa científica e segurança cibernética.</p>\n<p>Em publicação no blog oficial, a empresa afirmou que não há sinais de manipulação dos modelos, de envolvimento de funcionários nem de acesso a dados de clientes, usuários ou de treinamento. O Google disse que trabalha com as autoridades para identificar o responsável.</p>\n<p>A empresa, porém, não esclareceu se o invasor também copiou os chamados pesos dos modelos, os parâmetros numéricos que guardam o que a inteligência artificial aprendeu durante o treinamento. O código, por sua vez, define como o modelo é construído e funciona.</p>\n<p>Para especialistas ouvidos pela agência AFP, ainda é cedo para medir as consequências. Um ex-funcionário do Google que hoje dirige um centro de estudos sobre IA e segurança classificou o caso como sério e disse que ele pode afetar tanto a disputa entre países pela liderança na área quanto a segurança digital, caso a tecnologia caia nas mãos de criminosos.</p>\n<p>O caso se soma a outros incidentes de segurança envolvendo empresas de inteligência artificial nos últimos meses. As informações foram publicadas pelo g1.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/112411_12.jpg",
-  "credito_foto": "Foto: Marcio Jose Sanchez/AP",
-  "fonte": "g1",
-  "resumos": "",
-  "tags": [
-   "Google",
-   "Inteligência Artificial",
-   "Segurança Digital",
-   "Estados Unidos"
-  ]
- },
- {
-  "id": "261230_112416_4",
-  "data": "2026-12-30T08:27:10-03:00",
-  "titulo": "Polícia conclui que morte do dentista Rafael Puglisi, em 2023, foi acidental",
-  "linha_fina": "Após três anos de investigação, Polícia Civil de São Paulo descartou crime; dentista dos famosos bateu a cabeça em piscina.",
-  "categoria": "brasil",
-  "texto": "<p>A Polícia Civil de São Paulo concluiu que a morte do dentista Rafael Puglisi, conhecido como o \"dentista dos famosos\", foi um acidente. A investigação, aberta em setembro de 2023, descartou indícios de crime ou de responsabilidade de terceiros.</p>\n<p>A conclusão saiu depois de novos exames e perícias pedidos para esclarecer as circunstâncias da morte do profissional, que tinha 35 anos. Em nota, a Secretaria da Segurança Pública de São Paulo informou que os elementos reunidos apontaram para uma queda acidental.</p>\n<p>Rafael morreu em setembro de 2023, em casa, em Barueri, na Grande São Paulo. Na época, a família contou que ele fazia sua rotina diária de natação e bateu a cabeça no fundo da piscina durante um mergulho. Equipes médicas tentaram reanimá-lo, mas ele chegou sem vida ao hospital. A declaração de óbito apontou traumatismo cranioencefálico.</p>\n<p>O caso foi registrado inicialmente como morte suspeita, o que gerou questionamentos e repercussão nas redes sociais. A classificação, no entanto, faz parte do procedimento padrão quando as circunstâncias ainda precisam ser esclarecidas e não significava a confirmação de um crime.</p>\n<p>Para esclarecer o caso, a polícia pediu exames ao Instituto Médico Legal e ao Instituto de Criminalística, além de outras diligências. Com o fim das perícias, a natureza acidental da morte foi confirmada.</p>\n<p>Puglisi ficou conhecido por atender artistas, influenciadores e outras personalidades. As informações foram publicadas pelo Portal Fala News.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/112416_4.jpg",
-  "credito_foto": "Foto: Reprodução/YouTube",
-  "fonte": "Portal Fala News",
-  "resumos": "",
-  "tags": [
-   "Rafael Puglisi",
-   "Polícia Civil",
-   "São Paulo",
-   "Barueri"
-  ]
- },
- {
-  "id": "261230_112428_1",
-  "data": "2026-12-30T08:27:10-03:00",
-  "titulo": "Marina Silva não deve voltar ao Meio Ambiente e pode comandar Autoridade Climática",
-  "linha_fina": "Jorge Viana (PT) é o escolhido de Lula para o ministério; ex-ministra é cotada para a nova estrutura de Segurança Climática.",
-  "categoria": "politica",
-  "texto": "<p>A ex-ministra Marina Silva (Rede) não deve voltar ao comando do Ministério do Meio Ambiente e Mudança do Clima no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). Em vez disso, ela é cotada para chefiar a futura Autoridade de Segurança Climática, estrutura planejada para coordenar as políticas nacionais contra os efeitos das mudanças climáticas.</p>\n<p>Para o Ministério do Meio Ambiente, Lula escolheu o ex-governador do Acre e ex-senador Jorge Viana (PT), que presidiu a Agência Brasileira de Promoção de Exportações e Investimentos (ApexBrasil).</p>\n<p>A criação da Autoridade de Segurança Climática é uma promessa de Lula desde a campanha de 2022. A ideia ganhou força em setembro de 2024, durante a onda de queimadas e outros eventos extremos no país. A proposta é que o órgão tenha atuação transversal, articulando ministérios, estados e municípios, com foco em prevenção, monitoramento e resposta a desastres.</p>\n<p>Em dezembro de 2026, Marina apresentou o Projeto de Lei 6.479/2026, que cria o Marco Legal da Emergência Climática e prevê o Sistema Único de Segurança Climática (SUSC), com instrumentos de integração entre União, estados e municípios.</p>\n<p>A definição faz parte das articulações de Lula para fechar a equipe que assume a partir de 1º de janeiro de 2027. A nomeação de Marina para a nova estrutura ainda não foi oficializada. As informações foram publicadas pelo Portal Fala News.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/112428_1.jpg",
-  "credito_foto": "Foto: Vinicius Loures/Câmara dos Deputados",
-  "fonte": "Portal Fala News",
-  "resumos": "",
-  "tags": [
-   "Marina Silva",
-   "Lula",
-   "Jorge Viana",
-   "Meio Ambiente",
-   "Política"
-  ]
- },
- {
-  "id": "261230_112434_23",
-  "data": "2026-12-30T08:27:10-03:00",
-  "titulo": "Réveillon: grupo alerta que fogos com estampido podem matar cães, gatos e aves",
-  "linha_fina": "Grad Brasil pede que pessoas evitem soltar fogos na virada e dá orientações para proteger os animais de estimação.",
-  "categoria": "minas-gerais",
-  "texto": "<p>Com a chegada do Réveillon, o Grupo de Resposta a Animais em Desastres (Grad Brasil) reforçou o alerta sobre os riscos que os fogos de artifício com estampido representam para os animais. Segundo a entidade, o barulho pode provocar desde tremores até a morte, e a recomendação é não soltar fogos na virada, nem mesmo os que têm só efeito visual.</p>\n<p>O grupo explica que cães e gatos ouvem muito mais do que as pessoas: os cães têm o dobro da audição humana, e os gatos, mais que o triplo. Entre os efeitos estão tremores, salivação, taquicardia e convulsões. Em casos extremos, o susto pode levar a uma parada cardíaca.</p>\n<p>Na tentativa de fugir, os animais podem cair de janelas e muros, ser atropelados ou se enforcar na coleira. No Natal deste ano, um cão da Guarda Municipal de Belém (PA), o pastor-belga Muralha, de 4 anos, morreu enforcado após se assustar com fogos e ficar preso na estrutura do canil.</p>\n<p>As aves também sofrem. Segundo o Grad, há mil vezes mais aves no ar na virada do ano do que em noites comuns, e o efeito dos estampidos chega a um raio de dez quilômetros. Assustadas, elas podem bater em janelas, prédios e árvores. Cavalos, coelhos e outros pequenos mamíferos também podem se ferir ou abandonar os filhotes.</p>\n<p>Para proteger os animais de estimação, a orientação é mantê-los dentro de casa, em um cômodo fechado e silencioso, com janelas e portas trancadas, identificação na coleira e a companhia de alguém conhecido. Em caso de animais muito sensíveis, vale procurar um veterinário com antecedência.</p>\n<p>As informações foram publicadas pela Tribuna de Minas.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/112434_23.jpg",
-  "credito_foto": "Foto: Reprodução/Tribuna de Minas",
-  "fonte": "Tribuna de Minas",
-  "resumos": "",
-  "tags": [
-   "Réveillon",
-   "Fogos de Artifício",
-   "Animais",
-   "Pets"
-  ]
- },
- {
-  "id": "261230_112517_7",
-  "data": "2026-12-30T08:27:10-03:00",
-  "titulo": "Nova Lima fecha 2026 com avanço no ensino de Matemática com plataforma digital",
-  "linha_fina": "Rede municipal usou jogos e atividades interativas da Matific, que adapta os desafios ao ritmo de cada aluno.",
-  "categoria": "regiao-metropolitana",
-  "texto": "<p>A Secretaria Municipal de Educação de Nova Lima, na Grande BH, encerrou as atividades de 2026 na plataforma Matific comemorando os resultados no ensino de Matemática da rede municipal.</p>\n<p>O trabalho foi coordenado pelo Núcleo de Tecnologia Educacional, com a participação de professores, equipes escolares e oficineiros de inclusão digital. Ao longo do ano, os estudantes tiveram contato com atividades interativas, jogos educativos e recursos que estimulam o raciocínio lógico.</p>\n<p>A plataforma propõe um ensino mais lúdico da disciplina. Os jogos e as atividades são adaptativos, ou seja, consideram o ritmo de aprendizagem de cada estudante, e atendem desde a Educação Infantil até o Ensino Fundamental.</p>\n<p>A ferramenta também usa recursos de inteligência artificial para personalizar as atividades. Com isso, os professores conseguem acompanhar o desenvolvimento de cada aluno e oferecer desafios adequados às necessidades de cada um.</p>\n<p>Segundo a Prefeitura, a experiência mostra o potencial da tecnologia para aproximar os estudantes do conhecimento de forma criativa. A Secretaria agradeceu a gestores, professores, estudantes e equipes que participaram do projeto ao longo do ano.</p>\n<p>O uso de plataformas digitais no ensino de Matemática tem sido adotado por várias redes municipais como forma de reforçar a aprendizagem em uma das disciplinas com maior dificuldade entre os alunos, segundo as avaliações nacionais.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/112517_7.jpg",
-  "credito_foto": "Foto: Divulgação/Prefeitura de Nova Lima",
-  "fonte": "Prefeitura de Nova Lima",
-  "resumos": "",
-  "tags": [
-   "Nova Lima",
-   "Educação",
-   "Matemática",
-   "Tecnologia"
-  ]
- },
- {
-  "id": "261230_112821_36",
-  "data": "2026-12-30T08:28:42-03:00",
-  "titulo": "Boca de Heloísa Périssé vira assunto após chamada de Avenida Brasil 2; entenda",
-  "linha_fina": "Alteração no sorriso da atriz é sequela do tratamento contra um câncer nas glândulas salivares, em 2019.",
-  "categoria": "entretenimento",
-  "texto": "<p>A atriz Heloísa Périssé virou assunto nas redes sociais na noite desta terça-feira (29), depois da exibição da chamada de Avenida Brasil 2, a nova novela das nove da TV Globo. Na continuação, ela volta a interpretar Monalisa, personagem que fez sucesso em 2012.</p>\n<p>Durante algumas cenas, o formato da boca da atriz chamou a atenção e levantou dúvidas entre internautas. Teve até quem achasse que se tratava de uma encenação para reforçar pistas sobre a aguardada morte da personagem, que deve ser um dos pontos centrais da nova trama de João Emanuel Carneiro.</p>\n<p>A explicação, porém, é outra. Heloísa tem uma alteração na musculatura da boca causada pelo tratamento de um câncer. Em 2019, ela foi diagnosticada com um tumor nas glândulas salivares e passou por uma cirurgia extensa, com reconstrução de parte dos nervos, além de sessões de quimioterapia e radioterapia no Hospital Sírio-Libanês, em São Paulo.</p>\n<p>Em entrevista ao jornal Extra, em maio de 2020, a atriz contou que a cirurgia durou nove horas e que parte dos nervos precisou ser refeita. Na época, ela disse que o quadro já tinha melhorado bastante, mas que deveria permanecer daquela forma, e garantiu que não deixaria de sorrir.</p>\n<p>Desde então, Heloísa voltou ao trabalho na televisão e no teatro e fala abertamente sobre a doença e a recuperação. A volta de Monalisa em Avenida Brasil 2 é uma das apostas da emissora para a nova novela, que reúne parte do elenco original.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/112821_36.jpg",
-  "credito_foto": "Foto: Reprodução/TV Globo",
-  "fonte": "O Tempo",
-  "resumos": "",
-  "tags": [
-   "Heloísa Périssé",
-   "Avenida Brasil 2",
-   "TV Globo",
-   "Novela"
-  ]
- },
- {
-  "id": "261230_112825_29",
-  "data": "2026-12-30T08:28:43-03:00",
-  "titulo": "Ministério das Mulheres teve o terceiro menor orçamento do governo federal em 2026",
-  "linha_fina": "Pasta, que será comandada por Fátima Bezerra a partir de janeiro, teve R$ 382,4 milhões e perdeu para a inflação.",
-  "categoria": "politica",
-  "texto": "<p>O Ministério das Mulheres teve o terceiro menor orçamento entre 31 ministérios do governo federal em 2026, segundo levantamento feito com base nas Leis Orçamentárias Anuais (LOAs). A pasta será comandada a partir de janeiro de 2027 pela governadora do Rio Grande do Norte, Fátima Bezerra (PT).</p>\n<p>De acordo com o levantamento, os recursos passaram de R$ 370,5 milhões em 2025 para R$ 382,4 milhões em 2026, alta de cerca de R$ 11,8 milhões, ou 3,19%. Como a inflação oficial (IPCA) de 2025 foi de 4,26%, o orçamento teve, na prática, uma redução real de 1,02%.</p>\n<p>Em 2025, o ministério tinha o quarto menor orçamento da Esplanada. Em 2026, passou para o terceiro, à frente apenas dos ministérios da Igualdade Racial (R$ 203,4 milhões) e da Pesca e Aquicultura (R$ 270 milhões). O estudo considera os valores autorizados inicialmente nas leis, e não o que foi efetivamente gasto.</p>\n<p>Entre as principais ações da pasta está o Pacto Brasil contra o Feminicídio, lançado em fevereiro de 2026 pelos três Poderes. Segundo balanço do ministério, o país tem 13 unidades da Casa da Mulher Brasileira funcionando e outras 36 em implantação.</p>\n<p>Entre 1º de janeiro e 26 de outubro, o Ligue 180 registrou mais de 960 mil atendimentos e cerca de 136 mil denúncias, média de 454 por dia. Mais de sete mil profissionais de segurança pública foram capacitados para atender vítimas de violência.</p>\n<p>Em parceria com o Ministério da Educação, a pasta também definiu diretrizes para incluir o enfrentamento à violência contra meninas e mulheres nos currículos da educação básica. As informações foram publicadas pela Rede 98.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/112825_29.jpg",
-  "credito_foto": "Foto: Divulgação/Ministério das Mulheres",
-  "fonte": "Rede 98",
-  "resumos": "",
-  "tags": [
-   "Ministério das Mulheres",
-   "Fátima Bezerra",
-   "Orçamento",
-   "Governo Lula",
-   "Política"
-  ]
- },
- {
   "id": "261230_122427_60",
   "data": "2026-12-30T09:29:23-03:00",
   "titulo": "Reboquista morre atropelado na MG-010, em Santa Luzia; motorista é preso",
@@ -7445,6 +7281,170 @@
    "Câmara dos Deputados",
    "Trânsito",
    "Autoescola"
+  ]
+ },
+ {
+  "id": "270101_112340_53",
+  "data": "2027-01-01T08:25:46-03:00",
+  "titulo": "Teto do MEI sobe hoje para R$ 110 mil e o microempreendedor pode ter 2 empregados",
+  "linha_fina": "Novo limite vale a partir de 1º de janeiro de 2027 e sobe para R$ 140 mil em 2028; lei também perdoa dívidas federais dos MEIs.",
+  "categoria": "comercio",
+  "texto": "<p>O novo limite de faturamento do microempreendedor individual (MEI) começou a valer nesta sexta-feira (1º). A partir de agora, o MEI pode faturar até R$ 110 mil por ano. Antes, o teto era de R$ 81 mil e estava congelado desde 2018. Em 2028, o limite sobe novamente, para R$ 140 mil.</p>\n<p>A mudança vem do Projeto de Lei Complementar nº 186/2026, sancionado em outubro. Além do teto maior, a lei autoriza o MEI a contratar até dois empregados, no lugar de apenas um, o que abre espaço para pequenos negócios que estavam perto de estourar o limite ou que precisavam de mais um funcionário.</p>\n<p>Segundo a Secretaria de Comunicação Social do governo federal, a ideia é que o microempreendedor consiga aumentar a receita sem precisar sair tão cedo do regime simplificado, mantendo o pagamento mensal do Documento de Arrecadação do Simples Nacional (DAS). Empresas do Simples Nacional com faturamento dentro dos novos limites também poderão voltar a se enquadrar como MEI, conforme as regras previstas.</p>\n<p>Também entrou em vigor a remissão integral das dívidas tributárias federais dos MEIs inscritas ou não na Dívida Ativa da União até 13 de outubro de 2026. O perdão vale para contribuições previdenciárias em atraso, multas, juros e encargos, inclusive dívidas ajuizadas ou parceladas, e é automático: não é preciso fazer pedido à Procuradoria-Geral da Fazenda Nacional.</p>\n<p>Para manter o benefício, porém, o microempreendedor precisa pagar em dia as guias do DAS durante os seis meses seguintes. O perdão também alcança o saldo de parcelamentos em andamento, mas não devolve valores que já foram pagos.</p>\n<p>Para o pequeno comerciante, o momento é de revisar o faturamento previsto para 2027, conferir a situação das guias e avaliar se a contratação de um segundo funcionário cabe no orçamento.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/112340_53.jpg",
+  "credito_foto": "Daniel Dan/Unsplash",
+  "fonte": "Jovem Pan",
+  "resumos": "",
+  "tags": [
+   "MEI",
+   "Simples Nacional",
+   "Comércio",
+   "Empreendedorismo"
+  ]
+ },
+ {
+  "id": "270101_112342_17",
+  "data": "2027-01-01T08:25:47-03:00",
+  "titulo": "Avalanche soterra vilarejo no Himalaia: 30 corpos achados e até 28 desaparecidos",
+  "linha_fina": "Tragédia atingiu o vale de Gurez, na Caxemira indiana, no domingo (27), mas só foi descoberta quatro dias depois.",
+  "categoria": "luto",
+  "texto": "<p>Equipes de resgate continuam, nesta sexta-feira (1º), as buscas por sobreviventes e corpos depois que uma avalanche soterrou um vilarejo no Himalaia, na região da Caxemira controlada pela Índia. Militares do Exército indiano trabalham ao lado de moradores de comunidades vizinhas, segundo a agência Associated Press.</p>\n<p>O chefe do governo local, Omar Abdullah, informou que cerca de 30 corpos foram encontrados e que entre 25 e 28 pessoas seguem desaparecidas. Um menino foi resgatado com vida. Na quinta-feira (31), o ministro indiano Jitendra Singh chegou a dizer que pelo menos 65 pessoas eram dadas como mortas. Abdullah afirmou que o número exato só será conhecido ao fim das buscas.</p>\n<p>A avalanche atingiu o vilarejo de GG Sheikh, no vale de Gurez, no domingo (27). As autoridades, no entanto, só souberam da tragédia quatro dias depois, quando um morador conseguiu encontrar sinal de celular para pedir socorro. A neve soterrou casas e cortou toda a comunicação com o povoado.</p>\n<p>Antes da chegada das equipes oficiais, moradores do vilarejo vizinho de Hussangam abriram caminho pela neve e começaram a cavar em busca de sobreviventes. Até quarta-feira (30), o grupo havia resgatado pelo menos 17 pessoas, apesar do frio e das condições adversas, segundo relato de um dos voluntários à AP.</p>\n<p>A Força Aérea Indiana usa helicópteros para levar suprimentos e equipes ao vale, de difícil acesso nesta época do ano. As buscas devem continuar nos próximos dias.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/112342_17.jpg",
+  "credito_foto": "Força Aérea Indiana via AP",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "Índia",
+   "Caxemira",
+   "Avalanche",
+   "Mundo"
+  ]
+ },
+ {
+  "id": "270101_112331_10",
+  "data": "2027-01-01T08:25:47-03:00",
+  "titulo": "Bombeiros retomam buscas por homem de 33 anos que caiu de caiaque em lagoa de Nova Lima",
+  "linha_fina": "Acidente foi no fim da tarde da véspera de Ano-Novo, no balneário Água Limpa; buscas foram suspensas à noite por falta de visibilidade.",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>O Corpo de Bombeiros retomou, na manhã desta sexta-feira (1º), as buscas por um homem de 33 anos que desapareceu depois de cair de um caiaque em uma lagoa do balneário Água Limpa, em Nova Lima, na Região Metropolitana de Belo Horizonte.</p>\n<p>O acidente aconteceu no início da noite de quinta-feira (31), véspera de Ano-Novo, na região da Avenida Diplomatas. Segundo os bombeiros, o homem usava o caiaque quando caiu na água, submergiu e não foi mais visto.</p>\n<p>Militares do 1º Batalhão foram acionados e começaram o mapeamento da área e as buscas pela vítima ainda na quinta. Por causa da falta de visibilidade, no entanto, os trabalhos precisaram ser suspensos por volta das 22h.</p>\n<p>Com a luz do dia, as equipes voltaram à lagoa nesta sexta para tentar localizar o homem. A identidade dele não foi divulgada.</p>\n<p>O Corpo de Bombeiros reforça, neste período de férias e calor, o alerta para os cuidados em lagoas, rios e represas: usar colete salva-vidas em qualquer atividade na água, evitar locais desconhecidos e não entrar na água depois de consumir bebida alcoólica. Em caso de emergência, o telefone é o 193.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/112331_10.jpg",
+  "credito_foto": "Divulgação/Corpo de Bombeiros",
+  "fonte": "Rádio Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Nova Lima",
+   "Corpo de Bombeiros",
+   "Afogamento",
+   "Região Metropolitana"
+  ]
+ },
+ {
+  "id": "270101_112336_38",
+  "data": "2027-01-01T08:25:47-03:00",
+  "titulo": "Fogos de artifício provocam incêndio em vegetação em Esmeraldas na madrugada de Ano-Novo",
+  "linha_fina": "Bombeiros de Ribeirão das Neves controlaram as chamas no bairro Fernão Dias, perto de sítios; ninguém se feriu.",
+  "categoria": "regiao-metropolitana",
+  "texto": "<p>Fogos de artifício soltos durante a virada do ano provocaram um incêndio em vegetação na madrugada desta sexta-feira (1º) em Esmeraldas, na Região Metropolitana de Belo Horizonte. O fogo atingiu uma área na Rua Deputado Renato Azeredo, no bairro Fernão Dias.</p>\n<p>A ocorrência foi atendida por militares do Pelotão de Ribeirão das Neves do Corpo de Bombeiros. Segundo a pessoa que acionou a corporação, as chamas começaram depois da queima de fogos na região.</p>\n<p>O local preocupava porque há sítios bem próximos da vegetação atingida, o que aumentava o risco de o fogo se espalhar. Assim que chegaram, os bombeiros conseguiram controlar o incêndio e, com o risco eliminado, deixaram o local em segurança. Não houve vítimas.</p>\n<p>O caso reforça o alerta para este período de calor intenso e vegetação seca: fogos de artifício soltos perto de lotes vagos, matas e pastos podem causar incêndios em poucos minutos. Em caso de fogo em vegetação, a orientação é manter distância e ligar para o 193.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/112336_38.jpg",
+  "credito_foto": "CBMMG/Divulgação (imagem ilustrativa)",
+  "fonte": "Corpo de Bombeiros Militar de Minas Gerais",
+  "resumos": "",
+  "tags": [
+   "Esmeraldas",
+   "Corpo de Bombeiros",
+   "Incêndio",
+   "Ano-Novo"
+  ]
+ },
+ {
+  "id": "270101_112215_36",
+  "data": "2027-01-01T08:25:48-03:00",
+  "titulo": "EUA tentaram derrubar governos 23 vezes na América Latina na Guerra Fria; Brasil está na lista",
+  "linha_fina": "Pesquisa de professora do Boston College ajuda a entender o histórico de intervenções americanas, em meio ao conflito com Cuba.",
+  "categoria": "mundo",
+  "texto": "<p>O ataque dos Estados Unidos a Cuba, anunciado por Washington em 28 de dezembro como um \"ataque de precisão\", reacendeu o debate sobre o longo histórico de intervenções americanas na América Latina e no Caribe. Só durante a Guerra Fria, os EUA tentaram derrubar governos da região 23 vezes, segundo levantamento acadêmico.</p>\n<p>O número está no livro \"Covert Regime Change: America's Secret Cold War\", da professora de ciência política Lindsey O'Rourke, do Boston College. Ela identificou 23 casos de tentativas de mudança de regime na América Latina entre 1949 e 1989.</p>\n<p>A lista inclui o apoio, de forma encoberta, a nove golpes militares do período, entre eles os do Brasil e do Chile, além de repetidas tentativas de matar o líder cubano Fidel Castro e da invasão do Panamá para derrubar o ditador Manuel Noriega, que antes havia sido aliado de Washington.</p>\n<p>De acordo com a pesquisadora, essas ações não foram exclusivas da Guerra Fria, mas parte de uma estratégia centenária de domínio sobre o Hemisfério Ocidental, e muitas vezes resultaram em mais instabilidade política nos países atingidos. As intervenções ocorreram tanto de forma direta, com forças militares e de inteligência americanas, quanto indireta, por meio de grupos locais apoiados pelos EUA.</p>\n<p>Cuba, a cerca de 150 quilômetros da costa da Flórida, está há mais de 60 anos na mira de Washington, que apoiou opositores do regime e mantém um embargo econômico à ilha. A escalada atual ocorre depois da captura do venezuelano Nicolás Maduro, no início de 2026, e de uma série de ameaças do presidente Donald Trump. O governo cubano diz estar aberto ao diálogo, mas ampliou a presença militar em Havana.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/112215_36.jpg",
+  "credito_foto": "REUTERS/Jeenah Moon",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "Estados Unidos",
+   "Cuba",
+   "América Latina",
+   "Guerra Fria",
+   "Mundo"
+  ]
+ },
+ {
+  "id": "270101_112213_9",
+  "data": "2027-01-01T08:25:48-03:00",
+  "titulo": "Atlético aposta em trocas e contratações mais baratas para montar o elenco de 2027",
+  "linha_fina": "Com menos dinheiro circulando no futebol após o fim dos patrocínios de apostas, Galo quer negócios mais enxutos.",
+  "categoria": "atletico",
+  "texto": "<p>O Atlético quer começar 2027 com uma nova forma de agir no mercado da bola. Segundo apuração da Rádio Itatiaia, o clube acompanha a tendência de gastar menos e de forma mais eficiente, além de buscar reforços por meio de trocas de jogadores.</p>\n<p>A expectativa no Galo é de que a temporada marque uma mudança no mercado de transferências no Brasil, com negócios mais enxutos e redução dos custos com o futebol. A diretoria segue trabalhando na montagem do elenco para o ano.</p>\n<p>Um dos motivos é a redução do dinheiro em circulação. O fim dos patrocínios de empresas de apostas esportivas diminuiu o volume de recursos no futebol brasileiro, e os clubes precisam ser mais certeiros nas contratações.</p>\n<p>Há ainda a expectativa de que vendas de jogadores para o exterior ajudem a reforçar o caixa e aumentem a circulação de recursos entre os clubes. Nesse cenário, trocas envolvendo atletas do elenco ganham força como alternativa para trazer reforços sem grande desembolso.</p>\n<p>A torcida alvinegra espera novidades nas próximas semanas, com a reapresentação do elenco e a preparação para o Campeonato Mineiro.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/112213_9.jpg",
+  "credito_foto": "Atlético-MG/Divulgação",
+  "fonte": "Rádio Itatiaia",
+  "resumos": "",
+  "tags": [
+   "Atlético",
+   "Mercado da bola",
+   "Futebol",
+   "Belo Horizonte"
+  ]
+ },
+ {
+  "id": "270101_112205_167",
+  "data": "2027-01-01T08:25:48-03:00",
+  "titulo": "Pai e filho morrem após explosão de artefato improvisado na virada do ano no ABC Paulista",
+  "linha_fina": "Luís Henrique Gonçalves, de 60 anos, e Gabriel Gonçalves, de 30, morreram em São Bernardo do Campo; duas pessoas ficaram feridas.",
+  "categoria": "luto",
+  "texto": "<p>Um homem de 60 anos e o filho dele, de 30, morreram após a explosão de um artefato improvisado na madrugada desta sexta-feira (1º), durante a comemoração de Ano-Novo em São Bernardo do Campo, no ABC Paulista. Outras duas pessoas ficaram feridas, uma delas em estado grave.</p>\n<p>As vítimas foram identificadas como Luís Henrique Gonçalves e Gabriel Gonçalves. Pai e filho morreram no local. O caso aconteceu na Rua Ipê Roxo, no bairro dos Casa.</p>\n<p>Segundo as informações iniciais, Luís, Gabriel e o genro de Luís, Rogério de Almeida Emídio, teriam improvisado um artefato explosivo para comemorar a chegada de 2027. De acordo com a Polícia Militar, testemunhas relataram que eles manuseavam artefatos pirotécnicos de grande porte quando houve a explosão.</p>\n<p>Rogério sofreu ferimentos graves e foi levado ao Hospital de Clínicas de São Bernardo do Campo. O caso será investigado pela Polícia Civil.</p>\n<p>A tragédia reforça o alerta de bombeiros e especialistas: fogos de artifício devem ser comprados apenas em lojas autorizadas e usados conforme as instruções do fabricante. Nunca se deve montar, adaptar ou juntar artefatos por conta própria. O Portal ONE News se solidariza com a família e os amigos das vítimas.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/112205_167.jpg",
+  "credito_foto": "Reprodução/câmera de segurança",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "São Bernardo do Campo",
+   "Ano-Novo",
+   "Fogos de artifício",
+   "Brasil"
+  ]
+ },
+ {
+  "id": "270101_112406_52",
+  "data": "2027-01-01T08:25:48-03:00",
+  "titulo": "PM de Minas alerta para golpe com fotos e vídeos de visualização única no WhatsApp",
+  "linha_fina": "Criminosos enviam arquivos que somem após abertos e depois ameaçam as vítimas para exigir dinheiro.",
+  "categoria": "minas-gerais",
+  "texto": "<p>A Polícia Militar de Minas Gerais divulgou um alerta sobre um golpe que usa a função de fotos e vídeos de visualização única do WhatsApp, aqueles arquivos que desaparecem depois de abertos. Criminosos têm usado o recurso para intimidar e extorquir vítimas.</p>\n<p>A abordagem começa quando a pessoa recebe arquivos, muitas vezes com suposto conteúdo íntimo ou envolvendo menores, programados para sumir logo após a visualização. A partir daí, os golpistas iniciam um esquema de pressão e ameaças.</p>\n<p>Segundo o alerta, os criminosos usam montagens ou registros forjados para simular um flagrante e causar pânico. Em seguida, exigem transferências de dinheiro com a promessa de não divulgar conversas ou imagens na internet.</p>\n<p>A orientação da polícia é não abrir arquivos enviados por números desconhecidos, não responder a mensagens intimidadoras e jamais fazer pagamentos. A vítima deve guardar prints das conversas, bloquear o contato e registrar ocorrência.</p>\n<p>Em caso de ameaça ou extorsão, a população pode acionar a PM pelo 190 ou registrar boletim de ocorrência pela Delegacia Virtual da Polícia Civil de Minas Gerais.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/112406_52.jpg",
+  "credito_foto": "Reprodução",
+  "fonte": "Jornal Cruzeiro do Sul",
+  "resumos": "",
+  "tags": [
+   "PMMG",
+   "Golpe",
+   "WhatsApp",
+   "Segurança",
+   "Minas Gerais"
+  ]
+ },
+ {
+  "id": "270101_112411_221",
+  "data": "2027-01-01T08:25:48-03:00",
+  "titulo": "Menino de 5 anos realiza sonho de conhecer os bombeiros e ganha banho de mangueira no Acre",
+  "linha_fina": "Ravi mora em comunidade isolada às margens do Rio Tejo e foi levado de caminhão até o batalhão em Cruzeiro do Sul.",
+  "categoria": "brasil",
+  "texto": "<p>O pequeno Ravi Lima dos Santos, de 5 anos, realizou o sonho de conhecer de perto o trabalho do Corpo de Bombeiros. Ele visitou o 4º Batalhão da corporação em Cruzeiro do Sul, no interior do Acre, andou no caminhão de combate a incêndio e tomou o tradicional banho de mangueira.</p>\n<p>Segundo publicação dos bombeiros nas redes sociais, a equipe buscou o menino na casa de um tio e o levou no caminhão até o batalhão, onde ele conheceu a rotina dos militares e tirou fotos com a equipe.</p>\n<p>Na visita, os pais e familiares também receberam orientações sobre como evitar acidentes domésticos. A corporação destacou que a aproximação com a comunidade é importante, principalmente em regiões de difícil acesso como a da família de Ravi.</p>\n<p>O menino mora na Comunidade Iracema, no alto do Rio Juruá, às margens do Rio Tejo, na zona rural de Marechal Thaumaturgo, uma das cidades isoladas do Acre. A família estava em Cruzeiro do Sul desde o último domingo (27), e a visita foi possível depois que um parente contou a um sargento sobre o sonho do garoto.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/112411_221.jpg",
+  "credito_foto": "Reprodução/Corpo de Bombeiros do Acre",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "Acre",
+   "Corpo de Bombeiros",
+   "Crianças",
+   "Brasil"
   ]
  }
 ]
