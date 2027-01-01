@@ -172839,5 +172839,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2027-01-01/171701_43.jpg",
   "media_id": "18150700153509659"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "15:00",
+  "id": "171716_7",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "Petrobras corta R$ 1,41 no litro do querosene e passagem aérea pode baratear",
+  "titulo_orig": "Petrobrás reduz em R$ 1,41 o litro do querosene de aviação em meio à política de Lula para baratear passagens aéreas",
+  "link": "https://revistaforum.com.br/economia/petrobras-reduz-querosene-aviacao-baratear-passagens-aereas/",
+  "fonte": "Revista Fórum",
+  "arte": "artes/2027-01-01/171716_7.jpg",
+  "media_id": "18131667338007224"
  }
 ]
