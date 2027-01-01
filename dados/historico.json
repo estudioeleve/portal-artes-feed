@@ -172783,5 +172783,19 @@
   "fonte": "Fato Real",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "14:22",
+  "id": "171818_169",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "belo_horizonte",
+  "titulo": "Ingresso do Zoológico de BH aos sábados sobe de R$ 8,80 para R$ 14,90",
+  "titulo_orig": "Zoológico de BH reajusta ingressos em 2027, com alta de 69,3% aos sábados - BH 24 Horas",
+  "link": "https://bh24horas.com.br/grande-bh/belo-horizonte/zoologico-de-bh-reajusta-ingressos-em-2027-com-alta-de-693-aos-sabados/",
+  "fonte": "BH 24 Horas",
+  "arte": "artes/2027-01-01/171818_169.jpg",
+  "media_id": "18135740354306403"
  }
 ]
