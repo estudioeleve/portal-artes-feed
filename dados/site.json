@@ -1,24 +1,5 @@
 [
  {
-  "id": "261230_191817_html",
-  "data": "2026-12-30T16:21:59-03:00",
-  "titulo": "Virada da Pampulha fecha a orla a partir das 17h desta quinta; veja os desvios",
-  "linha_fina": "Bloqueios começam às 8h na Rua Expedicionário Celso Racioppi; sete linhas de ônibus terão reforço e a 5106 muda o trajeto",
-  "categoria": "belo-horizonte",
-  "texto": "<p>Quem vai passar a virada do ano na Lagoa da Pampulha, em Belo Horizonte, precisa se programar: a festa desta quinta-feira (31) terá interdições e desvios no trânsito da região, além de reforço nas linhas de ônibus. O evento é gratuito e começa às 18h.</p>\n<p>Os bloqueios começam às 8h, na Rua Expedicionário Celso Racioppi, entre a Avenida Otacílio Negrão de Lima e a rotatória da Rua Calábria, onde o palco será montado. A partir das 17h, a própria Avenida Otacílio Negrão de Lima será fechada entre as rotatórias das avenidas Dom Orione e Cremona. Agentes da BHTrans, da Polícia Militar e da Guarda Municipal vão orientar motoristas e pedestres.</p>\n<p>Para quem segue no sentido Zoológico, o desvio passa pelas avenidas Dom Orione, Fleming e Cremona e pelas ruas Expedicionário Paulo de Oliveira, Calábria, Palermo e Sardenha, com retorno à Otacílio Negrão de Lima. No sentido Mineirão, o caminho é o inverso, passando também pelas ruas Rovigo e Siena. Outra opção nesse sentido é usar a Avenida Novara, a Praça Toscana e a Avenida Fleming.</p>\n<p>As linhas 51, 63, 5104, 5106, 5250, 5401 e 6350 terão mais viagens antes e depois da festa. A 5106 também terá mudança no itinerário por causa dos bloqueios na orla. Os horários estão no portal da Prefeitura de Belo Horizonte. A partir de 0h01 de sexta-feira (1º), os ônibus municipais ficam gratuitos pelo programa Catraca Livre, e as estações Move Mineirão e UFMG funcionam normalmente.</p>\n<p>Haverá pontos de táxi na Rua Expedicionário Celso Racioppi, entre as ruas Expedicionário José Assunção dos Anjos e Calábria, e na Avenida Alfredo Camarate, perto da rotatória com a Otacílio Negrão de Lima.</p>\n<p>A festa volta à Pampulha depois de seis anos, com expectativa de 10 mil pessoas. Neto Bellotto abre a noite às 19h com repertório do Clube da Esquina, a banda Batcaverna sobe ao palco às 20h25 e o Exaltasamba começa às 22h50, comandando a contagem regressiva para 2027. Depois dos fogos, a banda volta ao palco.</p>\n",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/191817_html.jpg",
-  "credito_foto": "Foto: Túlio Santos/EM/D.A Press",
-  "fonte": "Estado de Minas",
-  "resumos": "",
-  "tags": [
-   "Belo Horizonte",
-   "Pampulha",
-   "Réveillon",
-   "Trânsito",
-   "BHTrans"
-  ]
- },
- {
   "id": "261230_191822_53",
   "data": "2026-12-30T16:21:59-03:00",
   "titulo": "Padre Eustáquio vai ganhar passarela de acesso à Estação Nova Suíça do metrô",
@@ -7458,6 +7439,24 @@
    "Posse de Lula",
    "Porto Alegre",
    "Bicicleta"
+  ]
+ },
+ {
+  "id": "270101_192151_m-bh",
+  "data": "2027-01-01T16:22:37-03:00",
+  "titulo": "Incêndio atinge mata no bairro Serra, em BH, e chamas chegam perto de imóveis",
+  "linha_fina": "Fogo na região da rua da Passagem, na Centro-Sul, provocou muita fumaça na tarde desta sexta (1º); Bombeiros tentam evitar que as chamas se espalhem.",
+  "categoria": "belo-horizonte",
+  "texto": "<p>Um incêndio atinge uma área de mata no bairro Serra, na região Centro-Sul de Belo Horizonte, na tarde desta sexta-feira (1º de janeiro). O fogo foi registrado na região da rua da Passagem e provocou uma grande coluna de fumaça, que podia ser vista de vários pontos da cidade.</p><p>Segundo o Corpo de Bombeiros, as chamas estão próximas de alguns imóveis da região. Por isso, o trabalho das equipes se concentra em controlar o avanço do fogo e impedir que ele chegue às casas.</p><p>Imagens feitas por moradores mostram a fumaça subindo da encosta, com a Serra do Curral ao fundo. Até a última atualização, não havia informação sobre feridos.</p><p>O primeiro dia de 2027 tem sol forte e calor em Belo Horizonte, com temperatura que pode chegar a 33°C, segundo a previsão. O tempo seco e quente favorece a propagação de incêndios em vegetação.</p><p>Os Bombeiros lembram que, ao ver fogo em mata ou lote vago, o morador deve ligar para o 193 e não tentar apagar as chamas sozinho. Também é proibido fazer queimadas e soltar balões. A ocorrência ainda está em andamento.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/192151_m-bh.jpg",
+  "credito_foto": "Reprodução/O Tempo",
+  "fonte": "O Tempo",
+  "resumos": "",
+  "tags": [
+   "Belo Horizonte",
+   "Serra",
+   "Incêndio",
+   "Corpo de Bombeiros"
   ]
  }
 ]
