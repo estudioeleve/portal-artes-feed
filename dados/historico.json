@@ -172993,5 +172993,19 @@
   "fonte": "Rádio Metrópole",
   "arte": "artes/2027-01-01/182430_59.jpg",
   "media_id": "18123691364109293"
+ },
+ {
+  "id": "denuncia_24876",
+  "data": "2027-01-01",
+  "hora": "16:07",
+  "media_id": "18130775776700964",
+  "titulo": "Denúncia do leitor 24876",
+  "titulo_orig": "",
+  "bloco": "rmbh",
+  "portal": "",
+  "ed": "DENÚNCIA",
+  "fonte": "Faça sua denúncia",
+  "link": "denuncia:24876",
+  "arte": ""
  }
 ]
