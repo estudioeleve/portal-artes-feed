@@ -1,24 +1,5 @@
 [
  {
-  "id": "261230_172442_29",
-  "data": "2026-12-30T14:24:55-03:00",
-  "titulo": "Minas cria lista de minerais críticos, como lítio e terras raras, e dá 90 dias para plano de industrialização",
-  "linha_fina": "Decreto do governador Mateus Simões, publicado nesta quarta (30), também cria comitê para priorizar projetos estratégicos.",
-  "categoria": "minas-gerais",
-  "texto": "<p>O governo de Minas Gerais criou uma lista estadual de minerais críticos e estratégicos e determinou que a Secretaria de Estado de Desenvolvimento Econômico (Sede) elabore, em até 90 dias, um plano de ação para industrializar e agregar valor às cadeias produtivas desses recursos. O decreto, assinado pelo governador Mateus Simões (PSD), foi publicado no Diário Oficial do Estado nesta quarta-feira (30), segundo a CNN Brasil.</p><p>A lista reúne nove categorias: lítio, grafita, nióbio, terras raras, manganês, níquel, cobalto, titânio e quartzo de alta pureza, além de produtos ligados à cadeia do silício. A relação poderá ser ampliada por resolução da secretaria.</p><p>Entre os objetivos estão atrair investimentos nacionais e estrangeiros e estimular a instalação e a ampliação de empresas de beneficiamento, processamento, refino e transformação desses minerais dentro do estado. O plano deverá trazer prioridades, metas, indicadores e formas de acompanhamento dos resultados.</p><p>O decreto também cria o Comitê Estadual de Minerais Críticos e Estratégicos, de caráter consultivo, coordenado pela Sede e com representantes de outros seis órgãos estaduais. O grupo vai identificar empreendimentos com potencial para o setor, propor o reconhecimento deles como estratégicos, acompanhar a implantação e ajudar a destravar entraves.</p><p>Os critérios de escolha dos projetos ainda serão definidos e deverão considerar a agregação de valor em Minas, o desenvolvimento tecnológico, a geração de empregos qualificados e o desenvolvimento regional. A medida acontece em meio à disputa mundial por esses minerais, essenciais para baterias, energia limpa, tecnologia e defesa, e Minas concentra alguns dos principais projetos de lítio e terras raras do país.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/172442_29.jpg",
-  "credito_foto": "Fiemg/Divulgação",
-  "fonte": "CNN Brasil",
-  "resumos": "",
-  "tags": [
-   "Minas Gerais",
-   "Mateus Simões",
-   "Mineração",
-   "Terras Raras",
-   "Lítio"
-  ]
- },
- {
   "id": "261230_150000_asa_banana_1",
   "data": "2026-12-30T14:43:29-03:00",
   "titulo": "Bloco Asa de Banana completa 10 anos e abre temporada do Carnaval 2027 em BH",
@@ -7465,6 +7446,25 @@
    "PMMG",
    "educação",
    "Minas Gerais"
+  ]
+ },
+ {
+  "id": "270101_172249_56",
+  "data": "2027-01-01T14:23:01-03:00",
+  "titulo": "\"Cena de terror\": turistas contam o pânico no desabamento que matou médica em festa de Réveillon em Salvador",
+  "linha_fina": "Estrutura do Blue Praia Bar, no Rio Vermelho, caiu enquanto pessoas se abrigavam da chuva; 12 ficaram feridas.",
+  "categoria": "brasil",
+  "texto": "<p>Turistas que estavam na festa de Réveillon do Blue Praia Bar, no bairro do Rio Vermelho, em Salvador, relataram momentos de pânico depois do desabamento de uma estrutura no local, na noite desta quinta-feira (31). A médica Maria Luisa Gama Andrade, de 27 anos, morreu, e outras 12 pessoas ficaram feridas.</p>\n<p>Segundo os relatos, a estrutura caiu enquanto parte do público se abrigava da chuva, pouco antes da descida para a praia, onde seria a queima de fogos. Testemunhas contaram que ouviram pedidos de socorro de pessoas presas sob os escombros.</p>\n<p>Uma turista de São Paulo disse que estava ao lado quando a estrutura desabou e descreveu a cena como aterrorizante: segundo ela, havia gritos de quem não conseguia sair, uma senhora sendo carregada, crianças saindo desesperadas e famílias em choque.</p>\n<p>Outra frequentadora relatou correria e afirmou que o espaço era pequeno e estava cheio. Um turista de Goiás contou que descia uma escada quando ouviu o barulho e correu para longe do local, assustado com a gritaria.</p>\n<p>As causas do desabamento ainda devem ser apuradas pelas autoridades. Os feridos foram levados para atendimento médico.</p>\n<p>O Portal ONE News se solidariza com a família e os amigos de Maria Luisa.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/172249_56.jpg",
+  "credito_foto": "Foto: Reprodução/Redes sociais",
+  "fonte": "g1",
+  "resumos": "",
+  "tags": [
+   "Salvador",
+   "Réveillon",
+   "desabamento",
+   "Rio Vermelho",
+   "Bahia"
   ]
  }
 ]

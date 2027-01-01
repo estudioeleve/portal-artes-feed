@@ -172797,5 +172797,19 @@
   "fonte": "BH 24 Horas",
   "arte": "artes/2027-01-01/171818_169.jpg",
   "media_id": "18135740354306403"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "14:23",
+  "id": "172249_56",
+  "bloco": "brasil",
+  "portal": "one",
+  "ed": "brasil",
+  "titulo": "\"Cena de terror\": turistas contam o pânico no desabamento que matou médica em festa de Réveillon em Salvador",
+  "titulo_orig": "'Cena de terror': turistas relatam gritos e desespero após desabamento com morte e feridos em festa de Réveillon na Bahia",
+  "link": "https://g1.globo.com/ba/bahia/noticia/2027/01/01/turistas-relatam-gritos-e-desespero-apos-desabamento-com-morte-e-feridos-em-festa-de-reveillon-na-bahia.ghtml",
+  "fonte": "G1",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
