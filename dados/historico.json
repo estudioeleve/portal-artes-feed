@@ -171901,5 +171901,19 @@
   "fonte": "Jovem Pan",
   "arte": "artes/2027-01-01/112340_53.jpg",
   "media_id": "17947794429101010"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "08:27",
+  "id": "112705_20",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Primeiro dia de 2027 tem sol forte e calor em Minas; BH pode chegar a 33°C",
+  "titulo_orig": "1º de janeiro será de sol e calor em Itabira e região; máxima pode chegar a 35°C",
+  "link": "https://defatoonline.com.br/1o-de-janeiro-sera-de-sol-e-calor-em-itabira-e-regiao-maxima-pode-chegar-a-35c/",
+  "fonte": "DeFato Online",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]

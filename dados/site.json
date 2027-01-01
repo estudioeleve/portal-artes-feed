@@ -1,24 +1,5 @@
 [
  {
-  "id": "261230_122427_60",
-  "data": "2026-12-30T09:29:23-03:00",
-  "titulo": "Reboquista morre atropelado na MG-010, em Santa Luzia; motorista é preso",
-  "linha_fina": "Trabalhador removia um carro na altura do trevo de Santa Luzia quando foi atingido; motorista suspeito de embriaguez foi preso pela PM.",
-  "categoria": "santa-luzia",
-  "texto": "<p>Um reboquista morreu atropelado na madrugada desta quarta-feira (30) na MG-010, na altura do trevo de Santa Luzia, no sentido Lagoa Santa, na Região Metropolitana de Belo Horizonte. O trabalhador fazia a remoção de um carro na rodovia quando foi atingido por outro veículo.</p>\n<p>De acordo com as informações preliminares da ocorrência, o motorista do veículo que atingiu o reboquista estaria embriagado e teria tentado fazer uma ultrapassagem irregular. Na manobra, o carro subiu no reboque e acertou o trabalhador, que não resistiu. Logo depois do atropelamento, o veículo capotou na pista.</p>\n<p>A Polícia Militar foi acionada e prendeu o motorista suspeito no local. A suspeita de embriaguez ainda precisa ser confirmada pelas autoridades, que vão apurar as circunstâncias do acidente.</p>\n<p>O rabecão foi chamado para fazer a remoção do corpo da vítima e encaminhá-lo ao Instituto Médico Legal. Até a última atualização desta reportagem, a identidade do reboquista não havia sido divulgada.</p>\n<p>O trecho da MG-010 próximo ao trevo de Santa Luzia é um dos mais movimentados do Vetor Norte, ligando a capital a Lagoa Santa, Vespasiano e ao Aeroporto Internacional de Confins. Profissionais de guincho e socorro mecânico trabalham com frequência às margens da rodovia, muitas vezes de madrugada, expostos ao risco de serem atingidos por motoristas em alta velocidade ou que desrespeitam as regras de trânsito.</p>\n<p>A ocorrência seguia em andamento no início da manhã. O caso deve ser investigado pela Polícia Civil, que vai apurar a responsabilidade do motorista preso. O Portal ONE News e o Portal Luziense se solidarizam com a família, os amigos e os colegas de trabalho da vítima.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/122427_60.jpg",
-  "credito_foto": "Foto: Portal Linha Verde MG",
-  "fonte": "Portal Linha Verde MG",
-  "resumos": "",
-  "tags": [
-   "Santa Luzia",
-   "MG-010",
-   "Trânsito",
-   "PMMG",
-   "Acidente"
-  ]
- },
- {
   "id": "261230_122434_27",
   "data": "2026-12-30T09:29:23-03:00",
   "titulo": "Homem é preso suspeito de agredir companheira e cortar o cabelo dela em Neves",
@@ -7445,6 +7426,24 @@
    "Corpo de Bombeiros",
    "Crianças",
    "Brasil"
+  ]
+ },
+ {
+  "id": "270101_112705_20",
+  "data": "2027-01-01T08:27:24-03:00",
+  "titulo": "Primeiro dia de 2027 tem sol forte e calor em Minas; BH pode chegar a 33°C",
+  "linha_fina": "Onda de calor mantém o tempo aberto no estado nesta sexta (1º); Itabira pode ter 35°C e há chance de pancadas isoladas em algumas regiões.",
+  "categoria": "minas-gerais",
+  "texto": "<p>O primeiro dia de 2027 é de sol forte e temperaturas altas em Minas Gerais. A onda de calor que atua sobre o estado mantém o tempo aberto na maior parte das regiões nesta sexta-feira (1º).</p>\n<p>Em Belo Horizonte, a mínima prevista é de 18°C e a máxima deve chegar a 33°C, com céu claro durante boa parte do dia e poucas nuvens à noite. No Vale do Aço e na região Central, o calor é ainda mais forte: Itabira pode registrar 35°C de máxima, e João Monlevade deve variar entre 21°C e 34°C.</p>\n<p>Apesar do predomínio de sol, a previsão aponta possibilidade de pancadas de chuva isoladas nas regiões do Rio Doce, Mucuri e Jequitinhonha, por causa da umidade em níveis médios da atmosfera. Também podem ocorrer pancadas isoladas no Sul de Minas e na Zona da Mata.</p>\n<p>Com o calor intenso, a recomendação é beber água ao longo do dia, evitar a exposição ao sol entre 10h e 16h, usar roupas leves e protetor solar e redobrar a atenção com crianças, idosos e animais de estimação.</p>\n<p>Para quem vai aproveitar o feriado em rios e cachoeiras, vale acompanhar a previsão: em dias quentes, pancadas de chuva nas cabeceiras podem provocar cabeça d'água mesmo com céu aberto no local.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/112705_20.jpg",
+  "credito_foto": "Arquivo/DeFato",
+  "fonte": "DeFato Online",
+  "resumos": "",
+  "tags": [
+   "Minas Gerais",
+   "Belo Horizonte",
+   "Calor",
+   "Previsão do tempo"
   ]
  }
 ]
