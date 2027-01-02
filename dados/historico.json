@@ -174099,5 +174099,19 @@
   "fonte": "InfoMoney",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "22:56",
+  "id": "012337_51",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Bunker com líder supremo do Irã foi atingido em ataque de EUA e Israel, diz jornal",
+  "titulo_orig": "Bunker onde estava líder supremo do Irã foi atingido por ataque de EUA e Israel, diz jornal",
+  "link": "https://g1.globo.com/mundo/noticia/2027/01/01/israel-diz-que-os-ataques-miraram-comandantes-militares-do-ira-e-bases-de-lancamentos-de-misseis.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2027-01-01/012337_51.jpg",
+  "media_id": "17934460833181524"
  }
 ]
