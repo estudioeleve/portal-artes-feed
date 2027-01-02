@@ -174869,5 +174869,19 @@
   "fonte": "Portal 6",
   "arte": "artes/2027-01-02/121628_12.jpg",
   "media_id": "17920921935513195"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "09:58",
+  "id": "121635_7",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Casa Branca diz que Irã planejou 19 atentados contra Trump e autoridades dos EUA",
+  "titulo_orig": "EUA documentaram 19 tentativas de assassinato do Irã contra Trump e autoridades americanas; VEJA",
+  "link": "https://g1.globo.com/mundo/noticia/2027/01/02/eua-documentaram-19-tentativas-de-assassinato-ira-contra-trump-e-autoridades.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2027-01-02/121635_7.jpg",
+  "media_id": "18224168314358506"
  }
 ]
