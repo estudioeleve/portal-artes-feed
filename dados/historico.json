@@ -174841,5 +174841,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2027-01-02/121615_52.jpg",
   "media_id": "18128901737062629"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "09:33",
+  "id": "121720_158",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "regiao_metropolitana",
+  "titulo": "Grande BH ganha parque aquático com praia artificial e Cristo de 25 metros em Betim",
+  "titulo_orig": "Grande BH terá parque aquático com praia artificial inspirada em Copacabana, estátua do Cristo Redentor e mais | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/turismo/grande-bh-tera-parque-aquatico-com-praia-artificial-inspirada-em-copacabana-estatua-do-cristo-redentor-e-mais/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2027-01-02/121720_158.jpg",
+  "media_id": "18128141216076863"
  }
 ]
