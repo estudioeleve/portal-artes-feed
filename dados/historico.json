@@ -173833,5 +173833,19 @@
   "fonte": "Rádio Itatiaia",
   "arte": "artes/2027-01-01/231938_37.jpg",
   "media_id": "18125716562089879"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "21:26",
+  "id": "cuba_resumo01_1",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Crise EUA x Cuba no 1º dia de 2027: base aberta à imprensa, drones em debate e risco de novos ataques",
+  "titulo_orig": "",
+  "link": "resumo-cuba-2027-01-01-1",
+  "fonte": "G1",
+  "arte": "artes/2027-01-01/cuba_resumo01_1.jpg",
+  "media_id": "17934404262440163"
  }
 ]
