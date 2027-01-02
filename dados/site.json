@@ -1,24 +1,5 @@
 [
  {
-  "id": "261230_233143_142",
-  "data": "2026-12-30T20:33:03-03:00",
-  "titulo": "Minas fecha quase 13 mil vagas em novembro, pior saldo do país; comércio é o único setor que contrata",
-  "linha_fina": "Dados do Novo Caged mostram saldo positivo de 5.816 empregos no comércio mineiro, puxado pelas vendas de fim de ano.",
-  "categoria": "comercio",
-  "texto": "<p>Minas Gerais teve em novembro o pior saldo de empregos formais entre as 27 unidades da Federação, com o fechamento de 12.987 vagas, segundo o Novo Cadastro Geral de Empregados e Desempregados (Novo Caged), divulgado nesta quarta-feira (30) pelo Ministério do Trabalho e Emprego. Foram 192.228 admissões e 205.215 desligamentos.</p>\n<p>No meio do resultado negativo, o comércio foi o único dos cinco grandes setores da economia mineira a contratar mais do que demitir, com saldo positivo de 5.816 vagas, impulsionado pelas vendas de fim de ano. Já a construção civil fechou 7.876 postos, a agropecuária 5.096, a indústria 4.695 e os serviços 1.140.</p>\n<p>Com a queda, o estoque de empregos formais no estado recuou 0,26% em relação a outubro e ficou em 4,97 milhões de vínculos. Foi o segundo mês seguido de saldo negativo em Minas: em outubro, haviam sido fechadas 9.843 vagas. Na comparação com novembro de 2025, quando o estado perdeu 8.740 postos, o resultado piorou 48,6%.</p>\n<p>No país, o Brasil registrou pela primeira vez desde o início da série do Novo Caged, em 2020, saldo negativo em um mês de novembro, com 12.751 vagas a menos. Sem o resultado de Minas, o Brasil teria fechado o mês no azul, com 236 vagas. Goiás e Mato Grosso também tiveram grandes perdas, enquanto São Paulo liderou as contratações.</p>\n<p>Para o lojista, o dado confirma o peso do fim de ano na geração de vagas temporárias. Quem contratou temporários deve ficar atento aos prazos de encerramento dos contratos e às regras da CLT para eventual efetivação dos trabalhadores em janeiro.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/233143_142.jpg",
-  "credito_foto": "Agência Brasil",
-  "fonte": "Novo Caged/Ministério do Trabalho e Emprego",
-  "resumos": "",
-  "tags": [
-   "Caged",
-   "emprego",
-   "comércio",
-   "Minas Gerais",
-   "fim de ano"
-  ]
- },
- {
   "id": "261230_001741_peba",
   "data": "2026-12-30T21:18:21-03:00",
   "titulo": "Batida entre moto e caminhonete mata dois homens na MG-231, em Paraopeba",
@@ -7451,6 +7432,25 @@
    "Comércio",
    "Empreendedorismo",
    "Sebrae"
+  ]
+ },
+ {
+  "id": "270101_cuba_resumo01_1",
+  "data": "2027-01-01T21:25:52-03:00",
+  "titulo": "Crise EUA x Cuba no 1º dia de 2027: base aberta à imprensa, drones em debate e risco de novos ataques",
+  "linha_fina": "Cuba abre base bombardeada à imprensa, carta da inteligência dos EUA relativiza ameaça dos drones e jornal diz que Washington prepara novos ataques.",
+  "categoria": "mundo",
+  "texto": "<p>O primeiro dia de 2027 foi marcado por novos capítulos na crise entre Estados Unidos e Cuba, iniciada com o ataque americano a um complexo militar perto do porto de Havana, na madrugada de segunda-feira (28). Nesta sexta-feira (1º), o governo cubano abriu o local bombardeado à imprensa internacional, enquanto documentos e reportagens nos EUA trouxeram versões diferentes sobre a ameaça representada pela ilha.</p>\n<p>Autoridades cubanas levaram jornalistas a três dos quatro prédios atingidos no complexo militar-industrial Granma. Segundo a agência Reuters, o diretor do complexo, Lázaro Hernández, confirmou que um dos prédios abrigava uma fábrica de drones, com cerca de 20 a 30 drones aéreos e 50 drones navais, mas afirmou que os equipamentos eram usados apenas para defesa. \"Não para atacar, mas para defender\", disse. Ainda segundo ele, 16 bombas atingiram o local.</p>\n<p>Nos Estados Unidos, uma carta da comunidade de inteligência enviada ao Congresso, obtida pela CNN, afirma que Cuba acelera seu programa de drones, mas não o classifica como capaz de ameaçar o território continental americano. A avaliação é mais moderada do que a declaração do presidente Donald Trump, que falou em \"ameaça direta\" ao país. O documento alerta, porém, que Havana poderia colocar em risco cidadãos e interesses americanos se sentisse o regime ameaçado.</p>\n<p>Já o jornal Wall Street Journal informou, citando autoridades americanas, que os EUA se preparam para uma possível segunda rodada de ataques e renovaram exigências aos líderes cubanos, como reformas políticas e econômicas e o fim da cooperação de segurança com Rússia e China. Segundo o jornal, Trump ainda não tomou a decisão final e quer dar espaço à diplomacia.</p>\n<p>Em Cuba, o ex-presidente Raúl Castro, de 95 anos, fez sua primeira manifestação pública desde o ataque, em mensagem de Ano-Novo: disse que os cubanos, \"unidos pelo dever e pelos princípios\", vão vencer \"todos os obstáculos\". Trump, por sua vez, afirmou que a família Castro \"vai embora\" da ilha. O governo cubano também sinalizou estar aberto a um diálogo \"sério e responsável\" com Washington, desde que haja respeito ao direito internacional, enquanto mantém soldados e blindados em pontos estratégicos de Havana.</p>\n<p>O Portal ONE News acompanha a crise diariamente.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/cuba_resumo01_1.jpg",
+  "credito_foto": "Norlys Perez/Reuters",
+  "fonte": "g1, Reuters, CNN Brasil e Wall Street Journal",
+  "resumos": "",
+  "tags": [
+   "EUA x Cuba",
+   "Cuba",
+   "Estados Unidos",
+   "Donald Trump",
+   "Havana"
   ]
  }
 ]
