@@ -174701,5 +174701,19 @@
   "fonte": "O Tempo",
   "arte": "artes/2027-01-02/113051_23.jpg",
   "media_id": "18029831117706765"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "09:01",
+  "id": "113151_27",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Alexandre de Moraes deve assumir a presidência do STF em setembro de 2027",
+  "titulo_orig": "Moraes deve presidir o STF a partir de setembro de 2027",
+  "link": "https://tvsimbrasil.com.br/brasil/politica/noticia/2027/01/02/moraes-deve-presidir-stf-a-partir-setembro",
+  "fonte": "TV Sim Brasil",
+  "arte": "artes/2027-01-02/113151_27.jpg",
+  "media_id": "18130380691910946"
  }
 ]
