@@ -174967,5 +174967,19 @@
   "fonte": "Diário Celeste",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "10:27",
+  "id": "132250_24",
+  "bloco": "rmbh",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Mulher morre após ser arremessada de carreta em acidente na BR-381, em Caeté",
+  "titulo_orig": "Passageira morre ao ser ejetada de carreta em acidente na BR-381 em MG",
+  "link": "https://www.metropoles.com/minas-gerais/passageira-morre-ao-ser-ejetada-de-carreta-em-acidente-na-br-381-em-mg",
+  "fonte": "Metrópoles",
+  "arte": "artes/2027-01-02/132250_24.jpg",
+  "media_id": "18135519181697368"
  }
 ]
