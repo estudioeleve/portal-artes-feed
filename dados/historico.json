@@ -174827,5 +174827,19 @@
   "fonte": "Plox",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "09:20",
+  "id": "121615_52",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Depois de seis dias de calor extremo, Minas tem alerta de chuva forte neste sábado",
+  "titulo_orig": "Fim da onda de calor? Minas pode ter primeiro dia de chuvas neste sábado (2); veja lista | Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/brasil/sudeste/mg/fim-da-onda-de-calor-minas-pode-ter-primeiro-dia-de-chuvas-neste-sabado-2-veja-lista/",
+  "fonte": "Rádio Itatiaia",
+  "arte": "artes/2027-01-02/121615_52.jpg",
+  "media_id": "18128901737062629"
  }
 ]
