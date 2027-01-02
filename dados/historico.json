@@ -174127,5 +174127,61 @@
   "fonte": "Jovem Pan",
   "arte": "artes/2027-01-01/012513_7.jpg",
   "media_id": "18001585083113934"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "23:31",
+  "id": "022811_319",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Lula veta uso da Cide para baratear passagens de ônibus na LDO de 2027",
+  "titulo_orig": "URGENTE – LDO 2027: Após prometer Tarifa Zero, Lula veta previsão de Cide para subsidiar passagens e apoio a ônibus a gás e biometano; veja impactos nas tarifas e metas de transportes",
+  "link": "https://diariodotransporte.com.br/2027/01/01/urgente-ldo-2027-apos-prometer-tarifa-zero-lula-veta-previsao-de-cide-para-subsidiar-passagens-e-apoio-a-onibus-a-gas-e-biometano-veja-impactos-nas-tarifas-e-metas-de-transportes/",
+  "fonte": "Diário do Transporte",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "23:31",
+  "id": "022821_31",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Tiago Santana assume a Câmara de Betim com dívida previdenciária e transporte como prioridades",
+  "titulo_orig": "Tiago Santana assume Câmara de Betim com dívida previdenciária e transporte entre as prioridades",
+  "link": "https://www.otempobetim.com.br/politica/2027/1/1/tiago-santana-assume-camara-de-betim-com-divida-previdenciaria-e-transporte-entre-as-prioridades",
+  "fonte": "O TEMPO Betim",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "23:31",
+  "id": "022825_18",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "mundo",
+  "titulo": "Schumer condena novos bombardeios ao Irã e promete usar maioria no Senado para frear Trump",
+  "titulo_orig": "Líder democrata promete mobilizar Senado para barrar guerra com o Irã",
+  "link": "https://www1.folha.uol.com.br/mundo/2027/01/lider-democrata-promete-mobilizar-senado-para-barrar-guerra-com-o-ira.shtml",
+  "fonte": "Folha de S.Paulo",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "23:31",
+  "id": "022950_100",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Lula fecha a Esplanada com 41 ministérios, o maior número desde a redemocratização",
+  "titulo_orig": "Lula completa a formação do governo com recorde de 41 ministros - Jornal O Sul",
+  "link": "https://www.osul.com.br/lula-completa-a-formacao-do-governo-com-recorde-de-41-ministros/",
+  "fonte": "Jornal O Sul",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
