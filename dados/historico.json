@@ -174981,5 +174981,33 @@
   "fonte": "Metrópoles",
   "arte": "artes/2027-01-02/132250_24.jpg",
   "media_id": "18135519181697368"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "10:28",
+  "id": "132810_145",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "POLÍTICA",
+  "titulo": "Partidos do Centrão que ganharam ministérios votaram contra o governo Lula quase metade das vezes",
+  "titulo_orig": "Siglas com minist�rios tra�ram governo Lula quase 50% das vezes | FOLHAMAX | �ltimas Not�cias de Cuiab� e Mato Grosso",
+  "link": "https://www.folhamax.com/mundo/siglas-com-ministerios-trairam-governo-lula-quase-50-das-vezes/589207",
+  "fonte": "FOLHAMAX",
+  "arte": "",
+  "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "10:28",
+  "id": "132815_51",
+  "bloco": "entretenimento",
+  "portal": "one",
+  "ed": "ENTRETENIMENTO",
+  "titulo": "De Maju Coutinho a Sasha: as famosas que vão ser mães em 2027",
+  "titulo_orig": "De Maju Coutinho a Sasha: 10 famosas que serão mamães em 2027",
+  "link": "https://natelinha.uol.com.br/famosos/2027/01/02/de-maju-coutinho-a-sasha-10-famosas-que-serao-mamaes-em-2027-252566.php",
+  "fonte": "NaTelinha",
+  "arte": "",
+  "media_id": "SITE"
  }
 ]
