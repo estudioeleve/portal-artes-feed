@@ -174183,5 +174183,19 @@
   "fonte": "Jornal O Sul",
   "arte": "",
   "media_id": "SITE"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "23:32",
+  "id": "022743_3",
+  "bloco": "mundo",
+  "portal": "one",
+  "ed": "LUTO",
+  "titulo": "Irã diz que ex-negociador nuclear Saeed Jalili morreu em ataque de EUA e Israel",
+  "titulo_orig": "Ex-negociador nuclear do Irã foi morto por bombardeio de Israel e EUA, diz mídia estatal iraniana",
+  "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ex-negociador-nuclear-do-ira-foi-morto-em-ataques-diz-midia-estatal-iraniana.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2027-01-01/022743_3.jpg",
+  "media_id": "18120890573208196"
  }
 ]
