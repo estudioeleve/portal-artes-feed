@@ -174687,5 +174687,19 @@
   "fonte": "g1.globo.com",
   "arte": "artes/2027-01-02/113046_4.jpg",
   "media_id": "18136200421698220"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "08:49",
+  "id": "113051_23",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Com 15% de umidade, Montes Claros tem o ar mais seco do Brasil, nível de deserto",
+  "titulo_orig": "Cidade de Minas registra menor umidade do ar do Brasil, com índice semelhante ao de desertos",
+  "link": "https://www.otempo.com.br/cidades/2027/1/2/cidade-de-minas-registra-menor-umidade-do-ar-do-brasil-com-indice-semelhante-ao-de-desertos",
+  "fonte": "O Tempo",
+  "arte": "artes/2027-01-02/113051_23.jpg",
+  "media_id": "18029831117706765"
  }
 ]
