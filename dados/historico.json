@@ -174113,5 +174113,19 @@
   "fonte": "g1.globo.com",
   "arte": "artes/2027-01-01/012337_51.jpg",
   "media_id": "17934460833181524"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "23:09",
+  "id": "012513_7",
+  "bloco": "politica",
+  "portal": "politica",
+  "ed": "politica",
+  "titulo": "Deputados da base criticam veto de Lula à proteção da verba das universidades",
+  "titulo_orig": "Deputados da base criticam veto de Lula à proteção contra bloqueio de verba em universidades",
+  "link": "https://jovempan.com.br/politica/deputados-da-base-criticam-veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades/",
+  "fonte": "Jovem Pan",
+  "arte": "artes/2027-01-01/012513_7.jpg",
+  "media_id": "18001585083113934"
  }
 ]
