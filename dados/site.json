@@ -1,24 +1,5 @@
 [
  {
-  "id": "261230_022025_60",
-  "data": "2026-12-30T23:24:50-03:00",
-  "titulo": "Lula escolhe 14 parlamentares da próxima legislatura para ministérios do novo governo",
-  "linha_fina": "São 11 deputados e 3 senadores de seis partidos; somando quem está em fim de mandato, 20 dos 41 ministros têm mandato no Congresso.",
-  "categoria": "politica",
-  "texto": "<p>O presidente Lula (PT) escolheu 14 parlamentares que terão mandato na próxima legislatura para comandar ministérios no seu quarto governo. O grupo representa cerca de 34% dos 41 ministros anunciados pelo Palácio do Planalto nesta quarta-feira (30), segundo levantamento do Congresso em Foco.</p>\n<p>São 11 deputados federais e três senadores, de seis partidos: PT, MDB, PP, União Brasil, PSD e Republicanos. A distribuição faz parte da estratégia do governo para ampliar a base de apoio no Congresso a partir de fevereiro de 2027.</p>\n<p>Entre os senadores, Camilo Santana e Renan Filho foram eleitos em 2022 e têm mandato até janeiro de 2031. Já Rui Costa foi eleito em outubro deste ano para um mandato de oito anos, que começa em fevereiro.</p>\n<p>Pela Constituição, deputados e senadores não perdem o mandato ao assumir um ministério. Enquanto estiverem afastados, as cadeiras ficam com os suplentes.</p>\n<p>Além desse grupo, Lula indicou seis deputados que não terão mandato a partir de fevereiro: Alexandre Padilha (Saúde), Benedita da Silva (Direitos e Proteção à Pessoa Idosa), Gleisi Hoffmann (Desenvolvimento Social), Guilherme Boulos (Secretaria-Geral da Presidência), Luiz Marinho (Trabalho e Emprego) e Paulo Pimenta (Previdência Social).</p>\n<p>Somando os parlamentares em fim de mandato e os licenciados, 20 dos 41 ministros têm mandato atual ou para a próxima legislatura, o equivalente a quase metade da Esplanada.</p>",
-  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2026-12-30/022025_60.jpg",
-  "credito_foto": "Reprodução/Congresso em Foco",
-  "fonte": "Congresso em Foco",
-  "resumos": "",
-  "tags": [
-   "Lula",
-   "ministérios",
-   "Congresso",
-   "deputados",
-   "senadores"
-  ]
- },
- {
   "id": "261230_022044_3",
   "data": "2026-12-30T23:24:50-03:00",
   "titulo": "Governo quer levar aos estados núcleo que faz o trabalho administrativo de 13 ministérios",
@@ -7450,6 +7431,25 @@
    "ministérios",
    "Esplanada",
    "governo federal"
+  ]
+ },
+ {
+  "id": "270101_023309_216",
+  "data": "2027-01-01T23:33:24-03:00",
+  "titulo": "Carreta na contramão bate em van na Fernão Dias e motorista é preso por embriaguez",
+  "linha_fina": "Três pessoas da mesma família ficaram feridas em São Gonçalo do Sapucaí; teste do bafômetro deu positivo, segundo a PRF.",
+  "categoria": "minas-gerais",
+  "texto": "<p>Uma carreta que seguia pela contramão da rodovia Fernão Dias (BR-381) bateu de frente em uma van na manhã desta sexta-feira (1º), em São Gonçalo do Sapucaí, no Sul de Minas. Três pessoas da mesma família que estavam na van ficaram feridas, e o motorista da carreta foi preso em flagrante por dirigir sob efeito de álcool, segundo a Polícia Rodoviária Federal (PRF).</p>\n<p>O acidente aconteceu por volta das 7h30, na pista sentido Belo Horizonte. De acordo com a PRF, o caminhoneiro, de 49 anos, disse aos policiais que se confundiu ao entrar em um dos retornos da rodovia e acabou na pista contrária.</p>\n<p>Na van viajavam duas mulheres, de 50 e 62 anos, e um homem, de 51. Os três tiveram ferimentos considerados moderados e receberam atendimento.</p>\n<p>Ainda segundo a PRF, o motorista da carreta afirmou que não tinha bebido. Mesmo assim, os agentes fizeram o teste do etilômetro, que apontou teor elevado de álcool no organismo. Ele recebeu voz de prisão e foi levado para a Delegacia de Polícia Civil de Pouso Alegre, onde o caso foi registrado.</p>\n<p>Dirigir sob efeito de álcool é infração gravíssima pelo Código de Trânsito Brasileiro, com multa, suspensão do direito de dirigir por 12 meses e retenção do veículo. Quando o teor de álcool passa do limite fixado em lei, a conduta também é crime, com pena de prisão.</p>\n<p>O movimento nas rodovias mineiras segue intenso neste início de ano, com o retorno de quem viajou para as festas. A PRF reforça a orientação para que motoristas não dirijam depois de beber, respeitem a sinalização e redobrem a atenção em retornos e acessos.</p>",
+  "foto": "https://raw.githubusercontent.com/estudioeleve/portal-artes-feed/main/site/2027-01-01/023309_216.jpg",
+  "credito_foto": "Reprodução/Poços Já",
+  "fonte": "Poços Já",
+  "resumos": "",
+  "tags": [
+   "Fernão Dias",
+   "BR-381",
+   "PRF",
+   "acidente",
+   "embriaguez"
   ]
  }
 ]
