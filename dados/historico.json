@@ -174351,5 +174351,19 @@
   "fonte": "ge.globo.com",
   "arte": "artes/2027-01-02/091951_77.jpg",
   "media_id": "17973123162248836"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "06:37",
+  "id": "091958_1",
+  "bloco": "minas",
+  "portal": "one",
+  "ed": "minas_gerais",
+  "titulo": "Há mais de 40 anos, lobo-guará visita toda noite o Santuário do Caraça, em Minas",
+  "titulo_orig": "Lobo-guará visita santuário em Minas Gerais há mais de 40 anos; conheça a 'Hora do Lobo'",
+  "link": "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/02/lobo-guara-visita-santuario-em-minas-gerais-ha-mais-de-40-anos-conheca-a-hora-do-lobo.ghtml",
+  "fonte": "g1.globo.com",
+  "arte": "artes/2027-01-02/091958_1.jpg",
+  "media_id": "17922231357579848"
  }
 ]
